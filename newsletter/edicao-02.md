@@ -1,5 +1,5 @@
 ASSUNTO (escolha um):
-1. A IA ainda não dá lucro para quase ninguém. E o dinheiro continua chegando
+1. Só 37% das empresas viram lucro com IA. E o dinheiro continua chegando
 2. Kaszek com US$ 650 milhões, OpenAI a US$ 1,4 trilhão e a régua real da série A
 3. 7 notícias e 1 leitura para começar a semana
 
@@ -10,7 +10,7 @@ O que importou para quem empreende, em 5 minutos de leitura.
 
 Bom dia!
 
-O dinheiro para inteligência artificial não para de crescer. A OpenAI negocia uma rodada a US$ 1,4 trilhão, a ElevenLabs pode triplicar de valor em menos de um ano e a Kaszek fechou um fundo acima da meta. Ao mesmo tempo, a própria McKinsey admite que a IA ainda não aumentou o lucro de quase ninguém. No Brasil, quem está ganhando espaço é quem resolve um problema específico: dados jurídicos, crédito para PMEs, tecnologia própria que alguém quer comprar.
+O dinheiro para inteligência artificial não para de crescer. A OpenAI negocia uma rodada a US$ 1,4 trilhão, a ElevenLabs pode triplicar de valor em menos de um ano e a Kaszek fechou um fundo acima da meta. Ao mesmo tempo, a própria McKinsey admite que só 37% das empresas viram a IA aumentar o lucro. No Brasil, quem está ganhando espaço é quem resolve um problema específico: dados jurídicos, crédito para PMEs, tecnologia própria que alguém quer comprar.
 
 Aqui está o que você precisa saber, em 5 minutos.
 
@@ -46,11 +46,11 @@ Uğur Şahin e Özlem Türeci deixam a BioNTech para criar a Arife, de mRNA cont
 
 ## Leitura da semana
 
-**A própria McKinsey admite: a IA ainda não está aumentando o lucro de quase ninguém**
+**A própria McKinsey admite: só 37% das empresas dizem que a IA aumentou o lucro**
 
-Só 37% das empresas dizem que a IA contribuiu positivamente para o resultado financeiro, e a maioria dos ganhos é pequena. O problema não é a tecnologia. É confundir produtividade com lucro. Um processo 30% mais rápido só vira dinheiro se a empresa cortar custo de verdade ou vender mais com a capacidade que sobrou. A coluna mostra como definir isso antes de investir.
+Os outros 63% ainda não viram impacto no resultado financeiro, e entre os que viram, a maioria dos ganhos é pequena. O problema não é a tecnologia. É confundir produtividade com lucro. Um processo 30% mais rápido só vira dinheiro se a empresa cortar custo de verdade ou vender mais com a capacidade que sobrou. A coluna mostra como definir isso antes de investir.
 
-[Ler o artigo completo (3 min) →](https://startupdrops.com.br/artigos/a-propria-mckinsey-admite-a-ia-ainda-nao-esta-aumentando-o-lucro-de-quase-ningue/)
+[Ler o artigo completo (3 min) →](https://startupdrops.com.br/artigos/a-propria-mckinsey-admite-so-37-das-empresas-dizem-que-a-ia-aumentou-o-lucro/)
 
 ## Deal da semana
 
