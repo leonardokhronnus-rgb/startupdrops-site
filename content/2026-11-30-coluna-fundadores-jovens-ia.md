@@ -6,6 +6,7 @@ credito_imagem: "Foto: Reprodução"
 editoria: artigos
 formato: coluna
 autor: Leonardo Brasil
+posicao: lateral-2
 data: 2026-11-30 09:00
 setor: Cultura de fundador
 simbolo: 23 anos
