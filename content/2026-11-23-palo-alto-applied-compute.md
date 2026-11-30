@@ -9,7 +9,6 @@ simbolo: US$4,5B
 valor: US$ 4,5 bilhões
 valuation: US$ 4,5 bilhões
 deal_da_semana: true
-deal_atual: true
 fonte: Palo Alto Networks, CSO Online e GovInfoSecurity
 link_fonte: https://www.sec.gov/Archives/edgar/data/0001327567/000132756726000030/ex992pressrelease_november.htm
 empresas: [Palo Alto Networks, Applied Compute, Elad Gil, OpenAI]

@@ -11,6 +11,8 @@ Regras de design aprovadas pelo Leonardo:
   - Etiquetas de seção em verde-limão #b9fc01 com texto azul-marinho.
   - Botões em azul #0131cd com texto branco (nunca botão verde).
   - Nas notícias: título clicável + "Ler mais →" em texto. Botão só em "Leitura da semana" e "Deal da semana".
+  - Entregabilidade: a edição abre com o aviso de lixo eletrônico e o texto de abertura; o banner vem depois.
+  - A pré-visualização (campo Description do Buttondown) nunca repete o assunto e muda a cada edição.
 """
 import html
 import re
@@ -78,11 +80,22 @@ def label(t: str) -> str:
 
 def gerar_html(md: str, n: int) -> str:
     body = md[md.index("Bom dia!"):] if "Bom dia!" in md else md.split("\n---\n", 1)[-1]
-    out = [f'<a href="https://startupdrops.com.br/"><img src="https://startupdrops.com.br/static/img/newsletter/banner-edicao-{n:02d}.png" '
-           f'alt="StartupDrops: a semana em 5 minutos. Edição #{n}" width="620" style="display:block;width:100%;max-width:620px;'
-           f'height:auto;border:0;border-radius:10px;margin:0 0 24px;"></a>']
+    banner_html = (f'<a href="https://startupdrops.com.br/"><img src="https://startupdrops.com.br/static/img/newsletter/banner-edicao-{n:02d}.png" '
+                   f'alt="StartupDrops: a semana em 5 minutos. Edição #{n}" width="620" style="display:block;width:100%;max-width:620px;'
+                   f'height:auto;border:0;border-radius:10px;margin:8px 0 24px;"></a>')
+    # Entregabilidade (Hotmail/Outlook): o e-mail abre com texto, não com a imagem do banner,
+    # e traz o aviso para quem recebeu no lixo eletrônico. O banner entra depois do texto de abertura.
+    out = [f'<p style="{F}font-size:13px;line-height:1.5;color:{GRAY};margin:0 0 18px;">'
+           'Se este e-mail chegou no lixo eletrônico ou no spam, marque como "não é spam" e salve '
+           'redacao@news.startupdrops.com.br nos seus contatos para receber as próximas edições na caixa de entrada.</p>']
+    banner_posto, abertura = False, 0
     secao = ""
     for b in [b.strip() for b in body.split("\n\n") if b.strip()]:
+        if not banner_posto and (b == "---" or b.startswith("## ") or abertura >= 2):
+            out.append(banner_html)
+            banner_posto = True
+        if not banner_posto:
+            abertura += 1
         if b == "---":
             out.append('<hr style="border:0;border-top:1px solid #dfe5f3;margin:34px 0;">')
             continue
@@ -120,6 +133,8 @@ def gerar_html(md: str, n: int) -> str:
             out.append(f'<p style="{F}font-size:16px;line-height:1.6;color:{GRAY if is_title else NAVY};margin:0 0 {mb};">{texto}</p>')
         if url and secao in BOTAO:
             out.append(btn(m.group(1), url))
+    if not banner_posto:
+        out.append(banner_html)
     return '<div style="max-width:620px;margin:0 auto;">\n' + "\n".join(out) + "\n</div>"
 
 
@@ -130,3 +145,17 @@ if __name__ == "__main__":
     codigo = ROOT / f"newsletter/edicao-{n:02d}-CODIGO.txt"
     codigo.write_text(gerar_html(md, n))
     print(codigo)
+
+    # Pré-visualização: o Buttondown só usa este texto se ele for colado no campo
+    # "Description" da edição. Sem isso, a caixa de entrada repete o título (igual ao assunto).
+    cab = md.split("\n---\n", 1)[0]
+    assuntos = [l.split(". ", 1)[1].strip() for l in cab.splitlines() if re.match(r"^\d+\. ", l)]
+    m = re.search(r"PRÉ-VISUALIZAÇÃO[^\n]*\n(.+)", cab)
+    previa = m.group(1).strip() if m else ""
+    if not previa:
+        sys.exit("ERRO: falta o texto de PRÉ-VISUALIZAÇÃO no cabeçalho da edição.")
+    for a in assuntos:
+        if previa.lower().rstrip(".") == a.lower().rstrip(".") or previa.lower().startswith(a.lower()[:30]):
+            sys.exit(f"ERRO: a pré-visualização repete o assunto '{a}'. Escreva um texto diferente.")
+    print("\nCOLE NO CAMPO 'Description' DO BUTTONDOWN (pré-visualização da caixa de entrada):")
+    print(previa)
