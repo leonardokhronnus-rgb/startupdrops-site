@@ -1,76 +1,77 @@
 ASSUNTO (escolha um):
-1. Só 37% das empresas viram lucro com IA. E o dinheiro continua chegando
-2. Kaszek com US$ 650 milhões, OpenAI a US$ 1,4 trilhão e a régua real da série A
-3. 7 notícias e 1 leitura para começar a semana
+1. Earn-out: por que o vendedor leva só 1 em cada 5 dólares prometidos
+2. A CBS começa em um mês, e ainda não tem alíquota
+3. US$ 100 milhões para startups fora do eixo Rio-SP
 
 PRÉ-VISUALIZAÇÃO (texto que aparece ao lado do assunto na caixa de entrada):
-O que importou para quem empreende, em 5 minutos de leitura.
+Fundo secundário, dívida recorde de empresas e a venda da BILL. Tudo em 5 minutos.
 
 ---
 
 Bom dia!
 
-O dinheiro para inteligência artificial não para de crescer. A OpenAI negocia uma rodada a US$ 1,4 trilhão, a ElevenLabs pode triplicar de valor em menos de um ano e a Kaszek fechou um fundo acima da meta. Ao mesmo tempo, a própria McKinsey admite que só 37% das empresas viram a IA aumentar o lucro. No Brasil, quem está ganhando espaço é quem resolve um problema específico: dados jurídicos, crédito para PMEs, tecnologia própria que alguém quer comprar.
+Dezembro começa com dinheiro novo para startups, só que procurando em lugares diferentes: uma gestora de Curitiba quer achar empresas fora do eixo Rio-SP, e um fundo de R$ 500 milhões vai comprar fatias de sócios que querem sair. Do outro lado, o caixa das empresas está mais apertado: a dívida atrasada de empresas bateu recorde e a CBS começa a ser cobrada em janeiro sem regra fechada. E a leitura da semana é para quem um dia vai vender a empresa: o earn-out paga bem menos do que promete.
 
 Aqui está o que você precisa saber, em 5 minutos.
 
 ## As notícias da semana
 
-**1. Kaszek fecha fundo de US$ 650 milhões, acima da meta**
-O sétimo fundo de early stage da gestora vai investir em pelo menos 25 startups em três anos, com cheques de R$ 5 milhões a R$ 100 milhões, do pré-seed à série A. O foco é IA, e o ex-CFO do Nubank Guilherme Lago entra como sócio.
-[Ler a matéria →](https://startupdrops.com.br/rodadas/kaszek-fecha-fundo-de-us-650-milhoes-acima-da-meta-e-diz-que-vai-investir-em-pel/)
+**1. Quartzo Capital lança fundo de US$ 100 milhões para achar startup fora do eixo Rio-SP**
+Com o venture capital em retração na América Latina, a gestora de Curitiba vai fazer cheques de US$ 2 milhões a US$ 10 milhões em tecnologias de varejo, logística e IoT, setores menos disputados pelos fundos.
+[Ler a matéria →](https://startupdrops.com.br/rodadas/quartzo-capital-lanca-fundo-de-us-100-milhoes-para-achar-startup-fora-do-eixo-ri/)
 
-**2. OpenAI adia o IPO e negocia rodada a US$ 1,4 trilhão**
-A captação seria de pelo menos US$ 30 bilhões e funcionaria como uma ponte para a empresa ficar fora da bolsa. A receita anualizada da dona do ChatGPT passou de US$ 40 bilhões e cresceu 70% desde julho.
-[Ler a matéria →](https://startupdrops.com.br/economia/apos-adiar-o-ipo-a-openai-negocia-nova-rodada-de-pelo-menos-us-30-bilhoes-a-um-v/)
+**2. ACE e Valetec lançam fundo de R$ 500 milhões para comprar fatia de sócio de startup**
+O ACE EDGE I compra participações direto de fundadores, anjos, ex-funcionários com ações e fundos que precisam devolver capital. É uma aposta de que o mercado secundário de startups no Brasil está pronto para virar tese de fundo.
+[Ler a matéria →](https://startupdrops.com.br/rodadas/ace-e-valetec-lancam-fundo-de-r-500-milhoes-para-comprar-fatia-de-socio-de-start/)
 
-**3. Jusratio, legaltech de seis meses, vira conector oficial da Harvey**
-Com sete funcionários, a empresa brasileira leva mais de 51 milhões de decisões e normas para dentro da IA jurídica de US$ 15,5 bilhões. Em vez de competir com a Harvey, ofereceu o que ela não tinha: dados brasileiros organizados.
-[Ler a matéria →](https://startupdrops.com.br/modelos/jusratio-legaltech-brasileira-de-seis-meses-vira-conector-oficial-da-harvey-a-ia/)
+**3. CNC, CNA e CNT vão ao STF pedir adiamento da CBS**
+As confederações dizem que cobrar o novo tributo sem regras prontas pode travar R$ 42,7 bilhões por mês no caixa de comércio e serviços. O Senado tem até 15 de dezembro para fechar a alíquota, 17 dias antes de a cobrança começar.
+[Ler a matéria →](https://startupdrops.com.br/economia/cnc-cna-e-cnt-vao-ao-stf-pedir-adiamento-da-cbs-a-um-mes-de-comecar-a-valer/)
 
-**4. Tivit separa R$ 1 bilhão para comprar techs na América Latina**
-A empresa mapeou 620 negócios e já negocia com 15. O alvo são empresas com receita de R$ 20 milhões a R$ 200 milhões por ano e tecnologia própria, com prioridade para IA e cibersegurança.
-[Ler a matéria →](https://startupdrops.com.br/rodadas/tivit-estrutura-fundo-de-r-1-bilhao-para-comprar-techs-na-america-latina-ja-nego/)
+**4. Dívida atrasada de empresas bate recorde de R$ 90,5 bilhões**
+O atraso acima de 90 dias subiu 11,6% em um trimestre e passou o pico de 2016. Ao mesmo tempo, os bancos cortaram de 3,5% para 2,5% a previsão de crescimento do crédito livre para empresas em 2026.
+[Ler a matéria →](https://startupdrops.com.br/economia/divida-atrasada-de-empresas-bate-recorde-de-r-90-5-bilhoes-e-bancos-cortam-previ/)
 
-**5. ElevenLabs negocia rodada que pode avaliá-la em US$ 33 bilhões**
-Seria cerca de 47 vezes a receita anualizada de US$ 700 milhões e o triplo do valor da série D, de fevereiro. As conversas ainda estão no começo, segundo a Bloomberg.
-[Ler a matéria →](https://startupdrops.com.br/rodadas/elevenlabs-negocia-rodada-que-pode-avalia-la-em-us-33-bilhoes/)
+**5. Custo Brasil chega a R$ 3,5 trilhões por ano, 27,5% do PIB**
+O estudo do Movimento Brasil Competitivo com a Deloitte colocou pela primeira vez juros reais e segurança na conta, e o número mais que dobrou desde 2021.
+[Ler a matéria →](https://startupdrops.com.br/economia/custo-brasil-chega-a-r-3-5-trilhoes-por-ano-27-5-de-todo-o-pib-do-pais/)
 
-**6. Avra capta US$ 6 milhões depois de multiplicar a receita por 8**
-A startup brasileira de IA para crédito, fraude e aquisição de clientes passou dois anos com só dois clientes. Neste ano fechou Inter, Getnet, PicPay, Vivo, Ambev e Stone. A rodada seed foi liderada pela argentina NXTP.
-[Ler a matéria →](https://startupdrops.com.br/rodadas/avra-capta-us-6-milhoes-para-escalar-ia-relacional-pra-pmes/)
+**6. Agentes de IA em produção saltam de 40% para 71% das empresas em um ano**
+A pesquisa da Zapier com mais de 500 líderes mostra adoção em todos os departamentos. Mas só 30% das empresas dizem que os agentes completam a maioria das tarefas sem ajuda humana.
+[Ler a matéria →](https://startupdrops.com.br/modelos/agentes-de-ia-em-producao-nas-empresas-saltam-de-40-para-71-em-um-ano-mas-autono/)
 
-**7. Fundadores da BioNTech negociam US$ 1 bilhão para uma "seed"**
-Uğur Şahin e Özlem Türeci deixam a BioNTech para criar a Arife, de mRNA contra o câncer, que seria avaliada em US$ 2,5 bilhões. Os investidores estão pagando pelo histórico do casal, não por um produto.
-[Ler a matéria →](https://startupdrops.com.br/rodadas/fundadores-da-biontech-negociam-us-1-bilhao-para-a-arife-nova-empresa-de-mrna-co/)
+**7. Google paga US$ 920 milhões por mês para usar os data centers da SpaceX**
+O contrato dá acesso a 110 mil GPUs da Nvidia na infraestrutura que Elon Musk montou para a xAI, até meados de 2029. Ele chega dias antes do IPO recorde da SpaceX.
+[Ler a matéria →](https://startupdrops.com.br/modelos/google-fecha-acordo-de-us-920-milhoes-por-mes-para-usar-os-data-centers-da-space/)
 
 ## Leitura da semana
 
-**A própria McKinsey admite: só 37% das empresas dizem que a IA aumentou o lucro**
+**Earn-out: o dinheiro que quase nunca chega**
 
-Os outros 63% ainda não viram impacto no resultado financeiro, e entre os que viram, a maioria dos ganhos é pequena. O problema não é a tecnologia. É confundir produtividade com lucro. Um processo 30% mais rápido só vira dinheiro se a empresa cortar custo de verdade ou vender mais com a capacidade que sobrou. A coluna mostra como definir isso antes de investir.
+Os fundos de private equity nunca usaram tanto o pagamento condicionado para fechar a venda de empresas. Só que, somando todos os casos, o vendedor leva cerca de um em cada cinco dólares prometidos no earn-out. Numa proposta de R$ 100 milhões com R$ 30 milhões condicionados, o valor esperado desse pedaço está mais perto de R$ 6 milhões. A coluna mostra os quatro pontos do contrato que mais pesam antes de aceitar.
 
-[Ler o artigo completo (3 min) →](https://startupdrops.com.br/artigos/a-propria-mckinsey-admite-so-37-das-empresas-dizem-que-a-ia-aumentou-o-lucro/)
+[Ler o artigo completo (4 min) →](https://startupdrops.com.br/artigos/earn-out-o-dinheiro-que-quase-nunca-chega/)
 
 ## Deal da semana
 
-**CrowdStrike compra a Zscaler por US$ 43,9 bilhões**
+**TPG e Corpay compram a BILL por US$ 6 bilhões**
 
-É a maior aquisição da história da cibersegurança, toda paga em ações. A empresa combinada começa com mais de US$ 10 bilhões em receita recorrente anual, e cerca de 8 mil clientes da Zscaler ainda não compram da CrowdStrike. O argumento central é proteger os agentes de IA que começam a agir sozinhos dentro das empresas. Para startups, o recado é duplo: abre uma porta de saída por venda, mas fica mais difícil competir com um produto isolado.
+A plataforma de pagamentos usada por cerca de 500 mil pequenas e médias empresas sai da bolsa de Nova York com prêmio de 31%. O desenho é o mais interessante: a TPG fica com o controle, e a Corpay entra com US$ 1,1 bilhão por um terço e tem a opção de comprar o resto em 2030. O preço equivale a cerca de 3,6 vezes a receita, múltiplo de empresa madura e bem longe das 45 vezes que a Palo Alto pagou pela Applied Compute.
 
-[Entender o negócio →](https://startupdrops.com.br/rodadas/crowdstrike-compra-a-zscaler-por-us-43-9-bilhoes-a-maior-aquisicao-da-historia-d/)
+[Entender o negócio →](https://startupdrops.com.br/rodadas/tpg-e-corpay-compram-a-bill-por-us-6-bilhoes-e-tiram-a-fintech-da-bolsa-de-nova/)
 
 ## Na prática
 
-**Faça a conta dos meses até a série A.** Use a fórmula =NPER(crescimento mensal; 0; -receita atual; receita alvo) no Excel ou no Google Sheets. Uma empresa com US$ 900 mil de receita anual, crescendo 8% ao mês, leva cerca de 15,6 meses para chegar a US$ 3 milhões. Se o seu caixa não cobre esse prazo mais seis meses de folga, mude algo agora: cresça mais rápido, gaste menos ou capte mais no seed. A régua real da série A hoje fica entre US$ 2 milhões e US$ 4 milhões de receita, atingidos rápido.
+**Recebeu uma proposta com earn-out? Faça a conta do valor esperado.** Multiplique a parte condicionada por 0,2 e some ao que você recebe no fechamento. É a média que vendedores efetivamente recebem nos EUA. Depois, confira quatro pontos no contrato: a meta é de receita (mais difícil de manipular) ou de lucro; o que o comprador se compromete a manter durante a apuração; se o pagamento é proporcional por faixa ou tudo ou nada; e se o earn-out é antecipado caso o comprador revenda a empresa ou demita você sem justa causa.
 
-[Ler a análise →](https://startupdrops.com.br/artigos/a-regua-real-da-serie-a-em-2026-quanto-voce-precisa-faturar-quanto-tempo-tem-e-a/)
+[Ler a análise →](https://startupdrops.com.br/artigos/earn-out-o-dinheiro-que-quase-nunca-chega/)
 
 ## Para ler com calma
 
-- [Virar conector em vez de concorrente: como pequenas empresas estão ganhando distribuição dentro das grandes plataformas de IA](https://startupdrops.com.br/artigos/virar-conector-em-vez-de-concorrente-como-pequenas-empresas-estao-ganhando-distr/)
-- ["SaaSpocalypse": por que investidores americanos estão descontando o valor do SaaS](https://startupdrops.com.br/modelos/saaspocalypse-por-que-investidores-americanos-estao-descontando-o-valor-do-saas/)
-- [Quem pode dizer não pro seu fundador? Se a resposta for "ninguém", você tem um problema](https://startupdrops.com.br/artigos/quem-pode-dizer-nao-pro-seu-fundador-se-a-resposta-for-ninguem-voce-tem-um-probl/)
+- [Startup de IA vendida por US$ 4,5 bi. O fundador tem 23 anos](https://startupdrops.com.br/artigos/startup-de-ia-vendida-por-us-4-5-bi-o-fundador-tem-23-anos/)
+- [Você está demorando para trocar alguém](https://startupdrops.com.br/artigos/voce-esta-demorando-para-trocar-alguem/)
+- [Quem segura talento perde talento](https://startupdrops.com.br/artigos/quem-segura-talento-perde-talento/)
+- [Quem sempre diz sim não é promovido](https://startupdrops.com.br/artigos/quem-sempre-diz-sim-nao-e-promovido/)
 
 ---
 
