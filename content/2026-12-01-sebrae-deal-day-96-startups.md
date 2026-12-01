@@ -10,6 +10,7 @@ fonte: Agência Sebrae, via Brasil 247
 link_fonte: https://www.brasil247.com/empreender/deal-day-reune-96-startups-de-12-estados-e-mais-de-50-investidores-em-sao-paulo/
 empresas: [Sebrae, FGV, Insper]
 na_pratica: "Repare nos temas em que as finalistas foram preparadas antes de encontrar investidor: governança, estrutura jurídica, organização de vendas e valuation. É exatamente onde a maioria das conversas de captação trava. Se você vai captar em 2027, resolva esses quatro pontos antes da primeira reunião, não durante a due diligence."
+posicao: lateral-1
 imagem: /static/img/drops/2026-12-01-sebrae-deal-day-96-startups.jpg
 credito_imagem: "Foto: Reprodução"
 ---

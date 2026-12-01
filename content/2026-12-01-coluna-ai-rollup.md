@@ -7,6 +7,7 @@ autor: Leonardo Brasil
 data: 2026-12-01 12:00
 setor: M&A
 simbolo: "US$ 1,5 bi"
+posicao: lateral-2
 imagem: /static/img/drops/2026-12-01-coluna-ai-rollup.jpg
 credito_imagem: "Foto: Reprodução"
 ---

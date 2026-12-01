@@ -12,7 +12,6 @@ empresas: [Nvidia, SpaceX, Anthropic, Featherless AI, Dell, Supermicro, Gigabyte
 na_pratica: "Se a sua empresa gasta com GPU, este é o momento de renegociar ou travar contrato longo. A Featherless AI fechou aluguéis de três a cinco anos até 20% abaixo da média de outubro. Peça proposta para mais de um fornecedor e compare preço por hora em contrato de prazo longo, não só o preço de prateleira, que caiu bem menos."
 imagem: /static/img/drops/2026-12-01-aluguel-gpu-nvidia-despenca.jpg
 credito_imagem: "Foto: Reprodução"
-posicao: lateral-1
 ---
 O preço de aluguel de longo prazo das GPUs mais avançadas da Nvidia caiu 20% ou mais nas últimas semanas, segundo reportagem do The Information publicada na segunda-feira (30). Um executivo de uma empresa de inferência disse que os contratos de vários anos para os chips de ponta recuaram de 30% a 40% em poucas semanas. A Featherless AI conta que fechou aluguéis de três a cinco anos de chips B200 e B300 até 20% abaixo da média de outubro.
 
