@@ -1,0 +1,24 @@
+---
+titulo: "Quem quer sair do Simples Nacional em 2027 tem até 20 de dezembro, e a decisão não tem volta"
+linha_fina: "Com a reforma tributária, pequenas empresas podem escolher entre recolher IBS e CBS dentro do Simples ou no regime regular. O pedido de cancelamento precisa ser feito até 20/12 e vale a partir de 1º de janeiro."
+editoria: economia
+data: 2026-12-01 09:00
+setor: Tributário
+pais: Brasil
+simbolo: 20/12
+fonte: Correio da Manhã
+link_fonte: https://www.correiodamanha.com.br/economia/correio-economico/2026/11/332421-opcao-pelo-simples-pode-ser-cancelado-ate-20-de-dezembro.html
+empresas: [Sebrae, Comitê Gestor do Simples Nacional]
+na_pratica: "Se você vende para outras empresas, sente com o contador antes do dia 20. No regime regular, o cliente que compra de você consegue aproveitar crédito integral de IBS e CBS, o que pode deixar seu preço mais competitivo, mas a apuração fica mais complexa. No Simples, a guia é única e mais simples. Use o simulador do Sebrae e decida com números, porque depois não dá para voltar atrás em 2027."
+imagem: /static/img/drops/2026-12-01-simples-nacional-prazo-20-dezembro.jpg
+credito_imagem: "Foto: Reprodução"
+---
+Pequenos negócios que querem mudar a forma como vão recolher os novos tributos da reforma tributária em 2027 têm até 20 de dezembro para formalizar a decisão. Quem optou pelo Simples Nacional ou pelo regime regular de IBS e CBS pode cancelar essa opção dentro do prazo, e a mudança passa a valer em 1º de janeiro de 2027.
+
+Segundo as regras do Comitê Gestor do Simples Nacional, depois de feito o cancelamento não pode ser desfeito.
+
+## Por que importa?
+
+A diferença entre os modelos está em como IBS e CBS são pagos. No Simples, os dois tributos aparecem na mesma guia de arrecadação do regime. No regime regular, o cálculo e o pagamento são feitos separadamente, com mais trabalho de apuração.
+
+A escolha pesa principalmente para quem vende para outras empresas, já que o crédito que o cliente consegue aproveitar muda conforme o regime do fornecedor. O Sebrae disponibiliza um simulador da reforma tributária para comparar os cenários. Com a CBS começando a valer em janeiro e confederações pedindo adiamento no STF, dezembro vai ser o mês de decisões tributárias para quem tem pequena empresa.

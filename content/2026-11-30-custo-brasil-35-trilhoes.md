@@ -12,7 +12,6 @@ fonte: Folha de Pernambuco e Jornal do Comércio, com base em estudo do Moviment
 link_fonte: https://www.folhape.com.br/economia/juro-alto-crime-e-infraestrutura-precaria-custo-brasil-chega-a-r/524861/
 empresas: []
 na_pratica: "Juros reais altos e burocracia jurídica não são só uma reclamação genérica de empresário — eles entram direto na taxa de desconto que qualquer avaliação por fluxo de caixa descontado usa para precificar uma empresa brasileira; quando esse custo sobe, o valuation de quem opera aqui dentro cai, mesmo sem nada mudar na operação."
-posicao: lateral-1
 ---
 O chamado "Custo Brasil" — o conjunto de obstáculos para produzir, contratar e investir no país — chegou a R$ 3,5 trilhões por ano, o equivalente a 27,5% do PIB de 2025, segundo estudo do Movimento Brasil Competitivo (MBC) com apoio técnico da consultoria Monitor Deloitte, divulgado em 18 de novembro. É a primeira vez que o levantamento inclui juros reais e segurança/criminalidade na conta, o que torna o novo número não comparável diretamente às medições anteriores (R$ 1,5 trilhão em 2018, R$ 1,7 trilhão em 2021).
 

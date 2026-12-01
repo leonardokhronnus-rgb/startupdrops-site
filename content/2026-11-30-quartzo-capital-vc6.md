@@ -11,7 +11,6 @@ fonte: Exame Insight
 link_fonte: https://exame.com/insight/menos-concorrentes-startups-mais-baratas-a-aposta-de-us-100-milhoes-da-quartzo/p
 empresas: [Quartzo Capital, TM3 Capital, CTM Investimentos, Invisto, Asaas, Omnichat, BNDES, BRDE, XP, Bradesco]
 na_pratica: "Se a sua startup está fora do eixo Rio-SP e atua com tecnologia para varejo, logística ou hardware com sensor (IoT), a Quartzo acabou de abrir uma frente de captação nova, com cheque de US$ 2M a US$ 10M. Vale mapear se o seu setor entra no radar antes de sair batendo na porta de fundo de São Paulo que já viu dez propostas parecidas na mesma semana."
-posicao: manchete
 imagem: /static/img/drops/2026-11-30-quartzo-capital-vc6.jpg
 credito_imagem: "Foto: Reprodução"
 ---
