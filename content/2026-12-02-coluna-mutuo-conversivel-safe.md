@@ -31,7 +31,7 @@ Em outras palavras, o cap baixo é, na prática, o valuation daquela captação.
 
 ## O perigo de empilhar contratos
 
-O problema aparece quando a empresa faz vários mútuos ao longo de dois anos, cada um com seu cap. R$ 500 mil com cap de R$ 4 milhões, mais R$ 500 mil a R$ 6 milhões, mais R$ 500 mil a R$ 8 milhões. Separadamente, cada um parece pequeno. Juntos, convertem em cerca de 27% da empresa antes de o novo investidor entrar, e o novo investidor ainda vai pedir a fatia dele por cima.
+O problema aparece quando a empresa faz vários mútuos ao longo de dois anos, cada um com seu cap. R$ 500 mil com cap de R$ 4 milhões, mais R$ 500 mil a R$ 6 milhões, mais R$ 500 mil a R$ 8 milhões. Separadamente, cada um parece pequeno. Juntos, convertem em algo entre 21% e 27% da empresa antes de o novo investidor entrar, dependendo de o contrato aplicar o cap antes ou depois da conversão, e o novo investidor ainda vai pedir a fatia dele por cima.
 
 Muitos fundadores só descobrem o tamanho dessa conta quando o fundo da Série Seed monta o cap table e mostra a participação que sobrou.
 
