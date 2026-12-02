@@ -12,7 +12,6 @@ link_fonte: https://www.prnewswire.com/news-releases/aries-global-raises-500-mil
 empresas: [Aries Global, General Catalyst]
 na_pratica: "Se você tem uma empresa de software B2B com clientes fiéis e crescimento parado, existe agora um comprador novo no mercado: o consolidador com IA. Ele não paga pelo crescimento que você não tem, paga pela base de clientes que você construiu. Contratos longos, baixa perda de clientes e produto essencial para a operação do cliente são o que vale mais nessa conversa."
 imagem: /static/img/drops/2026-12-02-aries-global-500-milhoes-ai-rollup.jpg
-posicao: lateral-2
 credito_imagem: "Foto: Reprodução"
 ---
 A Aries Global, empresa de Londres que compra negócios de software B2B e os reconstrói com inteligência artificial, levantou US$ 500 milhões com o Customer Value Fund, da General Catalyst. O dinheiro vai financiar novas aquisições e acelerar o uso de IA nas empresas que ela já tem.

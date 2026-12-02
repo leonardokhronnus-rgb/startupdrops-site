@@ -11,6 +11,7 @@ link_fonte: https://startups.com.br/pesquisas/divida-supera-equity-e-pagamentos-
 empresas: [SaaSholic, Torq, Evertec, CloudWalk, Asaas, Itaú BBA, Bradesco BBI, Clip]
 na_pratica: "Se a sua empresa gera recebíveis, você talvez não precise vender participação para crescer. Um FIDC permite captar usando a carteira de crédito como garantia, sem diluir os sócios. O caminho é ter dados limpos de inadimplência e histórico da carteira, porque é isso que o banco estruturador vai analisar."
 imagem: /static/img/drops/2026-12-02-pagamentos-divida-supera-equity.jpg
+posicao: lateral-2
 credito_imagem: "Foto: Reprodução"
 ---
 As empresas de pagamentos da América Latina captaram US$ 6,4 bilhões desde 2025, e a maior parte não veio de investidores de venture capital. Segundo o LatAm Payments Report 2026, da gestora SaaSholic com o Torq, hub de inovação da Evertec, US$ 3,8 bilhões, cerca de 60% do total, entraram como dívida e FIDCs. As rodadas de equity somaram US$ 2,5 bilhões, em 122 operações.
