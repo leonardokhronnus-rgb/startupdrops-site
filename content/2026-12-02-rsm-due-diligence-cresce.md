@@ -12,7 +12,6 @@ empresas: [RSM Brasil]
 na_pratica: "O comprador está mais exigente no preço e mais fundo na análise de risco. Quem pretende vender nos próximos dois anos ganha ao fazer uma due diligence própria antes de ir a mercado. Problemas encontrados por você viram ajustes; encontrados pelo comprador, viram desconto no preço ou dinheiro retido em garantia."
 imagem: /static/img/drops/2026-12-02-rsm-due-diligence-cresce.jpg
 credito_imagem: "Foto: Reprodução"
-rascunho: true
 ---
 A RSM Brasil, uma das grandes firmas de auditoria e consultoria do país, registrou cerca de 128 projetos de apoio a fusões e aquisições, incluindo due diligence, entre agosto de 2025 e julho de 2026. O número é 11,3% maior que o do período anterior, e o faturamento com esses serviços subiu 30,5%. Em agosto e setembro de 2026, os projetos vendidos passaram de 13 para 25 na comparação com o mesmo período de 2025, uma alta de 92%.
 

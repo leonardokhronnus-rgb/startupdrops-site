@@ -12,7 +12,6 @@ empresas: [Berkshire Hathaway, Geico, Dairy Queen, Duracell, Coca-Cola, Apple]
 na_pratica: "Buffett nunca comprou uma empresa pela promessa. Comprava negócios que ele entendia, com vantagem difícil de copiar, gestores em quem confiava e preço justo, e ficava com eles por décadas. Para quem funda, a lição continua de pé: construa algo que um investidor como ele gostaria de ter para sempre, não algo feito só para ser vendido na próxima rodada."
 imagem: /static/img/drops/2026-12-01-morre-warren-buffett.jpg
 credito_imagem: "Foto: Reprodução"
-posicao: manchete
 ---
 Warren Buffett, o investidor mais admirado de sua geração, morreu nesta terça-feira (1º), aos 96 anos, em sua casa em Nebraska. A morte foi confirmada pela Berkshire Hathaway, que informou que ele partiu em paz. A causa não foi divulgada. Buffett tinha deixado a presidência do conselho da empresa em setembro, pouco mais de dois meses antes, passando o posto ao filho Howard. O comando executivo já estava com Greg Abel desde o início do ano.
 

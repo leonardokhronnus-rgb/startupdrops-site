@@ -13,7 +13,6 @@ empresas: [TIM, I-Systems, Vértis Torres, IHS Brasil, Vivo, Fibrasil]
 na_pratica: "Joint venture é ótima para dividir o investimento no começo e ruim quando o ativo vira estratégico, porque toda decisão passa a depender do sócio. Se você está montando uma sociedade em um ativo central do seu negócio, deixe escrito desde o início como cada lado pode comprar a parte do outro, e a que preço."
 imagem: /static/img/drops/2026-12-02-tim-incorpora-i-systems.jpg
 credito_imagem: "Foto: Reprodução"
-rascunho: true
 ---
 A TIM incorporou a I-Systems, sua empresa de rede neutra de fibra óptica, e a operação passou a valer nesta terça-feira (1º), um dia depois de aprovada em assembleia de acionistas. A operadora já tinha 49% da companhia e comprou os 51% restantes da IHS Brasil, hoje Vértis Torres, por R$ 947 milhões.
 

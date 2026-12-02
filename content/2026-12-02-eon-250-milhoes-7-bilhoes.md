@@ -13,8 +13,8 @@ link_fonte: https://www.ativovirtual.com.br/avnews/artigos/eon-capta-us-250-milh
 empresas: [Eon, Georgian, Sequoia Capital, Lightspeed, Greenoaks, AWS, CloudEndure]
 na_pratica: "Os mesmos fundos voltaram a colocar dinheiro, e isso diz mais que o valuation. Quando quem já está no cap table acompanha a rodada seguinte, o mercado lê que quem vê os números por dentro gostou do que viu. Antes de buscar investidor novo, vale saber se os seus atuais colocariam mais dinheiro, porque essa é a primeira pergunta que o novo vai fazer."
 imagem: /static/img/drops/2026-12-02-eon-250-milhoes-7-bilhoes.jpg
+posicao: manchete
 credito_imagem: "Foto: Reprodução"
-rascunho: true
 ---
 A Eon, startup de infraestrutura de dados, anunciou nesta terça-feira (1º) uma rodada de US$ 250 milhões que avalia a empresa em US$ 7 bilhões. A captação foi liderada pela Georgian, com participação de quem já era sócio: Sequoia Capital, Lightspeed, Greenoaks e o investidor Elad Gil.
 

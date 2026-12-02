@@ -14,7 +14,6 @@ empresas: [OpenAI, Anthropic]
 na_pratica: "Até a empresa mais famosa do setor sente quando o concorrente abre o capital e passa a ter preço diário na bolsa. Investidor compara: se existe uma alternativa com valor público, a empresa privada precisa justificar o seu. Se um concorrente seu captou ou foi vendido recentemente, espere que esse número apareça na mesa da sua negociação."
 imagem: /static/img/drops/2026-12-02-openai-dificuldade-captar.jpg
 credito_imagem: "Foto: Reprodução"
-rascunho: true
 ---
 A OpenAI está com dificuldade para concluir sua nova rodada de investimento, segundo o Financial Times. Em setembro, a dona do ChatGPT queria captar até US$ 30 bilhões com valuation de pelo menos US$ 1,4 trilhão. Diante da demanda abaixo do esperado, reduziu a meta para até US$ 20 bilhões e o valuation para US$ 1,25 trilhão. Mesmo assim, não fechou a rodada e ampliou o prazo para os investidores entrarem.
 

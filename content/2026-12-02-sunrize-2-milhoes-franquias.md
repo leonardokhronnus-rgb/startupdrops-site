@@ -13,7 +13,6 @@ empresas: [Sunrize, Sunrize Shakehouse, Nord Investimentos, NP Wellness Capital]
 na_pratica: "Rodada pequena, com family offices e executivos que conhecem o mercado de destino, costuma sair mais rápido que rodada com fundo. E a Sunrize escolheu crescer com o dinheiro do franqueado: com investimento de R$ 137 mil a R$ 160 mil por unidade, quem abre a loja paga a expansão. Para marca de consumo, a franquia vira canal de venda e fonte de capital ao mesmo tempo."
 imagem: /static/img/drops/2026-12-02-sunrize-2-milhoes-franquias.jpg
 credito_imagem: "Foto: Divulgação"
-rascunho: true
 ---
 A Sunrize, marca de proteína vegetal em pó, está concluindo uma rodada de R$ 2 milhões, que o fundador e CEO Christian "Crica" Wolthers chama de growth capital. Os investidores são family offices e executivos brasileiros que vivem nos Estados Unidos. Em março de 2025, a empresa já tinha captado R$ 2,5 milhões em uma rodada seed com family offices e anjos, entre eles Renato Breia, da Nord Investimentos.
 
