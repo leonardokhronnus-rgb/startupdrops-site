@@ -14,7 +14,6 @@ empresas: [Nuvacore, Coatue, Sequoia Capital, Arm, Qualcomm, Nuvia, Apple, Intel
 na_pratica: "A Nuvacore não tem produto e mesmo assim vale US$ 2,2 bilhões. O que está sendo precificado é o histórico do time: os mesmos três fundadores já construíram e venderam a Nuvia. Para quem vai captar, a lição é que exit anterior vira ativo de valuation. Se você ou seu sócio já venderam uma empresa, isso precisa estar na primeira página do pitch, com números."
 imagem: /static/img/drops/2026-12-01-nuvacore-200-milhoes-cpu.jpg
 credito_imagem: "Foto: Reprodução"
-posicao: manchete
 ---
 A Nuvacore, startup americana de processadores fundada há oito meses, captou mais de US$ 200 milhões em uma Série A liderada pela Coatue, que avalia a empresa em mais de US$ 2,2 bilhões. A Sequoia Capital, que liderou a rodada seed poucos meses antes, continua no cap table, e a Arm entra como sócia estratégica.
 
