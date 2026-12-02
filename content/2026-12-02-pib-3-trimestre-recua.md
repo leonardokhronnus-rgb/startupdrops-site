@@ -11,7 +11,6 @@ link_fonte: https://www.infomoney.com.br/economia/pib-brasil-terceiro-trimestre-
 empresas: [IBGE]
 na_pratica: "Quando o investimento das empresas cai, os orçamentos de compra encolhem e os ciclos de venda B2B ficam mais longos. Se você vende para outras empresas, este é o momento de rever as previsões de 2027, alongar o caixa e mostrar ao cliente o retorno da sua solução em meses, não em anos."
 imagem: /static/img/drops/2026-12-02-pib-3-trimestre-recua.jpg
-posicao: lateral-1
 credito_imagem: "Foto: Reprodução"
 ---
 O PIB brasileiro caiu 0,4% no terceiro trimestre de 2026 na comparação com o trimestre anterior, segundo o IBGE, que divulgou os números nesta quarta-feira (2). É a primeira queda nessa base desde o segundo trimestre de 2021. O resultado veio pior que o esperado: analistas consultados pela Reuters previam recuo de 0,3%, e a mediana do Broadcast apontava 0,2%.

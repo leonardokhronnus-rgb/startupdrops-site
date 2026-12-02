@@ -9,7 +9,6 @@ autor: Leonardo Brasil
 data: 2026-12-02 13:30
 setor: Venture Capital
 simbolo: "DPI"
-rascunho: true
 ---
 Fundador costuma ver o fundo de venture capital como a ponta final da cadeia: quem tem o dinheiro. Mas o fundo também tem investidores, os cotistas ou LPs, como fundos de pensão, family offices, bancos e grandes empresas. E esses investidores estão fazendo uma pergunta simples aos gestores: cadê o meu dinheiro?
 

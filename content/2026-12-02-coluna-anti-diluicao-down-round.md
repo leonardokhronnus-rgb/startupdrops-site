@@ -9,7 +9,6 @@ autor: Leonardo Brasil
 data: 2026-12-02 13:15
 setor: Venture Capital
 simbolo: "down round"
-rascunho: true
 ---
 Durante os anos de dinheiro fácil, a cláusula anti-diluição parecia um detalhe que nunca seria usado. Os valuations só subiam. Com o mercado mais seletivo, muitas startups estão fazendo rodadas a um preço menor que o anterior, os chamados down rounds. E é nessa hora que a cláusula assinada anos antes aparece.
 

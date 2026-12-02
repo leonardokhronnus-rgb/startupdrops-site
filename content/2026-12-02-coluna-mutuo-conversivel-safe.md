@@ -9,7 +9,6 @@ autor: Leonardo Brasil
 data: 2026-12-02 13:00
 setor: Venture Capital
 simbolo: "cap"
-rascunho: true
 ---
 Na primeira captação, poucas startups fazem uma rodada com valuation fechado. O caminho mais comum no Brasil é o mútuo conversível: o investidor empresta o dinheiro, e esse empréstimo vira participação na próxima rodada. Nos Estados Unidos, o equivalente mais popular é o SAFE, que não é dívida, mas funciona com a mesma lógica de conversão futura. O Marco Legal das Startups, de 2021, reconheceu o mútuo conversível como forma de investimento.
 

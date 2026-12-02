@@ -2,6 +2,7 @@
 titulo: 'A matemática que faz o VC recusar empresas boas'
 linha_fina: Um fundo de venture capital precisa que uma única empresa devolva o fundo inteiro. Por isso um negócio lucrativo que pode valer R$ 100 milhões não serve para ele, e isso não é um julgamento sobre a sua empresa.
 imagem: /static/img/drops/2026-12-02-coluna-matematica-vc-power-law.jpg
+posicao: lateral-2
 credito_imagem: "Foto: Reprodução"
 editoria: artigos
 formato: coluna
@@ -9,7 +10,6 @@ autor: Leonardo Brasil
 data: 2026-12-02 12:15
 setor: Venture Capital
 simbolo: "1 empresa"
-rascunho: true
 ---
 Todo fundador que já ouviu um "não" de um fundo com a explicação "o negócio é bom, mas não é para nós" ficou com a sensação de que era desculpa. Na maior parte das vezes, não é. É matemática.
 

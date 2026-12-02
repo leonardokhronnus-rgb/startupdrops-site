@@ -9,7 +9,6 @@ autor: Leonardo Brasil
 data: 2026-12-02 13:45
 setor: Valuation
 simbolo: "US$ 1,5 tri"
-rascunho: true
 ---
 Aswath Damodaran, professor da Universidade de Nova York e uma das maiores referências em valuation do mundo, aproveitou o afastamento de Jensen Huang da Nvidia para testar uma pergunta que quase nunca aparece nas planilhas: quanto vale um CEO?
 
