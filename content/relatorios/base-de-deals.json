@@ -3,6 +3,15 @@
  "deals": [
   {
    "data": "2026-12-03",
+   "empresa": "Trii",
+   "tipo": "Rodada",
+   "regiao": "América Latina",
+   "setor": "Fintech",
+   "valor": "R$ 50 mi",
+   "link": "/rodadas/l4-da-b3-lidera-serie-a-de-r-50-milhoes-na-trii-corretora-digital-que-quer-ser-a/"
+  },
+  {
+   "data": "2026-12-03",
    "empresa": "AmFi",
    "tipo": "Rodada",
    "regiao": "Brasil",
