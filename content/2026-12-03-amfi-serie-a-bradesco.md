@@ -12,6 +12,7 @@ link_fonte: https://braziljournal.com/bradesco-investe-na-amfi-que-esta-criando-
 empresas: [AmFi, Bradesco, Volpe Capital, Maven 11, DCG, Taisu Ventures, QI Tech, Vórtx, PagSeguro]
 na_pratica: "Os três fundadores estão na terceira empresa juntos, sempre no mesmo mercado, e já venderam as duas anteriores. Para o investidor, isso reduz o risco mais difícil de medir, que é o de execução. Se você empreende em um setor que conhece a fundo, seu histórico nele é parte do pitch: mostre o que já construiu, para quem vendeu e o que aprendeu."
 imagem: /static/img/drops/2026-12-03-amfi-serie-a-bradesco.jpg
+posicao: lateral-1
 credito_imagem: "Foto: Divulgação"
 ---
 A AmFi, empresa que oferece infraestrutura para gestoras de FIDCs, fechou uma rodada Série A liderada pela área de venture capital do Bradesco e pela Volpe Capital, gestora de André Maciel, ex-SoftBank. A rodada também teve a europeia Maven 11, em seu primeiro investimento no Brasil, e as já investidoras DCG, dos Estados Unidos, e Taisu Ventures, de Singapura. O valor e o valuation não foram divulgados.

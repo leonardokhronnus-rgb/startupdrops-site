@@ -2,6 +2,7 @@
 titulo: 'Vesting e cliff: o que acontece quando um sócio sai no segundo ano'
 linha_fina: Sem vesting, o sócio que sai cedo leva a participação inteira e continua dono de um terço da empresa para sempre. Com ele, leva só o que construiu. A cláusula que ninguém quer discutir no começo é a que mais evita brigas depois.
 imagem: /static/img/drops/2026-12-03-coluna-vesting-cliff.jpg
+posicao: lateral-2
 credito_imagem: "Foto: Reprodução"
 editoria: artigos
 formato: coluna
