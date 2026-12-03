@@ -93,7 +93,7 @@
 .rl-shelf{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:22px}
 .rl-book{display:grid;grid-template-columns:150px minmax(0,1fr);gap:22px;align-items:center;background:#fff;border:1px solid var(--border);border-radius:16px;padding:20px;color:inherit;transition:box-shadow .2s,transform .2s}
 .rl-book:hover{box-shadow:0 12px 30px #06112f14;transform:translateY(-2px)}
-.rl-book img{width:150px;height:auto;border-radius:8px;display:block}
+.rl-book img{width:150px;height:auto;border-radius:8px;display:block}.rl-book img[src*="tabela"]{box-shadow:none}
 .rl-book h3{font:700 22px/1.15 var(--display);letter-spacing:-.5px;margin:0 0 10px}
 .rl-date{display:inline-block;font-size:12px;font-weight:700;color:var(--blue);background:#eaf0ff;border-radius:20px;padding:4px 10px;margin:0 0 12px}
 .rl-book p{font-size:14px;line-height:1.55;color:var(--muted);margin:0}

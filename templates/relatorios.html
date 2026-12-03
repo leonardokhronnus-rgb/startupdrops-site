@@ -9,7 +9,7 @@
 {% for x in edicoes %}
   <button type="button" class="rl-book" data-rl="{{ x.slug }}" data-pdf="{{ x.pdf }}" data-capa="{{ x.capa }}" data-titulo="{{ x.serie_nome }} {{ x.mes }}" data-umami-event="radar-abrir"><img src="{{ x.capa }}" alt="Capa do {{ x.serie_nome }} de {{ x.mes }}" width="600" height="800" loading="lazy"><div><h3>{{ x.serie_nome }} {{ x.mes }}</h3><span class="rl-date">{{ x.mes | upper }}</span><p>{{ x.card_desc }}</p><span class="rl-link">Baixar o PDF grátis →</span></div></button>
 {% endfor %}
-  <a class="rl-book" href="/relatorios/base-de-deals/"><img src="/static/img/relatorios/base-de-deals.jpg" alt="Capa da Base de Deals" width="600" height="800" loading="lazy"><div><h3>Base de Deals</h3><span class="rl-date">ÚLTIMOS 30 DIAS</span><p>Todas as rodadas, M&As e fundos noticiados no último mês, com filtros por tipo, região e setor.</p><span class="rl-link">Ver a base →</span></div></a>
+  <a class="rl-book" href="/relatorios/base-de-deals/"><img src="/static/img/relatorios/base-de-deals-tabela.jpg" alt="Ilustração de uma tabela de deals com filtros" width="600" height="800" loading="lazy"><div><h3>Base de Deals</h3><span class="rl-date">ÚLTIMOS 30 DIAS</span><p>Todas as rodadas, M&As e fundos noticiados no último mês, com filtros por tipo, região e setor.</p><span class="rl-link">Ver a base →</span></div></a>
   <div class="rl-book soon"><div class="rl-cover-soon"><span>Em breve</span><b>Relatórios<br>setoriais</b></div><div><h3>Relatórios setoriais</h3><span class="rl-date">EM BREVE</span><p>Fintech, IA, saúde e outros setores em profundidade: rodadas, compradores e múltiplos de cada mercado.</p></div></div>
 </div></section>
 
