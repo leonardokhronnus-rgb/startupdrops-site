@@ -1,0 +1,20 @@
+{% extends "base.html" %}
+{% block desc %}Quem faz o StartupDrops, como falar com a redação e como trabalhamos: fontes, correções e conteúdo patrocinado.{% endblock %}
+{% block intro %}<section class="intro compact"><div class="wrap"><div><div class="eyebrow">EXPEDIENTE</div><h1>Quem faz o <em>StartupDrops.</em></h1></div></div></section>{% endblock %}
+{% block main %}
+<div class="news-layout"><article class="article prose">
+  <h2>Redação</h2>
+  <p><strong>Leonardo Brasil</strong>, editor. Fundador e CEO da StartupHero, empresa de valuation e assessoria em M&A, com mais de dez anos de experiência no mercado de startups e na avaliação de empresas.</p>
+  <p>O {{ site.name }} é publicado pela {{ site.responsavel }}, CNPJ {{ site.cnpj }}.</p>
+
+  <h2>Fale com a redação</h2>
+  <p>Pautas, informações sobre rodadas e aquisições, correções: <a href="mailto:{{ site.redacao_email }}">{{ site.redacao_email }}</a>.<br>Publicidade e parcerias: <a href="mailto:{{ site.contato_email }}">{{ site.contato_email }}</a> ou a página <a href="/anuncie/">Anuncie</a>.</p>
+
+  <h2>Como trabalhamos</h2>
+  <p><strong>Fontes.</strong> Acompanhamos diariamente veículos e publicações do Brasil e do mundo, comunicados das empresas e informações enviadas à redação. Toda matéria baseada no trabalho de outro veículo traz crédito e link para a fonte original.</p>
+  <p><strong>Análise.</strong> Cada notícia traz a nossa leitura sobre o que ela significa para quem toca uma empresa. Esse trecho é opinião editorial e vem identificado como tal.</p>
+  <p><strong>Correções.</strong> Se encontrarmos ou recebermos a indicação de um erro, corrigimos a matéria o quanto antes. Correções que mudam o sentido da notícia são informadas no próprio texto. Para apontar um erro, escreva para <a href="mailto:{{ site.redacao_email }}">{{ site.redacao_email }}</a>.</p>
+  <p><strong>Conteúdo patrocinado.</strong> Conteúdo pago por anunciantes é sempre identificado como patrocinado e não interfere na escolha nem no tratamento das notícias.</p>
+  <p><strong>Conflitos de interesse.</strong> Quando uma matéria envolver uma empresa com a qual o editor tenha relação profissional, isso será informado no texto.</p>
+</article>{% include "_sidebar.html" %}</div>
+{% endblock %}

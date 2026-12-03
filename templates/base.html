@@ -1,7 +1,7 @@
 <!doctype html>
 <html lang="pt-BR">
 <head>
-<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="robots" content="max-image-preview:large">
 <title>{% if title %}{{ title }} · {% endif %}{{ site.name }}</title>
 <meta name="description" content="{% block desc %}{{ site.tagline }}{% endblock %}">
 <meta property="og:site_name" content="{{ site.name }}">
@@ -52,7 +52,7 @@
     <div><img class="brand-logo" src="/static/img/logo.png" alt="StartupDrops" width="205" height="56"><p>{{ site.tagline }}</p></div>
     <div class="footer-cols">
       <div class="fcol"><h4>Editorias</h4>{% for k, ed in editorias.items() %}<a href="/{{ k }}/">{{ ed.nome }}</a>{% endfor %}<a href="/educacao/">Educação</a><a href="/relatorios/">Relatórios</a></div>
-      <div class="fcol"><h4>Institucional</h4><a href="/anuncie/">Anuncie Aqui</a><a href="/contato/">Fale Conosco</a><a href="/sobre/">Sobre Nós</a>{% if site.linkedin %}<a href="{{ site.linkedin }}" target="_blank" rel="noopener">LinkedIn</a>{% endif %}</div>
+      <div class="fcol"><h4>Institucional</h4><a href="/anuncie/">Anuncie Aqui</a><a href="/contato/">Fale Conosco</a><a href="/sobre/">Sobre Nós</a><a href="/expediente/">Expediente</a>{% if site.linkedin %}<a href="{{ site.linkedin }}" target="_blank" rel="noopener">LinkedIn</a>{% endif %}</div>
       <div class="fcol"><h4>Contato</h4><a href="/contato/#pauta">Envie sua pauta</a><a href="/anuncie/#media-kit">Media Kit</a><a href="https://www.google.com/preferences/source?q={{ site.url | replace('https://','') | urlencode }}" target="_blank" rel="noopener" data-umami-event="google-fonte-preferida">Fonte preferida no Google</a><a href="/privacidade/">Privacidade</a><a href="/termos/">Termos de Uso</a><a href="/cookies/">Cookies</a></div>
     </div>
   </div>
