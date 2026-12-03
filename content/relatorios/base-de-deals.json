@@ -3,6 +3,15 @@
  "deals": [
   {
    "data": "2026-12-03",
+   "empresa": "Banmédica e seguradoras (UnitedHealth)",
+   "tipo": "M&A",
+   "regiao": "América Latina",
+   "setor": "Saúde",
+   "valor": "US$ 1 bi",
+   "link": "/rodadas/patria-compra-a-operacao-de-saude-da-unitedhealth-no-chile-e-na-colombia-por-cer/"
+  },
+  {
+   "data": "2026-12-03",
    "empresa": "Trii",
    "tipo": "Rodada",
    "regiao": "América Latina",
