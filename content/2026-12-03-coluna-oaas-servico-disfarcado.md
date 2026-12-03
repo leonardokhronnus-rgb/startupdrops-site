@@ -2,6 +2,7 @@
 titulo: 'OaaS: muitas vezes, é prestação de serviço disfarçada de software'
 linha_fina: Vender resultado em vez de licença virou a moda das startups de IA. O modelo pode ser ótimo, mas quando o resultado é entregue por gente, a empresa é uma prestadora de serviços, e precisa ser avaliada como tal.
 imagem: /static/img/drops/2026-12-03-coluna-oaas-servico-disfarcado.jpg
+posicao: lateral-2
 credito_imagem: "Foto: Reprodução"
 editoria: artigos
 formato: coluna
@@ -9,7 +10,6 @@ autor: Leonardo Brasil
 data: 2026-12-03 11:30
 setor: Valuation
 simbolo: "OaaS"
-rascunho: true
 ---
 A sigla da vez é OaaS, de outcome as a service, ou resultado como serviço. Em vez de cobrar por usuário ou por licença, a empresa cobra pelo que entrega: por atendimento resolvido, reunião marcada, nota fiscal conciliada, cobrança recuperada. A Gartner espera que a cobrança por resultado responda por 40% da receita das empresas de agentes de IA para atendimento até 2029, e ela mesma admite que definir e medir um resultado não é simples.
 
