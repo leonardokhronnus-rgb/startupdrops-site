@@ -5,9 +5,7 @@
 <section class="intro compact"><div class="wrap"><div><div class="eyebrow">RELATÓRIOS</div><h1>Os números do mercado, <em>com a nossa leitura.</em></h1></div><p class="intro-desc">Dados sobre rodadas, M&A e múltiplos, organizados para quem precisa decidir.</p></div></section>
 {% endblock %}
 {% block main %}
-{% set ult = edicoes[0] %}
-<section class="rl-section"><div class="rl-series">
-  <a class="rl-serie main" href="/relatorios/radar-de-deals/"><span class="rl-tag">MENSAL · ÚLTIMA EDIÇÃO: {{ ult.mes | upper }}</span><h3>Radar <em>de Deals.</em></h3><p>Todas as rodadas e M&As do mês, no Brasil e no mundo: quem captou, quem comprou, a que múltiplo e o que isso muda para o fundador.</p><span class="rl-btn">VER O RADAR →</span></a>
-  <div class="rl-serie soon"><span class="rl-tag dk">EM BREVE</span><h3 style="font-size:26px">Relatórios setoriais</h3><p>Fintech, IA, saúde e outros setores em profundidade: rodadas, compradores e múltiplos de cada mercado.</p></div>
-</div></section>
+<section class="rl-section"><div class="rl-shelf">{% for x in edicoes %}
+  <a class="rl-book" href="{{ x.href }}"><img src="{{ x.capa }}" alt="Capa do {{ x.serie_nome }} de {{ x.mes }}" width="600" height="800" loading="lazy"><div><h3>{{ x.serie_nome }} {{ x.mes }}</h3><span class="rl-date">{{ x.mes | upper }}</span><p>{{ x.card_desc }}</p></div></a>
+{% endfor %}</div></section>
 {% endblock %}

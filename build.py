@@ -383,9 +383,8 @@ def main():
     edicoes.sort(key=lambda e: e["publicado"], reverse=True)
     if edicoes:
         env.globals["rl_css_v"] = _h.md5((ROOT / "static" / "relatorios.css").read_bytes()).hexdigest()[:8]
-        previa = json.loads((rl_dir / "previa.json").read_text(encoding="utf-8"))
         write("/relatorios/", render("relatorios.html", active="relatorios", title="Relatórios", edicoes=edicoes))
-        write("/relatorios/radar-de-deals/", render("relatorio_serie.html", active="relatorios", title="Radar de Deals", edicoes=edicoes, previa=previa))
+        write("/relatorios/radar-de-deals/", render("relatorios.html", active="relatorios", title="Radar de Deals", edicoes=edicoes))
         for e in edicoes:
             write(e["href"], render("relatorio.html", active="relatorios", title=f"Radar de Deals · {e['mes']}", e=e))
     write("/busca/", render("busca.html", active=None, title="Busca"))
@@ -408,7 +407,7 @@ def main():
     write("/feed.xml", f'<?xml version="1.0" encoding="UTF-8"?><rss version="2.0"><channel><title>{config.SITE["name"]}</title>'
           f"<link>{base}/</link><description>{escape(config.SITE['tagline'])}</description><language>pt-br</language>{items}</channel></rss>")
     hoje_iso = now.strftime("%Y-%m-%d")
-    urls_estaticas = ["/", "/noticias/", "/deal-da-semana/", "/educacao/", "/relatorios/", "/relatorios/radar-de-deals/", "/sobre/", "/anuncie/", "/privacidade/", "/contato/", "/termos/", "/cookies/"] + [f"/{k}/" for k in config.EDITORIAS]
+    urls_estaticas = ["/", "/noticias/", "/deal-da-semana/", "/educacao/", "/relatorios/", "/sobre/", "/anuncie/", "/privacidade/", "/contato/", "/termos/", "/cookies/"] + [f"/{k}/" for k in config.EDITORIAS]
     sitemap_itens = [(u, hoje_iso) for u in urls_estaticas] + [(d["href"], d["dt"].strftime("%Y-%m-%d")) for d in todos]
     write("/sitemap.xml", '<?xml version="1.0" encoding="UTF-8"?><urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">'
           + "".join(f"<url><loc>{base}{u}</loc><lastmod>{lm}</lastmod></url>" for u, lm in sitemap_itens) + "</urlset>")

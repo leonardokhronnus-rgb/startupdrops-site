@@ -447,5 +447,8 @@
   "Base: todos os deals noticiados pelo StartupDrops no mês, entre rodadas, M&A, fundos, dívida e IPOs, no Brasil e no mundo. Não é um censo do mercado.",
   "Valores convertidos para dólar a R$ 5,70 e € 1 = US$ 1,16. Medianas usam só os deals com valor divulgado.",
   "Múltiplos: apenas os divulgados pelas empresas ou calculados pela imprensa citada em cada matéria."
- ]
+ ],
+ "capa": "/static/img/relatorios/radar-de-deals-novembro-2026.jpg",
+ "serie_nome": "Radar de Deals",
+ "card_desc": "Rodadas, M&As e múltiplos de novembro no Brasil e no mundo, com a carta do editor."
 }
