@@ -1,1 +1,12 @@
-{% if pages > 1 %}<nav class="pager-num" aria-label="Páginas">{% for n in range(1, pages + 1) %}<a href="{{ base if n == 1 else base ~ 'pagina/' ~ n ~ '/' }}" {% if n == page %}class="on" aria-current="page"{% endif %}>{{ n }}</a>{% endfor %}</nav>{% endif %}
+{% macro _u(n) %}{{ base if n == 1 else base ~ 'pagina/' ~ n ~ '/' }}{% endmacro %}
+{% if pages > 1 %}<nav class="pager-num" aria-label="Páginas">
+{%- if page > 1 %}<a class="nav" href="{{ _u(page - 1) }}" rel="prev">‹<span class="lbl"> Anterior</span></a>{% endif -%}
+{%- set ns = namespace(last=0) -%}
+{%- for n in range(1, pages + 1) -%}
+{%- if n == 1 or n == pages or (n >= page - 1 and n <= page + 1) or (page <= 2 and n <= 3) or (page >= pages - 1 and n >= pages - 2) -%}
+{%- if ns.last and n > ns.last + 1 %}<span class="gap">…</span>{% endif -%}
+<a href="{{ _u(n) }}" {% if n == page %}class="on" aria-current="page"{% endif %}>{{ n }}</a>{%- set ns.last = n -%}
+{%- endif -%}
+{%- endfor -%}
+{%- if page < pages %}<a class="nav" href="{{ _u(page + 1) }}" rel="next"><span class="lbl">Próxima </span>›</a>{% endif -%}
+</nav>{% endif %}
