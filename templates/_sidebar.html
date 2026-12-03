@@ -1,7 +1,7 @@
 {% from "_icon.html" import icon %}
 <aside class="sidebar">
   <div class="side-section"><h3 class="side-heading">Explore por tema <span style="color:var(--blue)">✳︎</span></h3>
-    <div class="topic-tags">{% for k, ed in editorias.items() %}<a href="/{{ k }}/" {% if active==k %}class="on"{% endif %}>{{ icon(k) }} {{ ed.nome }}</a>{% endfor %}<a href="/educacao/" {% if active=='educacao' %}class="on"{% endif %}>{{ icon('educacao') }} Educação</a><a href="/deal-da-semana/">{{ icon('deal') }} Deal da Semana</a></div>
+    <div class="topic-tags">{% for k, ed in editorias.items() %}<a href="/{{ k }}/" {% if active==k %}class="on"{% endif %}>{{ icon(k) }} {{ ed.nome }}</a>{% endfor %}<a href="/educacao/" {% if active=='educacao' %}class="on"{% endif %}>{{ icon('educacao') }} Educação</a><a href="/relatorios/" {% if active=='relatorios' %}class="on"{% endif %}>{{ icon('relatorios') }} Relatórios</a></div>
   </div>
   {% if artigos_side %}
   <div class="side-section"><h3 class="side-heading">Artigos</h3>
