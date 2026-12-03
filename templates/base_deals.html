@@ -14,6 +14,6 @@
 {% endblock %}
 {% block scripts %}<script>
 (function(){var rows=[].slice.call(document.querySelectorAll('#fBody tr')),sel={t:document.getElementById('fTipo'),r:document.getElementById('fReg'),s:document.getElementById('fSet')},c=document.getElementById('fCount');
-Object.keys(sel).forEach(function(k){var v={};rows.forEach(function(r){v[r.dataset[k]]=1});Object.keys(v).sort().forEach(function(x){var o=document.createElement('option');o.value=o.textContent=x;sel[k].appendChild(o)});sel[k].addEventListener('change',f)});
+Object.keys(sel).forEach(function(k){var v={};rows.forEach(function(r){v[r.dataset[k]]=1});Object.keys(v).sort(function(a,b){return a.localeCompare(b,'pt')}).forEach(function(x){var o=document.createElement('option');o.value=o.textContent=x;sel[k].appendChild(o)});sel[k].addEventListener('change',f)});
 function f(){var n=0;rows.forEach(function(r){var ok=Object.keys(sel).every(function(k){return !sel[k].value||r.dataset[k]===sel[k].value});r.style.display=ok?'':'none';if(ok)n++});c.textContent=n+' deals'}f();})();
 </script>{% endblock %}

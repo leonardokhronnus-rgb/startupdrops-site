@@ -15,7 +15,7 @@
    "empresa": "Fly Media",
    "tipo": "Rodada",
    "regiao": "Brasil",
-   "setor": "Mídia e entretenimento",
+   "setor": "Mídia e marketing",
    "valor": "US$ 10 mi",
    "link": "/rodadas/fly-media-fundadores-ng-cash-capta-10-milhoes-a-dona-cazetv/"
   },
@@ -51,7 +51,7 @@
    "empresa": "Character.ai",
    "tipo": "M&A",
    "regiao": "Exterior",
-   "setor": "IA aplicada",
+   "setor": "IA",
    "valor": "US$ 32 mi",
    "link": "/rodadas/character-ai-ja-valeu-1-bilhao-e-vendida-leilao-falencia/"
   },
@@ -78,7 +78,7 @@
    "empresa": "Future B2B",
    "tipo": "M&A",
    "regiao": "Exterior",
-   "setor": "Marketing e mídia",
+   "setor": "Mídia e marketing",
    "valor": "US$ 74 mi",
    "link": "/rodadas/stagwell-paga-4-2-vezes-o-ebitda-divisao-midia-b2b-future/"
   },
@@ -87,7 +87,7 @@
    "empresa": "Tealium",
    "tipo": "M&A",
    "regiao": "Exterior",
-   "setor": "Marketing e mídia",
+   "setor": "Mídia e marketing",
    "valor": "US$ 525 mi",
    "link": "/rodadas/zeta-global-compra-a-tealium-525-milhoes-e-mais-200-milhoes/"
   },
@@ -96,7 +96,7 @@
    "empresa": "Eon",
    "tipo": "Rodada",
    "regiao": "Exterior",
-   "setor": "IA infraestrutura",
+   "setor": "IA",
    "valor": "US$ 250 mi",
    "link": "/rodadas/eon-capta-250-milhoes-e-quase-dobra-valor-ano/"
   },
@@ -141,7 +141,7 @@
    "empresa": "Agent.Shop",
    "tipo": "Rodada",
    "regiao": "Brasil",
-   "setor": "IA aplicada",
+   "setor": "IA",
    "valor": "R$ 12 mi",
    "link": "/rodadas/agent-shop-capta-12-milhoes-vender-whatsapp-ia-e-mira/"
   },
@@ -159,7 +159,7 @@
    "empresa": "Khal",
    "tipo": "Rodada",
    "regiao": "Brasil",
-   "setor": "IA aplicada",
+   "setor": "IA",
    "valor": "R$ 10 mi",
    "link": "/rodadas/khal-capta-10-milhoes-colocar-agentes-ia-call-center-grandes/"
   },
@@ -285,7 +285,7 @@
    "empresa": "Avra",
    "tipo": "Rodada",
    "regiao": "Brasil",
-   "setor": "IA aplicada",
+   "setor": "IA",
    "valor": "US$ 6 mi",
    "link": "/rodadas/avra-capta-6-milhoes-escalar-ia-relacional-pmes/"
   },
@@ -312,7 +312,7 @@
    "empresa": "Conductor; Pierre Computer Company",
    "tipo": "M&A",
    "regiao": "Exterior",
-   "setor": "IA infraestrutura",
+   "setor": "IA",
    "valor": "Não divulgado",
    "link": "/modelos/meta-e-openai-compram-startups-agentes-codificacao-mesma/"
   },
@@ -321,7 +321,7 @@
    "empresa": "Supertake",
    "tipo": "Rodada",
    "regiao": "Exterior",
-   "setor": "IA aplicada",
+   "setor": "IA",
    "valor": "US$ 20 mi",
    "link": "/rodadas/supertake-capta-20-milhoes-transformar-previsoes-economicas/"
   },
@@ -366,7 +366,7 @@
    "empresa": "Sierra",
    "tipo": "Rodada",
    "regiao": "Exterior",
-   "setor": "IA aplicada",
+   "setor": "IA",
    "valor": "US$ 1,75 bi",
    "link": "/rodadas/sierra-agentes-atendimento-ia-capta-1-75-bilhao-e-dobra/"
   },
@@ -384,7 +384,7 @@
    "empresa": "Agon",
    "tipo": "Rodada",
    "regiao": "Exterior",
-   "setor": "Defesa e IA",
+   "setor": "IA",
    "valor": "US$ 70 mi",
    "link": "/rodadas/agon-capta-70-milhoes-ser-o-laboratorio-ia-defesa-europeia/"
   },
@@ -402,7 +402,7 @@
    "empresa": "Kevel",
    "tipo": "Rodada",
    "regiao": "Exterior",
-   "setor": "Marketing e IA",
+   "setor": "IA",
    "valor": "US$ 52 mi",
    "link": "/rodadas/kevel-tem-ifood-e-nubank-como-clientes-capta-52-milhoes/"
   },
@@ -411,7 +411,7 @@
    "empresa": "Marlowe",
    "tipo": "Rodada",
    "regiao": "Exterior",
-   "setor": "IA infraestrutura",
+   "setor": "IA",
    "valor": "US$ 277 mi",
    "link": "/rodadas/marlowe-vale-1-15-bilhao-seis-meses-e-startup-ex-chefe-ia/"
   },
@@ -429,7 +429,7 @@
    "empresa": "Gabriel",
    "tipo": "Dívida e FIDC",
    "regiao": "Brasil",
-   "setor": "Segurança e IA",
+   "setor": "IA",
    "valor": "R$ 20 mi",
    "link": "/rodadas/gabriel-pega-20-milhoes-credito-publico-inovacao/"
   },
@@ -438,7 +438,7 @@
    "empresa": "Decart",
    "tipo": "M&A",
    "regiao": "Exterior",
-   "setor": "IA infraestrutura",
+   "setor": "IA",
    "valor": "US$ 7,5 bi",
    "link": "/rodadas/amazon-leva-a-tecnologia-e-fundadores-decart-negocio/"
   },
@@ -465,7 +465,7 @@
    "empresa": "Applied Compute",
    "tipo": "M&A",
    "regiao": "Exterior",
-   "setor": "IA infraestrutura",
+   "setor": "IA",
    "valor": "US$ 4,5 bi",
    "link": "/rodadas/palo-alto-compra-a-applied-compute-4-5-bilhoes-16-dias/"
   },
@@ -474,7 +474,7 @@
    "empresa": "Anthropic",
    "tipo": "IPO",
    "regiao": "Exterior",
-   "setor": "IA infraestrutura",
+   "setor": "IA",
    "valor": "US$ 81,3 bi",
    "link": "/rodadas/anthropic-estreia-nasdaq-o-maior-ipo-historia-e-sobe-17/"
   },
@@ -546,7 +546,7 @@
    "empresa": "Pivot Comunicação",
    "tipo": "M&A",
    "regiao": "Brasil",
-   "setor": "Marketing e mídia",
+   "setor": "Mídia e marketing",
    "valor": "Não divulgado",
    "link": "/rodadas/gestora-ex-presidente-google-brasil-compra-fatia-agencia-rp/"
   },
@@ -555,7 +555,7 @@
    "empresa": "First Answer",
    "tipo": "Rodada",
    "regiao": "Brasil",
-   "setor": "Marketing e IA",
+   "setor": "IA",
    "valor": "R$ 0,65 mi",
    "link": "/rodadas/first-answer-capta-650-mil-fazer-marcas-aparecerem-respostas/"
   },
@@ -573,7 +573,7 @@
    "empresa": "LangChain",
    "tipo": "Rodada",
    "regiao": "Exterior",
-   "setor": "IA infraestrutura",
+   "setor": "IA",
    "valor": "US$ 300 mi",
    "link": "/rodadas/langchain-capta-300-milhoes-e-passa-a-valer-3-bilhoes/"
   },
@@ -582,7 +582,7 @@
    "empresa": "Mirendil",
    "tipo": "Rodada",
    "regiao": "Exterior",
-   "setor": "IA infraestrutura",
+   "setor": "IA",
    "valor": "US$ 1 bi",
    "link": "/rodadas/mirendil-ex-pesquisadores-anthropic-capta-1-bilhao-cinco/"
   },
@@ -645,7 +645,7 @@
    "empresa": "Rox",
    "tipo": "Rodada",
    "regiao": "Exterior",
-   "setor": "IA aplicada",
+   "setor": "IA",
    "valor": "US$ 100 mi",
    "link": "/rodadas/rox-capta-100-milhoes-e-passa-a-valer-1-3-bilhao-enfrentar/"
   },
@@ -681,7 +681,7 @@
    "empresa": "UPBI",
    "tipo": "M&A",
    "regiao": "Brasil",
-   "setor": "IA aplicada",
+   "setor": "IA",
    "valor": "Não divulgado",
    "link": "/rodadas/americana-gyansys-compra-a-upbi-consultoria-brasileira-dados/"
   },
@@ -690,7 +690,7 @@
    "empresa": "Aaru",
    "tipo": "Rodada",
    "regiao": "Exterior",
-   "setor": "IA aplicada",
+   "setor": "IA",
    "valor": "US$ 50 mi",
    "link": "/modelos/aaru-vale-1-bilhao-vendendo-pesquisas-mercado-feitas-agentes/"
   },
