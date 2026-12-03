@@ -9,7 +9,6 @@ autor: Leonardo Brasil
 data: 2026-12-03 08:45
 setor: Venture Capital
 simbolo: "4 anos"
-rascunho: true
 ---
 No começo de uma empresa, os sócios dividem as participações com base em confiança e entusiasmo. Ninguém quer falar sobre a possibilidade de um deles sair. Até que alguém sai. E aí a pergunta aparece: quem deixou a empresa no segundo ano continua dono da mesma fatia de quem ficou dez?
 

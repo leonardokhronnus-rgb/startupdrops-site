@@ -13,7 +13,6 @@ empresas: [QI Tech, Finaxis, Z1, Singulare, Zaig, Builders Bank, Autobanking]
 na_pratica: "A QI Tech cresce comprando o que levaria anos para construir: licenças, carteiras e equipes prontas. Repare que a Finaxis vai continuar operando de forma independente. Quando o ativo comprado é a relação com clientes, integrar rápido demais pode destruir justamente o que se pagou para ter."
 imagem: /static/img/drops/2026-12-03-qi-tech-compra-finaxis.jpg
 credito_imagem: "Foto: Divulgação"
-rascunho: true
 ---
 A QI Tech anunciou a compra da Finaxis, corretora especializada em administração e custódia de fundos de investimento. O valor não foi divulgado, e a operação depende de aprovação do Banco Central. As duas empresas vão continuar funcionando de forma independente, com equipes e canais de atendimento próprios.
 

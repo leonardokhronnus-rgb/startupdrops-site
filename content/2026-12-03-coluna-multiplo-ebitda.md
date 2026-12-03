@@ -9,7 +9,6 @@ autor: Leonardo Brasil
 data: 2026-12-03 08:15
 setor: Valuation
 simbolo: "4x a 10x"
-rascunho: true
 ---
 Toda conversa sobre venda de empresa chega ao mesmo ponto: "quantas vezes o EBITDA paga o mercado no meu setor?". A pergunta é razoável, mas a resposta costuma enganar. Setor ajuda a definir uma faixa. O que coloca a sua empresa no topo ou no fundo dessa faixa é outra coisa: a qualidade do lucro.
 

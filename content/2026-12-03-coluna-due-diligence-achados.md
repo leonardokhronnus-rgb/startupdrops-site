@@ -9,7 +9,6 @@ autor: Leonardo Brasil
 data: 2026-12-03 10:45
 setor: M&A
 simbolo: "due diligence"
-rascunho: true
 ---
 A carta de intenções foi assinada, o preço está acertado, e o comprador começa a due diligence: a análise detalhada das finanças, contratos e riscos da empresa. É nessa fase que muitas vendas encolhem ou morrem. E os motivos se repetem. Na nossa matéria de terça, a RSM Brasil mostrou que a procura por esse tipo de análise cresceu 11% em um ano, com compradores mais seletivos no preço e mais profundos na análise de risco.
 

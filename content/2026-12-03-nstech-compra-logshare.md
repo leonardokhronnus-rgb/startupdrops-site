@@ -13,7 +13,6 @@ empresas: [nstech, LogShare]
 na_pratica: "Startups que resolvem um pedaço do problema de um setor dominado por uma plataforma grande têm um comprador natural. Se esse é o seu caso, construa desde cedo a integração com essa plataforma e acompanhe o que ela está montando, porque o consolidador compra o que encaixa rápido no que ele já tem."
 imagem: /static/img/drops/2026-12-03-nstech-compra-logshare.jpg
 credito_imagem: "Foto: Divulgação"
-rascunho: true
 ---
 A nstech, empresa de software para cadeias de suprimento, anunciou a compra da LogShare, startup de logística colaborativa que conecta embarcadores e transportadoras para reduzir as viagens vazias de caminhão. O valor da operação não foi divulgado.
 

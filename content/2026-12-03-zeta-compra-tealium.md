@@ -13,7 +13,6 @@ empresas: [Zeta Global, Tealium]
 na_pratica: "Leia a estrutura antes de comemorar o número da manchete. Dos US$ 725 milhões possíveis, só US$ 175 milhões são dinheiro garantido no fechamento. O resto depende do preço da ação do comprador e de metas futuras. Quem vende para uma empresa que paga em ações vira sócio dela, e quem aceita earn-out passa a depender do desempenho depois da venda."
 imagem: /static/img/drops/2026-12-03-zeta-compra-tealium.jpg
 credito_imagem: "Foto: Reprodução"
-rascunho: true
 ---
 A Zeta Global, empresa americana de marketing com inteligência artificial, fechou acordo para comprar a Tealium, plataforma de dados de clientes que coleta e organiza em tempo real as informações de uso de sites e aplicativos. O pagamento inicial é de US$ 525 milhões, sendo US$ 175 milhões em dinheiro e US$ 350 milhões em ações da Zeta.
 

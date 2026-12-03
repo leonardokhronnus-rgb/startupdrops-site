@@ -9,7 +9,6 @@ autor: Leonardo Brasil
 data: 2026-12-03 09:45
 setor: M&A
 simbolo: "peg"
-rascunho: true
 ---
 O vendedor negocia meses pelo valor da empresa, assina a proposta de R$ 30 milhões e conta para a família. No fechamento, recebe R$ 28,7 milhões. Ninguém mentiu. A diferença está em uma cláusula que muita gente lê por cima: o ajuste de capital de giro.
 

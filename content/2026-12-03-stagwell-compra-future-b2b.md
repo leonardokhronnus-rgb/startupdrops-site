@@ -13,11 +13,10 @@ empresas: [Stagwell, Future B2B, Future PLC]
 na_pratica: "Negócios de conteúdo e audiência, mesmo lucrativos, costumam ser comprados por poucas vezes o EBITDA, porque o comprador desconta o risco de perder tráfego e anunciantes. Se a sua empresa vende mídia ou serviços, aumentar a receita recorrente e reduzir a dependência de poucos clientes é o caminho para sair dessa faixa de múltiplo."
 imagem: /static/img/drops/2026-12-03-stagwell-compra-future-b2b.jpg
 credito_imagem: "Foto: Reprodução"
-rascunho: true
 ---
 A Stagwell, grupo americano de marketing listado na Nasdaq, fechou acordo para comprar a Future B2B, divisão de mídia e marketing para empresas da britânica Future PLC, por cerca de US$ 74 milhões em dinheiro.
 
-Segundo a Stagwell, o preço equivale a aproximadamente 4,2 vezes o EBITDA ajustado da Future B2B, sem contar as sinergias esperadas, e a compra deve aumentar o lucro por ação desde o fechamento. Entre os ativos estão as publicações SmartBrief, ITPro, TVTech e Tech & Learning, que alcançam quase 20 milhões de profissionais. A divisão vai ganhar um novo nome quando o negócio for concluído.
+Segundo a Stagwell, o preço equivale a aproximadamente 4,2 vezes o EBITDA ajustado da Future B2B, sem contar as sinergias esperadas. Pela conta, a divisão gera algo perto de US$ 17,6 milhões de EBITDA por ano, e a Stagwell pagou pouco mais de quatro anos desse resultado. A compra deve aumentar o lucro por ação desde o fechamento. Entre os ativos estão as publicações SmartBrief, ITPro, TVTech e Tech & Learning, que alcançam quase 20 milhões de profissionais. A divisão vai ganhar um novo nome quando o negócio for concluído.
 
 ## Por que importa?
 

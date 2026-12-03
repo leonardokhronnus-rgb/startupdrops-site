@@ -13,7 +13,6 @@ empresas: [Air Liquide, Lumiar Healthcare]
 na_pratica: "Empresas familiares de médio porte em setores com demanda crescente, como saúde para idosos, estão no radar de multinacionais que querem crescer comprando operação pronta. Para o dono, o que mais valoriza o negócio nessa conversa é ter contratos, equipe técnica e processos que funcionem sem depender da família no dia a dia."
 imagem: /static/img/drops/2026-12-03-air-liquide-conclui-lumiar.jpg
 credito_imagem: "Foto: Divulgação"
-rascunho: true
 ---
 A Air Liquide, multinacional francesa de gases industriais e medicinais, concluiu a compra da Lumiar Healthcare, empresa familiar brasileira especializada em terapias respiratórias. A operação foi fechada depois de o Cade aprová-la sem restrições. O valor não foi divulgado.
 
