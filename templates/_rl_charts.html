@@ -1,0 +1,12 @@
+{% macro bars(items, fmt='{}', alt=false) -%}
+{%- set mx = items | map(attribute=1) | max -%}
+{% for lb, v in items %}<div class="rl-bar{% if alt %} alt{% endif %}"><span class="lb" title="{{ lb }}">{{ lb }}</span><span class="tr"><span class="fi" style="width:{{ [100 * v / mx, 2] | max | round(1) }}%"></span></span><span class="vl">{{ fmt.format(v) | replace('.', ',') }}</span></div>{% endfor %}
+{%- endmacro %}
+{% macro donut(items, fmt='{}') -%}
+{%- set cores = ['#0131cd', '#b9fc01', '#06112f', '#6b8cff', '#9aa6bf', '#3fd1a8', '#dce2ee'] -%}
+{%- set tot = items | map(attribute=1) | sum -%}
+{%- set ns = namespace(acc=0, stops=[]) -%}
+{%- for lb, v in items -%}{%- set ini = ns.acc -%}{%- set ns.acc = ns.acc + 100 * v / tot -%}{%- set ns.stops = ns.stops + [cores[loop.index0 % 7] ~ ' ' ~ (ini | round(2)) ~ '% ' ~ (ns.acc | round(2)) ~ '%'] -%}{%- endfor -%}
+<div class="rl-donut"><div class="ring" style="background:conic-gradient({{ ns.stops | join(', ') }})" role="img" aria-label="Gráfico de rosca"></div>
+<ul class="rl-legend">{% for lb, v in items %}<li><i style="background:{{ cores[loop.index0 % 7] }}"></i>{{ lb }}<b>{{ fmt.format(v) | replace('.', ',') }}</b></li>{% endfor %}</ul></div>
+{%- endmacro %}

@@ -281,3 +281,5 @@ section .pager-num{margin-top:22px}
 .edu-cta-text p{font-size:13px;line-height:1.6;color:#dce5ff;margin:0}
 .edu-cta-btn{position:relative;background:var(--lime);color:var(--navy);padding:14px 20px;border-radius:7px;font-size:12px;font-weight:900;white-space:nowrap;flex-shrink:0}
 @media(max-width:700px){.edu-cta{flex-direction:column;align-items:flex-start}.edu-cta-btn{align-self:stretch;text-align:center}}
+
+.radar-selo{font-size:13px;color:var(--muted);margin:14px 0 0;line-height:1.5}.radar-selo a{color:var(--blue);font-weight:700}

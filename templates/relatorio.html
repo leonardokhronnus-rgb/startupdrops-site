@@ -1,0 +1,67 @@
+{% extends "base.html" %}
+{% from "_rl_charts.html" import bars, donut %}
+{% block desc %}{{ e.resumo }}{% endblock %}
+{% block og %}<link rel="stylesheet" href="/static/relatorios.css?v={{ rl_css_v }}">{% endblock %}
+{% block intro %}
+<section class="intro compact"><div class="wrap"><div><div class="eyebrow">RADAR DE DEALS · {{ e.mes | upper }}</div><h1>{{ e.titulo }} <em>no Brasil e no mundo.</em></h1></div><p class="intro-desc">{{ e.resumo }}</p></div></section>
+{% endblock %}
+{% block main %}
+{% set g = e.graficos %}
+<section class="rl-section"><div class="rl-kpis">{% for k in e.kpis %}<div class="rl-kpi{% if k.hl %} hl{% endif %}"><b>{{ k.num }}</b><span>{{ k.lbl }}</span><small>{{ k.sub }}</small></div>{% endfor %}</div></section>
+
+<section class="rl-section"><span class="section-kicker">A LEITURA DO MÊS</span><p class="rl-lead" style="margin-top:14px">{{ e.leitura }}</p></section>
+
+<section class="rl-section"><span class="section-kicker">RODADAS</span><h2 class="rl-h2">Onde o dinheiro <span>entrou.</span></h2>
+  <div class="rl-grid2">
+    <div class="rl-card"><h3>Rodadas por região</h3><p class="sub">Número de rodadas noticiadas</p>{{ bars(g.regiao_contagem) }}</div>
+    <div class="rl-card"><h3>Rodada mediana</h3><p class="sub">Só deals com valor divulgado</p>{{ bars(g.regiao_mediana, 'US$ {} mi', true) }}</div>
+    <div class="rl-card"><h3>Rodadas por estágio</h3><p class="sub">Número de rodadas</p>{{ bars(g.estagios) }}</div>
+    <div class="rl-card"><h3>Rodadas por setor</h3><p class="sub">Número de rodadas</p>{{ donut(g.setores_contagem) }}</div>
+  </div>
+</section>
+
+<section class="rl-section"><span class="section-kicker">BRASIL E AMÉRICA LATINA</span><h2 class="rl-h2">As rodadas <span>da região.</span></h2>
+  <div class="rl-scroll"><table class="rl-table"><thead><tr><th>Empresa</th><th>País</th><th>Setor</th><th>Estágio</th><th class="num">Valor</th><th>Quem liderou</th></tr></thead>
+  <tbody>{% for r in e.rodadas_regiao %}<tr><td>{{ r[0] }}</td><td>{{ r[1] }}</td><td>{{ r[2] }}</td><td>{{ r[3] }}</td><td class="num">{{ r[4] }}</td><td>{{ r[5] }}</td></tr>{% endfor %}</tbody></table></div>
+</section>
+
+<section class="rl-section"><span class="section-kicker">MUNDO</span><h2 class="rl-h2">As maiores rodadas <span>lá fora.</span></h2>
+  <div class="rl-grid2" style="align-items:start">
+    <div class="rl-scroll"><table class="rl-table"><thead><tr><th>Empresa</th><th>Setor</th><th>Estágio</th><th class="num">Valor</th><th class="num">Valuation</th></tr></thead>
+    <tbody>{% for r in e.rodadas_mundo %}<tr><td>{{ r[0] }}</td><td>{{ r[1] }}</td><td>{{ r[2] }}</td><td class="num">{{ r[3] }}</td><td class="num">{{ r[4] }}</td></tr>{% endfor %}</tbody></table></div>
+    <div class="rl-card"><h3>Dinheiro por setor</h3><p class="sub">Em US$ bilhões captados em rodadas</p>{{ donut(g.setores_valor, 'US$ {} bi') }}</div>
+  </div>
+</section>
+
+<section class="rl-section"><span class="section-kicker">FUSÕES E AQUISIÇÕES</span><h2 class="rl-h2">Quem comprou <span>e a que preço.</span></h2>
+  <div class="rl-grid2">
+    <div class="rl-card"><h3>Maiores M&As no Brasil</h3><p class="sub">Em R$ bilhões, negócios com valor divulgado</p>{{ bars(g.ma_brasil, 'R$ {}') }}<p class="rl-note">{{ e.ma_sem_valor }}</p></div>
+    <div class="rl-card"><h3>Múltiplos do mês</h3><p class="sub">Valuation sobre receita (x)</p>{{ bars(g.multiplos_receita, '{}x') }}<p class="sub" style="margin:18px 0 16px">Valuation sobre lucro ou EBITDA (x)</p>{{ bars(g.multiplos_lucro, '{}x', true) }}</div>
+  </div>
+</section>
+
+<section class="rl-section"><span class="section-kicker">TENDÊNCIAS</span><h2 class="rl-h2">O que os números <span>dizem.</span></h2>
+  <div class="rl-cards3">{% for t in e.tendencias %}<div class="rl-card rl-trend"><b class="big">{{ t.big }}</b><h3>{{ t.titulo }}</h3><p>{{ t.texto }}</p></div>{% endfor %}</div>
+</section>
+
+<section class="rl-section"><span class="section-kicker">NA PRÁTICA</span><h2 class="rl-h2">O que muda <span>para o fundador.</span></h2>
+  <div class="rl-cards3">{% for t in e.fundador %}<div class="rl-card rl-tip"><h3>{{ t.titulo }}</h3><p>{{ t.texto }}</p></div>{% endfor %}</div>
+</section>
+
+<section class="rl-section"><div class="rl-letter"><div><img src="{{ e.carta.foto }}" alt="{{ e.carta.autor }}"><div class="who"><b>{{ e.carta.autor }}</b>{{ e.carta.cargo }}</div></div>
+  <div><span class="rl-tag">CARTA DO EDITOR</span><h2>{{ e.carta.titulo }}<em>.</em></h2>{% for p in e.carta.paragrafos %}<p>{{ p }}</p>{% endfor %}</div></div></section>
+
+<section class="rl-section" id="baixar"><div class="rl-gate"><div><span class="rl-tag">RELATÓRIO EM PDF · GRATUITO</span><h2>Leve o Radar de {{ e.mes.split(' ')[0] }} <em>para a sua reunião.</em></h2><p>Todos os gráficos, tabelas e a carta em um PDF pronto para apresentar. Deixe seu e-mail e receba também as próximas edições.</p></div>
+  <div><form class="rl-gate-form" action="{{ site.newsletter_action }}" method="post" target="_blank"><input type="hidden" name="tag" value="radar-de-deals"><input type="email" name="email" aria-label="Seu e-mail" required placeholder="Seu melhor e-mail"><button type="submit" data-umami-event="radar-baixar">BAIXAR O RELATÓRIO</button></form>
+  <div class="rl-dl" id="rlDl"><a class="rl-btn" href="{{ e.pdf }}" download data-umami-event="radar-pdf">BAIXAR PDF AGORA ↓</a></div>
+  <p class="fine">Ao enviar, você concorda com a <a href="/privacidade/" style="text-decoration:underline">Política de Privacidade</a>. Cancele quando quiser.</p></div></div></section>
+
+<section class="rl-section"><div class="rl-lock"><div><b>Quer filtrar todos os deals, com investidores e múltiplos?</b><p>A base completa do Radar de Deals está chegando. Entre na lista e seja avisado primeiro.</p></div>
+  <a class="rl-btn" style="background:var(--blue);color:#fff" href="/relatorios/radar-de-deals/#base">VER A PRÉVIA DA BASE</a></div></section>
+
+<section class="rl-section"><span class="section-kicker">METODOLOGIA</span><ul class="rl-method" style="margin-top:12px">{% for m in e.metodologia %}<li>{{ m }}</li>{% endfor %}</ul></section>
+{% endblock %}
+{% block scripts %}<script>
+document.querySelectorAll('.rl-gate-form').forEach(function(f){f.addEventListener('submit',function(){var d=document.getElementById('rlDl');if(d)d.classList.add('on');try{localStorage.setItem('rl_ok','1')}catch(e){}})});
+try{if(localStorage.getItem('rl_ok')){var d=document.getElementById('rlDl');if(d)d.classList.add('on')}}catch(e){}
+</script>{% endblock %}

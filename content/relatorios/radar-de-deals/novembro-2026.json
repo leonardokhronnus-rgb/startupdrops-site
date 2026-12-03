@@ -1,0 +1,451 @@
+{
+ "serie": "radar-de-deals",
+ "slug": "novembro-2026",
+ "mes": "Novembro 2026",
+ "publicado": "2026-12-03",
+ "titulo": "Rodadas, M&A e múltiplos de novembro",
+ "resumo": "64 deals noticiados pelo StartupDrops no mês: quem captou, quem comprou, a que preço e o que isso diz sobre o mercado, no Brasil e no mundo.",
+ "pdf": "/static/relatorios/radar-de-deals-novembro-2026.pdf",
+ "kpis": [
+  {
+   "num": "64",
+   "lbl": "Deals noticiados",
+   "sub": "Rodadas, M&A, fundos, dívida e IPO",
+   "hl": true
+  },
+  {
+   "num": "31",
+   "lbl": "Rodadas",
+   "sub": "12 no Brasil e na América Latina"
+  },
+  {
+   "num": "US$ 11,1 bi",
+   "lbl": "Captados em rodadas",
+   "sub": "97% fora da América Latina",
+   "hl": true
+  },
+  {
+   "num": "US$ 15 mi",
+   "lbl": "Rodada mediana no Brasil",
+   "sub": "Lá fora: US$ 127,5 mi"
+  },
+  {
+   "num": "10",
+   "lbl": "Rodadas a US$ 1 bi ou mais",
+   "sub": "Todas fora da região"
+  },
+  {
+   "num": "24",
+   "lbl": "M&As",
+   "sub": "16 com alvo no Brasil",
+   "hl": true
+  },
+  {
+   "num": "R$ 20,2 bi",
+   "lbl": "Em M&A no Brasil",
+   "sub": "Valor divulgado em 7 de 16"
+  },
+  {
+   "num": "4",
+   "lbl": "Fundos novos no Brasil",
+   "sub": "US$ 407 mi para startups e M&A",
+   "hl": true
+  }
+ ],
+ "leitura": "Novembro mostrou dois mercados. Lá fora, a IA concentrou cheques bilionários e dez rodadas a valuation de unicórnio. No Brasil, as rodadas foram menores e dominadas por fintechs, e o M&A da economia real, de cimento a bebidas, movimentou cerca de 30 vezes mais dinheiro que todo o venture do país.",
+ "graficos": {
+  "regiao_contagem": [
+   [
+    "Brasil",
+    8
+   ],
+   [
+    "América Latina",
+    4
+   ],
+   [
+    "Mundo",
+    19
+   ]
+  ],
+  "regiao_mediana": [
+   [
+    "Brasil",
+    15
+   ],
+   [
+    "América Latina",
+    24.2
+   ],
+   [
+    "Mundo",
+    127.5
+   ]
+  ],
+  "estagios": [
+   [
+    "Série A",
+    10
+   ],
+   [
+    "Série C",
+    5
+   ],
+   [
+    "Seed",
+    3
+   ],
+   [
+    "Pré-seed",
+    2
+   ],
+   [
+    "Série F",
+    2
+   ],
+   [
+    "Série B",
+    1
+   ],
+   [
+    "Série D",
+    1
+   ],
+   [
+    "Estratégico",
+    1
+   ],
+   [
+    "Não divulgado",
+    6
+   ]
+  ],
+  "ma_brasil": [
+   [
+    "CSN Cimentos",
+    12.74
+   ],
+   [
+    "Flora",
+    2.97
+   ],
+   [
+    "Neomille (42%)",
+    2.8
+   ],
+   [
+    "Angá Asset",
+    0.69
+   ],
+   [
+    "Britvic Brasil",
+    0.5
+   ],
+   [
+    "Better Drinks",
+    0.5
+   ],
+   [
+    "Biso",
+    0.03
+   ]
+  ],
+  "multiplos_receita": [
+   [
+    "Sierra",
+    75
+   ],
+   [
+    "Applied Compute",
+    45
+   ],
+   [
+    "Lumentum",
+    22
+   ],
+   [
+    "Nomad",
+    4.5
+   ],
+   [
+    "BILL",
+    3.6
+   ]
+  ],
+  "multiplos_lucro": [
+   [
+    "Revolut",
+    67.8
+   ],
+   [
+    "Angá Asset",
+    8.6
+   ],
+   [
+    "CSN Cimentos",
+    7.7
+   ]
+  ],
+  "setores_contagem": [
+   [
+    "Fintech",
+    11
+   ],
+   [
+    "IA",
+    8
+   ],
+   [
+    "Robótica",
+    3
+   ],
+   [
+    "Marketing e IA",
+    2
+   ],
+   [
+    "Biotecnologia",
+    1
+   ],
+   [
+    "Chips",
+    1
+   ],
+   [
+    "Outros",
+    5
+   ]
+  ],
+  "setores_valor": [
+   [
+    "Biotecnologia",
+    5.0
+   ],
+   [
+    "IA",
+    3.5
+   ],
+   [
+    "Robótica",
+    1.11
+   ],
+   [
+    "Chips",
+    0.72
+   ],
+   [
+    "Fintech",
+    0.44
+   ],
+   [
+    "Outros",
+    0.28
+   ]
+  ]
+ },
+ "rodadas_regiao": [
+  [
+   "Clara",
+   "México",
+   "Fintech",
+   "Série C",
+   "US$ 105 mi",
+   "Citius, DEG"
+  ],
+  [
+   "Cocos",
+   "Argentina",
+   "Fintech",
+   "n/d",
+   "US$ 34 mi",
+   "Spice Ventures"
+  ],
+  [
+   "Rivio",
+   "Brasil",
+   "Saúde",
+   "Série A",
+   "R$ 180 mi",
+   "n/d"
+  ],
+  [
+   "Nomad",
+   "Brasil",
+   "Fintech",
+   "Série C",
+   "R$ 172 mi",
+   "Tether"
+  ],
+  [
+   "Avenia",
+   "Brasil",
+   "Fintech",
+   "Série A",
+   "R$ 140 mi",
+   "Lightspeed Faction"
+  ],
+  [
+   "Nova",
+   "Brasil",
+   "Fintech",
+   "Série A",
+   "US$ 24 mi",
+   "Canaan"
+  ],
+  [
+   "Lemon",
+   "Argentina",
+   "Fintech",
+   "Estratégico",
+   "US$ 14,5 mi",
+   "Tether"
+  ],
+  [
+   "NBS",
+   "Brasil",
+   "Fintech",
+   "n/d",
+   "R$ 11 mi",
+   "BluStone"
+  ],
+  [
+   "Avra",
+   "Brasil",
+   "IA aplicada",
+   "n/d",
+   "US$ 6 mi",
+   "NXTP"
+  ],
+  [
+   "Ainwater",
+   "Chile",
+   "Clima",
+   "Seed",
+   "US$ 1,3 mi",
+   "n/d"
+  ],
+  [
+   "First Answer",
+   "Brasil",
+   "Marketing e IA",
+   "Pré-seed",
+   "R$ 650 mil",
+   "Bossanova"
+  ],
+  [
+   "Zippy",
+   "Brasil",
+   "Educação",
+   "Pré-seed",
+   "US$ 490 mil",
+   "Alexia Ventures"
+  ]
+ ],
+ "rodadas_mundo": [
+  [
+   "Isomorphic Labs",
+   "Biotecnologia com IA",
+   "Série C",
+   "US$ 5 bi",
+   "n/d"
+  ],
+  [
+   "Sierra",
+   "Agentes de IA",
+   "Série F",
+   "US$ 1,75 bi",
+   "US$ 30 bi"
+  ],
+  [
+   "Mirendil",
+   "Infraestrutura de IA",
+   "Série A",
+   "US$ 1 bi",
+   "n/d"
+  ],
+  [
+   "Fractile",
+   "Chips de IA",
+   "Série C",
+   "US$ 720 mi",
+   "n/d"
+  ],
+  [
+   "Genesis AI",
+   "Robótica",
+   "Série A",
+   "US$ 500 mi",
+   "US$ 3,5 bi"
+  ],
+  [
+   "Agile Robots",
+   "Robótica",
+   "Série F",
+   "US$ 500 mi",
+   "US$ 8,5 bi"
+  ],
+  [
+   "LangChain",
+   "Infraestrutura de IA",
+   "Série C",
+   "US$ 300 mi",
+   "US$ 3 bi"
+  ],
+  [
+   "Marlowe",
+   "Infraestrutura de IA",
+   "Seed",
+   "US$ 277 mi",
+   "US$ 1,15 bi"
+  ]
+ ],
+ "ma_sem_valor": "Outros 9 negócios no Brasil não tiveram valor divulgado, quase todos de tecnologia ou serviços financeiros comprando empresas menores: Conta Azul e PlayBPO, Constellation e Penso, GyanSys e UPBI, Limber e PWI, Solo Network e Planeje, Nubank e Banco Porto Real, Valor e Ville, GL events e Tópico, São Pedro e Pivot.",
+ "tendencias": [
+  {
+   "big": "8,5x",
+   "titulo": "O cheque brasileiro é menor",
+   "texto": "A rodada mediana no Brasil foi de US$ 15 mi, contra US$ 127,5 mi lá fora. Aqui, o dinheiro foi para fintechs com receita, não para apostas de IA."
+  },
+  {
+   "big": "9 de 16",
+   "titulo": "M&A em silêncio",
+   "texto": "Mais da metade das compras no Brasil saiu sem preço divulgado, quase sempre empresas de tecnologia e serviços financeiros comprando concorrentes menores."
+  },
+  {
+   "big": "R$ 1,5 bi",
+   "titulo": "Capital para sair, não só para entrar",
+   "texto": "Dois fundos novos miram liquidez e consolidação: R$ 500 mi da ACE e Valetec para comprar fatias de sócios e R$ 1 bi da Tivit para comprar techs."
+  }
+ ],
+ "fundador": [
+  {
+   "titulo": "Vai captar?",
+   "texto": "Chegue com eficiência. A Nomad captou a 4,5 vezes a receita já dando lucro operacional. Fora da IA, o mercado paga por caixa, não por promessa."
+  },
+  {
+   "titulo": "Pensa em vender?",
+   "texto": "Quem está comprando é estratégico: JBS, Heineken, Conta Azul, Constellation. Eles pagam por encaixe e pedem números limpos. Prepare a due diligence antes."
+  },
+  {
+   "titulo": "Tem recebíveis?",
+   "texto": "Olhe para dívida antes de vender participação. A Pagaleve montou um FIDC de R$ 250 mi com Itaú Asset e BV, sem diluir os sócios."
+  }
+ ],
+ "carta": {
+  "titulo": "Dois mercados, uma saída",
+  "autor": "Leonardo Brasil",
+  "cargo": "Editor do StartupDrops",
+  "foto": "/static/img/autores/leonardo-brasil.jpg",
+  "paragrafos": [
+   "Novembro deixou claro que existem dois mercados de venture rodando ao mesmo tempo. Lá fora, quem tem IA no nome capta a qualquer preço: a Sierra vale 75 vezes a receita, e uma empresa saiu de uma rodada seed valendo mais de US$ 1 bilhão. Aqui, o dinheiro foi para fintechs que já têm receita, em cheques oito vezes menores.",
+   "Não vejo isso como atraso, e sim como disciplina. O investidor brasileiro está pagando por caixa, não por promessa, e quem constrói empresa eficiente está sendo recompensado.",
+   "O que mais me chamou atenção foi o M&A. As compras na economia real movimentaram cerca de 30 vezes mais que todas as rodadas do país, e mais da metade dos negócios saiu sem preço divulgado. Para a maioria das startups brasileiras, a saída mais provável não é o IPO: é ser comprada por um grupo maior.",
+   "Por isso, construa como quem vai ser vendido: números organizados, contratos em ordem e uma operação que não dependa só de você."
+  ]
+ },
+ "metodologia": [
+  "Base: todos os deals noticiados pelo StartupDrops no mês, entre rodadas, M&A, fundos, dívida e IPOs, no Brasil e no mundo. Não é um censo do mercado.",
+  "Valores convertidos para dólar a R$ 5,70 e € 1 = US$ 1,16. Medianas usam só os deals com valor divulgado.",
+  "Múltiplos: apenas os divulgados pelas empresas ou calculados pela imprensa citada em cada matéria."
+ ]
+}

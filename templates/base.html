@@ -29,6 +29,7 @@
     <a href="/" {% if active=='home' %}class="selected"{% endif %}>Início</a>
     {% for k, ed in editorias.items() %}<a href="/{{ k }}/" {% if active==k %}class="selected"{% endif %}>{{ ed.nome }}</a>{% endfor %}
     <a href="/educacao/" {% if active=='educacao' %}class="selected"{% endif %}>Educação</a>
+    <a href="/relatorios/" {% if active=='relatorios' %}class="selected"{% endif %}>Relatórios</a>
   </nav>
   <div class="nav-actions">
     <button class="icon-btn" id="searchToggle" aria-label="Abrir busca" aria-expanded="false"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="10.8" cy="10.8" r="6.8"/><path d="m16 16 5 5"/></svg></button>
@@ -50,7 +51,7 @@
   <div class="footer-content">
     <div><img class="brand-logo" src="/static/img/logo.png" alt="StartupDrops" width="205" height="56"><p>{{ site.tagline }}</p></div>
     <div class="footer-cols">
-      <div class="fcol"><h4>Editorias</h4>{% for k, ed in editorias.items() %}<a href="/{{ k }}/">{{ ed.nome }}</a>{% endfor %}<a href="/educacao/">Educação</a></div>
+      <div class="fcol"><h4>Editorias</h4>{% for k, ed in editorias.items() %}<a href="/{{ k }}/">{{ ed.nome }}</a>{% endfor %}<a href="/educacao/">Educação</a><a href="/relatorios/">Relatórios</a></div>
       <div class="fcol"><h4>Institucional</h4><a href="/anuncie/">Anuncie Aqui</a><a href="/contato/">Fale Conosco</a><a href="/sobre/">Sobre Nós</a>{% if site.linkedin %}<a href="{{ site.linkedin }}" target="_blank" rel="noopener">LinkedIn</a>{% endif %}</div>
       <div class="fcol"><h4>Contato</h4><a href="/contato/#pauta">Envie sua pauta</a><a href="/anuncie/#media-kit">Media Kit</a><a href="https://www.google.com/preferences/source?q={{ site.url | replace('https://','') | urlencode }}" target="_blank" rel="noopener" data-umami-event="google-fonte-preferida">Fonte preferida no Google</a><a href="/privacidade/">Privacidade</a><a href="/termos/">Termos de Uso</a><a href="/cookies/">Cookies</a></div>
     </div>

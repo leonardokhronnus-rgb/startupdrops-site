@@ -1,0 +1,761 @@
+{
+ "atualizado": "2026-12-03",
+ "deals": [
+  {
+   "data": "2026-12-03",
+   "empresa": "AmFi",
+   "tipo": "Rodada",
+   "regiao": "Brasil",
+   "setor": "Fintech",
+   "valor": "Não divulgado",
+   "link": "/rodadas/bradesco-e-volpe-lideram-serie-a-da-amfi-que-automatiza-a-fiscalizacao-de-fidcs/"
+  },
+  {
+   "data": "2026-12-03",
+   "empresa": "Lumiar Healthcare",
+   "tipo": "M&A",
+   "regiao": "Brasil",
+   "setor": "Saúde",
+   "valor": "Não divulgado",
+   "link": "/rodadas/air-liquide-conclui-compra-da-lumiar-empresa-familiar-de-cuidado-respiratorio-em/"
+  },
+  {
+   "data": "2026-12-03",
+   "empresa": "Character.ai",
+   "tipo": "M&A",
+   "regiao": "Exterior",
+   "setor": "IA aplicada",
+   "valor": "US$ 32 mi",
+   "link": "/rodadas/character-ai-que-ja-valeu-us-1-bilhao-e-vendida-em-leilao-de-falencia-por-cerca/"
+  },
+  {
+   "data": "2026-12-03",
+   "empresa": "LogShare",
+   "tipo": "M&A",
+   "regiao": "Brasil",
+   "setor": "Logística",
+   "valor": "Não divulgado",
+   "link": "/rodadas/nstech-compra-a-logshare-startup-que-acaba-com-caminhao-voltando-vazio/"
+  },
+  {
+   "data": "2026-12-03",
+   "empresa": "Finaxis",
+   "tipo": "M&A",
+   "regiao": "Brasil",
+   "setor": "Serviços financeiros",
+   "valor": "Não divulgado",
+   "link": "/rodadas/qi-tech-compra-a-finaxis-e-passa-a-administrar-r-219-bilhoes-em-fundos/"
+  },
+  {
+   "data": "2026-12-03",
+   "empresa": "Future B2B",
+   "tipo": "M&A",
+   "regiao": "Exterior",
+   "setor": "Marketing e mídia",
+   "valor": "US$ 74 mi",
+   "link": "/rodadas/stagwell-paga-4-2-vezes-o-ebitda-pela-divisao-de-midia-b2b-da-future/"
+  },
+  {
+   "data": "2026-12-03",
+   "empresa": "Tealium",
+   "tipo": "M&A",
+   "regiao": "Exterior",
+   "setor": "Marketing e mídia",
+   "valor": "US$ 525 mi",
+   "link": "/rodadas/zeta-global-compra-a-tealium-por-us-525-milhoes-e-mais-us-200-milhoes-dependem-d/"
+  },
+  {
+   "data": "2026-12-02",
+   "empresa": "Eon",
+   "tipo": "Rodada",
+   "regiao": "Exterior",
+   "setor": "IA infraestrutura",
+   "valor": "US$ 250 mi",
+   "link": "/rodadas/eon-capta-us-250-milhoes-e-quase-dobra-de-valor-em-um-ano/"
+  },
+  {
+   "data": "2026-12-02",
+   "empresa": "Riverlane",
+   "tipo": "Rodada",
+   "regiao": "Exterior",
+   "setor": "Deep tech",
+   "valor": "US$ 140 mi",
+   "link": "/rodadas/riverlane-vira-unicornio-da-computacao-quantica-com-aporte-de-nvidia-e-amd/"
+  },
+  {
+   "data": "2026-12-02",
+   "empresa": "Sunrize",
+   "tipo": "Rodada",
+   "regiao": "Brasil",
+   "setor": "Bens de consumo",
+   "valor": "R$ 2 mi",
+   "link": "/rodadas/sunrize-capta-r-2-milhoes-para-chegar-a-30-franquias-e-abrir-em-miami/"
+  },
+  {
+   "data": "2026-12-02",
+   "empresa": "Aries Global",
+   "tipo": "Dívida e FIDC",
+   "regiao": "Exterior",
+   "setor": "Software B2B",
+   "valor": "US$ 500 mi",
+   "link": "/rodadas/aries-global-levanta-us-500-milhoes-para-comprar-empresas-de-software-e-reconstr/"
+  },
+  {
+   "data": "2026-12-02",
+   "empresa": "I-Systems (51%)",
+   "tipo": "M&A",
+   "regiao": "Brasil",
+   "setor": "Telecom",
+   "valor": "R$ 947 mi",
+   "link": "/rodadas/tim-compra-a-parte-do-socio-e-incorpora-sua-rede-de-fibra-por-r-947-milhoes/"
+  },
+  {
+   "data": "2026-12-01",
+   "empresa": "Agent.Shop",
+   "tipo": "Rodada",
+   "regiao": "Brasil",
+   "setor": "IA aplicada",
+   "valor": "R$ 12 mi",
+   "link": "/rodadas/agent-shop-capta-r-12-milhoes-para-vender-pelo-whatsapp-com-ia-e-mira-os-estados/"
+  },
+  {
+   "data": "2026-12-01",
+   "empresa": "Granto",
+   "tipo": "Rodada",
+   "regiao": "Brasil",
+   "setor": "Fintech",
+   "valor": "R$ 2,4 mi",
+   "link": "/rodadas/granto-de-seguro-garantia-para-pmes-fecha-rodada-com-o-br-angels-e-passa-a-valer/"
+  },
+  {
+   "data": "2026-12-01",
+   "empresa": "Khal",
+   "tipo": "Rodada",
+   "regiao": "Brasil",
+   "setor": "IA aplicada",
+   "valor": "R$ 10 mi",
+   "link": "/rodadas/khal-capta-r-10-milhoes-para-colocar-agentes-de-ia-no-call-center-de-grandes-emp/"
+  },
+  {
+   "data": "2026-12-01",
+   "empresa": "Nuvacore",
+   "tipo": "Rodada",
+   "regiao": "Exterior",
+   "setor": "Semicondutores",
+   "valor": "US$ 200 mi",
+   "link": "/rodadas/nuvacore-capta-us-200-milhoes-e-vale-us-2-2-bilhoes-com-oito-meses-de-vida-e-nen/"
+  },
+  {
+   "data": "2026-12-01",
+   "empresa": "Reonic",
+   "tipo": "Rodada",
+   "regiao": "Exterior",
+   "setor": "Clima e energia",
+   "valor": "€ 40 mi",
+   "link": "/rodadas/alema-reonic-capta-40-milhoes-e-aposta-no-brasil-para-triplicar-clientes-na-amer/"
+  },
+  {
+   "data": "2026-12-01",
+   "empresa": "FX55 (ex-transferbank)",
+   "tipo": "Rodada",
+   "regiao": "Brasil",
+   "setor": "Fintech",
+   "valor": "R$ 8 mi",
+   "link": "/rodadas/transferbank-capta-r-8-milhoes-e-vira-fx55-sem-precisar-queimar-caixa/"
+  },
+  {
+   "data": "2026-12-01",
+   "empresa": "Kepler Weber (até 35%)",
+   "tipo": "M&A",
+   "regiao": "Brasil",
+   "setor": "Indústria",
+   "valor": "R$ 459,6 mi",
+   "link": "/rodadas/mubadala-lanca-opa-para-comprar-ate-35-da-kepler-weber-mas-nao-quer-o-controle/"
+  },
+  {
+   "data": "2026-12-01",
+   "empresa": "Transcopa (70%)",
+   "tipo": "M&A",
+   "regiao": "Brasil",
+   "setor": "Logística",
+   "valor": "R$ 99,4 mi",
+   "link": "/rodadas/tegma-conclui-compra-de-70-da-transcopa-por-r-99-4-milhoes-e-deixa-um-terco-do-p/"
+  },
+  {
+   "data": "2026-12-01",
+   "empresa": "FIP Trends",
+   "tipo": "Fundo",
+   "regiao": "Brasil",
+   "setor": "Clima e energia",
+   "valor": "R$ 55 mi",
+   "link": "/rodadas/neoenergia-poe-r-55-milhoes-em-fundo-de-startups-e-abre-a-porta-para-quem-resolv/"
+  },
+  {
+   "data": "2026-11-30",
+   "empresa": "Embo",
+   "tipo": "Rodada",
+   "regiao": "Exterior",
+   "setor": "Robótica",
+   "valor": "US$ 110 mi",
+   "link": "/rodadas/embo-capta-us-110-milhoes-para-ensinar-robos-assistindo-video-da-internet/"
+  },
+  {
+   "data": "2026-11-30",
+   "empresa": "BILL",
+   "tipo": "M&A",
+   "regiao": "Exterior",
+   "setor": "Fintech",
+   "valor": "US$ 6 bi",
+   "link": "/rodadas/tpg-e-corpay-compram-a-bill-por-us-6-bilhoes-e-tiram-a-fintech-da-bolsa-de-nova/"
+  },
+  {
+   "data": "2026-11-30",
+   "empresa": "cubic; AISLE",
+   "tipo": "M&A",
+   "regiao": "Exterior",
+   "setor": "Cibersegurança",
+   "valor": "Não divulgado",
+   "link": "/rodadas/cohere-compra-duas-startups-de-seguranca-no-mesmo-dia-e-fecha-o-ano-com-quatro-a/"
+  },
+  {
+   "data": "2026-11-30",
+   "empresa": "Tribe Capital",
+   "tipo": "M&A",
+   "regiao": "Exterior",
+   "setor": "Serviços financeiros",
+   "valor": "Não divulgado",
+   "link": "/rodadas/dona-da-kraken-compra-a-gestora-de-venture-capital-tribe-capital-com-us-2-7-bilh/"
+  },
+  {
+   "data": "2026-11-30",
+   "empresa": "Ville Capital",
+   "tipo": "M&A",
+   "regiao": "Brasil",
+   "setor": "Serviços financeiros",
+   "valor": "Não divulgado",
+   "link": "/rodadas/valor-investimentos-compra-a-ville-capital-e-chega-a-r-20-bilhoes-sob-gestao/"
+  },
+  {
+   "data": "2026-11-30",
+   "empresa": "Fundo ACE e Valetec",
+   "tipo": "Fundo",
+   "regiao": "Brasil",
+   "setor": "Venture capital",
+   "valor": "R$ 500 mi",
+   "link": "/rodadas/ace-e-valetec-lancam-fundo-de-r-500-milhoes-para-comprar-fatia-de-socio-de-start/"
+  },
+  {
+   "data": "2026-11-30",
+   "empresa": "Quartzo VC6",
+   "tipo": "Fundo",
+   "regiao": "Brasil",
+   "setor": "Venture capital",
+   "valor": "US$ 100 mi",
+   "link": "/rodadas/quartzo-capital-lanca-fundo-de-us-100-milhoes-para-achar-startup-fora-do-eixo-ri/"
+  },
+  {
+   "data": "2026-11-27",
+   "empresa": "Avra",
+   "tipo": "Rodada",
+   "regiao": "Brasil",
+   "setor": "IA aplicada",
+   "valor": "US$ 6 mi",
+   "link": "/rodadas/avra-capta-us-6-milhoes-para-escalar-ia-relacional-pra-pmes/"
+  },
+  {
+   "data": "2026-11-27",
+   "empresa": "Lemon",
+   "tipo": "Rodada",
+   "regiao": "América Latina",
+   "setor": "Fintech",
+   "valor": "US$ 14,5 mi",
+   "link": "/rodadas/tether-investe-us-14-5-milhoes-na-lemon-e-usdt-vira-saldo-em-dolar-do-app/"
+  },
+  {
+   "data": "2026-11-26",
+   "empresa": "Ainwater",
+   "tipo": "Rodada",
+   "regiao": "América Latina",
+   "setor": "Clima e energia",
+   "valor": "US$ 1,3 mi",
+   "link": "/rodadas/ainwater-startup-chilena-que-usa-ia-no-tratamento-de-agua-capta-us-1-3-milhao-e/"
+  },
+  {
+   "data": "2026-11-26",
+   "empresa": "Conductor; Pierre Computer Company",
+   "tipo": "M&A",
+   "regiao": "Exterior",
+   "setor": "IA infraestrutura",
+   "valor": "Não divulgado",
+   "link": "/modelos/meta-e-openai-compram-startups-de-agentes-de-codificacao-na-mesma-semana/"
+  },
+  {
+   "data": "2026-11-25",
+   "empresa": "Supertake",
+   "tipo": "Rodada",
+   "regiao": "Exterior",
+   "setor": "IA aplicada",
+   "valor": "US$ 20 mi",
+   "link": "/rodadas/supertake-capta-us-20-milhoes-para-transformar-previsoes-economicas-em-carteira/"
+  },
+  {
+   "data": "2026-11-25",
+   "empresa": "Pagaleve",
+   "tipo": "Dívida e FIDC",
+   "regiao": "Brasil",
+   "setor": "Fintech",
+   "valor": "R$ 250 mi",
+   "link": "/rodadas/pagaleve-estrutura-novo-fidc-de-r-250-milhoes-com-itau-asset-e-bv-para-bancar-o/"
+  },
+  {
+   "data": "2026-11-25",
+   "empresa": "Neomille (42%)",
+   "tipo": "M&A",
+   "regiao": "Brasil",
+   "setor": "Clima e energia",
+   "valor": "R$ 2,8 bi",
+   "link": "/rodadas/petrobras-volta-ao-etanol-e-compra-42-da-neomille-do-grupo-cerradinho-por-r-2-8/"
+  },
+  {
+   "data": "2026-11-25",
+   "empresa": "Kaszek Fundo VII",
+   "tipo": "Fundo",
+   "regiao": "América Latina",
+   "setor": "Venture capital",
+   "valor": "US$ 650 mi",
+   "link": "/rodadas/kaszek-fecha-fundo-de-us-650-milhoes-acima-da-meta-e-diz-que-vai-investir-em-pel/"
+  },
+  {
+   "data": "2026-11-25",
+   "empresa": "Fundo Tivit",
+   "tipo": "Fundo",
+   "regiao": "Brasil",
+   "setor": "Software B2B",
+   "valor": "R$ 1 bi",
+   "link": "/rodadas/tivit-estrutura-fundo-de-r-1-bilhao-para-comprar-techs-na-america-latina-ja-nego/"
+  },
+  {
+   "data": "2026-11-24",
+   "empresa": "Sierra",
+   "tipo": "Rodada",
+   "regiao": "Exterior",
+   "setor": "IA aplicada",
+   "valor": "US$ 1,75 bi",
+   "link": "/rodadas/sierra-de-agentes-de-atendimento-com-ia-capta-us-1-75-bilhao-e-dobra-de-valor-em/"
+  },
+  {
+   "data": "2026-11-24",
+   "empresa": "Zippy",
+   "tipo": "Rodada",
+   "regiao": "Brasil",
+   "setor": "Educação",
+   "valor": "US$ 0,49 mi",
+   "link": "/rodadas/zippy-capta-us-490-mil-para-proteger-criancas-na-internet-com-ia/"
+  },
+  {
+   "data": "2026-11-23",
+   "empresa": "Agon",
+   "tipo": "Rodada",
+   "regiao": "Exterior",
+   "setor": "Defesa e IA",
+   "valor": "US$ 70 mi",
+   "link": "/rodadas/agon-capta-us-70-milhoes-para-ser-o-laboratorio-de-ia-da-defesa-europeia-cinco-m/"
+  },
+  {
+   "data": "2026-11-23",
+   "empresa": "Isomorphic Labs",
+   "tipo": "Rodada",
+   "regiao": "Exterior",
+   "setor": "Biotecnologia",
+   "valor": "US$ 5 bi",
+   "link": "/rodadas/isomorphic-labs-da-deepmind-capta-us-5-bilhoes-para-levar-remedios-criados-com-i/"
+  },
+  {
+   "data": "2026-11-23",
+   "empresa": "Kevel",
+   "tipo": "Rodada",
+   "regiao": "Exterior",
+   "setor": "Marketing e IA",
+   "valor": "US$ 52 mi",
+   "link": "/rodadas/kevel-que-tem-ifood-e-nubank-como-clientes-capta-us-52-milhoes-e-abre-empresa-no/"
+  },
+  {
+   "data": "2026-11-23",
+   "empresa": "Marlowe",
+   "tipo": "Rodada",
+   "regiao": "Exterior",
+   "setor": "IA infraestrutura",
+   "valor": "US$ 277 mi",
+   "link": "/rodadas/marlowe-vale-us-1-15-bilhao-aos-seis-meses-e-startup-do-ex-chefe-de-ia-da-alibab/"
+  },
+  {
+   "data": "2026-11-23",
+   "empresa": "NBS",
+   "tipo": "Rodada",
+   "regiao": "Brasil",
+   "setor": "Fintech",
+   "valor": "R$ 11 mi",
+   "link": "/rodadas/nbs-capta-r-11-milhoes-para-empresas-pagarem-fornecedores-no-exterior-em-dolar-d/"
+  },
+  {
+   "data": "2026-11-23",
+   "empresa": "Gabriel",
+   "tipo": "Dívida e FIDC",
+   "regiao": "Brasil",
+   "setor": "Segurança e IA",
+   "valor": "R$ 20 mi",
+   "link": "/rodadas/gabriel-pega-r-20-milhoes-em-credito-publico-para-inovacao-e-desenvolve-cameras/"
+  },
+  {
+   "data": "2026-11-23",
+   "empresa": "Decart",
+   "tipo": "M&A",
+   "regiao": "Exterior",
+   "setor": "IA infraestrutura",
+   "valor": "US$ 7,5 bi",
+   "link": "/rodadas/amazon-leva-a-tecnologia-e-os-fundadores-da-decart-em-negocio-estimado-em-ate-us/"
+  },
+  {
+   "data": "2026-11-23",
+   "empresa": "Zscaler",
+   "tipo": "M&A",
+   "regiao": "Exterior",
+   "setor": "Cibersegurança",
+   "valor": "US$ 43,9 bi",
+   "link": "/rodadas/crowdstrike-compra-a-zscaler-por-us-43-9-bilhoes-e-cria-uma-gigante-de-cibersegu/"
+  },
+  {
+   "data": "2026-11-23",
+   "empresa": "PWI Sistemas",
+   "tipo": "M&A",
+   "regiao": "Brasil",
+   "setor": "Software B2B",
+   "valor": "Não divulgado",
+   "link": "/rodadas/limber-e-pwi-se-unem-e-criam-a-maior-empresa-de-software-para-parques-da-america/"
+  },
+  {
+   "data": "2026-11-23",
+   "empresa": "Applied Compute",
+   "tipo": "M&A",
+   "regiao": "Exterior",
+   "setor": "IA infraestrutura",
+   "valor": "US$ 4,5 bi",
+   "link": "/rodadas/palo-alto-compra-a-applied-compute-por-us-4-5-bilhoes-16-dias-depois-de-a-startu/"
+  },
+  {
+   "data": "2026-11-23",
+   "empresa": "Anthropic",
+   "tipo": "IPO",
+   "regiao": "Exterior",
+   "setor": "IA infraestrutura",
+   "valor": "US$ 81,3 bi",
+   "link": "/rodadas/anthropic-estreia-na-nasdaq-com-o-maior-ipo-da-historia-e-sobe-17-no-primeiro-di/"
+  },
+  {
+   "data": "2026-11-23",
+   "empresa": "FIP Conexões (Bossanova)",
+   "tipo": "Fundo",
+   "regiao": "Brasil",
+   "setor": "Venture capital",
+   "valor": "R$ 250 mi",
+   "link": "/rodadas/bossanova-vai-gerir-o-fundo-de-r-250-milhoes-do-bndes-e-da-finep-para-startups/"
+  },
+  {
+   "data": "2026-11-17",
+   "empresa": "Avenia",
+   "tipo": "Rodada",
+   "regiao": "Brasil",
+   "setor": "Fintech",
+   "valor": "R$ 140 mi",
+   "link": "/rodadas/avenia-dona-da-stablecoin-brla-capta-r-230-milhoes-e-separa-r-150-milhoes-para-c/"
+  },
+  {
+   "data": "2026-11-17",
+   "empresa": "Codex",
+   "tipo": "Rodada",
+   "regiao": "Exterior",
+   "setor": "Fintech",
+   "valor": "US$ 30 mi",
+   "link": "/rodadas/codex-capta-us-30-milhoes-para-mandar-dinheiro-entre-paises-com-stablecoin-sem-e/"
+  },
+  {
+   "data": "2026-11-17",
+   "empresa": "Corma",
+   "tipo": "Rodada",
+   "regiao": "Exterior",
+   "setor": "Cibersegurança",
+   "valor": "US$ 125 mi",
+   "link": "/rodadas/corma-vira-unicornio-tres-meses-depois-de-lancar-seu-produto-de-ciberseguranca-c/"
+  },
+  {
+   "data": "2026-11-17",
+   "empresa": "Genesis AI",
+   "tipo": "Rodada",
+   "regiao": "Exterior",
+   "setor": "Robótica",
+   "valor": "US$ 500 mi",
+   "link": "/rodadas/genesis-ai-capta-us-500-milhoes-e-passa-a-valer-us-3-5-bilhoes-com-um-robo-sem-c/"
+  },
+  {
+   "data": "2026-11-17",
+   "empresa": "Nomad",
+   "tipo": "Rodada",
+   "regiao": "Brasil",
+   "setor": "Fintech",
+   "valor": "R$ 172 mi",
+   "link": "/rodadas/nomad-capta-r-172-milhoes-com-a-tether-e-passa-a-valer-r-4-bilhoes-ja-dando-lucr/"
+  },
+  {
+   "data": "2026-11-17",
+   "empresa": "Nova",
+   "tipo": "Rodada",
+   "regiao": "Brasil",
+   "setor": "Fintech",
+   "valor": "US$ 24 mi",
+   "link": "/rodadas/nova-capta-us-24-milhoes-para-deixar-pagar-pix-e-boleto-com-o-cartao-de-credito/"
+  },
+  {
+   "data": "2026-11-17",
+   "empresa": "Pivot Comunicação",
+   "tipo": "M&A",
+   "regiao": "Brasil",
+   "setor": "Marketing e mídia",
+   "valor": "Não divulgado",
+   "link": "/rodadas/gestora-de-ex-presidente-do-google-brasil-compra-fatia-de-agencia-de-rp-que-nasc/"
+  },
+  {
+   "data": "2026-11-16",
+   "empresa": "First Answer",
+   "tipo": "Rodada",
+   "regiao": "Brasil",
+   "setor": "Marketing e IA",
+   "valor": "R$ 0,65 mi",
+   "link": "/rodadas/first-answer-capta-r-650-mil-para-fazer-marcas-aparecerem-nas-respostas-do-chatg/"
+  },
+  {
+   "data": "2026-11-16",
+   "empresa": "Fractile",
+   "tipo": "Rodada",
+   "regiao": "Exterior",
+   "setor": "Semicondutores",
+   "valor": "US$ 720 mi",
+   "link": "/rodadas/fractile-capta-us-720-milhoes-com-apoio-do-governo-britanico-para-fazer-chips-de/"
+  },
+  {
+   "data": "2026-11-16",
+   "empresa": "LangChain",
+   "tipo": "Rodada",
+   "regiao": "Exterior",
+   "setor": "IA infraestrutura",
+   "valor": "US$ 300 mi",
+   "link": "/rodadas/langchain-capta-us-300-milhoes-e-passa-a-valer-us-3-bilhoes-com-uma-ferramenta-q/"
+  },
+  {
+   "data": "2026-11-16",
+   "empresa": "Mirendil",
+   "tipo": "Rodada",
+   "regiao": "Exterior",
+   "setor": "IA infraestrutura",
+   "valor": "US$ 1 bi",
+   "link": "/rodadas/mirendil-de-ex-pesquisadores-da-anthropic-capta-us-1-bilhao-cinco-meses-depois-d/"
+  },
+  {
+   "data": "2026-11-16",
+   "empresa": "Angá Asset",
+   "tipo": "M&A",
+   "regiao": "Brasil",
+   "setor": "Serviços financeiros",
+   "valor": "R$ 690 mi",
+   "link": "/rodadas/banco-abc-brasil-compra-a-gestora-anga-por-r-690-milhoes-pagando-aos-poucos-ate/"
+  },
+  {
+   "data": "2026-11-16",
+   "empresa": "Banco Porto Real",
+   "tipo": "M&A",
+   "regiao": "Brasil",
+   "setor": "Fintech",
+   "valor": "Não divulgado",
+   "link": "/rodadas/nubank-recebe-aval-do-banco-central-para-comprar-o-banco-porto-real-e-vira-banco/"
+  },
+  {
+   "data": "2026-11-13",
+   "empresa": "Agile Robots",
+   "tipo": "Rodada",
+   "regiao": "Exterior",
+   "setor": "Robótica",
+   "valor": "US$ 500 mi",
+   "link": "/rodadas/agile-robots-capta-us-500-milhoes-com-softbank-e-nvidia-e-passa-a-valer-us-8-5-b/"
+  },
+  {
+   "data": "2026-11-13",
+   "empresa": "Alta",
+   "tipo": "Rodada",
+   "regiao": "Exterior",
+   "setor": "Fintech",
+   "valor": "US$ 47,5 mi",
+   "link": "/rodadas/alta-capta-us-47-5-milhoes-para-criar-uma-blockchain-sob-medida-para-bancos/"
+  },
+  {
+   "data": "2026-11-13",
+   "empresa": "Cocos",
+   "tipo": "Rodada",
+   "regiao": "América Latina",
+   "setor": "Fintech",
+   "valor": "US$ 34 mi",
+   "link": "/rodadas/cocos-capta-us-34-milhoes-com-a-kaszek-e-espera-o-banco-central-para-entrar-no-b/"
+  },
+  {
+   "data": "2026-11-13",
+   "empresa": "Imprint",
+   "tipo": "Rodada",
+   "regiao": "Exterior",
+   "setor": "Fintech",
+   "valor": "US$ 130 mi",
+   "link": "/rodadas/imprint-capta-us-130-milhoes-e-passa-a-valer-us-1-9-bilhao-com-cartoes-de-marca/"
+  },
+  {
+   "data": "2026-11-13",
+   "empresa": "Rox",
+   "tipo": "Rodada",
+   "regiao": "Exterior",
+   "setor": "IA aplicada",
+   "valor": "US$ 100 mi",
+   "link": "/rodadas/rox-capta-us-100-milhoes-e-passa-a-valer-us-1-3-bilhao-para-enfrentar-a-salesfor/"
+  },
+  {
+   "data": "2026-11-13",
+   "empresa": "Biso",
+   "tipo": "M&A",
+   "regiao": "Brasil",
+   "setor": "Software B2B",
+   "valor": "R$ 30 mi",
+   "link": "/rodadas/bonifiq-compra-a-biso-por-ate-r-30-milhoes-e-quer-dobrar-o-faturamento-em-2027/"
+  },
+  {
+   "data": "2026-11-13",
+   "empresa": "Tópico",
+   "tipo": "M&A",
+   "regiao": "Brasil",
+   "setor": "Serviços",
+   "valor": "Não divulgado",
+   "link": "/rodadas/francesa-gl-events-compra-a-topico-de-armazens-temporarios-para-industrias/"
+  },
+  {
+   "data": "2026-11-11",
+   "empresa": "Penso",
+   "tipo": "M&A",
+   "regiao": "Brasil",
+   "setor": "Cibersegurança",
+   "valor": "Não divulgado",
+   "link": "/rodadas/constellation-chega-a-sexta-compra-no-brasil-em-2026-e-mira-a-penso-de-cibersegu/"
+  },
+  {
+   "data": "2026-11-11",
+   "empresa": "UPBI",
+   "tipo": "M&A",
+   "regiao": "Brasil",
+   "setor": "IA aplicada",
+   "valor": "Não divulgado",
+   "link": "/rodadas/americana-gyansys-compra-a-upbi-consultoria-brasileira-de-dados-e-ia-que-fatura/"
+  },
+  {
+   "data": "2026-11-10",
+   "empresa": "Aaru",
+   "tipo": "Rodada",
+   "regiao": "Exterior",
+   "setor": "IA aplicada",
+   "valor": "US$ 50 mi",
+   "link": "/modelos/aaru-vale-us-1-bilhao-vendendo-pesquisas-de-mercado-feitas-por-agentes-de-ia-e-n/"
+  },
+  {
+   "data": "2026-11-10",
+   "empresa": "Clara",
+   "tipo": "Rodada",
+   "regiao": "América Latina",
+   "setor": "Fintech",
+   "valor": "US$ 105 mi",
+   "link": "/rodadas/clara-capta-us-105-milhoes-juntando-equity-e-divida-e-poe-o-brasil-como-priorida/"
+  },
+  {
+   "data": "2026-11-09",
+   "empresa": "PlayBPO",
+   "tipo": "M&A",
+   "regiao": "Brasil",
+   "setor": "Software B2B",
+   "valor": "Não divulgado",
+   "link": "/rodadas/conta-azul-compra-a-playbpo-startup-em-que-ja-tinha-investido-em-2021/"
+  },
+  {
+   "data": "2026-11-09",
+   "empresa": "Britvic Brasil",
+   "tipo": "M&A",
+   "regiao": "Brasil",
+   "setor": "Bens de consumo",
+   "valor": "R$ 500 mi",
+   "link": "/rodadas/grupo-jav-compra-a-dona-da-maguary-e-do-flying-horse-por-cerca-de-r-500-milhoes/"
+  },
+  {
+   "data": "2026-11-09",
+   "empresa": "Flora",
+   "tipo": "M&A",
+   "regiao": "Brasil",
+   "setor": "Bens de consumo",
+   "valor": "R$ 2,97 bi",
+   "link": "/rodadas/jbs-compra-a-flora-dona-de-minuano-e-neutrox-por-r-2-97-bilhoes-e-paga-com-as-pr/"
+  },
+  {
+   "data": "2026-11-08",
+   "empresa": "CSN Cimentos",
+   "tipo": "M&A",
+   "regiao": "Brasil",
+   "setor": "Indústria",
+   "valor": "R$ 12,74 bi",
+   "link": "/rodadas/csn-vende-a-csn-cimentos-para-a-chinesa-huaxin-por-r-12-74-bilhoes-abaixo-do-que/"
+  },
+  {
+   "data": "2026-11-07",
+   "empresa": "Grupo Lev",
+   "tipo": "Dívida e FIDC",
+   "regiao": "Brasil",
+   "setor": "Mobilidade",
+   "valor": "R$ 65 mi",
+   "link": "/rodadas/grupo-lev-estreia-no-mercado-de-capitais-com-r-65-milhoes-em-notas-comerciais/"
+  },
+  {
+   "data": "2026-11-05",
+   "empresa": "Better Drinks",
+   "tipo": "M&A",
+   "regiao": "Brasil",
+   "setor": "Bens de consumo",
+   "valor": "R$ 500 mi",
+   "link": "/rodadas/heineken-compra-o-controle-da-better-drinks-dona-da-praya-e-da-mamba-water-por-r/"
+  },
+  {
+   "data": "2026-11-04",
+   "empresa": "Revolut",
+   "tipo": "Rodada",
+   "regiao": "Exterior",
+   "setor": "Fintech",
+   "valor": "Não divulgado",
+   "link": "/rodadas/revolut-passa-a-valer-us-115-bilhoes-quase-o-dobro-do-nubank-e-prepara-banco-nos/"
+  },
+  {
+   "data": "2026-11-04",
+   "empresa": "Rivio",
+   "tipo": "Rodada",
+   "regiao": "Brasil",
+   "setor": "Saúde",
+   "valor": "R$ 180 mi",
+   "link": "/rodadas/rivio-fecha-serie-a-de-r-180-milhoes-e-passa-de-r-1-bilhao-em-um-ano-de-vida/"
+  },
+  {
+   "data": "2026-11-04",
+   "empresa": "Planeje Tecnologia",
+   "tipo": "M&A",
+   "regiao": "Brasil",
+   "setor": "Infraestrutura",
+   "valor": "Não divulgado",
+   "link": "/rodadas/solo-network-compra-a-planeje-e-pode-investir-ate-r-50-milhoes-em-data-centers/"
+  }
+ ]
+}
