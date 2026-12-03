@@ -119,3 +119,5 @@ button.rl-book{font:inherit;text-align:left;cursor:pointer;width:100%}
 .rl-modal-body .fine{font-size:12px;margin:10px 0 0}.rl-modal-body .fine a{text-decoration:underline}
 .rl-x{position:absolute;right:12px;top:8px;background:none;border:0;font-size:30px;line-height:1;color:var(--muted);cursor:pointer;padding:6px}
 @media(max-width:640px){.rl-modal-box{grid-template-columns:1fr;padding:24px}.rl-modal-cover{width:110px}}
+.rl-full{display:flex;align-items:center;justify-content:space-between;gap:20px;flex-wrap:wrap;background:var(--deep);color:#fff;border-radius:14px;padding:22px 26px;margin:18px 0}
+.rl-full.top{margin:0 0 18px}.rl-full b{font:700 20px/1.2 var(--display)}.rl-full p{margin:6px 0 0;font-size:14px;color:#c5cde4;max-width:640px;line-height:1.55}
