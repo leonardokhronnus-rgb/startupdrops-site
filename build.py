@@ -28,9 +28,28 @@ MESES_LONGOS = ["janeiro", "fevereiro", "março", "abril", "maio", "junho", "jul
 OBRIGATORIOS = ("titulo", "editoria", "data")
 
 
-def slugify(s, maxlen=80):
+def slugify_antigo(s, maxlen=80):
+    """Formato usado até dez/2026 (cortava no meio da palavra). Mantido só para redirecionar links antigos."""
     s = unicodedata.normalize("NFKD", s).encode("ascii", "ignore").decode()
     return re.sub(r"[^a-zA-Z0-9]+", "-", s).strip("-").lower()[:maxlen].rstrip("-") or "drop"
+
+
+_STOP = {"de", "da", "do", "das", "dos", "em", "na", "no", "nas", "nos", "para", "pra", "com", "que", "por",
+         "um", "uma", "uns", "umas", "ao", "aos", "as", "os", "se", "seu", "sua", "pelo", "pela"}
+
+
+def slugify(s, maxlen=60):
+    """Endereço curto e legível: sem acentos e palavras vazias, cortado em palavra inteira."""
+    s = unicodedata.normalize("NFKD", str(s).replace("R$", " ").replace("US$", " ")).encode("ascii", "ignore").decode().lower()
+    palavras = [p for p in re.split(r"[^a-z0-9]+", s) if p and p not in _STOP]
+    out = ""
+    for p in palavras:
+        if len(out) + len(p) + (1 if out else 0) > maxlen:
+            break
+        out = f"{out}-{p}" if out else p
+    while re.search(r"-(a|o|e)$", out):
+        out = out[:-2]
+    return out or "drop"
 
 
 def parse_date(v):
@@ -154,10 +173,12 @@ def load_drops():
             continue
         ed = config.EDITORIAS.get(meta["editoria"]) or {"nome": "Branded Content", "cor": "#b9fc01", "descricao": ""}
         slug = meta.get("slug") or slugify(meta["titulo"])
+        slug_antigo = None if meta.get("slug") else slugify_antigo(meta["titulo"])
         formato = meta.get("formato")
         d = {
             "file": f.name,
             "slug": slug,
+            "href_antigo": f"/{meta['editoria']}/{slug_antigo}/" if slug_antigo and slug_antigo != slug else None,
             "href": f"/{meta['editoria']}/{slug}/",
             "titulo": str(meta["titulo"]).strip(),
             "linha_fina": str(meta.get("linha_fina") or "").strip(),
@@ -362,6 +383,17 @@ def main():
     # Drops
     for d in drops:
         rel = [x for x in por_ed[d["editoria"]] if x is not d][:4]
+        # Leia também: matérias que citam as mesmas empresas (links internos para o Google e para o leitor)
+        emp = {str(e).strip().lower() for e in (d.get("empresas") or [])}
+        cand = []
+        for x in drops:
+            if x is d or not emp:
+                continue
+            comum = emp & {str(e).strip().lower() for e in (x.get("empresas") or [])}
+            if comum:
+                cand.append((len(comum), x["dt"], x))
+        cand.sort(key=lambda t: (t[0], t[1]), reverse=True)
+        d["leia_tambem"] = [x for _, _, x in cand[:3]]
         artigos_side = [x for x in por_ed["artigos"] if x is not d][:3]
         write(d["href"], render("drop.html", active=d["editoria"], title=d["titulo"], d=d, rel=rel, artigos_side=artigos_side))
 
@@ -401,6 +433,16 @@ def main():
     write("/cookies/", render("cookies.html", active=None, title="Política de cookies"))
     write("/404.html", render("404.html", active=None, title="Página não encontrada"))
 
+    # Endereços antigos (antes de dez/2026) redirecionam para os novos
+    novos = {d["href"] for d in todos}
+    for d in todos:
+        if d.get("href_antigo") and d["href_antigo"] not in novos:
+            dest = config.SITE["url"].rstrip("/") + d["href"]
+            write(d["href_antigo"], f'<!doctype html><html lang="pt-BR"><meta charset="utf-8"><title>{escape(d["titulo"])}</title>'
+                  f'<link rel="canonical" href="{dest}"><meta name="robots" content="noindex,follow">'
+                  f'<meta http-equiv="refresh" content="0;url={d["href"]}"><script>location.replace("{d["href"]}"+location.search+location.hash)</script>'
+                  f'<a href="{d["href"]}">{escape(d["titulo"])}</a></html>')
+
     # RSS (alimenta a newsletter) e sitemap
     base = config.SITE["url"].rstrip("/")
     items = "".join(
@@ -414,7 +456,15 @@ def main():
     sitemap_itens = [(u, hoje_iso) for u in urls_estaticas] + [(d["href"], d["dt"].strftime("%Y-%m-%d")) for d in todos]
     write("/sitemap.xml", '<?xml version="1.0" encoding="UTF-8"?><urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">'
           + "".join(f"<url><loc>{base}{u}</loc><lastmod>{lm}</lastmod></url>" for u, lm in sitemap_itens) + "</urlset>")
-    write("/robots.txt", f"User-agent: *\nAllow: /\nSitemap: {base}/sitemap.xml\n")
+    # Sitemap de notícias (Google News): só matérias dos últimos 2 dias
+    limite = now - timedelta(days=2)
+    recentes = [d for d in drops if d["dt"] >= limite]
+    write("/news-sitemap.xml", '<?xml version="1.0" encoding="UTF-8"?><urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" '
+          'xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">' + "".join(
+              f"<url><loc>{base}{d['href']}</loc><news:news><news:publication><news:name>{escape(config.SITE['name'])}</news:name>"
+              f"<news:language>pt</news:language></news:publication><news:publication_date>{d['dt'].isoformat()}</news:publication_date>"
+              f"<news:title>{escape(d['titulo'])}</news:title></news:news></url>" for d in recentes) + "</urlset>")
+    write("/robots.txt", f"User-agent: *\nAllow: /\nSitemap: {base}/sitemap.xml\nSitemap: {base}/news-sitemap.xml\n")
     print(f"Site gerado com {len(drops)} drops.")
 
 

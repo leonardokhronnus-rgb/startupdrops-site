@@ -285,3 +285,4 @@ section .pager-num{margin-top:22px}
 .radar-selo{font-size:13px;color:var(--muted);margin:14px 0 0;line-height:1.5}.radar-selo a{color:var(--blue);font-weight:700}
 .pager-num{align-items:center}.pager-num a.nav{padding:0 14px}.pager-num .gap{min-width:24px;text-align:center;color:var(--muted);font-weight:800}
 @media(max-width:600px){.pager-num{gap:6px;flex-wrap:nowrap}.pager-num a{min-width:36px;height:38px}.pager-num a.nav{padding:0 12px}.pager-num .lbl{display:none}.pager-num .gap{min-width:14px}}
+.leia-tambem{margin:0 0 18px;padding:14px 0 2px;border-top:1px solid var(--border);display:flex;flex-direction:column;gap:8px}.leia-tambem b{font-size:11px;letter-spacing:.15em;text-transform:uppercase;color:var(--blue);font-weight:900}.leia-tambem a{font-size:15px;line-height:1.45;font-weight:700;color:var(--navy)}.leia-tambem a:hover{color:var(--blue);text-decoration:underline}
