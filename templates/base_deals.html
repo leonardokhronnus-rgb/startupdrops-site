@@ -1,0 +1,19 @@
+{% extends "base.html" %}
+{% block desc %}Base de Deals do StartupDrops: rodadas, M&As e fundos dos últimos 30 dias no Brasil e no mundo, com filtros.{% endblock %}
+{% block og %}<link rel="stylesheet" href="/static/relatorios.css?v={{ rl_css_v }}">{% endblock %}
+{% block intro %}
+<section class="intro compact"><div class="wrap"><div><div class="eyebrow">RELATÓRIOS · BASE DE DEALS</div><h1>Os deals dos últimos <em>30 dias.</em></h1></div><p class="intro-desc">Quem captou, quem comprou e quanto, no Brasil e no mundo. Filtre por tipo, região e setor.</p></div></section>
+{% endblock %}
+{% block main %}
+<section class="rl-section" id="base"><p class="rl-note" style="margin:0 0 14px">Rodadas, M&As, fundos e dívida noticiados pelo StartupDrops nos últimos 30 dias. Clique na empresa para ler a matéria. Atualizada em {{ base.atualizado[8:10] }}/{{ base.atualizado[5:7] }}.</p>
+  <div class="rl-filters"><select id="fTipo" aria-label="Tipo"><option value="">Todos os tipos</option></select><select id="fReg" aria-label="Região"><option value="">Todas as regiões</option></select><select id="fSet" aria-label="Setor"><option value="">Todos os setores</option></select><span class="count" id="fCount"></span></div>
+  <div class="rl-scroll"><table class="rl-table"><thead><tr><th>Empresa</th><th>Tipo</th><th>Região</th><th>Setor</th><th class="num">Valor</th><th class="num">Data</th></tr></thead><tbody id="fBody">
+  {% for r in base.deals %}<tr data-t="{{ r.tipo }}" data-r="{{ r.regiao }}" data-s="{{ r.setor }}"><td><a href="{{ r.link }}">{{ r.empresa }}</a></td><td><span class="rl-pill{% if r.tipo == 'M&A' %} ma{% endif %}">{{ r.tipo }}</span></td><td>{{ r.regiao }}</td><td>{{ r.setor }}</td><td class="num">{{ r.valor }}</td><td class="num">{{ r.data[8:10] }}/{{ r.data[5:7] }}</td></tr>{% endfor %}
+  </tbody></table></div>
+  </section>
+{% endblock %}
+{% block scripts %}<script>
+(function(){var rows=[].slice.call(document.querySelectorAll('#fBody tr')),sel={t:document.getElementById('fTipo'),r:document.getElementById('fReg'),s:document.getElementById('fSet')},c=document.getElementById('fCount');
+Object.keys(sel).forEach(function(k){var v={};rows.forEach(function(r){v[r.dataset[k]]=1});Object.keys(v).sort().forEach(function(x){var o=document.createElement('option');o.value=o.textContent=x;sel[k].appendChild(o)});sel[k].addEventListener('change',f)});
+function f(){var n=0;rows.forEach(function(r){var ok=Object.keys(sel).every(function(k){return !sel[k].value||r.dataset[k]===sel[k].value});r.style.display=ok?'':'none';if(ok)n++});c.textContent=n+' deals'}f();})();
+</script>{% endblock %}

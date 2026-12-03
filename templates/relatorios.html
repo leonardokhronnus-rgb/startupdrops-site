@@ -1,13 +1,39 @@
 {% extends "base.html" %}
-{% block desc %}Relatórios do StartupDrops: dados e leitura sobre venture capital, M&A e o mercado de startups.{% endblock %}
+{% block desc %}Relatórios do StartupDrops: o Radar de Deals mensal e a base de rodadas e M&As, no Brasil e no mundo.{% endblock %}
 {% block og %}<link rel="stylesheet" href="/static/relatorios.css?v={{ rl_css_v }}">{% endblock %}
 {% block intro %}
 <section class="intro compact"><div class="wrap"><div><div class="eyebrow">RELATÓRIOS</div><h1>Os números do mercado, <em>com a nossa leitura.</em></h1></div><p class="intro-desc">Dados sobre rodadas, M&A e múltiplos, organizados para quem precisa decidir.</p></div></section>
 {% endblock %}
 {% block main %}
-<section class="rl-section"><div class="rl-shelf">{% for x in edicoes %}
-  <a class="rl-book" href="{{ x.href }}"><img src="{{ x.capa }}" alt="Capa do {{ x.serie_nome }} de {{ x.mes }}" width="600" height="800" loading="lazy"><div><h3>{{ x.serie_nome }} {{ x.mes }}</h3><span class="rl-date">{{ x.mes | upper }}</span><p>{{ x.card_desc }}</p></div></a>
+<section class="rl-section"><div class="rl-shelf">
+{% for x in edicoes %}
+  <button type="button" class="rl-book" data-rl="{{ x.slug }}" data-pdf="{{ x.pdf }}" data-capa="{{ x.capa }}" data-titulo="{{ x.serie_nome }} {{ x.mes }}" data-umami-event="radar-abrir"><img src="{{ x.capa }}" alt="Capa do {{ x.serie_nome }} de {{ x.mes }}" width="600" height="800" loading="lazy"><div><h3>{{ x.serie_nome }} {{ x.mes }}</h3><span class="rl-date">{{ x.mes | upper }}</span><p>{{ x.card_desc }}</p><span class="rl-link">Baixar o PDF grátis →</span></div></button>
 {% endfor %}
+  <a class="rl-book" href="/relatorios/base-de-deals/"><img src="/static/img/relatorios/base-de-deals.jpg" alt="Capa da Base de Deals" width="600" height="800" loading="lazy"><div><h3>Base de Deals</h3><span class="rl-date">ÚLTIMOS 30 DIAS</span><p>Todas as rodadas, M&As e fundos noticiados no último mês, com filtros por tipo, região e setor.</p><span class="rl-link">Ver a base →</span></div></a>
   <div class="rl-book soon"><div class="rl-cover-soon"><span>Em breve</span><b>Relatórios<br>setoriais</b></div><div><h3>Relatórios setoriais</h3><span class="rl-date">EM BREVE</span><p>Fintech, IA, saúde e outros setores em profundidade: rodadas, compradores e múltiplos de cada mercado.</p></div></div>
 </div></section>
+
+<div class="rl-modal" id="rlModal" hidden><div class="rl-modal-bg" data-close></div>
+  <div class="rl-modal-box" role="dialog" aria-modal="true" aria-labelledby="rlmT"><button type="button" class="rl-x" data-close aria-label="Fechar">×</button>
+    <img class="rl-modal-cover" id="rlmCapa" src="" alt="">
+    <div class="rl-modal-body">
+      <div id="rlmForm"><span class="rl-tag dk">RELATÓRIO GRATUITO</span><h3 id="rlmT"></h3><p>Deixe seu e-mail para abrir o PDF. Você também passa a receber a newsletter do StartupDrops e as próximas edições do Radar.</p>
+        <form id="rlForm" method="post" target="rlFrame" data-a="{{ site.newsletter_action }}"><input type="hidden" name="tag" value="radar-de-deals"><input type="email" name="email" aria-label="Seu e-mail" required placeholder="Seu melhor e-mail"><button type="submit">ABRIR O RELATÓRIO</button></form>
+        <p class="fine">Ao enviar, você concorda com a <a href="/privacidade/">Política de Privacidade</a>. Cancele quando quiser.</p></div>
+      <div id="rlmOk" hidden><span class="rl-tag dk">PRONTO</span><h3>O relatório abriu em outra aba.</h3><p>Se não abriu, use o botão abaixo. Confirme também o e-mail que enviamos para receber as próximas edições.</p><a class="rl-btn" id="rlmPdf" href="#" target="_blank" rel="noopener" data-umami-event="radar-pdf">ABRIR O PDF</a></div>
+    </div></div></div>
+<iframe name="rlFrame" title="Inscrição" hidden></iframe>
 {% endblock %}
+{% block scripts %}<script>
+(function(){var m=document.getElementById('rlModal'),f=document.getElementById('rlForm'),cur=null;
+function ok(){try{return localStorage.getItem('rl_email')}catch(e){return null}}
+function show(b){cur=b;document.getElementById('rlmT').textContent=b.dataset.titulo;var c=document.getElementById('rlmCapa');c.src=b.dataset.capa;c.alt='Capa do '+b.dataset.titulo;document.getElementById('rlmPdf').href=b.dataset.pdf;
+ document.getElementById('rlmForm').hidden=false;document.getElementById('rlmOk').hidden=true;m.hidden=false;document.body.style.overflow='hidden';var i=f.querySelector('input[type=email]');setTimeout(function(){i.focus()},50)}
+function close(){m.hidden=true;document.body.style.overflow=''}
+document.querySelectorAll('[data-rl]').forEach(function(b){b.addEventListener('click',function(){if(ok()){window.open(b.dataset.pdf,'_blank','noopener')}else{show(b)}})});
+m.querySelectorAll('[data-close]').forEach(function(x){x.addEventListener('click',close)});
+document.addEventListener('keydown',function(e){if(e.key==='Escape'&&!m.hidden)close()});
+f.addEventListener('submit',function(){try{localStorage.setItem('rl_email','1')}catch(e){}if(cur)window.open(cur.dataset.pdf,'_blank','noopener');document.getElementById('rlmForm').hidden=true;document.getElementById('rlmOk').hidden=false;if(window.umami)umami.track('radar-email')});
+window.addEventListener('DOMContentLoaded',function(){f.action=f.dataset.a;var q=new URLSearchParams(location.search).get('abrir');if(q){var b=document.querySelector('[data-rl="'+q+'"]');if(b)show(b)}});
+})();
+</script>{% endblock %}

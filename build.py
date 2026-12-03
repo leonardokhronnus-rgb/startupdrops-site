@@ -383,10 +383,13 @@ def main():
     edicoes.sort(key=lambda e: e["publicado"], reverse=True)
     if edicoes:
         env.globals["rl_css_v"] = _h.md5((ROOT / "static" / "relatorios.css").read_bytes()).hexdigest()[:8]
+        base_deals = json.loads((ROOT / "content" / "relatorios" / "base-de-deals.json").read_text(encoding="utf-8"))
         write("/relatorios/", render("relatorios.html", active="relatorios", title="Relatórios", edicoes=edicoes))
-        write("/relatorios/radar-de-deals/", render("relatorios.html", active="relatorios", title="Radar de Deals", edicoes=edicoes))
+        write("/relatorios/base-de-deals/", render("base_deals.html", active="relatorios", title="Base de Deals", base=base_deals))
+        ir = lambda dest: f'<!doctype html><meta charset="utf-8"><meta name="robots" content="noindex"><link rel="canonical" href="{dest}"><meta http-equiv="refresh" content="0;url={dest}"><a href="{dest}">Relatórios</a>'
+        write("/relatorios/radar-de-deals/", ir("/relatorios/"))
         for e in edicoes:
-            write(e["href"], render("relatorio.html", active="relatorios", title=f"Radar de Deals · {e['mes']}", e=e))
+            write(e["href"], ir(f"/relatorios/?abrir={e['slug']}"))
     write("/busca/", render("busca.html", active=None, title="Busca"))
     write("/busca.json", json.dumps([{"t": d["titulo"], "f": d["linha_fina"], "k": d["kicker"], "u": d["href"],
                                       "d": d["data_curta"]} for d in drops], ensure_ascii=False))
@@ -407,7 +410,7 @@ def main():
     write("/feed.xml", f'<?xml version="1.0" encoding="UTF-8"?><rss version="2.0"><channel><title>{config.SITE["name"]}</title>'
           f"<link>{base}/</link><description>{escape(config.SITE['tagline'])}</description><language>pt-br</language>{items}</channel></rss>")
     hoje_iso = now.strftime("%Y-%m-%d")
-    urls_estaticas = ["/", "/noticias/", "/deal-da-semana/", "/educacao/", "/relatorios/", "/sobre/", "/anuncie/", "/privacidade/", "/contato/", "/termos/", "/cookies/"] + [f"/{k}/" for k in config.EDITORIAS]
+    urls_estaticas = ["/", "/noticias/", "/deal-da-semana/", "/educacao/", "/relatorios/", "/relatorios/base-de-deals/", "/sobre/", "/anuncie/", "/privacidade/", "/contato/", "/termos/", "/cookies/"] + [f"/{k}/" for k in config.EDITORIAS]
     sitemap_itens = [(u, hoje_iso) for u in urls_estaticas] + [(d["href"], d["dt"].strftime("%Y-%m-%d")) for d in todos]
     write("/sitemap.xml", '<?xml version="1.0" encoding="UTF-8"?><urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">'
           + "".join(f"<url><loc>{base}{u}</loc><lastmod>{lm}</lastmod></url>" for u, lm in sitemap_itens) + "</urlset>")
