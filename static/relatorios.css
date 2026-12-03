@@ -99,3 +99,8 @@
 .rl-book p{font-size:14px;line-height:1.55;color:var(--muted);margin:0}
 @media(max-width:1100px){.rl-shelf{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(max-width:700px){.rl-shelf{grid-template-columns:1fr}.rl-book{grid-template-columns:110px minmax(0,1fr)}.rl-book img{width:110px}.rl-gate-cover{display:none}}
+.rl-book.soon{background:var(--paper);border-style:dashed}.rl-book.soon:hover{box-shadow:none;transform:none}
+.rl-cover-soon{width:150px;aspect-ratio:3/4;border-radius:8px;border:2px dashed #b9c4dc;display:flex;flex-direction:column;justify-content:flex-end;padding:14px;box-sizing:border-box;background:repeating-linear-gradient(135deg,#fff 0 10px,#f0f3fa 10px 20px)}
+.rl-cover-soon span{font-size:10px;font-weight:900;letter-spacing:.15em;text-transform:uppercase;color:var(--blue);margin-bottom:6px}
+.rl-cover-soon b{font:700 20px/1.05 var(--display);color:var(--navy)}
+@media(max-width:700px){.rl-cover-soon{width:110px}}

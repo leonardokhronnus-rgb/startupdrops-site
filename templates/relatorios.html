@@ -7,5 +7,7 @@
 {% block main %}
 <section class="rl-section"><div class="rl-shelf">{% for x in edicoes %}
   <a class="rl-book" href="{{ x.href }}"><img src="{{ x.capa }}" alt="Capa do {{ x.serie_nome }} de {{ x.mes }}" width="600" height="800" loading="lazy"><div><h3>{{ x.serie_nome }} {{ x.mes }}</h3><span class="rl-date">{{ x.mes | upper }}</span><p>{{ x.card_desc }}</p></div></a>
-{% endfor %}</div></section>
+{% endfor %}
+  <div class="rl-book soon"><div class="rl-cover-soon"><span>Em breve</span><b>Relatórios<br>setoriais</b></div><div><h3>Relatórios setoriais</h3><span class="rl-date">EM BREVE</span><p>Fintech, IA, saúde e outros setores em profundidade: rodadas, compradores e múltiplos de cada mercado.</p></div></div>
+</div></section>
 {% endblock %}
