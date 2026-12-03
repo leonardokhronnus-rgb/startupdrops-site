@@ -10,7 +10,6 @@
   <div class="rl-scroll"><table class="rl-table"><thead><tr><th>Empresa</th><th>Tipo</th><th>Região</th><th>Setor</th><th class="num">Valor</th><th class="num">Data</th></tr></thead><tbody id="fBody">
   {% for r in base.deals %}<tr data-t="{{ r.tipo }}" data-r="{{ r.regiao }}" data-s="{{ r.setor }}"><td><a href="{{ r.link }}">{{ r.empresa }}</a></td><td><span class="rl-pill{% if r.tipo == 'M&A' %} ma{% endif %}">{{ r.tipo }}</span></td><td>{{ r.regiao }}</td><td>{{ r.setor }}</td><td class="num">{{ r.valor }}</td><td class="num">{{ r.data[8:10] }}/{{ r.data[5:7] }}</td></tr>{% endfor %}
   </tbody></table></div>
-  <div class="rl-full"><div><b>Quer acesso à base completa?</b><p>Aqui você vê só os últimos 30 dias. A base completa tem todo o histórico, com investidores, valuations e múltiplos de cada deal.</p></div><a class="rl-btn" href="mailto:{{ site.contato_email }}?subject=Acesso%20%C3%A0%20base%20completa%20de%20deals" data-umami-event="base-completa-contato">ENTRE EM CONTATO</a></div>
   </section>
 {% endblock %}
 {% block scripts %}<script>
