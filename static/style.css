@@ -295,3 +295,4 @@ section .pager-num{margin-top:22px}
 .colunista-box p.colunista-aviso{font-size:12px;color:var(--muted);font-style:italic}
 .colunista-mais{margin:0 0 18px;font-size:14px}.colunista-mais a{color:var(--blue);font-weight:800}
 @media(max-width:600px){.colunista-box{grid-template-columns:60px minmax(0,1fr)}.colunista-box img,.colunista-ini{width:60px;height:60px;font-size:24px}}
+.prose img{display:block;max-width:100%;height:auto;border-radius:12px;margin:24px 0}
