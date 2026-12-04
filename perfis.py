@@ -75,7 +75,7 @@ def gerar(perfis, pesquisado_em, drops, render, write):
     idx = {p["nome"]: i for i, p in enumerate(lista)}
     dados = dict(
         inv=[{"n": p["nome"], "h": p["href"], "br": p.get("pais") == "Brasil", "l": p["logo"], "a": p["ini"]} for p in lista],
-        rod=[{"m": r["data"][:7], "e": r["empresa"], "u": r["usd"] or 0, "r": r["tipo"] == "Rodada",
+        rod=[{"m": r["data"][:7], "e": r["empresa"], "u": r["usd"] or 0, "r": r["tipo"] == "Rodada", "s": r["setor"] if r["setor"] not in ("", "Venture capital") else "Outros",
               "i": [idx[n] for n in r["inv"] if n in idx]} for r in todas],
     )
     anos = sorted({r["data"][:4] for r in todas}, reverse=True)
