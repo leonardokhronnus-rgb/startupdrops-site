@@ -1,6 +1,6 @@
 {% extends "base.html" %}
 {% block desc %}Ranking dos investidores mais ativos em startups: quem mais investiu no mês, no ano e no histórico, com o perfil de cada fundo.{% endblock %}
-{% block og %}<link rel="stylesheet" href="/static/relatorios.css?v={{ rl_css_v }}"><link rel="stylesheet" href="/static/perfis.css?v=5">{% endblock %}
+{% block og %}<link rel="stylesheet" href="/static/relatorios.css?v={{ rl_css_v }}"><link rel="stylesheet" href="/static/perfis.css?v=6">{% endblock %}
 {% block intro %}
 <section class="intro compact"><div class="wrap"><div><div class="eyebrow">RELATÓRIOS · INVESTIDORES</div><h1>Os investidores <em>mais ativos.</em></h1></div>
 <p class="intro-desc">Quem mais investiu em startups no mês, no ano e no histórico, a partir das rodadas que o StartupDrops noticia. Clique no fundo para ver tese, contato e portfólio.</p></div></section>
@@ -29,14 +29,15 @@
 mes=document.getElementById('fMes'),ano=document.getElementById('fAno'),ob=[].slice.call(document.querySelectorAll('.rk-orig button')),orig='',$=function(i){return document.getElementById(i)};
 var MED=['ouro','prata','bronze'];
 function usd(v){if(!v)return'—';return v>=1000?'US$ '+(v/1000).toFixed(1).replace('.',',').replace(',0','')+' bi':'US$ '+v.toFixed(1).replace('.',',').replace(',0','')+' mi'}
+function av(v,c){return '<span class="av '+(c||'')+'"><i>'+esc(v.a)+'</i>'+(v.l?'<img src="'+v.l+'" alt="" loading="lazy" onerror="this.remove()">':'')+'</span>'}
 function esc(s){return s.replace(/[&<>"]/g,function(c){return{'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]})}
 function medal(i){return '<svg class="md md-'+MED[i]+'" viewBox="0 0 32 40" aria-label="'+(i+1)+'º lugar"><path d="M8 0h7l3 12h-7z" fill="#0131cd"/><path d="M24 0h-7l-3 12h7z" fill="#2b5bff"/><circle cx="16" cy="25" r="13"/><circle cx="16" cy="25" r="9" fill="none" stroke="#fff" stroke-opacity=".55" stroke-width="2"/><text x="16" y="30" text-anchor="middle" font-size="13" font-weight="800" fill="#fff">'+(i+1)+'</text></svg>'}
 function calc(){var m=mes.value,a=ano.value,rs=D.rod.filter(function(r){return(!a||r.m.slice(0,4)===a)&&(!m||r.m.slice(5)===m)}),c={};
 rs.forEach(function(r){r.i.forEach(function(k){if(orig==='br'&&!D.inv[k].br)return;var x=c[k]||(c[k]={k:k,n:0,u:0,e:[]});x.n++;x.u+=r.u;x.e.push(r.e)})});
 var l=Object.keys(c).map(function(k){return c[k]}).sort(function(x,y){return y.n-x.n||y.u-x.u||D.inv[x.k].n.localeCompare(D.inv[y.k].n,'pt')});
-var rod=rs.filter(function(r){return r.r});$('sTot').textContent=usd(rod.reduce(function(s,r){return s+r.u},0));$('sRod').textContent=rod.length;$('sInv').textContent=l.length;
-var per=m&&a?MESES[+m-1]+' de '+a:m?MESES[+m-1]+' (todos os anos)':a?a:'todos os tempos';$('sTotL').textContent='Investido em '+per;$('rkTit').textContent='Mais ativos'+(per==='todos os tempos'?' de todos os tempos':' de '+per);
-var pod=l.slice(0,3),ordem=[1,0,2];$('rkPodio').innerHTML=pod.length?ordem.filter(function(i){return pod[i]}).map(function(i){var x=pod[i],v=D.inv[x.k];return '<a class="pd pd-'+(i+1)+'" href="'+v.h+'">'+medal(i)+'<b>'+esc(v.n)+'</b><small>'+x.n+(x.n===1?' rodada':' rodadas')+'<br>'+usd(x.u)+'</small><span class="bar">'+(i+1)+'º</span></a>'}).join(''):'';
+var rod=rs.filter(function(r){return r.r&&(orig!=='br'||r.i.some(function(k){return D.inv[k].br}))});$('sTot').textContent=usd(rod.reduce(function(s,r){return s+r.u},0));$('sRod').textContent=rod.length;$('sInv').textContent=l.length;
+var per=m&&a?MESES[+m-1]+' de '+a:m?MESES[+m-1]+' (todos os anos)':a?a:'todos os tempos';$('sTotL').textContent=(orig==='br'?'Com brasileiros em ':'Investido em ')+per;$('rkTit').textContent='Mais ativos'+(per==='todos os tempos'?' de todos os tempos':' de '+per);
+var pod=l.slice(0,3),ordem=[1,0,2];$('rkPodio').innerHTML=pod.length?ordem.filter(function(i){return pod[i]}).map(function(i){var x=pod[i],v=D.inv[x.k];return '<a class="pd pd-'+(i+1)+'" href="'+v.h+'">'+medal(i)+av(v,'lg')+'<b>'+esc(v.n)+'</b><small>'+x.n+(x.n===1?' rodada':' rodadas')+'<br>'+usd(x.u)+'</small><span class="bar">'+(i+1)+'º</span></a>'}).join(''):'';
 $('rkList').innerHTML=l.slice(3).map(function(x,j){var v=D.inv[x.k];return '<a class="rk-row" href="'+v.h+'"><span class="pos">'+(j+4)+'</span><div class="nm"><b>'+esc(v.n)+'</b></div><span class="vol">'+usd(x.u)+'</span><span class="n"><b>'+x.n+'</b>'+(x.n===1?'rodada':'rodadas')+'</span></a>'}).join('');
 $('rkVazio').hidden=l.length>0}
 mes.addEventListener('change',calc);ano.addEventListener('change',calc);

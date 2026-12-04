@@ -37,7 +37,10 @@ def indice(slugify):
     perfis = {}
     for nome, rs in inv.items():
         m = meta["perfis"].get(nome, {})
-        perfis[nome] = dict(nome=nome, slug=slugify(nome), href=f"/investidores/{slugify(nome)}/", rodadas=rs, **m)
+        dom = m.get("dominio") or (re.sub(r"^https?://(www\.)?", "", m["site"]).split("/")[0] if m.get("site") else "")
+        logo = f"https://www.google.com/s2/favicons?domain={dom}&sz=128" if dom else ""
+        ini = "".join(w[0] for w in re.findall(r"[A-Za-zÀ-ú0-9]+", nome)[:2]).upper()
+        perfis[nome] = dict(nome=nome, slug=slugify(nome), href=f"/investidores/{slugify(nome)}/", rodadas=rs, logo=logo, ini=ini, **m)
     # mapa usado pelas tags das matérias (nome em minúsculas, inclusive aliases)
     mapa = {n.lower(): p["href"] for n, p in perfis.items()}
     for a, alvo in aliases.items():
@@ -68,7 +71,7 @@ def gerar(perfis, pesquisado_em, drops, render, write):
     todas = list({r["link"]: r for p in lista for r in p["rodadas"]}.values())
     idx = {p["nome"]: i for i, p in enumerate(lista)}
     dados = dict(
-        inv=[{"n": p["nome"], "h": p["href"], "br": p.get("pais") == "Brasil"} for p in lista],
+        inv=[{"n": p["nome"], "h": p["href"], "br": p.get("pais") == "Brasil", "l": p["logo"], "a": p["ini"]} for p in lista],
         rod=[{"m": r["data"][:7], "e": r["empresa"], "u": r["usd"] or 0, "r": r["tipo"] == "Rodada",
               "i": [idx[n] for n in r["inv"] if n in idx]} for r in todas],
     )

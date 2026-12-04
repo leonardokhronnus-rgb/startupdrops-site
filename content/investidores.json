@@ -84,7 +84,8 @@
    "setores": "Saúde, educação, casa conectada, entretenimento",
    "tese": "Fundo de corporate venture capital da Vivo, criado em 2022, com até R$ 470 milhões para startups em estágio mais avançado em áreas estratégicas para a operadora.",
    "site": "https://wayra.com/vivo-ventures",
-   "contato": "https://wayra.com/contact"
+   "contato": "https://wayra.com/contact",
+   "dominio": "vivo.com.br"
   },
   "Alexia Ventures": {
    "tipo": "VC",
@@ -158,7 +159,8 @@
   },
   "Redpoint": {
    "tipo": "VC",
-   "pais": "EUA"
+   "pais": "EUA",
+   "dominio": "redpoint.com"
   },
   "BNDES": {
    "tipo": "Fomento",
@@ -197,23 +199,28 @@
   },
   "Bradesco": {
    "tipo": "Corporativo",
-   "pais": "Brasil"
+   "pais": "Brasil",
+   "dominio": "bradesco.com.br"
   },
   "BV": {
    "tipo": "Corporativo",
-   "pais": "Brasil"
+   "pais": "Brasil",
+   "dominio": "bv.com.br"
   },
   "Itaú Asset": {
    "tipo": "Gestora",
-   "pais": "Brasil"
+   "pais": "Brasil",
+   "dominio": "itau.com.br"
   },
   "Neoenergia": {
    "tipo": "Corporativo",
-   "pais": "Brasil"
+   "pais": "Brasil",
+   "dominio": "neoenergia.com"
   },
   "LiveMode": {
    "tipo": "Corporativo",
-   "pais": "Brasil"
+   "pais": "Brasil",
+   "dominio": "livemode.com.br"
   },
   "Valetec": {
    "tipo": "CVC",
@@ -281,23 +288,28 @@
   },
   "Nvidia": {
    "tipo": "CVC",
-   "pais": "EUA"
+   "pais": "EUA",
+   "dominio": "nvidia.com"
   },
   "Alphabet": {
    "tipo": "Corporativo",
-   "pais": "EUA"
+   "pais": "EUA",
+   "dominio": "abc.xyz"
   },
   "Google": {
    "tipo": "Corporativo",
-   "pais": "EUA"
+   "pais": "EUA",
+   "dominio": "google.com"
   },
   "Google AI Futures Fund": {
    "tipo": "CVC",
-   "pais": "EUA"
+   "pais": "EUA",
+   "dominio": "google.com"
   },
   "Microsoft": {
    "tipo": "Corporativo",
-   "pais": "EUA"
+   "pais": "EUA",
+   "dominio": "microsoft.com"
   },
   "M12": {
    "tipo": "CVC",
@@ -309,7 +321,8 @@
   },
   "Tether": {
    "tipo": "Corporativo",
-   "pais": "Internacional"
+   "pais": "Internacional",
+   "dominio": "tether.io"
   },
   "Radical Ventures": {
    "tipo": "VC",
@@ -333,7 +346,8 @@
   },
   "ADIA": {
    "tipo": "Fundo soberano",
-   "pais": "Emirados Árabes"
+   "pais": "Emirados Árabes",
+   "dominio": "adia.ae"
   },
   "FJ Labs": {
    "tipo": "VC",
@@ -377,7 +391,8 @@
   },
   "SoftBank": {
    "tipo": "VC",
-   "pais": "Japão"
+   "pais": "Japão",
+   "dominio": "softbank.jp"
   },
   "Kaszek": {
    "tipo": "VC",
