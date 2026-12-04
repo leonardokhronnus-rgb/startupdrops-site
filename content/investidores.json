@@ -27,7 +27,9 @@
   "Banco XP": "XP",
   "Itaú BBA": "Itaú Unibanco",
   "Bradesco BBI": "Bradesco Venture Capital",
-  "Plug & Pay": "Plug and Play"
+  "Plug & Pay": "Plug and Play",
+  "Spectra Investments": "Spectra Investimentos",
+  "ONEVC": "OneVC"
  },
  "excluir": [
   "Family offices",
@@ -38,7 +40,8 @@
   "outros",
   "Leonardo Midea",
   "Kevin Efrusy",
-  "Anton Osika"
+  "Anton Osika",
+  "Family office"
  ],
  "perfis": {
   "Monashees": {
@@ -1323,6 +1326,75 @@
   "Nestal": {
    "pais": "Brasil",
    "tipo": "VC"
+  },
+  "Battery Ventures": {
+   "pais": "EUA",
+   "tipo": "VC",
+   "site": "https://www.battery.com"
+  },
+  "Spectra Investimentos": {
+   "pais": "Brasil",
+   "tipo": "VC"
+  },
+  "GS1 Ventures": {
+   "pais": "Brasil",
+   "tipo": "CVC"
+  },
+  "Thomson Reuters Ventures": {
+   "pais": "EUA",
+   "tipo": "CVC"
+  },
+  "Raio Capital": {
+   "pais": "Brasil",
+   "tipo": "VC"
+  },
+  "Comunitá (Sicredi)": {
+   "pais": "Brasil",
+   "tipo": "CVC"
+  },
+  "ACATE Invest": {
+   "pais": "Brasil",
+   "tipo": "Anjo"
+  },
+  "Ventiur": {
+   "pais": "Brasil",
+   "tipo": "VC"
+  },
+  "SVN": {
+   "pais": "Brasil",
+   "tipo": "Corporativo"
+  },
+  "Entrypoint": {
+   "pais": "Brasil",
+   "tipo": "VC"
+  },
+  "WOW Aceleradora": {
+   "pais": "Brasil",
+   "tipo": "Aceleradora",
+   "site": "https://wow.ac"
+  },
+  "Loccus": {
+   "pais": "Brasil",
+   "tipo": "Corporativo"
+  },
+  "G4": {
+   "pais": "Brasil",
+   "tipo": "Corporativo",
+   "site": "https://g4educacao.com"
+  },
+  "Potencia Ventures": {
+   "pais": "Brasil",
+   "tipo": "VC"
+  },
+  "IFC": {
+   "pais": "EUA",
+   "tipo": "Multilateral",
+   "site": "https://www.ifc.org"
+  },
+  "Pear VC": {
+   "pais": "EUA",
+   "tipo": "VC",
+   "site": "https://pear.vc"
   }
  }
 }
