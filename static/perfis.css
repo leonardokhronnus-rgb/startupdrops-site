@@ -57,3 +57,6 @@
 .rk-row .n b{display:block;font-size:20px;color:var(--blue);letter-spacing:0}
 .rk-more{margin-top:12px;font:800 13px var(--font);color:var(--blue);background:none;border:0;cursor:pointer;padding:6px 0}
 @media(max-width:640px){.rk-row{grid-template-columns:34px minmax(0,1fr) 62px;padding:12px}.rk-row .vol{display:none}}
+.rk-orig{display:inline-flex;background:#fff;border:1px solid var(--border);border-radius:999px;padding:4px;margin:0 0 14px}
+.rk-orig button{font:800 13px var(--font);padding:8px 16px;border-radius:999px;border:0;background:none;color:var(--muted);cursor:pointer}
+.rk-orig button.on{background:var(--lime);color:var(--navy)}
