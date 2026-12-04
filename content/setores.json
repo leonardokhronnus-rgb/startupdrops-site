@@ -1,0 +1,12 @@
+{
+ "ia": {"nome": "Inteligência artificial", "curto": "IA", "setores": ["IA"]},
+ "fintech": {"nome": "Fintech e serviços financeiros", "curto": "Fintech", "setores": ["Fintech", "Serviços financeiros"]},
+ "software": {"nome": "Software e cibersegurança", "curto": "Software", "setores": ["Software B2B", "Cibersegurança", "Telecom", "Serviços"]},
+ "saude": {"nome": "Saúde e biotecnologia", "curto": "Saúde", "setores": ["Saúde", "Biotecnologia"]},
+ "clima": {"nome": "Clima, energia e infraestrutura", "curto": "Clima e energia", "setores": ["Clima e energia", "Infraestrutura"]},
+ "deeptech": {"nome": "Deep tech e indústria", "curto": "Deep tech", "setores": ["Semicondutores", "Robótica", "Deep tech", "Indústria"]},
+ "consumo": {"nome": "Consumo e varejo", "curto": "Consumo", "setores": ["Bens de consumo", "Varejo e e-commerce"]},
+ "midia": {"nome": "Mídia e marketing", "curto": "Mídia", "setores": ["Mídia e marketing"]},
+ "logistica": {"nome": "Logística e mobilidade", "curto": "Logística", "setores": ["Logística", "Mobilidade"]},
+ "educacao": {"nome": "Educação", "curto": "Educação", "setores": ["Educação"]}
+}

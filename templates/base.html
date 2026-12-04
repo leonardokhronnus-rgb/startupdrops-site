@@ -30,6 +30,7 @@
     {% for k, ed in editorias.items() %}<a href="/{{ k }}/" {% if active==k %}class="selected"{% endif %}>{{ ed.nome }}</a>{% endfor %}
     <a href="/educacao/" {% if active=='educacao' %}class="selected"{% endif %}>Educação</a>
     <a href="/relatorios/" {% if active=='relatorios' %}class="selected"{% endif %}>Relatórios</a>
+    {% if setores_nav %}<details class="nav-drop{% if active=='setores' %} selected{% endif %}"><summary>Setores</summary><div class="nav-drop-panel">{% for x in setores_nav %}<a href="{{ x.href }}">{{ x.curto }}</a>{% endfor %}</div></details>{% endif %}
   </nav>
   <div class="nav-actions">
     <button class="icon-btn" id="searchToggle" aria-label="Abrir busca" aria-expanded="false"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="10.8" cy="10.8" r="6.8"/><path d="m16 16 5 5"/></svg></button>

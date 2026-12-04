@@ -1,0 +1,43 @@
+{% extends "base.html" %}
+{% block desc %}{{ s.nome }}: rodadas, aquisições e investidores mais ativos do setor, com valores e notícias do StartupDrops.{% endblock %}
+{% block og %}<link rel="stylesheet" href="/static/relatorios.css?v={{ rl_css_v }}"><link rel="stylesheet" href="/static/perfis.css?v=7">{% endblock %}
+{% block intro %}
+<section class="intro compact"><div class="wrap"><div><div class="eyebrow">SETORES</div><h1>{{ s.nome }}<em>.</em></h1></div>
+<p class="intro-desc">Rodadas, aquisições e os investidores mais ativos do setor, a partir das matérias do StartupDrops.</p></div></section>
+{% endblock %}
+{% block main %}
+{% set MESES = ["Janeiro","Fevereiro","Março","Abril","Maio","Junho","Julho","Agosto","Setembro","Outubro","Novembro","Dezembro"] %}
+<div class="rl-filters rk-filters">
+  <select id="fMes" aria-label="Mês"><option value="">Todos os meses</option>{% for m in MESES %}<option value="{{ '%02d' % loop.index }}">{{ m }}</option>{% endfor %}</select>
+  <select id="fAno" aria-label="Ano"><option value="">Todos os anos</option>{% for a in anos %}<option value="{{ a }}"{% if a == ano_atual %} selected{% endif %}>{{ a }}</option>{% endfor %}</select>
+</div>
+<div class="pf-stats">
+  <div class="pf-stat lime"><b id="sTot">—</b><span id="sTotL">Investido</span></div>
+  <div class="pf-stat"><b id="sRod">—</b><span>Rodadas</span></div>
+  <div class="pf-stat"><b id="sMa">—</b><span>Aquisições</span></div>
+</div>
+<section class="pf-sec" id="secInv"><h2>Investidores mais ativos</h2><div class="rk-podio" id="rkPodio"></div><div class="rk-list" id="rkList"></div></section>
+<section class="pf-sec"><h2>Deals</h2><div class="rl-scroll"><table class="rl-table"><thead><tr><th>Empresa</th><th>Deal</th><th class="pf-hide-m">Data</th><th class="num">Valor</th></tr></thead><tbody id="tbDeals"></tbody></table></div>
+<p class="rl-note" id="vazio" hidden>Nenhum deal do setor neste período.</p></section>
+{% if noticias %}<section class="pf-sec"><h2>Últimas notícias</h2><div class="radar-list">{% for d in noticias %}{% set n = loop.index %}{% include "_radar.html" %}{% endfor %}</div></section>{% endif %}
+<p class="pf-note" style="margin:0 0 26px">Deals extraídos das matérias do StartupDrops. Valores em reais convertidos para dólar.</p>
+{% endblock %}
+{% block scripts %}<script>
+(function(){var D={{ dados | safe }},MESES=["janeiro","fevereiro","março","abril","maio","junho","julho","agosto","setembro","outubro","novembro","dezembro"],
+mes=document.getElementById('fMes'),ano=document.getElementById('fAno'),$=function(i){return document.getElementById(i)},MED=['ouro','prata','bronze'];
+function usd(v){if(!v)return'—';return v>=1000?'US$ '+(v/1000).toFixed(1).replace('.',',').replace(',0','')+' bi':'US$ '+v.toFixed(1).replace('.',',').replace(',0','')+' mi'}
+function esc(s){return String(s).replace(/[&<>"]/g,function(c){return{'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]})}
+function av(v,c){return '<span class="av '+(c||'')+'"><i>'+esc(v.a)+'</i>'+(v.l?'<img src="'+v.l+'" alt="" loading="lazy" onerror="this.remove()">':'')+'</span>'}
+function medal(i){return '<svg class="md md-'+MED[i]+'" viewBox="0 0 32 40" aria-label="'+(i+1)+'º lugar"><path d="M8 0h7l3 12h-7z" fill="#0131cd"/><path d="M24 0h-7l-3 12h7z" fill="#2b5bff"/><circle cx="16" cy="25" r="13"/><circle cx="16" cy="25" r="9" fill="none" stroke="#fff" stroke-opacity=".55" stroke-width="2"/><text x="16" y="30" text-anchor="middle" font-size="13" font-weight="800" fill="#fff">'+(i+1)+'</text></svg>'}
+function calc(){var m=mes.value,a=ano.value,rs=D.rod.filter(function(r){return(!a||r.m.slice(0,4)===a)&&(!m||r.m.slice(5)===m)}),c={};
+var rod=rs.filter(function(r){return r.t!=='M&A'&&r.t!=='Fundo'});$('sTot').textContent=usd(rod.reduce(function(s,r){return s+r.u},0));$('sRod').textContent=rod.length;$('sMa').textContent=rs.filter(function(r){return r.t==='M&A'}).length;
+var per=m&&a?MESES[+m-1]+' de '+a:m?MESES[+m-1]:a?a:'todos os tempos';$('sTotL').textContent='Investido em '+per;
+rs.forEach(function(r){r.i.forEach(function(k){var x=c[k]||(c[k]={k:k,n:0,u:0});x.n++;x.u+=r.u})});
+var l=Object.keys(c).map(function(k){return c[k]}).sort(function(x,y){return y.n-x.n||y.u-x.u});
+var pod=l.slice(0,3);$('rkPodio').innerHTML=[1,0,2].filter(function(i){return pod[i]}).map(function(i){var x=pod[i],v=D.inv[x.k];return '<a class="pd pd-'+(i+1)+'" href="'+v.h+'">'+medal(i)+av(v,'lg')+'<b>'+esc(v.n)+'</b><small>'+x.n+(x.n===1?' rodada':' rodadas')+'<br>'+usd(x.u)+'</small><span class="bar">'+(i+1)+'º</span></a>'}).join('');
+$('rkList').innerHTML=l.slice(3,10).map(function(x,j){var v=D.inv[x.k];return '<a class="rk-row" href="'+v.h+'"><span class="pos">'+(j+4)+'</span>'+av(v)+'<div class="nm"><b>'+esc(v.n)+'</b></div><span class="vol">'+usd(x.u)+'</span><span class="n"><b>'+x.n+'</b>'+(x.n===1?'rodada':'rodadas')+'</span></a>'}).join('');
+$('secInv').hidden=!l.length;
+$('tbDeals').innerHTML=rs.map(function(r){var tipo=r.t==='M&A'?'M&A':(r.est||r.t);return '<tr><td><a href="'+r.l+'">'+esc(r.e)+'</a></td><td><span class="rl-pill'+(r.t==='M&A'?' ma':'')+'">'+esc(tipo)+'</span></td><td class="pf-hide-m">'+r.d.slice(8,10)+'/'+r.d.slice(5,7)+'/'+r.d.slice(0,4)+'</td><td class="num">'+esc(r.v)+'</td></tr>'}).join('');
+$('vazio').hidden=rs.length>0}
+mes.addEventListener('change',calc);ano.addEventListener('change',calc);calc();})();
+</script>{% endblock %}

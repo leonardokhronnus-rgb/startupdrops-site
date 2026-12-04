@@ -4,6 +4,7 @@ from collections import Counter, defaultdict
 from pathlib import Path
 
 ROOT = Path(__file__).parent
+NOMES = None
 
 
 def _fmt_usd(v):
@@ -29,6 +30,8 @@ def indice(slugify):
                 out.append(p)
         return out
 
+    global NOMES
+    NOMES = nomes
     inv = defaultdict(list)
     for r in rodadas:
         r["inv"] = nomes(r["investidores"])
