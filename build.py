@@ -327,9 +327,6 @@ def main():
     import perfis
     INV, inv_mapa, inv_data = perfis.indice(slugify)
     env.globals["inv_href"] = inv_mapa
-    import setores as _setores
-    SETORES = _setores.indice()
-    env.globals["setores_nav"] = SETORES
     env.globals.setdefault("rl_css_v", _h.md5((ROOT / "static" / "relatorios.css").read_bytes()).hexdigest()[:8])
 
     # Home
@@ -443,7 +440,6 @@ def main():
         for e in edicoes:
             write(e["href"], ir(f"/relatorios/?abrir={e['slug']}"))
     inv_urls = perfis.gerar(INV, inv_data, drops, render, write)
-    inv_urls += _setores.gerar(SETORES, INV, drops, render, write, str(now.year), now.month)
     write("/busca/", render("busca.html", active=None, title="Busca"))
     write("/busca.json", json.dumps([{"t": d["titulo"], "f": d["linha_fina"], "k": d["kicker"], "u": d["href"],
                                       "d": d["data_curta"]} for d in drops], ensure_ascii=False))
