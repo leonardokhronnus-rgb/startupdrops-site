@@ -10,14 +10,35 @@
   "MAYA Capital": "Maya Capital",
   "Bossanova": "Bossa Invest",
   "DST Global": "DST Global",
-  "ClockTower": "Clocktower Ventures"
+  "ClockTower": "Clocktower Ventures",
+  "Domo.VC": "DOMO.VC",
+  "Sororité Ventures": "Sororitê",
+  "Crescera": "Crescera Capital",
+  "Valor Capital": "Valor Capital Group",
+  "Koinz Capital": "Koinz",
+  "Funses I": "Funses",
+  "Blustone": "BluStone",
+  "Pátria High Growth": "Patria Investimentos",
+  "Prosus": "Prosus Ventures",
+  "Leste Group": "Grupo Leste",
+  "Fiemg": "Fiemg Anjos",
+  "Scale Up by Endeavor": "Scale-Up Ventures",
+  "Headline XP": "Headline",
+  "Banco XP": "XP",
+  "Itaú BBA": "Itaú Unibanco",
+  "Bradesco BBI": "Bradesco Venture Capital",
+  "Plug & Pay": "Plug and Play"
  },
  "excluir": [
   "Family offices",
   "Mercado de capitais",
   "executivos",
   "pessoas físicas",
-  "anjos"
+  "anjos",
+  "outros",
+  "Leonardo Midea",
+  "Kevin Efrusy",
+  "Anton Osika"
  ],
  "perfis": {
   "Monashees": {
@@ -398,6 +419,910 @@
    "tipo": "VC",
    "pais": "Brasil",
    "site": "https://www.kaszek.com/"
+  },
+  "DOMO.VC": {
+   "pais": "Brasil",
+   "tipo": "VC",
+   "site": "https://domo.vc"
+  },
+  "DGF": {
+   "pais": "Brasil",
+   "tipo": "VC",
+   "site": "https://dgfinvestimentos.com"
+  },
+  "Triaxis": {
+   "pais": "Brasil",
+   "tipo": "VC",
+   "site": "https://triaxiscapital.com"
+  },
+  "Parceiro Ventures": {
+   "pais": "EUA",
+   "tipo": "VC",
+   "site": "https://parceiro.vc"
+  },
+  "Endeavor Catalyst": {
+   "pais": "EUA",
+   "tipo": "VC",
+   "site": "https://endeavor.org/catalyst"
+  },
+  "Credit Saison": {
+   "pais": "Japão",
+   "tipo": "Corporativo",
+   "site": "https://www.saisoncard.co.jp"
+  },
+  "Coinbase Ventures": {
+   "pais": "EUA",
+   "tipo": "CVC",
+   "site": "https://www.coinbase.com/ventures"
+  },
+  "Clocktower Ventures": {
+   "pais": "EUA",
+   "tipo": "VC",
+   "site": "https://clocktower.vc"
+  },
+  "Caravela": {
+   "pais": "Brasil",
+   "tipo": "VC",
+   "site": "https://caravela.capital"
+  },
+  "Benchmark": {
+   "pais": "EUA",
+   "tipo": "VC",
+   "site": "https://www.benchmark.com"
+  },
+  "Actyus": {
+   "pais": "Brasil",
+   "tipo": "VC"
+  },
+  "Quartzo Capital": {
+   "pais": "Brasil",
+   "tipo": "VC"
+  },
+  "Prosus Ventures": {
+   "pais": "Holanda",
+   "tipo": "CVC",
+   "site": "https://www.prosus.com/ventures"
+  },
+  "Propel": {
+   "pais": "EUA",
+   "tipo": "VC",
+   "site": "https://propel.vc"
+  },
+  "Positive Ventures": {
+   "pais": "Brasil",
+   "tipo": "VC",
+   "site": "https://positiveventures.com.br"
+  },
+  "OneVC": {
+   "pais": "Brasil",
+   "tipo": "VC",
+   "site": "https://onevc.vc"
+  },
+  "MSW Capital": {
+   "pais": "Brasil",
+   "tipo": "VC",
+   "site": "https://mswcapital.com.br"
+  },
+  "Lux Capital": {
+   "pais": "EUA",
+   "tipo": "VC",
+   "site": "https://www.luxcapital.com"
+  },
+  "Latitud": {
+   "pais": "América Latina",
+   "tipo": "VC",
+   "site": "https://www.latitud.com"
+  },
+  "Investidores.vc": {
+   "pais": "Brasil",
+   "tipo": "Anjo",
+   "site": "https://investidores.vc"
+  },
+  "Hi Ventures": {
+   "pais": "México",
+   "tipo": "VC",
+   "site": "https://hiventures.com"
+  },
+  "Haun Ventures": {
+   "pais": "EUA",
+   "tipo": "VC",
+   "site": "https://haun.co"
+  },
+  "HOF Capital": {
+   "pais": "EUA",
+   "tipo": "VC",
+   "site": "https://hofvc.com"
+  },
+  "Gilgamesh": {
+   "pais": "EUA",
+   "tipo": "VC",
+   "site": "https://gilgamesh.vc"
+  },
+  "Flourish Ventures": {
+   "pais": "EUA",
+   "tipo": "VC",
+   "site": "https://flourishventures.com"
+  },
+  "Crescera Capital": {
+   "pais": "Brasil",
+   "tipo": "VC",
+   "site": "https://crescera.com"
+  },
+  "Cloud9 Capital": {
+   "pais": "Brasil",
+   "tipo": "VC",
+   "site": "https://cloud9capital.com.br"
+  },
+  "BluStone": {
+   "pais": "Brasil",
+   "tipo": "VC"
+  },
+  "Airborne Ventures": {
+   "pais": "Brasil",
+   "tipo": "VC"
+  },
+  "iFood": {
+   "pais": "Brasil",
+   "tipo": "Corporativo",
+   "site": "https://www.ifood.com.br"
+  },
+  "elea Foundation": {
+   "pais": "Suíça",
+   "tipo": "Impacto",
+   "site": "https://elea.org"
+  },
+  "Y Combinator": {
+   "pais": "EUA",
+   "tipo": "Aceleradora",
+   "site": "https://www.ycombinator.com"
+  },
+  "XP": {
+   "pais": "Brasil",
+   "tipo": "Corporativo",
+   "site": "https://www.xpi.com.br"
+  },
+  "Wintermute": {
+   "pais": "Reino Unido",
+   "tipo": "Corporativo",
+   "site": "https://www.wintermute.com"
+  },
+  "Visa": {
+   "pais": "EUA",
+   "tipo": "Corporativo",
+   "site": "https://www.visa.com"
+  },
+  "Vibra Ventures": {
+   "pais": "Brasil",
+   "tipo": "CVC"
+  },
+  "VanEck": {
+   "pais": "EUA",
+   "tipo": "Gestora",
+   "site": "https://www.vaneck.com"
+  },
+  "Valora Investimentos": {
+   "pais": "Brasil",
+   "tipo": "Gestora",
+   "site": "https://valorainvest.com.br"
+  },
+  "Valor Capital Group": {
+   "pais": "EUA",
+   "tipo": "VC",
+   "site": "https://valorcapitalgroup.com"
+  },
+  "VOX Capital": {
+   "pais": "Brasil",
+   "tipo": "VC",
+   "site": "https://voxcapital.com.br"
+  },
+  "Upload Ventures": {
+   "pais": "Brasil",
+   "tipo": "VC",
+   "site": "https://uploadventures.com"
+  },
+  "UK Sovereign AI Fund": {
+   "pais": "Reino Unido",
+   "tipo": "Governo"
+  },
+  "Tomorrow Capital": {
+   "pais": "Brasil",
+   "tipo": "VC"
+  },
+  "Tivit": {
+   "pais": "Brasil",
+   "tipo": "Corporativo",
+   "site": "https://tivit.com"
+  },
+  "The Yield Lab Latam": {
+   "pais": "América Latina",
+   "tipo": "VC",
+   "site": "https://theyieldlablatam.com"
+  },
+  "TAG Investimentos": {
+   "pais": "Brasil",
+   "tipo": "Gestora",
+   "site": "https://taginvest.com.br"
+  },
+  "T. Rowe Price": {
+   "pais": "EUA",
+   "tipo": "Gestora",
+   "site": "https://www.troweprice.com"
+  },
+  "Supera Capital": {
+   "pais": "Brasil",
+   "tipo": "VC",
+   "site": "https://superacapital.com.br"
+  },
+  "Sunna Ventures": {
+   "pais": "Brasil",
+   "tipo": "VC"
+  },
+  "Speedinvest": {
+   "pais": "Áustria",
+   "tipo": "VC",
+   "site": "https://www.speedinvest.com"
+  },
+  "Sororitê": {
+   "pais": "Brasil",
+   "tipo": "Anjo",
+   "site": "https://sororite.com.br"
+  },
+  "Smart Money Ventures": {
+   "pais": "Brasil",
+   "tipo": "VC",
+   "site": "https://smartmoneyventures.com.br"
+  },
+  "Sequoia Capital": {
+   "pais": "EUA",
+   "tipo": "VC",
+   "site": "https://www.sequoiacap.com"
+  },
+  "Seeders Ventures": {
+   "pais": "Brasil",
+   "tipo": "VC"
+  },
+  "Savia Ventures": {
+   "pais": "Brasil",
+   "tipo": "VC"
+  },
+  "STAMINA Ventures": {
+   "pais": "Brasil",
+   "tipo": "VC"
+  },
+  "SRM Ventures": {
+   "pais": "Brasil",
+   "tipo": "VC",
+   "site": "https://srmasset.com"
+  },
+  "SP Ventures": {
+   "pais": "Brasil",
+   "tipo": "VC",
+   "site": "https://spventures.com.br"
+  },
+  "Row Capital": {
+   "pais": "EUA",
+   "tipo": "VC"
+  },
+  "Ribbit Capital": {
+   "pais": "EUA",
+   "tipo": "VC",
+   "site": "https://ribbitcap.com"
+  },
+  "Rebel Fund": {
+   "pais": "EUA",
+   "tipo": "VC",
+   "site": "https://rebelfund.vc"
+  },
+  "Rabobank": {
+   "pais": "Holanda",
+   "tipo": "Banco",
+   "site": "https://www.rabobank.com"
+  },
+  "RBR": {
+   "pais": "Brasil",
+   "tipo": "Gestora",
+   "site": "https://rbrasset.com.br"
+  },
+  "Quona Capital": {
+   "pais": "EUA",
+   "tipo": "VC",
+   "site": "https://quona.com"
+  },
+  "Patria Investimentos": {
+   "pais": "Brasil",
+   "tipo": "Gestora",
+   "site": "https://www.patria.com"
+  },
+  "Primus Ventures": {
+   "pais": "Brasil",
+   "tipo": "VC",
+   "site": "https://primus.vc"
+  },
+  "Premji Invest": {
+   "pais": "Índia",
+   "tipo": "Gestora",
+   "site": "https://premjiinvest.com"
+  },
+  "Plug and Play": {
+   "pais": "EUA",
+   "tipo": "Aceleradora",
+   "site": "https://www.plugandplaytechcenter.com"
+  },
+  "Pantera Capital": {
+   "pais": "EUA",
+   "tipo": "VC",
+   "site": "https://panteracapital.com"
+  },
+  "Opus Investimentos": {
+   "pais": "Brasil",
+   "tipo": "Gestora",
+   "site": "https://opusinvestimentos.com.br"
+  },
+  "ORIX": {
+   "pais": "Japão",
+   "tipo": "Corporativo",
+   "site": "https://www.orix.co.jp"
+  },
+  "Northzone": {
+   "pais": "Reino Unido",
+   "tipo": "VC",
+   "site": "https://northzone.com"
+  },
+  "Nasdaq": {
+   "pais": "EUA",
+   "tipo": "Corporativo",
+   "site": "https://www.nasdaq.com"
+  },
+  "NVentures": {
+   "pais": "EUA",
+   "tipo": "CVC",
+   "site": "https://www.nvidia.com"
+  },
+  "NEA": {
+   "pais": "EUA",
+   "tipo": "VC",
+   "site": "https://www.nea.com"
+  },
+  "Morgan Stanley": {
+   "pais": "EUA",
+   "tipo": "Banco",
+   "site": "https://www.morganstanley.com"
+  },
+  "Matrix Partners": {
+   "pais": "EUA",
+   "tipo": "VC",
+   "site": "https://www.matrixpartners.com"
+  },
+  "March Capital": {
+   "pais": "EUA",
+   "tipo": "VC",
+   "site": "https://marchcp.com"
+  },
+  "Macquarie": {
+   "pais": "Austrália",
+   "tipo": "Banco",
+   "site": "https://www.macquarie.com"
+  },
+  "M&G Catalyst": {
+   "pais": "Reino Unido",
+   "tipo": "Gestora",
+   "site": "https://www.mandg.com"
+  },
+  "Lightspeed Faction": {
+   "pais": "EUA",
+   "tipo": "VC",
+   "site": "https://lsfaction.com"
+  },
+  "Grupo Leste": {
+   "pais": "Brasil",
+   "tipo": "Gestora",
+   "site": "https://leste.com"
+  },
+  "Lakestar": {
+   "pais": "Suíça",
+   "tipo": "VC",
+   "site": "https://www.lakestar.com"
+  },
+  "Koinz": {
+   "pais": "Brasil",
+   "tipo": "VC"
+  },
+  "Kfund": {
+   "pais": "Espanha",
+   "tipo": "VC",
+   "site": "https://www.kfund.vc"
+  },
+  "Jump Capital": {
+   "pais": "EUA",
+   "tipo": "VC",
+   "site": "https://jumpcap.com"
+  },
+  "Itaú Ventures": {
+   "pais": "Brasil",
+   "tipo": "CVC",
+   "site": "https://www.itau.com.br"
+  },
+  "Insi Ventures": {
+   "pais": "Brasil",
+   "tipo": "CVC"
+  },
+  "Indicator Capital": {
+   "pais": "Brasil",
+   "tipo": "VC",
+   "site": "https://indicator.capital"
+  },
+  "Ignia VC": {
+   "pais": "México",
+   "tipo": "VC",
+   "site": "https://ignia.mx"
+  },
+  "IVP": {
+   "pais": "EUA",
+   "tipo": "VC",
+   "site": "https://www.ivp.com"
+  },
+  "Gupy": {
+   "pais": "Brasil",
+   "tipo": "Corporativo",
+   "site": "https://www.gupy.io"
+  },
+  "Grão VC": {
+   "pais": "Brasil",
+   "tipo": "VC"
+  },
+  "Greyhound Capital": {
+   "pais": "Reino Unido",
+   "tipo": "VC",
+   "site": "https://greyhound.capital"
+  },
+  "Goldman Sachs": {
+   "pais": "EUA",
+   "tipo": "Banco",
+   "site": "https://www.goldmansachs.com"
+  },
+  "Globo Ventures": {
+   "pais": "Brasil",
+   "tipo": "CVC",
+   "site": "https://globo.com"
+  },
+  "Georgian": {
+   "pais": "Canadá",
+   "tipo": "VC",
+   "site": "https://georgian.io"
+  },
+  "GVAngels": {
+   "pais": "Brasil",
+   "tipo": "Anjo",
+   "site": "https://gvangels.com.br"
+  },
+  "GR8 Ventures": {
+   "pais": "Brasil",
+   "tipo": "VC"
+  },
+  "GIC": {
+   "pais": "Singapura",
+   "tipo": "Fundo soberano",
+   "site": "https://www.gic.com.sg"
+  },
+  "Funses": {
+   "pais": "Brasil",
+   "tipo": "VC"
+  },
+  "Fapesp": {
+   "pais": "Brasil",
+   "tipo": "Governo",
+   "site": "https://fapesp.br"
+  },
+  "EqSeed": {
+   "pais": "Brasil",
+   "tipo": "Anjo",
+   "site": "https://eqseed.com"
+  },
+  "Eclipse": {
+   "pais": "EUA",
+   "tipo": "VC",
+   "site": "https://eclipse.vc"
+  },
+  "EXT Capital": {
+   "pais": "Brasil",
+   "tipo": "Gestora",
+   "site": "https://extcapital.com.br"
+  },
+  "Dragonfly": {
+   "pais": "EUA",
+   "tipo": "VC",
+   "site": "https://www.dragonfly.xyz"
+  },
+  "Diffusion": {
+   "pais": "EUA",
+   "tipo": "VC"
+  },
+  "DST Global": {
+   "pais": "Rússia",
+   "tipo": "VC"
+  },
+  "DNA Capital": {
+   "pais": "Brasil",
+   "tipo": "Gestora",
+   "site": "https://dnacapital.com.br"
+  },
+  "DEG": {
+   "pais": "Alemanha",
+   "tipo": "Governo",
+   "site": "https://www.deginvest.de"
+  },
+  "DCG": {
+   "pais": "EUA",
+   "tipo": "VC",
+   "site": "https://dcg.co"
+  },
+  "Crivo Ventures": {
+   "pais": "Brasil",
+   "tipo": "VC"
+  },
+  "Copel Ventures": {
+   "pais": "Brasil",
+   "tipo": "CVC"
+  },
+  "Colorado Ventures": {
+   "pais": "Brasil",
+   "tipo": "VC"
+  },
+  "CoinFund": {
+   "pais": "EUA",
+   "tipo": "VC",
+   "site": "https://coinfund.io"
+  },
+  "Clearlake": {
+   "pais": "EUA",
+   "tipo": "PE",
+   "site": "https://clearlake.com"
+  },
+  "Cathay Latam": {
+   "pais": "América Latina",
+   "tipo": "VC"
+  },
+  "CapitalG": {
+   "pais": "EUA",
+   "tipo": "CVC",
+   "site": "https://capitalg.com"
+  },
+  "CNH": {
+   "pais": "Reino Unido",
+   "tipo": "Corporativo",
+   "site": "https://www.cnh.com"
+  },
+  "BridgeOne": {
+   "pais": "Brasil",
+   "tipo": "Gestora"
+  },
+  "Brazil Venture Capital": {
+   "pais": "Brasil",
+   "tipo": "VC"
+  },
+  "Bradesco Venture Capital": {
+   "pais": "Brasil",
+   "tipo": "CVC",
+   "site": "https://banco.bradesco"
+  },
+  "Bpifrance": {
+   "pais": "França",
+   "tipo": "Governo",
+   "site": "https://www.bpifrance.fr"
+  },
+  "Blockchain Capital": {
+   "pais": "EUA",
+   "tipo": "VC",
+   "site": "https://blockchain.capital"
+  },
+  "BVC Latam": {
+   "pais": "Brasil",
+   "tipo": "VC"
+  },
+  "BDev Ventures": {
+   "pais": "EUA",
+   "tipo": "VC"
+  },
+  "BB Impacto": {
+   "pais": "Brasil",
+   "tipo": "CVC"
+  },
+  "Axcell": {
+   "pais": "Brasil",
+   "tipo": "Aceleradora"
+  },
+  "Augme Capital": {
+   "pais": "Brasil",
+   "tipo": "Gestora",
+   "site": "https://augmecapital.com.br"
+  },
+  "Atvos": {
+   "pais": "Brasil",
+   "tipo": "Corporativo",
+   "site": "https://atvos.com"
+  },
+  "Atlântico": {
+   "pais": "Brasil",
+   "tipo": "VC",
+   "site": "https://atlantico.vc"
+  },
+  "Arx Investimentos": {
+   "pais": "Brasil",
+   "tipo": "Gestora",
+   "site": "https://arxinvestimentos.com.br"
+  },
+  "Amador Capital": {
+   "pais": "Brasil",
+   "tipo": "VC"
+  },
+  "Alter Global": {
+   "pais": "EUA",
+   "tipo": "VC",
+   "site": "https://alter.global"
+  },
+  "Agroven": {
+   "pais": "Brasil",
+   "tipo": "VC"
+  },
+  "Afya": {
+   "pais": "Brasil",
+   "tipo": "Corporativo",
+   "site": "https://afya.com.br"
+  },
+  "Acton Capital": {
+   "pais": "Alemanha",
+   "tipo": "VC",
+   "site": "https://www.actoncapital.com"
+  },
+  "Activant": {
+   "pais": "EUA",
+   "tipo": "VC",
+   "site": "https://activantcapital.com"
+  },
+  "Accion Ventures": {
+   "pais": "EUA",
+   "tipo": "VC",
+   "site": "https://www.accion.org"
+  },
+  "Abstract Ventures": {
+   "pais": "EUA",
+   "tipo": "VC",
+   "site": "https://abstractvc.com"
+  },
+  "AMD Ventures": {
+   "pais": "EUA",
+   "tipo": "CVC",
+   "site": "https://www.amd.com"
+  },
+  "ACE Founders": {
+   "pais": "Brasil",
+   "tipo": "Aceleradora",
+   "site": "https://acestartups.com.br"
+  },
+  "ABSeed Ventures": {
+   "pais": "Brasil",
+   "tipo": "VC",
+   "site": "https://abseed.vc"
+  },
+  "468 Capital": {
+   "pais": "Alemanha",
+   "tipo": "VC",
+   "site": "https://468cap.com"
+  },
+  "1confirmation": {
+   "pais": "EUA",
+   "tipo": "VC",
+   "site": "https://1confirmation.com"
+  },
+  "17Sigma": {
+   "pais": "Brasil",
+   "tipo": "VC"
+  },
+  "Honey Island by 4UM": {
+   "pais": "Brasil",
+   "tipo": "VC"
+  },
+  "Nascent": {
+   "pais": "EUA",
+   "tipo": "VC"
+  },
+  "Fiemg Anjos": {
+   "pais": "Brasil",
+   "tipo": "Anjo"
+  },
+  "HotelInvest": {
+   "pais": "Brasil",
+   "tipo": "Corporativo"
+  },
+  "Kiara Ventures": {
+   "pais": "Brasil",
+   "tipo": "VC"
+  },
+  "Hypersphere": {
+   "pais": "EUA",
+   "tipo": "VC"
+  },
+  "Kittyhawk": {
+   "pais": "EUA",
+   "tipo": "VC"
+  },
+  "Legend Capital": {
+   "pais": "China",
+   "tipo": "VC"
+  },
+  "Mercurial Atlantic Investments": {
+   "pais": "Brasil",
+   "tipo": "Gestora"
+  },
+  "Grupo OSPA": {
+   "pais": "Brasil",
+   "tipo": "Corporativo"
+  },
+  "Honeystone": {
+   "pais": "Brasil",
+   "tipo": "VC"
+  },
+  "Morro Ventures": {
+   "pais": "Brasil",
+   "tipo": "VC"
+  },
+  "Lince Capital": {
+   "pais": "Brasil",
+   "tipo": "VC"
+  },
+  "Criabiz Ventures": {
+   "pais": "Brasil",
+   "tipo": "VC"
+  },
+  "Cedrus Capital": {
+   "pais": "Brasil",
+   "tipo": "VC"
+  },
+  "JoinVC": {
+   "pais": "Brasil",
+   "tipo": "VC"
+  },
+  "IC Ventures": {
+   "pais": "Brasil",
+   "tipo": "VC"
+  },
+  "Kazea": {
+   "pais": "Brasil",
+   "tipo": "VC"
+  },
+  "Paxos": {
+   "pais": "EUA",
+   "tipo": "Corporativo",
+   "site": "https://paxos.com"
+  },
+  "Explorer Investments": {
+   "pais": "Portugal",
+   "tipo": "Gestora",
+   "site": "https://explorerinvestments.pt"
+  },
+  "Sthorm": {
+   "pais": "Brasil",
+   "tipo": "VC"
+  },
+  "Fundo GovTech": {
+   "pais": "Brasil",
+   "tipo": "VC"
+  },
+  "Spice Ventures": {
+   "pais": "Brasil",
+   "tipo": "VC"
+  },
+  "Smart Money": {
+   "pais": "Brasil",
+   "tipo": "VC"
+  },
+  "Floating Point": {
+   "pais": "EUA",
+   "tipo": "VC"
+  },
+  "Preface Ventures": {
+   "pais": "EUA",
+   "tipo": "VC"
+  },
+  "Palm Drive Capital": {
+   "pais": "EUA",
+   "tipo": "VC"
+  },
+  "Planet First Partners": {
+   "pais": "Reino Unido",
+   "tipo": "VC"
+  },
+  "Lazard Elaia Capital": {
+   "pais": "França",
+   "tipo": "VC"
+  },
+  "Maven 11": {
+   "pais": "Holanda",
+   "tipo": "VC"
+  },
+  "Mission Street Capital": {
+   "pais": "EUA",
+   "tipo": "VC"
+  },
+  "Jefferson River Capital": {
+   "pais": "EUA",
+   "tipo": "VC"
+  },
+  "Fulcrum Equity Partners": {
+   "pais": "EUA",
+   "tipo": "VC"
+  },
+  "Fluent Ventures": {
+   "pais": "EUA",
+   "tipo": "VC"
+  },
+  "First Check Ventures": {
+   "pais": "EUA",
+   "tipo": "VC"
+  },
+  "Dunnhumby Ventures": {
+   "pais": "Reino Unido",
+   "tipo": "CVC"
+  },
+  "DYDX Capital": {
+   "pais": "EUA",
+   "tipo": "VC"
+  },
+  "AcNext Capital": {
+   "pais": "Brasil",
+   "tipo": "VC"
+  },
+  "Prelude": {
+   "pais": "EUA",
+   "tipo": "VC"
+  },
+  "Rosey Ventures": {
+   "pais": "Brasil",
+   "tipo": "VC"
+  },
+  "Rethink": {
+   "pais": "Brasil",
+   "tipo": "VC"
+  },
+  "Nameless": {
+   "pais": "EUA",
+   "tipo": "VC"
+  },
+  "Neer Ventures": {
+   "pais": "Brasil",
+   "tipo": "VC"
+  },
+  "Lyrical Partners": {
+   "pais": "EUA",
+   "tipo": "VC"
+  },
+  "Taisu": {
+   "pais": "Brasil",
+   "tipo": "VC"
+  },
+  "Tanssi": {
+   "pais": "Espanha",
+   "tipo": "Corporativo"
+  },
+  "TVG": {
+   "pais": "Brasil",
+   "tipo": "VC"
+  },
+  "Coins": {
+   "pais": "Brasil",
+   "tipo": "Corporativo"
+  },
+  "Blast": {
+   "pais": "Brasil",
+   "tipo": "VC"
+  },
+  "BFF": {
+   "pais": "Brasil",
+   "tipo": "VC"
+  },
+  "Nestal": {
+   "pais": "Brasil",
+   "tipo": "VC"
   }
  }
 }
