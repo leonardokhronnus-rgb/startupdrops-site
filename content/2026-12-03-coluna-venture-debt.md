@@ -1,8 +1,8 @@
 ---
 titulo: 'Venture debt: quando faz sentido pegar dívida em vez de vender participação'
 linha_fina: A dívida para startups pode estender o caixa sem diluir os sócios, mas cobra juros, exige garantias e tem cláusulas que podem dar ao credor poder sobre a empresa. Funciona bem para quem já sabe onde quer chegar.
-imagem: /static/img/drops/2026-12-04-coluna-venture-debt-v2.jpg
-credito_imagem: "Foto: Reprodução"
+imagem: /static/img/drops/2026-12-04-coluna-venture-debt-v3.jpg
+credito_imagem: "Ilustração StartupDrops"
 editoria: artigos
 formato: coluna
 autor: Leonardo Brasil
