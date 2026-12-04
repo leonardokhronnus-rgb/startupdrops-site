@@ -64,31 +64,20 @@ def gerar(perfis, pesquisado_em, drops, render, write):
     for p in lista:
         write(p["href"], render("perfil_investidor.html", active="relatorios", title=f"{p['nome']}: investimentos em startups", p=p,
                                 pesquisado_em=pesquisado_em))
-    # Ranking: um bloco por mês (do mais recente) e o histórico
-    MESES = ["janeiro", "fevereiro", "março", "abril", "maio", "junho", "julho", "agosto", "setembro", "outubro",
-             "novembro", "dezembro"]
-    todas = {r["link"]: r for p in lista for r in p["rodadas"]}.values()
-    meses = sorted({r["data"][:7] for r in todas}, reverse=True)
-    def ranking(filtro):
-        out = []
-        for p in lista:
-            rs = [r for r in p["rodadas"] if filtro(r)]
-            if rs:
-                out.append(dict(p=p, n=len(rs), vol=sum(r["usd"] or 0 for r in rs), empresas=[r["empresa"] for r in rs]))
-        out.sort(key=lambda x: (-x["n"], -x["vol"], x["p"]["nome"].lower()))
-        for x in out:
-            x["vol_fmt"] = _fmt_usd(x["vol"])
-        return out
-    periodos = []
-    for m in meses:
-        rs = [r for r in todas if r["data"][:7] == m]
-        rod = [r for r in rs if r["tipo"] == "Rodada"]
-        periodos.append(dict(id=m, nome=f"{MESES[int(m[5:7]) - 1].capitalize()} {m[:4]}", rodadas=len(rod),
-                             total=_fmt_usd(sum(r["usd"] or 0 for r in rod)), lista=ranking(lambda r, m=m: r["data"][:7] == m)))
-    hist = dict(id="hist", nome="Histórico", rodadas=len([r for r in todas if r["tipo"] == "Rodada"]),
-                total=_fmt_usd(sum(r["usd"] or 0 for r in todas if r["tipo"] == "Rodada")), lista=ranking(lambda r: True))
+    # Ranking: os dados vão para a página e o filtro (mês, ano, origem) é calculado no navegador
+    todas = list({r["link"]: r for p in lista for r in p["rodadas"]}.values())
+    idx = {p["nome"]: i for i, p in enumerate(lista)}
+    dados = dict(
+        inv=[{"n": p["nome"], "h": p["href"], "br": p.get("pais") == "Brasil"} for p in lista],
+        rod=[{"m": r["data"][:7], "e": r["empresa"], "u": r["usd"] or 0, "r": r["tipo"] == "Rodada",
+              "i": [idx[n] for n in r["inv"] if n in idx]} for r in todas],
+    )
+    anos = sorted({r["data"][:4] for r in todas}, reverse=True)
+    from datetime import datetime, timezone, timedelta
+    agora = datetime.now(timezone(timedelta(hours=-3)))
     write("/relatorios/investidores/", render("relatorios_investidores.html", active="relatorios", title="Ranking de investidores",
-                                              periodos=periodos, hist=hist, n_inv=len(lista)))
+                                              dados=json.dumps(dados, ensure_ascii=False, separators=(",", ":")), anos=anos,
+                                              mes_atual=agora.month, ano_atual=str(agora.year), lista=lista))
     ir = '<!doctype html><meta charset="utf-8"><meta name="robots" content="noindex"><link rel="canonical" href="/relatorios/investidores/"><meta http-equiv="refresh" content="0;url=/relatorios/investidores/">'
     write("/investidores/", ir)
     return ["/relatorios/investidores/"] + [p["href"] for p in lista if not p["noindex"]]

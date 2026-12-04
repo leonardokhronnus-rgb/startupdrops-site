@@ -1,38 +1,44 @@
 {% extends "base.html" %}
-{% block desc %}Ranking dos investidores mais ativos em startups: quem mais investiu no mês e no histórico, com volume das rodadas e perfil de cada fundo.{% endblock %}
-{% block og %}<link rel="stylesheet" href="/static/relatorios.css?v={{ rl_css_v }}"><link rel="stylesheet" href="/static/perfis.css?v=4">{% endblock %}
+{% block desc %}Ranking dos investidores mais ativos em startups: quem mais investiu no mês, no ano e no histórico, com o perfil de cada fundo.{% endblock %}
+{% block og %}<link rel="stylesheet" href="/static/relatorios.css?v={{ rl_css_v }}"><link rel="stylesheet" href="/static/perfis.css?v=5">{% endblock %}
 {% block intro %}
 <section class="intro compact"><div class="wrap"><div><div class="eyebrow">RELATÓRIOS · INVESTIDORES</div><h1>Os investidores <em>mais ativos.</em></h1></div>
-<p class="intro-desc">Quem mais investiu em startups no mês e no histórico, a partir das rodadas que o StartupDrops noticia. Clique no fundo para ver tese, contato e portfólio.</p></div></section>
+<p class="intro-desc">Quem mais investiu em startups no mês, no ano e no histórico, a partir das rodadas que o StartupDrops noticia. Clique no fundo para ver tese, contato e portfólio.</p></div></section>
 {% endblock %}
 {% block main %}
-<div class="rk-orig"><button type="button" data-o="" class="on">Todos</button><button type="button" data-o="br">Só brasileiros</button></div>
-<div class="rk-tabs" role="tablist">{% for x in periodos[:3] %}<button type="button" role="tab" data-p="{{ x.id }}"{% if loop.first %} class="on"{% endif %}>{{ x.nome }}</button>{% endfor %}<button type="button" role="tab" data-p="hist">Histórico</button></div>
-{% for x in periodos[:3] + [hist] %}
-<section class="rk-panel" data-p="{{ x.id }}" data-lim="{{ 10 if x.id != 'hist' else 0 }}"{% if not loop.first %} hidden{% endif %}>
-  <div class="pf-stats">
-    <div class="pf-stat lime"><b>{{ x.total }}</b><span>Investido {{ "no total" if x.id == "hist" else "em " ~ x.nome.split(" ")[0] | lower }}</span></div>
-    <div class="pf-stat"><b>{{ x.rodadas }}</b><span>Rodadas</span></div>
-    <div class="pf-stat"><b class="rk-ativos">{{ x.lista | length }}</b><span>Investidores ativos</span></div>
-  </div>
-  {% if x.lista %}<h2 class="rk-h">{{ "Mais ativos de " ~ x.nome if x.id != "hist" else "Ranking histórico" }}</h2>
-  <div class="rk-list">{% for r in x.lista %}
-    <a class="rk-row{% if loop.index <= 3 %} top{% endif %}" href="{{ r.p.href }}" data-o="{{ 'br' if r.p.pais == 'Brasil' else 'ex' }}"><span class="pos">{{ loop.index }}</span>
-    <div class="nm"><b>{{ r.p.nome }}</b><small>{{ r.empresas[:3] | join(", ") }}{% if r.empresas | length > 3 %} e mais {{ r.empresas | length - 3 }}{% endif %}</small></div>
-    <span class="vol">{{ r.vol_fmt }}</span><span class="n"><b>{{ r.n }}</b>{{ "rodada" if r.n == 1 else "rodadas" }}</span></a>
-  {% endfor %}</div>
-  <p class="rl-note rk-vazio" hidden>Nenhum investidor brasileiro neste período.</p>{% if x.id != "hist" and x.lista | length > 10 %}<button type="button" class="rk-more" data-goto="hist">Ver o ranking completo →</button>{% endif %}
-  {% else %}<p class="rl-note">Ainda não há rodadas com investidores divulgados neste mês.</p>{% endif %}
-</section>{% endfor %}
+{% set MESES = ["Janeiro","Fevereiro","Março","Abril","Maio","Junho","Julho","Agosto","Setembro","Outubro","Novembro","Dezembro"] %}
+<div class="rl-filters rk-filters">
+  <select id="fMes" aria-label="Mês"><option value="">Todos os meses</option>{% for m in MESES %}<option value="{{ '%02d' % loop.index }}"{% if loop.index == mes_atual %} selected{% endif %}>{{ m }}</option>{% endfor %}</select>
+  <select id="fAno" aria-label="Ano"><option value="">Todos os anos</option>{% for a in anos %}<option value="{{ a }}"{% if a == ano_atual %} selected{% endif %}>{{ a }}</option>{% endfor %}</select>
+  <div class="rk-orig"><button type="button" data-o="" class="on">Todos</button><button type="button" data-o="br">Só brasileiros</button></div>
+</div>
+<div class="pf-stats">
+  <div class="pf-stat lime"><b id="sTot">—</b><span id="sTotL">Investido</span></div>
+  <div class="pf-stat"><b id="sRod">—</b><span>Rodadas</span></div>
+  <div class="pf-stat"><b id="sInv">—</b><span>Investidores ativos</span></div>
+</div>
+<h2 class="rk-h" id="rkTit">Mais ativos</h2>
+<div class="rk-podio" id="rkPodio"></div>
+<div class="rk-list" id="rkList"><noscript>{% for p in lista %}<a class="rk-row" href="{{ p.href }}"><span class="pos">{{ loop.index }}</span><div class="nm"><b>{{ p.nome }}</b></div><span class="vol"></span><span class="n"><b>{{ p.n }}</b>rodadas</span></a>{% endfor %}</noscript></div>
+<p class="rl-note" id="rkVazio" hidden>Ainda não há rodadas com investidores divulgados neste período.</p>
 <p class="pf-note" style="margin:22px 0 26px">O ranking conta as rodadas em que o investidor aparece nas matérias do StartupDrops. O volume é o tamanho total dessas rodadas, não a parte de cada fundo. Valores em reais convertidos para dólar.</p>
 <div class="rl-full"><div><b>Quer a base completa de investidores?</b><p>Todos os deals, coinvestimentos, valuations e múltiplos de cada fundo, com histórico.</p></div><a class="rl-btn" href="mailto:{{ site.contato_email }}?subject=Base%20de%20investidores" data-umami-event="base-investidores-contato">ENTRE EM CONTATO</a></div>
 {% endblock %}
 {% block scripts %}<script>
-(function(){var tabs=[].slice.call(document.querySelectorAll('.rk-tabs button')),ps=[].slice.call(document.querySelectorAll('.rk-panel')),ob=[].slice.call(document.querySelectorAll('.rk-orig button')),orig='';
-function show(id){tabs.forEach(function(t){t.classList.toggle('on',t.dataset.p===id)});ps.forEach(function(p){p.hidden=p.dataset.p!==id})}
-function filtra(){ps.forEach(function(p){var lim=+p.dataset.lim,n=0;[].slice.call(p.querySelectorAll('.rk-row')).forEach(function(r){var ok=!orig||r.dataset.o===orig;if(ok)n++;var vis=ok&&(!lim||n<=lim);r.style.display=vis?'':'none';if(ok){r.querySelector('.pos').textContent=n;r.classList.toggle('top',n<=3)}});
-var a=p.querySelector('.rk-ativos');if(a)a.textContent=n;var v=p.querySelector('.rk-vazio');if(v)v.hidden=n>0;var m=p.querySelector('.rk-more');if(m)m.style.display=lim&&n>lim?'':'none'})}
-tabs.forEach(function(t){t.addEventListener('click',function(){show(t.dataset.p)})});
-ob.forEach(function(b){b.addEventListener('click',function(){orig=b.dataset.o;ob.forEach(function(x){x.classList.toggle('on',x===b)});filtra()})});
-[].slice.call(document.querySelectorAll('.rk-more')).forEach(function(b){b.addEventListener('click',function(){show(b.dataset.goto);window.scrollTo({top:0,behavior:'smooth'})})});filtra();})();
+(function(){var D={{ dados | safe }},MESES=["janeiro","fevereiro","março","abril","maio","junho","julho","agosto","setembro","outubro","novembro","dezembro"],
+mes=document.getElementById('fMes'),ano=document.getElementById('fAno'),ob=[].slice.call(document.querySelectorAll('.rk-orig button')),orig='',$=function(i){return document.getElementById(i)};
+var MED=['ouro','prata','bronze'];
+function usd(v){if(!v)return'—';return v>=1000?'US$ '+(v/1000).toFixed(1).replace('.',',').replace(',0','')+' bi':'US$ '+v.toFixed(1).replace('.',',').replace(',0','')+' mi'}
+function esc(s){return s.replace(/[&<>"]/g,function(c){return{'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]})}
+function medal(i){return '<svg class="md md-'+MED[i]+'" viewBox="0 0 32 40" aria-label="'+(i+1)+'º lugar"><path d="M8 0h7l3 12h-7z" fill="#0131cd"/><path d="M24 0h-7l-3 12h7z" fill="#2b5bff"/><circle cx="16" cy="25" r="13"/><circle cx="16" cy="25" r="9" fill="none" stroke="#fff" stroke-opacity=".55" stroke-width="2"/><text x="16" y="30" text-anchor="middle" font-size="13" font-weight="800" fill="#fff">'+(i+1)+'</text></svg>'}
+function calc(){var m=mes.value,a=ano.value,rs=D.rod.filter(function(r){return(!a||r.m.slice(0,4)===a)&&(!m||r.m.slice(5)===m)}),c={};
+rs.forEach(function(r){r.i.forEach(function(k){if(orig==='br'&&!D.inv[k].br)return;var x=c[k]||(c[k]={k:k,n:0,u:0,e:[]});x.n++;x.u+=r.u;x.e.push(r.e)})});
+var l=Object.keys(c).map(function(k){return c[k]}).sort(function(x,y){return y.n-x.n||y.u-x.u||D.inv[x.k].n.localeCompare(D.inv[y.k].n,'pt')});
+var rod=rs.filter(function(r){return r.r});$('sTot').textContent=usd(rod.reduce(function(s,r){return s+r.u},0));$('sRod').textContent=rod.length;$('sInv').textContent=l.length;
+var per=m&&a?MESES[+m-1]+' de '+a:m?MESES[+m-1]+' (todos os anos)':a?a:'todos os tempos';$('sTotL').textContent='Investido em '+per;$('rkTit').textContent='Mais ativos'+(per==='todos os tempos'?' de todos os tempos':' de '+per);
+var pod=l.slice(0,3),ordem=[1,0,2];$('rkPodio').innerHTML=pod.length?ordem.filter(function(i){return pod[i]}).map(function(i){var x=pod[i],v=D.inv[x.k];return '<a class="pd pd-'+(i+1)+'" href="'+v.h+'">'+medal(i)+'<b>'+esc(v.n)+'</b><small>'+x.n+(x.n===1?' rodada':' rodadas')+'<br>'+usd(x.u)+'</small><span class="bar">'+(i+1)+'º</span></a>'}).join(''):'';
+$('rkList').innerHTML=l.slice(3).map(function(x,j){var v=D.inv[x.k];return '<a class="rk-row" href="'+v.h+'"><span class="pos">'+(j+4)+'</span><div class="nm"><b>'+esc(v.n)+'</b></div><span class="vol">'+usd(x.u)+'</span><span class="n"><b>'+x.n+'</b>'+(x.n===1?'rodada':'rodadas')+'</span></a>'}).join('');
+$('rkVazio').hidden=l.length>0}
+mes.addEventListener('change',calc);ano.addEventListener('change',calc);
+ob.forEach(function(b){b.addEventListener('click',function(){orig=b.dataset.o;ob.forEach(function(x){x.classList.toggle('on',x===b)});calc()})});calc();})();
 </script>{% endblock %}
