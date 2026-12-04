@@ -25,9 +25,9 @@
 <section class="pf-sec"><h2>Rodadas no StartupDrops</h2><ul class="pf-tl">
 {% for r in p.rodadas %}<li><div class="d">{{ r.data[8:10] }}/{{ r.data[5:7] }}/{{ r.data[:4] }}{% if r.tipo == "Fundo" %} · Fundo{% elif r.estagio %} · {{ r.estagio }}{% endif %}{% if r.setor %} · {{ r.setor }}{% endif %}</div>
 <div class="t">{{ r.empresa }}{% if r.valor and r.valor != "Não divulgado" %} <em>{{ r.valor }}</em>{% endif %}</div>
-<a class="lk" href="{{ r.link }}">Ler a matéria →</a></li>{% endfor %}
+{% if r.ext %}<a class="lk" href="{{ r.link }}" target="_blank" rel="noopener nofollow">Fonte: {{ r.fonte or "link externo" }} ↗</a>{% else %}<a class="lk" href="{{ r.link }}">Ler a matéria →</a>{% endif %}</li>{% endfor %}
 </ul></section>
 {% if p.coinv %}<section class="pf-sec"><h2>Investe junto com</h2><div class="pf-tags">{% for i in p.coinv %}<a href="{{ i.href }}">{{ i.nome }}{% if i.vezes > 1 %}<span class="n">{{ i.vezes }}x</span>{% endif %}</a>{% endfor %}</div></section>{% endif %}
-<p class="pf-note" style="margin:-10px 0 30px">Rodadas extraídas das matérias do StartupDrops{% if p.tese %}; perfil pesquisado em {{ pesquisado_em[8:10] }}/{{ pesquisado_em[5:7] }}/{{ pesquisado_em[:4] }} nas fontes públicas do fundo{% endif %}. Viu algo errado ou é deste fundo? <a href="/contato/">Fale com a redação</a>.</p>
+<p class="pf-note" style="margin:-10px 0 30px">Rodadas extraídas das matérias do StartupDrops e de notícias públicas de outros veículos, com link para a fonte{% if p.tese %}; perfil pesquisado em {{ pesquisado_em[8:10] }}/{{ pesquisado_em[5:7] }}/{{ pesquisado_em[:4] }} nas fontes públicas do fundo{% endif %}. Viu algo errado ou é deste fundo? <a href="/contato/">Fale com a redação</a>.</p>
 <div class="pf-cta"><div><b>Quer o histórico completo?</b><p>A base completa traz todos os deals, valuations e múltiplos.</p></div><a href="mailto:{{ site.contato_email }}?subject=Acesso%20%C3%A0%20base%20completa%20de%20deals" data-umami-event="base-completa-contato">FALAR COM A GENTE</a></div>
 {% endblock %}

@@ -21,7 +21,7 @@
 <div class="rk-podio" id="rkPodio"></div>
 <div class="rk-list" id="rkList"><noscript>{% for p in lista %}<a class="rk-row" href="{{ p.href }}"><span class="pos">{{ loop.index }}</span><div class="nm"><b>{{ p.nome }}</b></div><span class="vol"></span><span class="n"><b>{{ p.n }}</b>rodadas</span></a>{% endfor %}</noscript></div>
 <p class="rl-note" id="rkVazio" hidden>Ainda não há rodadas com investidores divulgados neste período.</p>
-<p class="pf-note" style="margin:22px 0 26px">O ranking conta as rodadas em que o investidor aparece nas matérias do StartupDrops. O volume é o tamanho total dessas rodadas, não a parte de cada fundo. Valores em reais convertidos para dólar.</p>
+<p class="pf-note" style="margin:22px 0 26px">O ranking conta as rodadas em que o investidor aparece nas matérias do StartupDrops e, no histórico, em notícias públicas de outros veículos. O volume é o tamanho total dessas rodadas, não a parte de cada fundo. Valores em reais convertidos para dólar.</p>
 <div class="rl-full"><div><b>Quer a base completa de investidores?</b><p>Todos os deals, coinvestimentos, valuations e múltiplos de cada fundo, com histórico.</p></div><a class="rl-btn" href="mailto:{{ site.contato_email }}?subject=Base%20de%20investidores" data-umami-event="base-investidores-contato">ENTRE EM CONTATO</a></div>
 {% endblock %}
 {% block scripts %}<script>

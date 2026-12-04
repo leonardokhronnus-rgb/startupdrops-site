@@ -71,7 +71,7 @@ def gerar(perfis, pesquisado_em, drops, render, write):
         write(p["href"], render("perfil_investidor.html", active="relatorios", title=f"{p['nome']}: investimentos em startups", p=p,
                                 pesquisado_em=pesquisado_em))
     # Ranking: os dados vão para a página e o filtro (mês, ano, origem) é calculado no navegador
-    todas = list({r["link"]: r for p in lista for r in p["rodadas"]}.values())
+    todas = list({(r["link"], r["empresa"], r["data"]): r for p in lista for r in p["rodadas"]}.values())
     idx = {p["nome"]: i for i, p in enumerate(lista)}
     dados = dict(
         inv=[{"n": p["nome"], "h": p["href"], "br": p.get("pais") == "Brasil", "l": p["logo"], "a": p["ini"]} for p in lista],
