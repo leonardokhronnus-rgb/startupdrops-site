@@ -72,10 +72,13 @@ def parse_date(v):
     return d.replace(tzinfo=BRT) if d.tzinfo is None else d.astimezone(BRT)
 
 
+COLUNAS_ARQ = Path(__file__).parent / "content" / "colunas.json"
+COLUNAS = json.loads(COLUNAS_ARQ.read_text(encoding="utf-8")) if COLUNAS_ARQ.exists() else {"colunistas": {}, "colunas": {}}
+
 CAMPOS = {"titulo", "linha_fina", "editoria", "formato", "data", "autor", "setor", "pais", "imagem",
           "credito_imagem", "fonte", "link_fonte", "valor", "valuation", "deal_da_semana", "deal_atual", "leitura_valuation",
           "empresas", "destaque", "na_pratica", "rascunho", "slug", "simbolo",
-          "patrocinado", "patrocinador", "aviso", "link_cta", "texto_cta", "site", "logo", "posicao"}
+          "patrocinado", "patrocinador", "aviso", "link_cta", "texto_cta", "site", "logo", "posicao", "coluna"}
 
 
 def parse_header(text):
@@ -173,6 +176,14 @@ def load_drops():
             continue
         ed = config.EDITORIAS.get(meta["editoria"]) or {"nome": "Branded Content", "cor": "#b9fc01", "descricao": ""}
         slug = meta.get("slug") or slugify(meta["titulo"])
+        col = None
+        if meta.get("coluna"):
+            col = COLUNAS["colunas"].get(meta["coluna"])
+            if not col:
+                erros.append(f"{f.name}: coluna '{meta['coluna']}' não existe em content/colunas.json")
+                continue
+            col = {**col, "slug": meta["coluna"], "href": f"/colunas/{meta['coluna']}/"}
+        col_autor = COLUNAS["colunistas"].get(col["colunista"]) if col else None
         slug_antigo = None if meta.get("slug") else slugify_antigo(meta["titulo"])
         formato = meta.get("formato")
         d = {
@@ -186,13 +197,14 @@ def load_drops():
             "ed_nome": ed["nome"],
             "cor": ed["cor"],
             "formato": formato,
-            "kicker": config.FORMATOS.get(formato, ed["nome"]) if meta["editoria"] == "artigos" else ed["nome"],
+            "kicker": ("Coluna · " + col["nome"]) if col else (config.FORMATOS.get(formato, ed["nome"]) if meta["editoria"] == "artigos" else ed["nome"]),
             "dt": dt,
             "data_curta": f"{dt.day} {MESES[dt.month - 1]} {dt.year}",
             "data_longa": f"{dt.day} de {MESES_LONGOS[dt.month - 1]} de {dt.year}",
             "hora": dt.strftime("%H:%M"),
-            "autor": meta.get("autor") or config.AUTOR_PADRAO,
-            "autor_avatar": config.AUTOR_AVATARES.get(meta.get("autor") or config.AUTOR_PADRAO),
+            "autor": (col_autor or {}).get("nome") or meta.get("autor") or config.AUTOR_PADRAO,
+            "autor_avatar": (col_autor or {}).get("foto") or config.AUTOR_AVATARES.get(meta.get("autor") or config.AUTOR_PADRAO),
+            "coluna": col, "colunista": col_autor,
             "imagem": meta.get("imagem"),
             "credito_imagem": meta.get("credito_imagem") or ("Ilustração StartupDrops" if meta.get("imagem") else ""),
             "fonte": meta.get("fonte"),
@@ -428,6 +440,12 @@ def main():
     write("/privacidade/", render("privacidade.html", active=None, title="Política de privacidade"))
     write("/sobre/", render("sobre.html", active="sobre", title="Sobre"))
     write("/expediente/", render("expediente.html", active="sobre", title="Expediente"))
+    # Colunas: a página só existe quando a coluna já tem texto publicado
+    for cslug, c in COLUNAS["colunas"].items():
+        textos = [d for d in drops if d.get("coluna") and d["coluna"]["slug"] == cslug]
+        if textos:
+            write(f"/colunas/{cslug}/", render("coluna.html", active="artigos", title=c["nome"], coluna={**c, "slug": cslug},
+                                                colunista=COLUNAS["colunistas"].get(c["colunista"]), textos=textos))
     write("/anuncie/", render("anuncie.html", active="anuncie", title="Anuncie"))
     write("/contato/", render("contato.html", active=None, title="Fale conosco"))
     write("/termos/", render("termos.html", active=None, title="Termos de uso"))

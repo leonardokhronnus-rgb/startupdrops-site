@@ -1,0 +1,14 @@
+{% extends "base.html" %}
+{% block desc %}{{ coluna.descricao }}{% endblock %}
+{% block intro %}
+<section class="intro compact"><div class="wrap"><div><div class="eyebrow">COLUNA</div><h1>{{ coluna.nome }}<em>.</em></h1></div><p class="intro-desc">{{ coluna.descricao }}</p></div></section>
+{% endblock %}
+{% block main %}
+<div class="news-layout">
+  <section>
+    {% set p = colunista %}{% include "_colunista.html" %}
+    <div class="news-cards" style="margin-top:22px">{% for d in textos %}{% include "_card.html" %}{% endfor %}</div>
+  </section>
+  {% include "_sidebar.html" %}
+</div>
+{% endblock %}

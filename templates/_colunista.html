@@ -1,0 +1,4 @@
+{% if p %}<aside class="colunista-box">{% if p.foto %}<img src="{{ p.foto }}" alt="{{ p.nome }}" loading="lazy">{% else %}<span class="colunista-ini">{{ p.nome[:1] }}</span>{% endif %}
+<div><span class="colunista-tag">{% if coluna %}COLUNA {{ coluna.nome | upper }}{% else %}COLUNISTA{% endif %}</span><b>{{ p.nome }}</b><small>{{ p.cargo }}</small><p>{{ p.bio }}</p>
+{% if p.links %}<div class="colunista-links">{% for l in p.links %}<a href="{{ l.url }}" target="_blank" rel="noopener">{{ l.rotulo }} ↗</a>{% endfor %}</div>{% endif %}
+{% if p.aviso %}<p class="colunista-aviso">{{ p.aviso }}</p>{% endif %}</div></aside>{% endif %}

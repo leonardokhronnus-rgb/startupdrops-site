@@ -1,0 +1,27 @@
+{
+ "colunistas": {
+  "jorge-barros": {
+   "nome": "Jorge Barros",
+   "cargo": "Angola Startup Hub",
+   "bio": "Escreve pelo Angola Startup Hub sobre o ecossistema angolano e as oportunidades de negócio entre Angola e Brasil.",
+   "foto": "",
+   "links": [{"rotulo": "Angola Startup Hub", "url": "https://www.angolastartuphub.ao"}],
+   "aviso": "O StartupDrops tem uma parceria editorial com o Angola Startup Hub."
+  },
+  "edu-dados": {
+   "nome": "Edu Dados",
+   "cargo": "Fundador da Hub Society",
+   "bio": "Fundador da Hub Society, à frente de soluções de IA na Atria, investidor-anjo na BR Angels e professor de MBA na XP e na ESPM.",
+   "foto": "",
+   "links": [{"rotulo": "Instagram", "url": "https://www.instagram.com/edu.dados/"}],
+   "aviso": ""
+  }
+ },
+ "colunas": {
+  "conexao-brasil-angola": {
+   "nome": "Conexão Brasil–Angola",
+   "descricao": "Histórias de empreendedores angolanos e negócios entre Angola e Brasil: oportunidades, parcerias, investimentos e entrada em novos mercados.",
+   "colunista": "jorge-barros"
+  }
+ }
+}
