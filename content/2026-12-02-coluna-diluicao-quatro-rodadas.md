@@ -1,15 +1,14 @@
 ---
 titulo: 'Quanto da sua empresa sobra depois de quatro rodadas'
 linha_fina: Do pre-seed à Série C, um fundador que começa com 100% costuma terminar com algo entre 30% e 40%, dividido com os sócios. Entender essa conta antes de captar muda o quanto você pede e quando.
-imagem: /static/img/drops/2026-12-02-coluna-diluicao-quatro-rodadas.jpg
-credito_imagem: "Foto: Reprodução"
+imagem: /static/img/drops/2026-12-04-coluna-diluicao-quatro-rodadas.jpg
+credito_imagem: "Ilustração StartupDrops"
 editoria: artigos
 formato: coluna
 autor: Leonardo Brasil
-data: 2026-12-02 12:45
+data: 2026-12-04 07:00
 setor: Venture Capital
 simbolo: "35%"
-rascunho: true
 ---
 Diluição é a palavra que mais assusta o fundador na primeira rodada e a que ele menos acompanha nas seguintes. Cada captação parece razoável isoladamente: vender 15% ou 20% para crescer. O problema é que a diluição é multiplicativa. Você não perde 20% do total de novo a cada rodada; perde 20% do que sobrou, e depois mais uma fatia do que sobrou disso.
 

@@ -1,15 +1,14 @@
 ---
 titulo: 'Venture debt: quando faz sentido pegar dívida em vez de vender participação'
 linha_fina: A dívida para startups pode estender o caixa sem diluir os sócios, mas cobra juros, exige garantias e tem cláusulas que podem dar ao credor poder sobre a empresa. Funciona bem para quem já sabe onde quer chegar.
-imagem: /static/img/drops/2026-12-03-coluna-venture-debt.jpg
-credito_imagem: "Foto: Reprodução"
+imagem: /static/img/drops/2026-12-04-coluna-venture-debt.jpg
+credito_imagem: "Ilustração StartupDrops"
 editoria: artigos
 formato: coluna
 autor: Leonardo Brasil
-data: 2026-12-03 10:15
+data: 2026-12-04 07:30
 setor: Venture Capital
 simbolo: "dívida"
-rascunho: true
 ---
 Para a maioria dos fundadores, captar significa vender participação. Mas existe outro caminho para empresas que já receberam investimento: o venture debt, um empréstimo feito para startups, normalmente logo depois de uma rodada de equity.
 
