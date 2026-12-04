@@ -283,6 +283,7 @@ def main():
     if OUT.exists():
         shutil.rmtree(OUT)
     shutil.copytree(ROOT / "static", OUT / "static")
+    shutil.copy(ROOT / "static" / "img" / "favicon.ico", OUT / "favicon.ico")
     if (ROOT / "CNAME").exists():
         shutil.copy(ROOT / "CNAME", OUT / "CNAME")
 

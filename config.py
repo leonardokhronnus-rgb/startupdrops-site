@@ -2,6 +2,7 @@
 
 SITE = {
     "name": "StartupDrops",
+    "home_title": "StartupDrops | Rodadas, M&A e tendências de startups, explicadas para fundadores",
     "slogan": "Não basta saber o que aconteceu. Entenda o que muda para você",
     "tagline": "Não basta saber o que aconteceu. Aqui você entende o que muda para o seu negócio: rodadas, aquisições, economia e as melhores ideias do mundo, com a leitura de quem vive o mercado.",
     "url": "https://startupdrops.com.br",   # troque quando o domínio estiver apontado

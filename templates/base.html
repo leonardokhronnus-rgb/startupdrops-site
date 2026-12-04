@@ -2,7 +2,7 @@
 <html lang="pt-BR">
 <head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="robots" content="{% block robots %}max-image-preview:large{% endblock %}">
-<title>{% if title %}{{ title }} · {% endif %}{{ site.name }}</title>
+<title>{% if title %}{{ title }} · {{ site.name }}{% elif active=='home' %}{{ site.home_title }}{% else %}{{ site.name }}{% endif %}</title>
 <meta name="description" content="{% block desc %}{{ site.tagline }}{% endblock %}">
 <meta property="og:site_name" content="{{ site.name }}">
 <meta property="og:title" content="{% if title %}{{ title }}{% else %}{{ site.name }}{% endif %}">
@@ -19,8 +19,8 @@
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="/static/style.css?v={{ css_v }}">
-<link rel="icon" type="image/png" href="/static/img/favicon.png"><link rel="apple-touch-icon" href="/static/img/icon-180.png">
-{% block schema %}{% endblock %}
+<link rel="icon" href="/favicon.ico" sizes="48x48"><link rel="icon" type="image/png" sizes="48x48" href="/static/img/favicon-48.png"><link rel="icon" type="image/png" sizes="96x96" href="/static/img/favicon-96.png"><link rel="icon" type="image/png" sizes="144x144" href="/static/img/favicon-144.png"><link rel="apple-touch-icon" href="/static/img/icon-180.png">
+{% block schema %}{% if active=='home' %}<script type="application/ld+json">{{ {"@context":"https://schema.org","@graph":[{"@type":"WebSite","@id":site.url+"/#website","url":site.url+"/","name":site.name,"alternateName":"StartupDrops","inLanguage":"pt-BR","publisher":{"@id":site.url+"/#org"}},{"@type":"Organization","@id":site.url+"/#org","name":site.name,"url":site.url+"/","logo":{"@type":"ImageObject","url":site.url+"/static/img/favicon-144.png","width":144,"height":144}}]} | tojson }}</script>{% endif %}{% endblock %}
 </head>
 <body>
 <header class="header"><div class="wrap header-inner">
