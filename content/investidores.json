@@ -1395,6 +1395,26 @@
    "pais": "EUA",
    "tipo": "VC",
    "site": "https://pear.vc"
+  },
+  "Citrino Ventures": {
+   "tipo": "CVC",
+   "pais": "Brasil"
+  },
+  "Grupo Gaia": {
+   "tipo": "Corporativo",
+   "pais": "Brasil"
+  },
+  "Vellore Ventures": {
+   "tipo": "VC",
+   "pais": "Brasil"
+  },
+  "Asterismus Capital": {
+   "tipo": "VC",
+   "pais": "EUA"
+  },
+  "Simma Capital": {
+   "tipo": "VC",
+   "pais": "Brasil"
   }
  }
 }

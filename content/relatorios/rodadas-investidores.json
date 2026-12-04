@@ -1120,6 +1120,20 @@
   "fonte": "Bloomberg Línea Brasil"
  },
  {
+  "data": "2026-09-03",
+  "empresa": "HIT",
+  "tipo": "Rodada",
+  "estagio": "",
+  "setor": "Saúde",
+  "pais": "Brasil",
+  "valor": "Não divulgado",
+  "usd": null,
+  "investidores": "GVAngels",
+  "link": "https://startupi.com.br/com-avanco-no-b2b-e-aporte-do-gvangels-healthtech-hit-projeta-r-5-milhoes-e-mira-fusao-em-2027/",
+  "ext": true,
+  "fonte": "Startupi"
+ },
+ {
   "data": "2026-09-01",
   "empresa": "Doroth",
   "tipo": "Rodada",
@@ -1456,6 +1470,20 @@
   "fonte": "Bloomberg Línea Brasil"
  },
  {
+  "data": "2026-06-22",
+  "empresa": "Vixtra",
+  "tipo": "Rodada",
+  "estagio": "Série A",
+  "setor": "Fintech",
+  "pais": "Brasil",
+  "valor": "R$ 50 mi",
+  "usd": 8.77,
+  "investidores": "Valor Capital Group, Headline, NXTP, Actyus, BluStone, Simma Capital",
+  "link": "https://startupi.com.br/vixtra-levanta-r-50-milhoes-em-serie-a/",
+  "ext": true,
+  "fonte": "Startupi"
+ },
+ {
   "data": "2026-06-20",
   "empresa": "Telepatia AI",
   "tipo": "Rodada",
@@ -1666,6 +1694,34 @@
   "fonte": "Bloomberg Línea Brasil"
  },
  {
+  "data": "2026-05-23",
+  "empresa": "Drachma",
+  "tipo": "Rodada",
+  "estagio": "Pré-seed",
+  "setor": "IA",
+  "pais": "Brasil",
+  "valor": "US$ 1 mi",
+  "usd": 1,
+  "investidores": "",
+  "link": "https://startupi.com.br/startup-brasileira-levanta-us-1-milhao-para-conectar-ia-as-operacoes-das-empresas/",
+  "ext": true,
+  "fonte": "Startupi"
+ },
+ {
+  "data": "2026-05-20",
+  "empresa": "Draiven",
+  "tipo": "Rodada",
+  "estagio": "",
+  "setor": "IA",
+  "pais": "Brasil",
+  "valor": "R$ 3 mi",
+  "usd": 0.53,
+  "investidores": "Asterismus Capital",
+  "link": "https://startupi.com.br/draiven-recebe-aporte-de-r-3-milhoes/",
+  "ext": true,
+  "fonte": "Startupi"
+ },
+ {
   "data": "2026-05-19",
   "empresa": "SolarZ",
   "tipo": "Rodada",
@@ -1734,6 +1790,20 @@
   "link": "https://startups.com.br/negocios/rodada-de-investimento/sandwiche-capta-r-15m-para-ser-a-brandlovers-dos-micro-creators/",
   "ext": true,
   "fonte": "Startups.com.br"
+ },
+ {
+  "data": "2026-05-11",
+  "empresa": "Constr Up",
+  "tipo": "Rodada",
+  "estagio": "",
+  "setor": "Varejo e e-commerce",
+  "pais": "Brasil",
+  "valor": "R$ 5 mi",
+  "usd": 0.88,
+  "investidores": "Vellore Ventures",
+  "link": "https://startupi.com.br/constr-up-recebe-aporte/",
+  "ext": true,
+  "fonte": "Startupi"
  },
  {
   "data": "2026-05-07",
@@ -2212,6 +2282,20 @@
   "fonte": "Brazil Journal"
  },
  {
+  "data": "2026-03-11",
+  "empresa": "Mova",
+  "tipo": "Rodada",
+  "estagio": "",
+  "setor": "Mobilidade",
+  "pais": "Brasil",
+  "valor": "US$ 2 mi",
+  "usd": 2,
+  "investidores": "",
+  "link": "https://startupi.com.br/mova-capta-us-2-milhoes/",
+  "ext": true,
+  "fonte": "Startupi"
+ },
+ {
   "data": "2026-03-10",
   "empresa": "Shiva",
   "tipo": "Rodada",
@@ -2660,6 +2744,34 @@
   "fonte": "Bloomberg Línea Brasil"
  },
  {
+  "data": "2026-01-21",
+  "empresa": "Nagro",
+  "tipo": "Rodada",
+  "estagio": "Série B",
+  "setor": "Agro",
+  "pais": "Brasil",
+  "valor": "R$ 50 mi",
+  "usd": 8.77,
+  "investidores": "Rabobank, Itaú Ventures",
+  "link": "https://startupi.com.br/nagro-anuncia-serie-b-liderada-por-rabobank-e-itau-ventures/",
+  "ext": true,
+  "fonte": "Startupi"
+ },
+ {
+  "data": "2026-01-20",
+  "empresa": "Uma Penca",
+  "tipo": "Rodada",
+  "estagio": "",
+  "setor": "Varejo e e-commerce",
+  "pais": "Brasil",
+  "valor": "R$ 4,5 mi",
+  "usd": 0.79,
+  "investidores": "Grupo Gaia",
+  "link": "https://startupi.com.br/startup-do-grupo-chico-rei-capta-r-45-milhoes-em-primeira-rodada/",
+  "ext": true,
+  "fonte": "Startupi"
+ },
+ {
   "data": "2026-01-17",
   "empresa": "Magie",
   "tipo": "Rodada",
@@ -2700,5 +2812,19 @@
   "link": "https://www.bloomberglinea.com.br/startups/rodadas-da-semana-captacoes-de-startups-crescem-47-e-chegam-a-us-469-bi-no-ano/",
   "ext": true,
   "fonte": "Bloomberg Línea Brasil"
+ },
+ {
+  "data": "2026-01-07",
+  "empresa": "Gedanken",
+  "tipo": "Rodada",
+  "estagio": "",
+  "setor": "Software B2B",
+  "pais": "Brasil",
+  "valor": "R$ 12 mi",
+  "usd": 2.11,
+  "investidores": "Citrino Ventures, ABSeed Ventures",
+  "link": "https://startupi.com.br/gedanken-recebe-aporte-de-r-12-milhoes/",
+  "ext": true,
+  "fonte": "Startupi"
  }
 ]
