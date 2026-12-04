@@ -1,12 +1,12 @@
 ---
 titulo: 'Quanto da sua empresa sobra depois de quatro rodadas'
 linha_fina: Do pre-seed à Série C, um fundador que começa com 100% costuma terminar com algo entre 30% e 40%, dividido com os sócios. Entender essa conta antes de captar muda o quanto você pede e quando.
-imagem: /static/img/drops/2026-12-04-coluna-diluicao-quatro-rodadas.jpg
-credito_imagem: "Ilustração StartupDrops"
+imagem: /static/img/drops/2026-12-04-coluna-diluicao-quatro-rodadas-v2.jpg
+credito_imagem: "Foto: Reprodução"
 editoria: artigos
 formato: coluna
 autor: Leonardo Brasil
-data: 2026-12-04 07:00
+data: 2026-12-04 06:55
 setor: Venture Capital
 simbolo: "35%"
 ---

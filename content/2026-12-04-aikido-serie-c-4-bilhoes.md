@@ -2,7 +2,7 @@
 titulo: "Aikido Security capta US$ 370 milhões a US$ 4 bilhões numa rodada que ela nem precisava fazer"
 linha_fina: "A startup belga de segurança de software recebeu uma Série C antecipada liderada pela PSG. A receita quintuplicou desde a rodada anterior."
 editoria: rodadas
-data: 2026-12-04 16:30
+data: 2026-12-04 07:15
 setor: Cibersegurança
 pais: Bélgica
 simbolo: "US$ 4 bi"
@@ -11,7 +11,8 @@ fonte: Aikido Security (comunicado)
 link_fonte: https://www.globenewswire.com/news-release/2026/12/03/3415108/0/en/aikido-security-raises-370m-at-4b-valuation-to-advance-autonomous-cybersecurity-defense.html
 empresas: [Aikido Security, PSG, ADIA, Headline, Macquarie, TVG]
 na_pratica: "Rodada antecipada, ou pre-emptive, é quando o investidor oferece dinheiro antes de a empresa abrir a captação, para garantir a entrada. Ela só acontece com quem cresce rápido e não precisa do caixa, e é a posição mais forte que um fundador pode ter numa negociação. Se você recebeu uma proposta assim, compare com o que conseguiria num processo competitivo antes de aceitar."
-rascunho: true
+imagem: /static/img/drops/2026-12-04-aikido-serie-c-4-bilhoes.jpg
+credito_imagem: "Foto: Reprodução"
 ---
 A Aikido Security, startup belga de segurança para equipes de desenvolvimento de software, captou US$ 370 milhões numa Série C a um valuation de US$ 4 bilhões. A rodada foi antecipada, oferecida pelos investidores antes de a empresa sair a mercado, e foi liderada pela PSG, com participação de uma subsidiária da ADIA, o fundo soberano de Abu Dhabi, além de Headline, Macquarie e TVG.
 

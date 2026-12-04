@@ -2,7 +2,7 @@
 titulo: "KPTL refaz fundo para a Amazônia e troca o modelo de venture por dívida catalítica de US$ 9 milhões"
 linha_fina: "O dinheiro do BID Lab e do Fundo Vale assume as primeiras perdas e deve atrair pelo menos dois dólares privados para cada dólar. Os cheques vão de US$ 100 mil a US$ 150 mil."
 editoria: rodadas
-data: 2026-12-04 11:00
+data: 2026-12-04 07:00
 setor: Venture capital
 pais: Brasil
 simbolo: "Fundo"
@@ -11,7 +11,8 @@ fonte: Startups
 link_fonte: https://startups.com.br/negocios/kptl-redesenha-fundo-para-a-amazonia-com-us-9m-de-divida-catalitica/
 empresas: [KPTL, Amazonia Regenerate, BID Lab, Fundo Vale, Ages Bioactive, Cedro Capital, Mirscience, In Situ]
 na_pratica: "Para startups de bioeconomia, a porta de entrada pode ser dívida em condições melhores, não equity. Se você está nesse setor, entenda o blended finance: capital filantrópico ou de banco de fomento que aceita o maior risco para trazer o investidor privado junto. Uma empresa com receita validada e um bom histórico de pagamento tem mais chance de captar assim do que numa rodada tradicional."
-rascunho: true
+imagem: /static/img/drops/2026-12-04-kptl-fundo-amazonia-divida-catalitica.jpg
+credito_imagem: "Foto: Reprodução"
 ---
 A gestora KPTL redesenhou o Amazonia Regenerate, fundo de bioeconomia para a Amazônia anunciado em junho de 2024. O que seria um fundo tradicional de venture capital, comprando participações em startups, virou um modelo híbrido: uma parte em dívida catalítica e outra em participação acionária.
 

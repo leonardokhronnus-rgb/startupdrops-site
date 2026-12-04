@@ -2,7 +2,7 @@
 titulo: "KonaSense, do fundador da Tempest, capta US$ 6,3 milhões para controlar o que funcionários e agentes fazem com IA"
 linha_fina: "A rodada de US$ 5 milhões foi liderada pela 14B, com Google AI Future Fund e Monashees. Cristiano Lincoln Mattos vendeu a Tempest para a Embraer em 2020."
 editoria: rodadas
-data: 2026-12-04 12:30
+data: 2026-12-04 07:45
 setor: Cibersegurança
 pais: Brasil
 simbolo: "Seed"
@@ -11,7 +11,8 @@ fonte: Brazil Journal
 link_fonte: https://braziljournal.com/a-ai-esta-redesenhando-a-ciberseguranca-a-konasense-quer-ser-a-resposta
 empresas: [KonaSense, Tempest, Embraer, 14B, Google AI Future Fund, Monashees, Valuatia, AllowMe, Gama Fund]
 na_pratica: "A KonaSense escolheu um espaço que os grandes de segurança ainda tratam pela borda: o que as pessoas e os agentes fazem com a IA dentro da empresa. O fundador argumenta que os líderes do setor estão presos ao dilema do inovador, protegendo o negócio que já têm. Para quem empreende, é um bom lembrete: a nova onda costuma abrir espaço exatamente onde o incumbente tem mais a perder."
-rascunho: true
+imagem: /static/img/drops/2026-12-04-konasense-6-milhoes.jpg
+credito_imagem: "Foto: Reprodução"
 ---
 A KonaSense, startup de segurança e governança do uso de inteligência artificial nas empresas, soma US$ 6,3 milhões captados em cinco meses de vida. A última rodada, de US$ 5 milhões, foi liderada pela 14B, gestora de Rodrigo Baer, ex-Redpoint e ex-SoftBank, com participação do Google AI Future Fund e da Monashees. Antes, a empresa tinha levantado US$ 1,3 milhão num pré-seed com o fundo Valuatia e anjos como Paulo Veras, fundador da 99, e Daniela Binatti, cofundadora da Pismo. O valuation não foi divulgado. A informação é do Brazil Journal.
 

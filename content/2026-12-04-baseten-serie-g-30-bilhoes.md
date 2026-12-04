@@ -2,7 +2,7 @@
 titulo: "Baseten capta US$ 3 bilhões a US$ 30 bilhões, quase o triplo do valor de seis meses atrás"
 linha_fina: "A Série G da empresa de infraestrutura para rodar modelos de IA foi liderada pela Sands Capital e pela Altimeter. A receita recorrente triplicou desde junho."
 editoria: rodadas
-data: 2026-12-04 10:00
+data: 2026-12-04 07:50
 setor: Infraestrutura de IA
 pais: Estados Unidos
 simbolo: "US$ 30 bi"
@@ -11,7 +11,9 @@ fonte: Baseten (blog da empresa)
 link_fonte: https://www.baseten.co/blog/announcing-our-series-g/
 empresas: [Baseten, Sands Capital, Altimeter, Canva, Coinbase, Datadog, HubSpot]
 na_pratica: "O número que mais chama atenção não é o valuation, é a retenção líquida acima de 400%: na média, cada cliente gasta hoje mais de quatro vezes o que gastava um ano atrás. Quando o produto cresce junto com o uso do cliente, a receita cresce sem precisar de tantos clientes novos. Se o seu modelo cobra por uso, essa é a métrica que o investidor vai querer ver primeiro."
-rascunho: true
+imagem: /static/img/drops/2026-12-04-baseten-serie-g-30-bilhoes.jpg
+credito_imagem: "Foto: Reprodução"
+posicao: lateral-1
 ---
 A Baseten, empresa americana de infraestrutura para colocar modelos de inteligência artificial em produção, anunciou uma Série G de US$ 3 bilhões liderada pela Sands Capital e pela Altimeter. Segundo a imprensa americana, a rodada avalia a empresa em US$ 30 bilhões. Em junho, a Baseten tinha captado US$ 1,5 bilhão a um valuation em torno de US$ 13 bilhões.
 

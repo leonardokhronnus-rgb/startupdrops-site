@@ -2,6 +2,105 @@
  "atualizado": "2026-12-04",
  "deals": [
   {
+   "data": "2026-12-04",
+   "empresa": "Model ML",
+   "tipo": "Rodada",
+   "regiao": "Exterior",
+   "setor": "IA",
+   "valor": "Não divulgado",
+   "link": "/rodadas/microsoft-investe-model-ml-startup-agentes-ia-bancos-vale-1/"
+  },
+  {
+   "data": "2026-12-04",
+   "empresa": "BioCatch",
+   "tipo": "M&A",
+   "regiao": "Exterior",
+   "setor": "IA",
+   "valor": "US$ 2,4 bi",
+   "link": "/rodadas/visa-conclui-a-compra-biocatch-antifraude-comportamento-2-4/"
+  },
+  {
+   "data": "2026-12-04",
+   "empresa": "Next Fit",
+   "tipo": "M&A",
+   "regiao": "Brasil",
+   "setor": "Software B2B",
+   "valor": "Não divulgado",
+   "link": "/rodadas/next-fit-software-academias-criciuma-e-vendida-a-americana/"
+  },
+  {
+   "data": "2026-12-04",
+   "empresa": "Gama Fund (Gaidly, Galaxies, KonaSense, Nimbe)",
+   "tipo": "Rodada",
+   "regiao": "Brasil",
+   "setor": "IA",
+   "valor": "US$ 10 mi",
+   "link": "/rodadas/gama-fund-google-a-monashees-escolhe-quatro-primeiras/"
+  },
+  {
+   "data": "2026-12-04",
+   "empresa": "Amazonia Regenerate (KPTL)",
+   "tipo": "Fundo",
+   "regiao": "Brasil",
+   "setor": "Clima e energia",
+   "valor": "US$ 9 mi",
+   "link": "/rodadas/kptl-refaz-fundo-a-amazonia-e-troca-o-modelo-venture-divida/"
+  },
+  {
+   "data": "2026-12-04",
+   "empresa": "KonaSense",
+   "tipo": "Rodada",
+   "regiao": "Brasil",
+   "setor": "IA",
+   "valor": "US$ 6,3 mi",
+   "link": "/rodadas/konasense-fundador-tempest-capta-6-3-milhoes-controlar/"
+  },
+  {
+   "data": "2026-12-04",
+   "empresa": "Ozav",
+   "tipo": "Rodada",
+   "regiao": "Brasil",
+   "setor": "Fintech",
+   "valor": "R$ 18 mi",
+   "link": "/rodadas/ozav-capta-18-milhoes-a-saasholic-oferecer-stablecoins-como/"
+  },
+  {
+   "data": "2026-12-04",
+   "empresa": "Glassec",
+   "tipo": "M&A",
+   "regiao": "Brasil",
+   "setor": "Indústria",
+   "valor": "Não divulgado",
+   "link": "/rodadas/meros-capital-ex-socios-h-i-g-estreia-comprando-100-glassec/"
+  },
+  {
+   "data": "2026-12-04",
+   "empresa": "Baseten",
+   "tipo": "Rodada",
+   "regiao": "Exterior",
+   "setor": "IA",
+   "valor": "US$ 3 bi",
+   "link": "/rodadas/baseten-capta-3-bilhoes-a-30-bilhoes-quase-o-triplo-valor/"
+  },
+  {
+   "data": "2026-12-04",
+   "empresa": "Discovery Loop",
+   "tipo": "Rodada",
+   "regiao": "Exterior",
+   "setor": "IA",
+   "valor": "US$ 1,2 bi",
+   "link": "/rodadas/discovery-loop-ex-lideres-google-levanta-1-2-bilhao-maior/"
+  },
+  {
+   "data": "2026-12-04",
+   "empresa": "Aikido Security",
+   "tipo": "Rodada",
+   "regiao": "Exterior",
+   "setor": "IA",
+   "valor": "US$ 370 mi",
+   "link": "/rodadas/aikido-security-capta-370-milhoes-a-4-bilhoes-numa-rodada/"
+  },
+  {
    "data": "2026-12-03",
    "empresa": "Banmédica e seguradoras (UnitedHealth)",
    "tipo": "M&A",

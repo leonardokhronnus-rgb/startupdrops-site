@@ -2,7 +2,7 @@
 titulo: "Ozav capta R$ 18 milhões com a SaaSholic para oferecer stablecoins como serviço e bancar a licença no Banco Central"
 linha_fina: "Metade do seed vai para o capital regulatório exigido de intermediários de ativos digitais. A startup tem 164 clientes e começou a faturar em janeiro."
 editoria: rodadas
-data: 2026-12-04 14:00
+data: 2026-12-04 07:10
 setor: Fintech
 pais: Brasil
 simbolo: "Seed"
@@ -11,7 +11,8 @@ fonte: Brazil Journal
 link_fonte: https://braziljournal.com/ele-estrangulava-as-financas-de-terroristas-agora-empreende-na-ozav
 empresas: [Ozav, SaaSholic, Antler, Banco Safra, GP Investimentos, Mercado Bitcoin]
 na_pratica: "Metade da rodada da Ozav não vai para crescimento, vai para o capital mínimo que o regulador exige. Em setores regulados, a licença é ao mesmo tempo custo e barreira de entrada. Se o seu negócio depende de autorização, coloque esse dinheiro no plano desde a primeira conversa com investidores, e mostre como ele vira vantagem competitiva depois que a licença sai."
-rascunho: true
+imagem: /static/img/drops/2026-12-04-ozav-18-milhoes-saasholic.jpg
+credito_imagem: "Foto: Reprodução"
 ---
 A Ozav, startup que fornece infraestrutura para empresas que querem operar com ativos digitais, captou R$ 18 milhões numa rodada seed liderada pela SaaSholic, por meio do seu terceiro fundo, com participação da aceleradora Antler e de investidores-anjo. O valuation não foi divulgado. A informação é do Brazil Journal.
 

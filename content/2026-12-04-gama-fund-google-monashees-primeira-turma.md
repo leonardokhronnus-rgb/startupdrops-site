@@ -2,7 +2,7 @@
 titulo: "Gama Fund, do Google com a Monashees, escolhe as quatro primeiras startups brasileiras de IA que vai investir"
 linha_fina: "O fundo de US$ 10 milhões coloca até US$ 2 milhões em cada empresa, além de créditos de nuvem e acesso antecipado aos modelos do Google DeepMind. Foram mais de 1.200 inscritas."
 editoria: rodadas
-data: 2026-12-04 09:00
+data: 2026-12-04 07:25
 setor: Inteligência artificial
 pais: Brasil
 simbolo: "Aceleração"
@@ -11,7 +11,8 @@ fonte: Startups
 link_fonte: https://startups.com.br/negocios/aceleracao/gama-fund-do-google-e-da-monashees-anuncia-1a-turma-de-investidas/
 empresas: [Gama Fund, Google, Monashees, Google AI Futures Fund, Gaidly, Galaxies, KonaSense, Nimbe, Google DeepMind, B3]
 na_pratica: "Dos 1.200 inscritos, quatro passaram. Os critérios divulgados dizem muito sobre o que o investidor de IA quer hoje: fundadores tecnicamente fortes, tração no modelo de negócio e um produto que já use bem os modelos de IA disponíveis. Ter uma ideia com IA não basta. Mostre que você sabe construir e que alguém já paga."
-rascunho: true
+imagem: /static/img/drops/2026-12-04-gama-fund-google-monashees-primeira-turma.jpg
+credito_imagem: "Foto: Reprodução"
 ---
 O Gama Fund, programa criado pelo Google e pela gestora Monashees para investir em startups brasileiras nativas em inteligência artificial, anunciou na quinta-feira (3) as quatro primeiras empresas que vai apoiar. O anúncio foi feito no novo centro de engenharia do Google em São Paulo.
 

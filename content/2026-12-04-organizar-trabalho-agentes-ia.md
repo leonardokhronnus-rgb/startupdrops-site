@@ -3,14 +3,15 @@ titulo: "Agentes de IA no trabalho: o que Cisco, Virgin Atlantic e Chatham fizer
 linha_fina: "Uma pesquisa de economistas da OpenAI e de universidades mostra que o ganho com agentes depende menos da ferramenta e mais de como a empresa reorganiza o trabalho em volta dela."
 editoria: artigos
 formato: leitura
-data: 2026-12-04 12:00
+data: 2026-12-04 07:55
 setor: 6 min de leitura
 simbolo: Agentes
 fonte: Harvard Business Review (Drew Johnston, David Holtz, Prasanna Tambe, Aaron Chatterji e outros)
 link_fonte: https://hbr.org/2026/12/research-how-companies-are-organizing-work-around-agents
 empresas: [OpenAI, Cisco, Virgin Atlantic, Chatham Financial, Harvard Business Review]
 na_pratica: "Escolha um processo que hoje consome muitas horas de checagem manual e redesenhe-o do zero com um agente fazendo a parte repetitiva e uma pessoa responsável pela decisão final. Rode o processo novo em paralelo ao antigo por algumas semanas, compare tempo e erros, e só então desligue o antigo. Documente o passo a passo para que outro time consiga repetir."
-rascunho: true
+imagem: /static/img/drops/2026-12-04-organizar-trabalho-agentes-ia.jpg
+credito_imagem: "Foto: Reprodução"
 ---
 A maioria das empresas ainda usa IA como um assistente de conversa: alguém faz uma pergunta, recebe uma resposta e copia o resultado para o documento, a planilha ou o sistema onde o trabalho de fato acontece. Os agentes mudam essa dinâmica. Eles agem diretamente nos sistemas, montam documentos, mexem em planilhas, publicam código e acompanham tarefas longas, com menos instrução passo a passo.
 
