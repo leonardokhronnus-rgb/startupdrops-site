@@ -29,7 +29,11 @@
   "Bradesco BBI": "Bradesco Venture Capital",
   "Plug & Pay": "Plug and Play",
   "Spectra Investments": "Spectra Investimentos",
-  "ONEVC": "OneVC"
+  "ONEVC": "OneVC",
+  "Kaszek Ventures": "Kaszek",
+  "Endeavor Scale-Up Ventures": "Scale-Up Ventures",
+  "Atlantico": "Atlântico",
+  "a16z": "Andreessen Horowitz"
  },
  "excluir": [
   "Family offices",
@@ -1413,6 +1417,394 @@
    "pais": "EUA"
   },
   "Simma Capital": {
+   "tipo": "VC",
+   "pais": "Brasil"
+  },
+  "4Equity Media Ventures": {
+   "tipo": "CVC",
+   "pais": "Brasil"
+  },
+  "ThornTree Capital Partners": {
+   "tipo": "VC",
+   "pais": "EUA"
+  },
+  "B Venture Capital": {
+   "tipo": "VC",
+   "pais": "Brasil"
+  },
+  "Lightrock": {
+   "tipo": "PE",
+   "pais": "Reino Unido"
+  },
+  "Munich Re Ventures": {
+   "tipo": "CVC",
+   "pais": "Alemanha"
+  },
+  "Scale-Up Ventures": {
+   "tipo": "VC",
+   "pais": "Brasil"
+  },
+  "Carpa": {
+   "tipo": "VC",
+   "pais": "Brasil"
+  },
+  "Allievo Capital": {
+   "tipo": "VC",
+   "pais": "Brasil"
+  },
+  "QED Investors": {
+   "tipo": "VC",
+   "pais": "EUA"
+  },
+  "iDEXO": {
+   "tipo": "VC",
+   "pais": "Brasil"
+  },
+  "Costanoa": {
+   "tipo": "VC",
+   "pais": "EUA"
+  },
+  "Gaingels": {
+   "tipo": "VC",
+   "pais": "EUA"
+  },
+  "The Legal Tech Fund": {
+   "tipo": "VC",
+   "pais": "EUA"
+  },
+  "CME Ventures": {
+   "tipo": "CVC",
+   "pais": "EUA"
+  },
+  "SLC Ventures": {
+   "tipo": "CVC",
+   "pais": "Brasil"
+  },
+  "Moriah Asset": {
+   "tipo": "Gestora",
+   "pais": "Brasil"
+  },
+  "Advent International": {
+   "tipo": "PE",
+   "pais": "EUA"
+  },
+  "Balderton Capital": {
+   "tipo": "VC",
+   "pais": "Reino Unido"
+  },
+  "Better Tomorrow Ventures": {
+   "tipo": "VC",
+   "pais": "EUA"
+  },
+  "Presight": {
+   "tipo": "VC",
+   "pais": "EUA"
+  },
+  "Magma Partners": {
+   "tipo": "VC",
+   "pais": "Chile"
+  },
+  "Rally Cap Ventures": {
+   "tipo": "VC",
+   "pais": "EUA"
+  },
+  "Graphene Ventures": {
+   "tipo": "VC",
+   "pais": "EUA"
+  },
+  "BNDES (Novo Fundo Clima)": {
+   "tipo": "Governo",
+   "pais": "Brasil"
+  },
+  "Tidemark": {
+   "tipo": "VC",
+   "pais": "EUA"
+  },
+  "General Atlantic": {
+   "tipo": "PE",
+   "pais": "EUA"
+  },
+  "OutField": {
+   "tipo": "VC",
+   "pais": "Brasil"
+  },
+  "Harvard Angels": {
+   "tipo": "Anjo",
+   "pais": "Brasil"
+  },
+  "Partners Group": {
+   "tipo": "PE",
+   "pais": "Suíça"
+  },
+  "Bewater": {
+   "tipo": "VC",
+   "pais": "Brasil"
+  },
+  "PayPal Ventures": {
+   "tipo": "CVC",
+   "pais": "EUA"
+  },
+  "NFX": {
+   "tipo": "VC",
+   "pais": "EUA"
+  },
+  "Constellation Software": {
+   "tipo": "Corporativo",
+   "pais": "Canadá"
+  },
+  "Databricks Ventures": {
+   "tipo": "CVC",
+   "pais": "EUA"
+  },
+  "Four Rivers": {
+   "tipo": "VC",
+   "pais": "EUA"
+  },
+  "Astella": {
+   "tipo": "VC",
+   "pais": "Brasil"
+  },
+  "Biotope": {
+   "tipo": "Aceleradora",
+   "pais": "Bélgica"
+  },
+  "F-Prime": {
+   "tipo": "VC",
+   "pais": "EUA"
+  },
+  "1Sharpe Ventures": {
+   "tipo": "VC",
+   "pais": "EUA"
+  },
+  "OIF Ventures": {
+   "tipo": "VC",
+   "pais": "Brasil"
+  },
+  "Sun Hung Kai & Co": {
+   "tipo": "Gestora",
+   "pais": "Hong Kong"
+  },
+  "Salesforce Ventures": {
+   "tipo": "CVC",
+   "pais": "EUA"
+  },
+  "BB Ventures": {
+   "tipo": "CVC",
+   "pais": "Brasil"
+  },
+  "Founder Collective": {
+   "tipo": "VC",
+   "pais": "EUA"
+  },
+  "Itaú Unibanco": {
+   "tipo": "Banco",
+   "pais": "Brasil"
+  },
+  "CMT Digital": {
+   "tipo": "VC",
+   "pais": "EUA"
+  },
+  "Escala Capital": {
+   "tipo": "VC",
+   "pais": "Brasil"
+  },
+  "Bitso": {
+   "tipo": "Corporativo",
+   "pais": "México"
+  },
+  "Nomad": {
+   "tipo": "Corporativo",
+   "pais": "Brasil"
+  },
+  "Framework Ventures": {
+   "tipo": "VC",
+   "pais": "EUA"
+  },
+  "Picus Capital": {
+   "tipo": "VC",
+   "pais": "Alemanha"
+  },
+  "Vintage Investimentos": {
+   "tipo": "Gestora",
+   "pais": "Brasil"
+  },
+  "IRB(Re)": {
+   "tipo": "CVC",
+   "pais": "Brasil"
+  },
+  "Ecosystem Integrity Fund": {
+   "tipo": "VC",
+   "pais": "EUA"
+  },
+  "Qualcomm Ventures": {
+   "tipo": "CVC",
+   "pais": "EUA"
+  },
+  "Construct Capital": {
+   "tipo": "VC",
+   "pais": "EUA"
+  },
+  "Maniv Mobility": {
+   "tipo": "VC",
+   "pais": "Israel"
+  },
+  "IDB Lab": {
+   "tipo": "Multilateral",
+   "pais": "EUA"
+  },
+  "TMT Investments": {
+   "tipo": "VC",
+   "pais": "Reino Unido"
+  },
+  "AngelsDeck": {
+   "tipo": "Anjo",
+   "pais": "Brasil"
+  },
+  "ParaFi Capital": {
+   "tipo": "VC",
+   "pais": "EUA"
+  },
+  "Polígono Capital": {
+   "tipo": "Gestora",
+   "pais": "Brasil"
+  },
+  "Arara Seed": {
+   "tipo": "VC",
+   "pais": "Brasil"
+  },
+  "Warburg Pincus": {
+   "tipo": "PE",
+   "pais": "EUA"
+  },
+  "Bicycle Capital": {
+   "tipo": "VC",
+   "pais": "Brasil"
+  },
+  "Andbank": {
+   "tipo": "Banco",
+   "pais": "Andorra"
+  },
+  "Zenda": {
+   "tipo": "VC",
+   "pais": "Brasil"
+  },
+  "Enseada": {
+   "tipo": "Family office",
+   "pais": "Brasil"
+  },
+  "Reserva Investments": {
+   "tipo": "VC",
+   "pais": "Brasil"
+  },
+  "Endeavor Brasil": {
+   "tipo": "Aceleradora",
+   "pais": "Brasil"
+  },
+  "Verve": {
+   "tipo": "VC",
+   "pais": "Brasil"
+  },
+  "Randon Ventures": {
+   "tipo": "CVC",
+   "pais": "Brasil"
+  },
+  "Polaris Investimentos": {
+   "tipo": "Gestora",
+   "pais": "Brasil"
+  },
+  "Urca Angels": {
+   "tipo": "Anjo",
+   "pais": "Brasil"
+  },
+  "Westwood Capital": {
+   "tipo": "VC",
+   "pais": "Brasil"
+  },
+  "Hiker Ventures": {
+   "tipo": "VC",
+   "pais": "Brasil"
+  },
+  "YvY Capital": {
+   "tipo": "Gestora",
+   "pais": "Brasil"
+  },
+  "Rise Ventures": {
+   "tipo": "VC",
+   "pais": "Brasil"
+  },
+  "Irongrey": {
+   "tipo": "VC",
+   "pais": "EUA"
+  },
+  "Wayra Brasil": {
+   "tipo": "CVC",
+   "pais": "Brasil"
+  },
+  "AXA IM Alts": {
+   "tipo": "Gestora",
+   "pais": "França"
+  },
+  "Crestone": {
+   "tipo": "VC",
+   "pais": "Brasil"
+  },
+  "ARC Capital": {
+   "tipo": "Gestora",
+   "pais": "Brasil"
+  },
+  "Altitude Ventures": {
+   "tipo": "VC",
+   "pais": "Brasil"
+  },
+  "Niu Ventures": {
+   "tipo": "VC",
+   "pais": "Brasil"
+  },
+  "Seedstars": {
+   "tipo": "VC",
+   "pais": "Suíça"
+  },
+  "Exit North Ventures": {
+   "tipo": "VC",
+   "pais": "Brasil"
+  },
+  "Village Global": {
+   "tipo": "VC",
+   "pais": "EUA"
+  },
+  "Worldbuild.vc": {
+   "tipo": "VC",
+   "pais": "EUA"
+  },
+  "Betaworks": {
+   "tipo": "VC",
+   "pais": "EUA"
+  },
+  "Terracotta Ventures": {
+   "tipo": "VC",
+   "pais": "Brasil"
+  },
+  "Potato Valley Ventures": {
+   "tipo": "VC",
+   "pais": "Brasil"
+  },
+  "FEBA Capital": {
+   "tipo": "VC",
+   "pais": "Brasil"
+  },
+  "Aggir Ventures": {
+   "tipo": "VC",
+   "pais": "Brasil"
+  },
+  "Bessemer Venture Partners": {
+   "tipo": "VC",
+   "pais": "EUA"
+  },
+  "QuantumLight": {
+   "tipo": "VC",
+   "pais": "Reino Unido"
+  },
+  "Newtopia": {
    "tipo": "VC",
    "pais": "Brasil"
   }
