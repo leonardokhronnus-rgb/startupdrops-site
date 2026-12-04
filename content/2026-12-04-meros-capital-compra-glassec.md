@@ -1,6 +1,7 @@
 ---
-titulo: "Meros Capital, de ex-sócios da H.I.G., estreia comprando 100% da Glassec, fabricante de vidros para prédios de alto padrão"
+titulo: "Meros Capital, de ex-sócios da H.I.G., compra a Glassec"
 linha_fina: "A empresa, que fatura pouco mais de R$ 100 milhões e tem caixa líquido, pertencia à americana Apogee, que deixou o Brasil. O valor não foi divulgado."
+slug: meros-capital-ex-socios-h-i-g-estreia-comprando-100-glassec
 editoria: rodadas
 data: 2026-12-04 07:05
 setor: M&A

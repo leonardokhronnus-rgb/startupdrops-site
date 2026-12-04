@@ -1,6 +1,7 @@
 ---
-titulo: "KonaSense, do fundador da Tempest, capta US$ 6,3 milhões para controlar o que funcionários e agentes fazem com IA"
+titulo: "KonaSense, do fundador da Tempest, capta US$ 6,3 milhões"
 linha_fina: "A rodada de US$ 5 milhões foi liderada pela 14B, com Google AI Future Fund e Monashees. Cristiano Lincoln Mattos vendeu a Tempest para a Embraer em 2020."
+slug: konasense-fundador-tempest-capta-6-3-milhoes-controlar
 editoria: rodadas
 data: 2026-12-04 07:45
 setor: Cibersegurança

@@ -1,6 +1,7 @@
 ---
-titulo: "Microsoft investe na Model ML, startup de agentes de IA para bancos que vale US$ 1,5 bilhão 18 meses após sair do anonimato"
+titulo: "Microsoft investe na Model ML, de agentes de IA para bancos"
 linha_fina: "O aporte do M12, fundo de venture da Microsoft, vem duas semanas depois de uma Série B de US$ 250 milhões liderada pela General Atlantic e pela QED. A receita recorrente cresceu 12 vezes em um ano."
+slug: microsoft-investe-model-ml-startup-agentes-ia-bancos-vale-1
 editoria: rodadas
 data: 2026-12-04 07:30
 setor: Inteligência artificial

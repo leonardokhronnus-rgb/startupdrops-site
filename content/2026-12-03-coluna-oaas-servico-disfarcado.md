@@ -2,7 +2,6 @@
 titulo: 'OaaS: muitas vezes, é prestação de serviço disfarçada de software'
 linha_fina: Vender resultado em vez de licença virou a moda das startups de IA. O modelo pode ser ótimo, mas quando o resultado é entregue por gente, a empresa é uma prestadora de serviços, e precisa ser avaliada como tal.
 imagem: /static/img/drops/2026-12-03-coluna-oaas-servico-disfarcado.jpg
-posicao: lateral-2
 credito_imagem: "Foto: Reprodução"
 editoria: artigos
 formato: coluna

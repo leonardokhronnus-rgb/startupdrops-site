@@ -1,6 +1,7 @@
 ---
-titulo: "Ozav capta R$ 18 milhões com a SaaSholic para oferecer stablecoins como serviço e bancar a licença no Banco Central"
+titulo: "Ozav, de stablecoins para empresas, capta R$ 18 milhões com a SaaSholic"
 linha_fina: "Metade do seed vai para o capital regulatório exigido de intermediários de ativos digitais. A startup tem 164 clientes e começou a faturar em janeiro."
+slug: ozav-capta-18-milhoes-a-saasholic-oferecer-stablecoins-como
 editoria: rodadas
 data: 2026-12-04 07:10
 setor: Fintech

@@ -209,7 +209,7 @@ def load_drops():
             "credito_imagem": meta.get("credito_imagem") or ("Ilustração StartupDrops" if meta.get("imagem") else ""),
             "fonte": meta.get("fonte"),
             "link_fonte": meta.get("link_fonte"),
-            "valor": meta.get("valor"),
+            "valor": None if re.match(r"\s*n[ãa]o\s+(divulgad|informad)", str(meta.get("valor") or ""), re.I) else meta.get("valor"),
             "empresas": meta.get("empresas") or [],
             "na_pratica": str(meta.get("na_pratica") or "").strip(),
             "destaque": bool(meta.get("destaque")),

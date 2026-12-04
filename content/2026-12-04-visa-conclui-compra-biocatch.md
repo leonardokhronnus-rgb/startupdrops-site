@@ -1,6 +1,7 @@
 ---
-titulo: "Visa conclui a compra da BioCatch, de antifraude por comportamento, por US$ 2,4 bilhões"
+titulo: "Visa conclui compra da BioCatch por US$ 2,4 bilhões"
 linha_fina: "A empresa israelense, controlada pela Permira, identifica golpistas pelo jeito de digitar, tocar na tela e segurar o celular. Mais de 400 instituições financeiras usam a tecnologia."
+slug: visa-conclui-a-compra-biocatch-antifraude-comportamento-2-4
 editoria: rodadas
 data: 2026-12-04 08:00
 setor: M&A

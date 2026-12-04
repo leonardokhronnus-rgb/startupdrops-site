@@ -1,6 +1,7 @@
 ---
-titulo: "Gama Fund, do Google com a Monashees, escolhe as quatro primeiras startups brasileiras de IA que vai investir"
+titulo: "Fundo do Google com a Monashees escolhe suas primeiras quatro startups de IA"
 linha_fina: "O fundo de US$ 10 milhões coloca até US$ 2 milhões em cada empresa, além de créditos de nuvem e acesso antecipado aos modelos do Google DeepMind. Foram mais de 1.200 inscritas."
+slug: gama-fund-google-a-monashees-escolhe-quatro-primeiras
 editoria: rodadas
 data: 2026-12-04 07:25
 setor: Inteligência artificial

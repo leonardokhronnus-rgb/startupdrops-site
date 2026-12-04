@@ -1,6 +1,7 @@
 ---
-titulo: "Aikido Security capta US$ 370 milhões a US$ 4 bilhões numa rodada que ela nem precisava fazer"
+titulo: "Aikido Security capta US$ 370 milhões e passa a valer US$ 4 bilhões"
 linha_fina: "A startup belga de segurança de software recebeu uma Série C antecipada liderada pela PSG. A receita quintuplicou desde a rodada anterior."
+slug: aikido-security-capta-370-milhoes-a-4-bilhoes-numa-rodada
 editoria: rodadas
 data: 2026-12-04 07:15
 setor: Cibersegurança

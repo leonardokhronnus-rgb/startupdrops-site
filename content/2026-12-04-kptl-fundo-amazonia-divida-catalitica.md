@@ -1,6 +1,7 @@
 ---
-titulo: "KPTL refaz fundo para a Amazônia e troca o modelo de venture por dívida catalítica de US$ 9 milhões"
+titulo: "KPTL refaz fundo para a Amazônia com US$ 9 milhões em dívida"
 linha_fina: "O dinheiro do BID Lab e do Fundo Vale assume as primeiras perdas e deve atrair pelo menos dois dólares privados para cada dólar. Os cheques vão de US$ 100 mil a US$ 150 mil."
+slug: kptl-refaz-fundo-a-amazonia-e-troca-o-modelo-venture-divida
 editoria: rodadas
 data: 2026-12-04 07:00
 setor: Venture capital
