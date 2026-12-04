@@ -11,8 +11,8 @@ fonte: Brazil Journal
 link_fonte: https://braziljournal.com/meros-capital-compra-a-glassec-lider-em-vidros-arquitetonicos-de-alto-padrao
 empresas: [Meros Capital, Glassec, Apogee Enterprises, Viracon, H.I.G. Capital, Pulsar, Tozzini Freire, Machado Meyer]
 na_pratica: "A Glassec chegou ao fundo por um caminho comum e pouco falado: o carve-out, quando uma multinacional decide sair de um país e vende a operação local. Para o comprador, costuma ser um bom negócio, porque o vendedor quer sair e a empresa já tem gestão e processos. Se você trabalha numa operação brasileira de um grupo estrangeiro em revisão estratégica, fique atento: pode ser a hora de montar um management buyout com um fundo."
-imagem: /static/img/drops/2026-12-04-meros-capital-compra-glassec.jpg
-credito_imagem: "Foto: Reprodução"
+imagem: /static/img/drops/2026-12-04-meros-capital-compra-glassec-v2.jpg
+credito_imagem: "Ilustração StartupDrops"
 ---
 A Meros Capital, gestora de private equity criada por Rodrigo Feitosa e Felipe Franco depois de cerca de dez anos na H.I.G. Capital, fez sua primeira aquisição: comprou 100% da Glassec, fabricante de vidros arquitetônicos de alto desempenho e líder no segmento de prédios de alto padrão no Brasil. O valor não foi divulgado. A informação é do Brazil Journal.
 
