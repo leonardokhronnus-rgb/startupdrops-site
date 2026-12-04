@@ -27,7 +27,7 @@
       </div>
       {% endif %}
       {% if d.na_pratica %}<div class="insight-strip"><span class="insight-icon">✳︎</span><div><b>INSIGHT</b><p>{{ d.na_pratica }}</p></div></div>{% endif %}
-      {% if d.empresas %}<div class="cos">{% for c in d.empresas %}<span>{{ c }}</span>{% endfor %}</div>{% endif %}
+      {% if d.empresas %}<div class="cos">{% for c in d.empresas %}{% set h = inv_href.get(c | lower) %}{% if h %}<a href="{{ h }}">{{ c }}</a>{% else %}<span>{{ c }}</span>{% endif %}{% endfor %}</div>{% endif %}
       {% if d.patrocinado and d.link_cta %}<div class="cta-box">{% if d.logo %}<span class="cta-logo"><img src="{{ d.logo }}" alt="{{ d.patrocinador }}"></span>{% endif %}<div class="cta-txt"><b>{{ d.texto_cta }}</b><p>Conheça a {{ d.patrocinador }} em <a href="{{ d.link_cta }}" target="_blank" rel="noopener sponsored" data-umami-event="cta-patrocinado" data-umami-event-marca="{{ d.patrocinador }}">{{ d.site or d.link_cta }}</a></p></div><a class="btn-lime" href="{{ d.link_cta }}" target="_blank" rel="noopener sponsored" data-umami-event="cta-patrocinado" data-umami-event-marca="{{ d.patrocinador }}">FALE COM A {{ d.patrocinador | upper }}</a></div>{% endif %}
       {% if d.colunista %}{% set p = d.colunista %}{% set coluna = d.coluna %}{% include "_colunista.html" %}<p class="colunista-mais"><a href="{{ d.coluna.href }}">Ver todos os textos da coluna {{ d.coluna.nome }} →</a></p>{% endif %}
       {% if d.leia_tambem %}<div class="leia-tambem"><b>Leia também</b>{% for x in d.leia_tambem %}<a href="{{ x.href }}">{{ x.titulo }}</a>{% endfor %}</div>{% endif %}

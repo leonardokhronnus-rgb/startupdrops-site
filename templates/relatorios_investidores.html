@@ -1,0 +1,34 @@
+{% extends "base.html" %}
+{% block desc %}Ranking dos investidores mais ativos em startups: quem mais investiu no mês e no histórico, com volume das rodadas e perfil de cada fundo.{% endblock %}
+{% block og %}<link rel="stylesheet" href="/static/relatorios.css?v={{ rl_css_v }}"><link rel="stylesheet" href="/static/perfis.css?v=3">{% endblock %}
+{% block intro %}
+<section class="intro compact"><div class="wrap"><div><div class="eyebrow">RELATÓRIOS · INVESTIDORES</div><h1>Os investidores <em>mais ativos.</em></h1></div>
+<p class="intro-desc">Quem mais investiu em startups no mês e no histórico, a partir das rodadas que o StartupDrops noticia. Clique no fundo para ver tese, contato e portfólio.</p></div></section>
+{% endblock %}
+{% block main %}
+<div class="rk-tabs" role="tablist">{% for x in periodos[:3] %}<button type="button" role="tab" data-p="{{ x.id }}"{% if loop.first %} class="on"{% endif %}>{{ x.nome }}</button>{% endfor %}<button type="button" role="tab" data-p="hist">Histórico</button></div>
+{% for x in periodos[:3] + [hist] %}
+<section class="rk-panel" data-p="{{ x.id }}"{% if not loop.first %} hidden{% endif %}>
+  <div class="pf-stats">
+    <div class="pf-stat lime"><b>{{ x.total }}</b><span>Investido {{ "no total" if x.id == "hist" else "em " ~ x.nome.split(" ")[0] | lower }}</span></div>
+    <div class="pf-stat"><b>{{ x.rodadas }}</b><span>Rodadas</span></div>
+    <div class="pf-stat"><b>{{ x.lista | length }}</b><span>Investidores ativos</span></div>
+  </div>
+  {% if x.lista %}<h2 class="rk-h">{{ "Mais ativos de " ~ x.nome if x.id != "hist" else "Ranking histórico" }}</h2>
+  <div class="rk-list">{% for r in x.lista[:(10 if x.id != "hist" else 500)] %}
+    <a class="rk-row{% if loop.index <= 3 %} top{% endif %}" href="{{ r.p.href }}" data-o="{{ 'br' if r.p.pais == 'Brasil' else 'ex' }}"><span class="pos">{{ loop.index }}</span>
+    <div class="nm"><b>{{ r.p.nome }}</b><small>{{ r.empresas[:3] | join(", ") }}{% if r.empresas | length > 3 %} e mais {{ r.empresas | length - 3 }}{% endif %}</small></div>
+    <span class="vol">{{ r.vol_fmt }}</span><span class="n"><b>{{ r.n }}</b>{{ "rodada" if r.n == 1 else "rodadas" }}</span></a>
+  {% endfor %}</div>
+  {% if x.id != "hist" and x.lista | length > 10 %}<button type="button" class="rk-more" data-goto="hist">Ver o ranking completo →</button>{% endif %}
+  {% else %}<p class="rl-note">Ainda não há rodadas com investidores divulgados neste mês.</p>{% endif %}
+</section>{% endfor %}
+<p class="pf-note" style="margin:22px 0 26px">O ranking conta as rodadas em que o investidor aparece nas matérias do StartupDrops. O volume é o tamanho total dessas rodadas, não a parte de cada fundo. Valores em reais convertidos para dólar.</p>
+<div class="rl-full"><div><b>Quer a base completa de investidores?</b><p>Todos os deals, coinvestimentos, valuations e múltiplos de cada fundo, com histórico.</p></div><a class="rl-btn" href="mailto:{{ site.contato_email }}?subject=Base%20de%20investidores" data-umami-event="base-investidores-contato">ENTRE EM CONTATO</a></div>
+{% endblock %}
+{% block scripts %}<script>
+(function(){var tabs=[].slice.call(document.querySelectorAll('.rk-tabs button')),ps=[].slice.call(document.querySelectorAll('.rk-panel'));
+function show(id){tabs.forEach(function(t){t.classList.toggle('on',t.dataset.p===id)});ps.forEach(function(p){p.hidden=p.dataset.p!==id})}
+tabs.forEach(function(t){t.addEventListener('click',function(){show(t.dataset.p)})});
+[].slice.call(document.querySelectorAll('.rk-more')).forEach(function(b){b.addEventListener('click',function(){show(b.dataset.goto);window.scrollTo({top:0,behavior:'smooth'})})});})();
+</script>{% endblock %}

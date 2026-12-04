@@ -1,0 +1,33 @@
+{% extends "base.html" %}
+{% block robots %}{% if p.noindex %}noindex, follow{% else %}max-image-preview:large{% endif %}{% endblock %}
+{% block desc %}{{ p.nome }} aparece em {{ p.n }} {{ "rodada" if p.n == 1 else "rodadas" }} no StartupDrops{% if p.rodadas %}: {{ p.rodadas[:3] | map(attribute="empresa") | join(", ") }}{% endif %}. Tese, estágios, contato e portfólio.{% endblock %}
+{% block og %}<link rel="stylesheet" href="/static/perfis.css?v=2"><link rel="stylesheet" href="/static/relatorios.css">{% endblock %}
+{% block intro %}
+<section class="intro compact"><div class="wrap"><div><div class="eyebrow"><a href="/relatorios/investidores/" style="color:inherit;text-decoration:none">RANKING DE INVESTIDORES</a></div><h1>{{ p.nome }}<em>.</em></h1>
+<div class="pf-head">{% if p.tipo %}<span class="pf-chip">{{ p.tipo }}</span>{% endif %}{% if p.pais %}<span class="pf-chip">{{ p.pais }}</span>{% endif %}{% if p.estagios %}<span class="pf-chip">{{ p.estagios }}</span>{% endif %}</div></div>
+<p class="intro-desc">Em quem a {{ p.nome }} investiu, em quais setores, com quem e como falar com o fundo.</p></div></section>
+{% endblock %}
+{% block main %}
+<div class="pf-stats">
+  <div class="pf-stat lime"><b>{{ p.n }}</b><span>{{ "Rodada" if p.n == 1 else "Rodadas" }} no StartupDrops</span></div>
+  <div class="pf-stat"><b>{{ p.total }}</b><span>Volume das rodadas</span></div>
+  <div class="pf-stat"><b>{{ p.estagio_comum or (p.setores_base[0][0] if p.setores_base else "—") }}</b><span>{{ "Estágio mais comum" if p.estagio_comum else "Setor principal" }}</span></div>
+</div>
+{% if p.tese or p.setores %}<section class="pf-sec"><h2>Tese</h2>{% if p.tese %}<p class="pf-p">{{ p.tese }}</p>{% endif %}
+{% if p.setores %}<p class="pf-p"><b>Setores:</b> {{ p.setores }}</p>{% endif %}</section>{% endif %}
+{% if p.site or p.pitch or p.email or p.linkedin or p.contato %}<section class="pf-sec"><h2>Como falar com o fundo</h2><div class="pf-contact">
+{% if p.pitch %}<a class="main" href="{{ p.pitch }}" target="_blank" rel="noopener" data-umami-event="investidor-pitch">Enviar pitch →</a>{% endif %}
+{% if p.email %}<a href="mailto:{{ p.email }}" data-umami-event="investidor-email">{{ p.email }}</a>{% endif %}
+{% if p.contato %}<a href="{{ p.contato }}" target="_blank" rel="noopener" data-umami-event="investidor-contato">Página de contato</a>{% endif %}
+{% if p.site %}<a href="{{ p.site }}" target="_blank" rel="noopener" data-umami-event="investidor-site">Site do fundo</a>{% endif %}
+{% if p.linkedin %}<a href="{{ p.linkedin }}" target="_blank" rel="noopener" data-umami-event="investidor-linkedin">LinkedIn</a>{% endif %}
+</div>{% if not p.pitch %}<p class="pf-note">{% if p.email or p.contato %}O fundo não divulga um formulário de pitch. Use o contato acima ou peça a indicação de um fundador investido.{% else %}O caminho mais comum é a indicação de um fundador investido, que você encontra no portfólio abaixo.{% endif %}</p>{% endif %}</section>{% endif %}
+<section class="pf-sec"><h2>Rodadas no StartupDrops</h2><ul class="pf-tl">
+{% for r in p.rodadas %}<li><div class="d">{{ r.data[8:10] }}/{{ r.data[5:7] }}/{{ r.data[:4] }}{% if r.tipo == "Fundo" %} · Fundo{% elif r.estagio %} · {{ r.estagio }}{% endif %}{% if r.setor %} · {{ r.setor }}{% endif %}</div>
+<div class="t">{{ r.empresa }}{% if r.valor and r.valor != "Não divulgado" %} <em>{{ r.valor }}</em>{% endif %}</div>
+<a class="lk" href="{{ r.link }}">Ler a matéria →</a></li>{% endfor %}
+</ul></section>
+{% if p.coinv %}<section class="pf-sec"><h2>Investe junto com</h2><div class="pf-tags">{% for i in p.coinv %}<a href="{{ i.href }}">{{ i.nome }}{% if i.vezes > 1 %}<span class="n">{{ i.vezes }}x</span>{% endif %}</a>{% endfor %}</div></section>{% endif %}
+<p class="pf-note" style="margin:-10px 0 30px">Rodadas extraídas das matérias do StartupDrops{% if p.tese %}; perfil pesquisado em {{ pesquisado_em[8:10] }}/{{ pesquisado_em[5:7] }}/{{ pesquisado_em[:4] }} nas fontes públicas do fundo{% endif %}. Viu algo errado ou é deste fundo? <a href="/contato/">Fale com a redação</a>.</p>
+<div class="pf-cta"><div><b>Quer o histórico completo?</b><p>A base completa traz todos os deals, valuations e múltiplos.</p></div><a href="mailto:{{ site.contato_email }}?subject=Acesso%20%C3%A0%20base%20completa%20de%20deals" data-umami-event="base-completa-contato">FALAR COM A GENTE</a></div>
+{% endblock %}

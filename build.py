@@ -5,6 +5,7 @@ Veja MODELO.md para o formato.
 """
 import hashlib
 import json
+import os
 import re
 import shutil
 import sys
@@ -323,6 +324,9 @@ def main():
     )
     deals_semana = [d for d in drops if d["deal_da_semana"]]
     render = lambda tpl, **kw: env.get_template(tpl).render(**{**common, **kw})
+    import perfis
+    INV, inv_mapa, inv_data = perfis.indice(slugify)
+    env.globals["inv_href"] = inv_mapa
 
     # Home
     edu_all = json.loads((ROOT / "content" / "educacao.json").read_text(encoding="utf-8")) if (ROOT / "content" / "educacao.json").exists() else {"modulos": [], "drops": []}
@@ -434,6 +438,7 @@ def main():
         write("/relatorios/radar-de-deals/", ir("/relatorios/"))
         for e in edicoes:
             write(e["href"], ir(f"/relatorios/?abrir={e['slug']}"))
+    inv_urls = perfis.gerar(INV, inv_data, drops, render, write)
     write("/busca/", render("busca.html", active=None, title="Busca"))
     write("/busca.json", json.dumps([{"t": d["titulo"], "f": d["linha_fina"], "k": d["kicker"], "u": d["href"],
                                       "d": d["data_curta"]} for d in drops], ensure_ascii=False))
@@ -471,7 +476,7 @@ def main():
     write("/feed.xml", f'<?xml version="1.0" encoding="UTF-8"?><rss version="2.0"><channel><title>{config.SITE["name"]}</title>'
           f"<link>{base}/</link><description>{escape(config.SITE['tagline'])}</description><language>pt-br</language>{items}</channel></rss>")
     hoje_iso = now.strftime("%Y-%m-%d")
-    urls_estaticas = ["/", "/noticias/", "/deal-da-semana/", "/educacao/", "/relatorios/", "/relatorios/base-de-deals/", "/sobre/", "/expediente/", "/anuncie/", "/privacidade/", "/contato/", "/termos/", "/cookies/"] + [f"/{k}/" for k in config.EDITORIAS]
+    urls_estaticas = ["/", "/noticias/", "/deal-da-semana/", "/educacao/", "/relatorios/", "/relatorios/base-de-deals/", "/sobre/", "/expediente/", "/anuncie/", "/privacidade/", "/contato/", "/termos/", "/cookies/"] + [f"/{k}/" for k in config.EDITORIAS] + inv_urls
     sitemap_itens = [(u, hoje_iso) for u in urls_estaticas] + [(d["href"], d["dt"].strftime("%Y-%m-%d")) for d in todos]
     write("/sitemap.xml", '<?xml version="1.0" encoding="UTF-8"?><urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">'
           + "".join(f"<url><loc>{base}{u}</loc><lastmod>{lm}</lastmod></url>" for u, lm in sitemap_itens) + "</urlset>")
