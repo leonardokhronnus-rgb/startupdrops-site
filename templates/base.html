@@ -20,7 +20,7 @@
 <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="/static/style.css?v={{ css_v }}">
 <link rel="icon" href="/favicon.ico" sizes="48x48"><link rel="icon" type="image/png" sizes="48x48" href="/static/img/favicon-48.png"><link rel="icon" type="image/png" sizes="96x96" href="/static/img/favicon-96.png"><link rel="icon" type="image/png" sizes="144x144" href="/static/img/favicon-144.png"><link rel="apple-touch-icon" href="/static/img/icon-180.png">
-{% block schema %}{% if active=='home' %}<script type="application/ld+json">{{ {"@context":"https://schema.org","@graph":[{"@type":"WebSite","@id":site.url+"/#website","url":site.url+"/","name":site.name,"alternateName":"StartupDrops","inLanguage":"pt-BR","publisher":{"@id":site.url+"/#org"}},{"@type":"Organization","@id":site.url+"/#org","name":site.name,"url":site.url+"/","logo":{"@type":"ImageObject","url":site.url+"/static/img/favicon-144.png","width":144,"height":144}}]} | tojson }}</script>{% endif %}{% endblock %}
+{% block schema %}{% if active=='home' %}<script type="application/ld+json">{{ {"@context":"https://schema.org","@graph":[{"@type":"WebSite","@id":site.url+"/#website","url":site.url+"/","name":site.name,"alternateName":"StartupDrops","inLanguage":"pt-BR","publisher":{"@id":site.url+"/#org"}},{"@type":"Organization","@id":site.url+"/#org","name":site.name,"url":site.url+"/","logo":{"@type":"ImageObject","url":site.url+"/static/img/favicon-144.png","width":144,"height":144},"sameAs":([site.linkedin, site.instagram]|select|list)}]} | tojson }}</script>{% endif %}{% endblock %}
 </head>
 <body>
 <header class="header"><div class="wrap header-inner">
@@ -52,7 +52,7 @@
     <div><img class="brand-logo" src="/static/img/logo.png" alt="StartupDrops" width="205" height="56"><p>{{ site.tagline }}</p></div>
     <div class="footer-cols">
       <div class="fcol"><h4>Editorias</h4>{% for k, ed in editorias.items() %}<a href="/{{ k }}/">{{ ed.nome }}</a>{% endfor %}<a href="/educacao/">Educação</a><a href="/relatorios/">Relatórios</a></div>
-      <div class="fcol"><h4>Institucional</h4><a href="/anuncie/">Anuncie Aqui</a><a href="/contato/">Fale Conosco</a><a href="/sobre/">Sobre Nós</a><a href="/expediente/">Expediente</a><a href="/metodologia/">Metodologia</a>{% if site.linkedin %}<a href="{{ site.linkedin }}" target="_blank" rel="noopener">LinkedIn</a>{% endif %}</div>
+      <div class="fcol"><h4>Institucional</h4><a href="/anuncie/">Anuncie Aqui</a><a href="/contato/">Fale Conosco</a><a href="/sobre/">Sobre Nós</a><a href="/expediente/">Expediente</a><a href="/metodologia/">Metodologia</a>{% if site.linkedin %}<a href="{{ site.linkedin }}" target="_blank" rel="noopener me">LinkedIn</a>{% endif %}{% if site.instagram %}<a href="{{ site.instagram }}" target="_blank" rel="noopener me">Instagram</a>{% endif %}</div>
       <div class="fcol"><h4>Contato</h4><a href="/contato/#pauta">Envie sua pauta</a><a href="/anuncie/#media-kit">Media Kit</a><a href="https://www.google.com/preferences/source?q={{ site.url | replace('https://','') | urlencode }}" target="_blank" rel="noopener" data-umami-event="google-fonte-preferida">Fonte preferida no Google</a><a href="/privacidade/">Privacidade</a><a href="/termos/">Termos de Uso</a><a href="/cookies/">Cookies</a></div>
     </div>
   </div>

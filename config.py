@@ -6,8 +6,8 @@ SITE = {
     "slogan": "Não basta saber o que aconteceu. Entenda o que muda para você",
     "tagline": "Não basta saber o que aconteceu. Aqui você entende o que muda para o seu negócio: rodadas, aquisições, economia e as melhores ideias do mundo, com a leitura de quem vive o mercado.",
     "url": "https://startupdrops.com.br",   # troque quando o domínio estiver apontado
-    "linkedin": "",
-    "instagram": "",
+    "linkedin": "https://www.linkedin.com/company/startupdrops/",
+    "instagram": "https://www.instagram.com/startupdrops/",
     "newsletter_action": "https://buttondown.com/api/emails/embed-subscribe/startupdrops",  # vazio esconde o bloco
     "per_page": 20,
     "contato_email": "contato@startupdrops.com.br",
