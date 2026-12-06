@@ -353,7 +353,7 @@
   "data": "2026-11-27",
   "empresa": "Avra",
   "tipo": "Rodada",
-  "estagio": "",
+  "estagio": "Seed",
   "setor": "IA",
   "pais": "Brasil",
   "valor": "US$ 6 mi",
@@ -2072,20 +2072,6 @@
   "fonte": "Startupi"
  },
  {
-  "data": "2026-04-02",
-  "empresa": "Hero Seguros",
-  "tipo": "Rodada",
-  "estagio": "",
-  "setor": "Seguros",
-  "pais": "Brasil",
-  "valor": "R$ 35 mi",
-  "usd": 6.14,
-  "investidores": "Headline XP, Actyus",
-  "link": "https://startupi.com.br/hero-seguros-capta-r-35-milhoes/",
-  "ext": true,
-  "fonte": "Startupi"
- },
- {
   "data": "2026-04-01",
   "empresa": "Nuvidio",
   "tipo": "Rodada",
@@ -2280,20 +2266,6 @@
   "link": "https://braziljournal.com/azos-levanta-r-125-mi-com-kaszek-e-efrusy-para-crescer-seu-seguro-de-vida",
   "ext": true,
   "fonte": "Brazil Journal"
- },
- {
-  "data": "2026-03-11",
-  "empresa": "Mova",
-  "tipo": "Rodada",
-  "estagio": "",
-  "setor": "Mobilidade",
-  "pais": "Brasil",
-  "valor": "US$ 2 mi",
-  "usd": 2,
-  "investidores": "",
-  "link": "https://startupi.com.br/mova-capta-us-2-milhoes/",
-  "ext": true,
-  "fonte": "Startupi"
  },
  {
   "data": "2026-03-10",
