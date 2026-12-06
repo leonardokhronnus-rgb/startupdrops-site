@@ -1276,7 +1276,7 @@
  {
   "data": "2026-08-08",
   "empresa": "Kesh",
-  "tipo": "Rodada",
+  "tipo": "Dívida e FIDC",
   "estagio": "",
   "setor": "Fintech",
   "pais": "Brasil",
@@ -1310,7 +1310,7 @@
   "pais": "Brasil",
   "valor": "R$ 1,3 mi",
   "usd": 0.23,
-  "investidores": "Spectra Investimentos",
+  "investidores": "Spectra Investments, Anton Osika, Liana Selles, Fernando Montera, José Gerardo Carrero",
   "link": "https://startups.com.br/negocios/plinq-capta-r-13m-para-lancar-app-de-seguranca-para-mulheres/",
   "ext": true,
   "fonte": "Startups.com.br"
@@ -2236,20 +2236,6 @@
   "usd": 0.18,
   "investidores": "Triaxis, Crescera Capital",
   "link": "https://startups.com.br/negocios/rodada-de-investimento/startup-pernambucana-de-crm-recebe-1o-investimento-do-fip-nordeste/",
-  "ext": true,
-  "fonte": "Startups"
- },
- {
-  "data": "2026-03-11",
-  "empresa": "Plinq",
-  "tipo": "Rodada",
-  "estagio": "",
-  "setor": "Outros",
-  "pais": "Brasil",
-  "valor": "Não divulgado",
-  "usd": null,
-  "investidores": "Anton Osika",
-  "link": "https://startups.com.br/negocios/femtech/ceo-da-lovable-faz-1o-aporte-no-brasil-em-startup-de-seguranca-para-mulheres/",
   "ext": true,
   "fonte": "Startups"
  },
