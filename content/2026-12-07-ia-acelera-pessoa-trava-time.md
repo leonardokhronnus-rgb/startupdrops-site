@@ -10,7 +10,8 @@ fonte: Harvard Business Review (Ron Friedman)
 link_fonte: https://hbr.org/2026/12/ai-makes-individuals-faster-but-teams-slower
 empresas: [Harvard Business Review]
 na_pratica: "Na próxima reunião de time, peça que cada pessoa traga o prompt que mais economizou tempo dela no último mês e monte um documento compartilhado com eles. Em paralelo, escolha um indicador de time, como o tempo entre o pedido do cliente e a entrega, e acompanhe-o por um mês. Se ele não melhorar enquanto o uso de IA cresce, o ganho está ficando no individual."
-rascunho: true
+imagem: /static/img/drops/2026-12-07-ia-acelera-pessoa-trava-time.jpg
+credito_imagem: "Imagem: Reprodução"
 ---
 A promessa da IA no trabalho é simples: cada pessoa faz mais em menos tempo. E, olhando para cada pessoa isoladamente, ela está sendo cumprida. O problema aparece quando se olha para o time.
 
