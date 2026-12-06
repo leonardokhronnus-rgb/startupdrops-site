@@ -456,6 +456,7 @@ def main():
     write("/anuncie/", render("anuncie.html", active="anuncie", title="Anuncie"))
     write("/contato/", render("contato.html", active=None, title="Fale conosco"))
     write("/termos/", render("termos.html", active=None, title="Termos de uso"))
+    write("/metodologia/", render("metodologia.html", active="sobre", title="Metodologia"))
     write("/cookies/", render("cookies.html", active=None, title="Política de cookies"))
     write("/404.html", render("404.html", active=None, title="Página não encontrada"))
 
@@ -478,7 +479,7 @@ def main():
     write("/feed.xml", f'<?xml version="1.0" encoding="UTF-8"?><rss version="2.0"><channel><title>{config.SITE["name"]}</title>'
           f"<link>{base}/</link><description>{escape(config.SITE['tagline'])}</description><language>pt-br</language>{items}</channel></rss>")
     hoje_iso = now.strftime("%Y-%m-%d")
-    urls_estaticas = ["/", "/noticias/", "/deal-da-semana/", "/educacao/", "/relatorios/", "/relatorios/base-de-deals/", "/sobre/", "/expediente/", "/anuncie/", "/privacidade/", "/contato/", "/termos/", "/cookies/"] + [f"/{k}/" for k in config.EDITORIAS] + inv_urls
+    urls_estaticas = ["/", "/noticias/", "/deal-da-semana/", "/educacao/", "/relatorios/", "/relatorios/base-de-deals/", "/sobre/", "/expediente/", "/metodologia/", "/anuncie/", "/privacidade/", "/contato/", "/termos/", "/cookies/"] + [f"/{k}/" for k in config.EDITORIAS] + inv_urls
     sitemap_itens = [(u, hoje_iso) for u in urls_estaticas] + [(d["href"], d["dt"].strftime("%Y-%m-%d")) for d in todos]
     write("/sitemap.xml", '<?xml version="1.0" encoding="UTF-8"?><urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">'
           + "".join(f"<url><loc>{base}{u}</loc><lastmod>{lm}</lastmod></url>" for u, lm in sitemap_itens) + "</urlset>")
