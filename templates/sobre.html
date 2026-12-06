@@ -6,6 +6,7 @@
   <p>Todo dia escolhemos, entre dezenas de veículos e publicações do Brasil e do mundo, o que muda alguma decisão de quem toca uma empresa, e escrevemos do nosso jeito, sempre com crédito e link para quem apurou.</p>
   <ul>{% for k, ed in editorias.items() %}<li><strong>{{ ed.nome }}:</strong> {{ ed.descricao }}</li>{% endfor %}</ul>
   <p>Viu algo errado ou tem uma pauta? Escreva para <a href="mailto:{{ site.redacao_email }}">{{ site.redacao_email }}</a>.</p>
+  {% if site.linkedin or site.instagram %}<p>Acompanhe também no {% if site.linkedin %}<a href="{{ site.linkedin }}" target="_blank" rel="noopener me">LinkedIn</a>{% endif %}{% if site.linkedin and site.instagram %} e no {% endif %}{% if site.instagram %}<a href="{{ site.instagram }}" target="_blank" rel="noopener me">Instagram</a>{% endif %}.</p>{% endif %}
   <p>O {{ site.name }} é publicado pela {{ site.responsavel }}, CNPJ {{ site.cnpj }}.</p>
 </article>{% include "_sidebar.html" %}</div>
 {% endblock %}

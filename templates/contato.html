@@ -17,6 +17,8 @@
   <p>A decisão de publicar é da redação e segue critério editorial. Pauta não é anúncio: se você quer divulgar sua marca, veja <a href="/anuncie/">Anuncie Aqui</a>.</p>
   <h2>Correções</h2>
   <p>Viu um erro em alguma matéria? Mande o link e o que está errado. Corrigimos e registramos a correção no próprio texto.</p>
+  {% if site.linkedin or site.instagram %}<h2>Redes sociais</h2>
+  <p>Também respondemos por mensagem no {% if site.linkedin %}<a href="{{ site.linkedin }}" target="_blank" rel="noopener me">LinkedIn</a>{% endif %}{% if site.linkedin and site.instagram %} e no {% endif %}{% if site.instagram %}<a href="{{ site.instagram }}" target="_blank" rel="noopener me">Instagram</a>{% endif %}, mas pautas e correções chegam mais rápido por e-mail.</p>{% endif %}
   <h2>Quem publica</h2>
   <p>O {{ site.name }} é publicado pela {{ site.responsavel }}, CNPJ {{ site.cnpj }}, {{ site.endereco }}.</p>
 </article>{% include "_sidebar.html" %}</div>
