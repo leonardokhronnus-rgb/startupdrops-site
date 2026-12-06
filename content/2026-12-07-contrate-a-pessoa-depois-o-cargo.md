@@ -11,7 +11,7 @@ link_fonte: https://www.a16z.news/p/upside-down-hiring
 empresas: [a16z, Cursor, Dropbox, OpenAI, Stripe, Figma]
 na_pratica: "Esta semana, liste as cinco melhores pessoas com quem você já trabalhou ou que admira no seu mercado, independentemente de haver vaga aberta. Para cada uma, escreva em uma linha o que ela resolveria na empresa hoje. Converse com pelo menos duas. Se uma delas topar, desenhe a função a partir do que ela faz de melhor, e não do organograma que você tinha planejado."
 imagem: /static/img/drops/2026-12-07-contrate-a-pessoa-depois-o-cargo.jpg
-credito_imagem: "Imagem: Pixabay"
+credito_imagem: "Imagem: Reprodução"
 ---
 O processo de contratação padrão de uma startup segue uma ordem conhecida. Alguém identifica uma necessidade, escreve a descrição da vaga com missão, entregas esperadas e competências, abre o processo, entrevista candidatos e escolhe quem melhor se encaixa no que foi escrito. Entre a necessidade e a pessoa sentada na cadeira, costumam passar de três a nove meses.
 
