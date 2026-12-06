@@ -10,7 +10,8 @@ fonte: Y Combinator (Charlie Warren)
 link_fonte: https://www.ycombinator.com/library/Rk-how-to-build-an-ai-native-services-company
 empresas: [Y Combinator, Panacea, General Legal]
 na_pratica: "Passe a sua ideia pelos quatro filtros da YC: o cliente já terceiriza esse trabalho? A maior parte das etapas dispensa julgamento humano? O trabalho é difícil o bastante para exigir IA e gente juntas? Existe regulação que dificulta a entrada de concorrentes? Se a resposta for sim para os quatro, monte o P&L do piloto com três linhas de custo (modelo, infraestrutura e horas humanas) e acompanhe cada uma mês a mês."
-rascunho: true
+imagem: /static/img/drops/2026-12-09-servicos-nativos-em-ia.jpg
+credito_imagem: "Foto: Divulgação/Y Combinator"
 ---
 Nos últimos anos, quase toda startup de IA vendia ferramenta: um software que o cliente usa para fazer o próprio trabalho mais rápido. A Y Combinator, aceleradora do Vale do Silício que já apoiou Airbnb, Stripe e Rappi, vem defendendo outro caminho, que ganhou espaço na lista de pedidos de startups da própria aceleradora em 2026: em vez de vender a ferramenta, vender o serviço pronto, com a IA fazendo a maior parte do trabalho por trás.
 
