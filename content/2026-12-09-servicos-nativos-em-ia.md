@@ -3,7 +3,7 @@ titulo: "Serviço, não software: o roteiro da YC para empresas nativas em IA"
 linha_fina: "Para a Y Combinator, algumas das maiores empresas da próxima década vão vender serviço pronto, como contabilidade ou consultoria regulatória, com a IA fazendo a maior parte do trabalho. A aceleradora diz em quais mercados isso funciona."
 editoria: artigos
 formato: leitura
-data: 2026-12-09 07:20
+data: 2026-12-06 17:40
 setor: 6 min de leitura
 simbolo: Serviços
 fonte: Y Combinator (Charlie Warren)

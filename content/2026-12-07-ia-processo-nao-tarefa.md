@@ -3,7 +3,7 @@ titulo: "IA dá resultado quando muda o processo, não a tarefa"
 linha_fina: "Experimento com 515 startups mostra que dar acesso à IA não basta. Quem aprendeu a redesenhar o fluxo de trabalho achou 44% mais usos e faturou 1,9 vez mais."
 editoria: artigos
 formato: leitura
-data: 2026-12-07 09:00
+data: 2026-12-06 17:20
 setor: 5 min de leitura
 simbolo: 1,9x
 fonte: INSEAD e Harvard Business School (Hyunjin Kim, Dahyeon Kim e Rembrand Koning)

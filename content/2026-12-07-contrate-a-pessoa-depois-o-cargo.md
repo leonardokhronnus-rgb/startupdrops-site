@@ -3,7 +3,7 @@ titulo: "Contrate a pessoa, depois invente o cargo"
 linha_fina: "Um texto da a16z defende que as startups de IA mais fortes inverteram a contratação: primeiro escolhem quem querem no time, depois desenham a função em volta dessa pessoa."
 editoria: artigos
 formato: leitura
-data: 2026-12-07 07:20
+data: 2026-12-06 16:40
 setor: 5 min de leitura
 simbolo: Talento
 fonte: a16z (Sarah Wang e Erik Torenberg)

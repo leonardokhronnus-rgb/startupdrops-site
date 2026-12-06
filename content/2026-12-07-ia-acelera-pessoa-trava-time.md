@@ -3,7 +3,7 @@ titulo: "A IA acelera a pessoa e trava o time"
 linha_fina: "Pesquisa citada na Harvard Business Review com 1.021 profissionais mostra que a IA também cria trabalho: mais material para revisar, tarefas desnecessárias e menos conversa entre colegas."
 editoria: artigos
 formato: leitura
-data: 2026-12-07 08:10
+data: 2026-12-06 17:00
 setor: 4 min de leitura
 simbolo: Workslop
 fonte: Harvard Business Review (Ron Friedman)
