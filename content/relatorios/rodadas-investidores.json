@@ -602,6 +602,20 @@
   "fonte": ""
  },
  {
+  "data": "2026-11-20",
+  "empresa": "CSD BR",
+  "tipo": "Rodada",
+  "estagio": "",
+  "setor": "Infraestrutura financeira",
+  "pais": "Brasil",
+  "valor": "Não divulgado",
+  "usd": null,
+  "investidores": "IFC",
+  "link": "https://app.dealroom.co/news/note/world-bank-s-ifc-takes-stake-in-brazil-s-csd-br-as-b3-rivals-circle",
+  "ext": true,
+  "fonte": "Dealroom"
+ },
+ {
   "data": "2026-11-17",
   "empresa": "Avenia",
   "tipo": "Rodada",
@@ -882,6 +896,20 @@
   "fonte": ""
  },
  {
+  "data": "2026-11-03",
+  "empresa": "Omni",
+  "tipo": "Rodada",
+  "estagio": "",
+  "setor": "Saúde",
+  "pais": "Brasil",
+  "valor": "Não divulgado",
+  "usd": null,
+  "investidores": "ACNext, GreenRock, Enseada",
+  "link": "https://braziljournal.com/omni-faz-rodada-para-dobrar-seu-seguro-de-medicamentos",
+  "ext": true,
+  "fonte": "Brazil Journal"
+ },
+ {
   "data": "2026-10-31",
   "empresa": "Klubi",
   "tipo": "Rodada",
@@ -894,6 +922,20 @@
   "link": "https://www.bloomberglinea.com.br/startups/rodadas-da-semana-kalshi-capta-us-1-bilhao-e-chega-a-us-40-bi-de-valuation/",
   "ext": true,
   "fonte": "Bloomberg Línea Brasil"
+ },
+ {
+  "data": "2026-10-31",
+  "empresa": "Bloquo",
+  "tipo": "Rodada",
+  "estagio": "Seed",
+  "setor": "Fintech",
+  "pais": "Brasil",
+  "valor": "R$ 20 mi",
+  "usd": 3.51,
+  "investidores": "Crescera Capital, Triaxis Capital, Lattice Capital",
+  "link": "https://app.dealroom.co/news/note/brazil-s-bloquo-raises-3-67m-seed-for-stablecoin-payments-infrastructure",
+  "ext": true,
+  "fonte": "Dealroom"
  },
  {
   "data": "2026-10-27",
@@ -966,6 +1008,20 @@
   "fonte": "Startups.com.br"
  },
  {
+  "data": "2026-10-19",
+  "empresa": "Dubpay",
+  "tipo": "Rodada",
+  "estagio": "",
+  "setor": "Fintech",
+  "pais": "Brasil",
+  "valor": "US$ 2 mi",
+  "usd": 2,
+  "investidores": "",
+  "link": "https://app.dealroom.co/news/note/brazil-s-dubpay-raises-2m-launches-global-account-for-exporters",
+  "ext": true,
+  "fonte": "Dealroom"
+ },
+ {
   "data": "2026-10-14",
   "empresa": "Imersa",
   "tipo": "Rodada",
@@ -1020,6 +1076,20 @@
   "link": "https://www.bloomberglinea.com.br/startups/rodadas-da-semana-fever-capta-us-250-milhoes-e-itau-aposta-em-startup-de-ia-dos-eua/",
   "ext": true,
   "fonte": "Bloomberg Línea Brasil"
+ },
+ {
+  "data": "2026-09-25",
+  "empresa": "Stay",
+  "tipo": "Rodada",
+  "estagio": "Série A",
+  "setor": "Fintech",
+  "pais": "Brasil",
+  "valor": "R$ 30 mi",
+  "usd": 5.26,
+  "investidores": "Citrino, Norte, 17Sigma, BTV",
+  "link": "https://app.dealroom.co/news/note/brazil-s-stay-raises-5-8m-series-a-to-expand-corporate-pensions",
+  "ext": true,
+  "fonte": "Dealroom"
  },
  {
   "data": "2026-09-21",
