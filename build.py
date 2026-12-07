@@ -479,7 +479,7 @@ def main():
         ag["tipos"] = list(dict.fromkeys(x["tipo"] for x in itens))
         ag["eventos"] = [e for e in ag["eventos"] if _date.fromisoformat(e["ini"]) >= hoje_d]
         ag["atualizado_br"] = _br(ag["atualizado"])
-        write("/agenda/", render("agenda.html", active="agenda", title="Agenda de oportunidades", ag=ag))
+        write("/editais/", render("agenda.html", active="editais", title="Editais e eventos para startups", ag=ag))
     _mc = ROOT / "content" / "paginas" / "macro.json"
     if _mc.exists():
         mc = json.loads(_mc.read_text(encoding="utf-8"))

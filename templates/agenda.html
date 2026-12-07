@@ -1,5 +1,5 @@
 {% extends "base.html" %}
-{% block desc %}Agenda de oportunidades para fundadores: editais, aceleradoras, desafios e eventos de startups, com prazo e link oficial.{% endblock %}
+{% block desc %}Editais e eventos para fundadores: editais, aceleradoras, desafios e eventos de startups, com prazo e link oficial.{% endblock %}
 {% block og %}<style>
 .ag-wrap{max-width:900px}
 .ag-upd{font-size:14px;color:#5a6785;margin:0 0 18px}
@@ -25,7 +25,7 @@
 .ag-cta a{color:#b9fc01}
 @media(max-width:560px){.ag-item{grid-template-columns:72px 1fr;gap:12px}.ag-d b{font-size:22px}.ag-ev li a{flex-direction:column;gap:2px}.ag-ev span{text-align:left}}
 </style>{% endblock %}
-{% block intro %}<section class="intro compact"><div class="wrap"><div><div class="eyebrow">AGENDA</div><h1>Oportunidades <em>com prazo.</em></h1></div><p class="intro-desc">Editais, aceleradoras, desafios e eventos para fundadores, ordenados pelo prazo que fecha primeiro.</p></div></section>{% endblock %}
+{% block intro %}<section class="intro compact"><div class="wrap"><div><div class="eyebrow">EDITAIS E EVENTOS</div><h1>Editais e eventos <em>com prazo.</em></h1></div><p class="intro-desc">Editais, aceleradoras, desafios e eventos para fundadores, ordenados pelo prazo que fecha primeiro.</p></div></section>{% endblock %}
 {% block main %}
 <div class="ag-wrap">
 <p class="ag-upd">Atualizada em {{ ag.atualizado_br }}. Confira sempre as regras no link oficial antes de se inscrever.</p>
