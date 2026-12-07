@@ -3,6 +3,15 @@
  "deals": [
   {
    "data": "2026-12-07",
+   "empresa": "Suridata",
+   "tipo": "Seed",
+   "regiao": "Brasil",
+   "setor": "Healthtech",
+   "valor": "R$ 3 mi",
+   "link": "/rodadas/suridata-capta-3-milhoes-ajudar-empresas-a-cortar-o-custo/"
+  },
+  {
+   "data": "2026-12-07",
    "empresa": "Zenity",
    "tipo": "M&A",
    "regiao": "Exterior",

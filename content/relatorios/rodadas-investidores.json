@@ -1,5 +1,19 @@
 [
  {
+  "data": "2026-12-07",
+  "empresa": "Suridata",
+  "tipo": "Seed",
+  "estagio": "",
+  "setor": "Healthtech",
+  "pais": "Brasil",
+  "valor": "R$ 3 mi",
+  "usd": 0.53,
+  "investidores": "Triaxis Capital, Crescera Capital",
+  "link": "/rodadas/suridata-capta-3-milhoes-ajudar-empresas-a-cortar-o-custo/",
+  "ext": false,
+  "fonte": ""
+ },
+ {
   "data": "2026-12-04",
   "empresa": "Model ML",
   "tipo": "Rodada",

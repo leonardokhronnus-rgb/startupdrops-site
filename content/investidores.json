@@ -33,7 +33,8 @@
   "Kaszek Ventures": "Kaszek",
   "Endeavor Scale-Up Ventures": "Scale-Up Ventures",
   "Atlantico": "Atlântico",
-  "a16z": "Andreessen Horowitz"
+  "a16z": "Andreessen Horowitz",
+  "Triaxis": "Triaxis Capital"
  },
  "excluir": [
   "Family offices",
@@ -437,7 +438,7 @@
    "tipo": "VC",
    "site": "https://dgfinvestimentos.com"
   },
-  "Triaxis": {
+  "Triaxis Capital": {
    "pais": "Brasil",
    "tipo": "VC",
    "site": "https://triaxiscapital.com"
