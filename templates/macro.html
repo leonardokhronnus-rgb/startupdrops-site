@@ -48,7 +48,7 @@
 <div class="mc-wrap">
 <p class="mc-upd">Boletim Focus de {{ mc.atualizado_br }}.</p>
 <div class="mc-kpis">
- <div class="mc-k"><span>Selic hoje</span><b>{{ '%.2f'|format(mc.selic_atual)|replace('.',',') }}%</b><small>Copom decide na quarta (9)</small></div>
+ <div class="mc-k"><span>Selic hoje</span><b>{{ '%.2f'|format(mc.selic_atual)|replace('.',',') }}%</b><small>{{ mc.selic_nota }}</small></div>
  <div class="mc-k"><span>IPCA 2026</span><b>{{ '%.2f'|format(s.ipca26[-1])|replace('.',',') }}%</b><small class="neg">acima do teto de {{ '%.1f'|format(mc.teto)|replace('.',',') }}%</small></div>
  <div class="mc-k"><span>PIB 2027</span><b>{{ '%.2f'|format(s.pib27[-1])|replace('.',',') }}%</b><small class="neg">{{ '%+.2f'|format(s.pib27[-1]-s.pib27[-2])|replace('.',',') }} p.p. na semana</small></div>
  <div class="mc-k"><span>Dólar fim de 2026</span><b>R$ 5,60</b><small>estável na semana</small></div>

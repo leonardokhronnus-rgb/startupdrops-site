@@ -3,22 +3,86 @@
  "fonte": "Banco Central, Boletim Focus",
  "link_fonte": "https://www.bcb.gov.br/publicacoes/focus",
  "selic_atual": 13.75,
- "meta": 3.0, "teto": 4.5,
- "semanas": ["09/11","16/11","23/11","30/11","07/12"],
+ "meta": 3.0,
+ "teto": 4.5,
+ "semanas": [
+  "09/11",
+  "16/11",
+  "23/11",
+  "30/11",
+  "07/12"
+ ],
  "series": {
-  "ipca26": [5.22,5.11,5.15,5.17,5.18],
-  "ipca27": [4.90,5.00,5.12,5.19,5.32],
-  "pib26":  [1.75,1.72,1.70,1.70,1.70],
-  "pib27":  [1.15,1.02,1.00,0.90,0.71],
-  "selic26":[13.75,13.75,13.75,13.75,13.75],
-  "selic27":[12.50,12.75,13.00,13.00,13.00]
+  "ipca26": [
+   5.22,
+   5.11,
+   5.15,
+   5.17,
+   5.18
+  ],
+  "ipca27": [
+   4.9,
+   5.0,
+   5.12,
+   5.19,
+   5.32
+  ],
+  "pib26": [
+   1.75,
+   1.72,
+   1.7,
+   1.7,
+   1.7
+  ],
+  "pib27": [
+   1.15,
+   1.02,
+   1.0,
+   0.9,
+   0.71
+  ],
+  "selic26": [
+   13.75,
+   13.75,
+   13.75,
+   13.75,
+   13.75
+  ],
+  "selic27": [
+   12.5,
+   12.75,
+   13.0,
+   13.0,
+   13.0
+  ]
  },
  "tabela": [
-  ["IPCA", "5,18%", "5,32%", "4,02%"],
-  ["PIB", "1,70%", "0,71%", "1,60%"],
-  ["Selic (fim do ano)", "13,75%", "13,00%", "11,00%"],
-  ["Dólar (fim do ano)", "R$ 5,60", "R$ 5,50", "R$ 5,59"]
+  [
+   "IPCA",
+   "5,18%",
+   "5,32%",
+   "4,02%"
+  ],
+  [
+   "PIB",
+   "1,70%",
+   "0,71%",
+   "1,60%"
+  ],
+  [
+   "Selic (fim do ano)",
+   "13,75%",
+   "13,00%",
+   "11,00%"
+  ],
+  [
+   "Dólar (fim do ano)",
+   "R$ 5,60",
+   "R$ 5,50",
+   "R$ 5,59"
+  ]
  ],
  "leitura": "O mercado vê 2027 com crescimento perto de zero e inflação acima do teto da meta. A previsão do PIB do ano que vem caiu pela oitava semana seguida, e a de inflação subiu pela oitava. Com expectativas se afastando da meta, o espaço para cortar juros diminui: a Selic esperada para o fim de 2027 é de 13%.",
- "materia": "/economia/mercado-ja-ve-o-pib-2027-crescendo-so-0-71-vesperas-copom/"
+ "materia": "/economia/mercado-ja-ve-o-pib-2027-crescendo-so-0-71-vesperas-copom/",
+ "selic_nota": "Copom decide na quarta (9)"
 }
