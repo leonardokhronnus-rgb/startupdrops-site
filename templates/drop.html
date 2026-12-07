@@ -32,7 +32,7 @@
       {% if d.colunista %}{% set p = d.colunista %}{% set coluna = d.coluna %}{% include "_colunista.html" %}<p class="colunista-mais"><a href="{{ d.coluna.href }}">Ver todos os textos da coluna {{ d.coluna.nome }} →</a></p>{% endif %}
       {% if d.leia_tambem %}<div class="leia-tambem"><b>Leia também</b>{% for x in d.leia_tambem %}<a href="{{ x.href }}">{{ x.titulo }}</a>{% endfor %}</div>{% endif %}
       {% if d.fonte_html %}<div class="source">Com informações de {{ d.fonte_html | safe }}.</div>{% elif d.fonte %}<div class="source">Com informações de {% if d.link_fonte %}<a href="{{ d.link_fonte }}" target="_blank" rel="noopener nofollow" data-umami-event="fonte-original">{{ d.fonte }}</a>{% else %}{{ d.fonte }}{% endif %}.</div>{% endif %}
-      {% if d.editoria == 'rodadas' %}<p class="radar-selo">✳︎ Este deal entra no <a href="/relatorios/">Radar de Deals</a>, o relatório mensal de rodadas e M&A do StartupDrops.</p>{% endif %}
+      {% if d.eh_deal %}<p class="radar-selo">✳︎ Este deal entra no <a href="/relatorios/">Radar de Deals</a>, o relatório mensal de rodadas e M&A do StartupDrops.</p>{% endif %}
       {% set share_cls = "share-end" %}{% set share_label = "Compartilhar essa notícia" %}{% set share_google = false %}{% include "_share.html" %}
     </article>
     {% include "_news_end.html" %}

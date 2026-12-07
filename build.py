@@ -21,6 +21,8 @@ import config
 import og
 
 ROOT = Path(__file__).parent
+_dl = ROOT / "content" / "relatorios" / "deal-links.json"
+DEAL_LINKS = set(json.loads(_dl.read_text(encoding="utf-8"))) if _dl.exists() else set()
 OUT = ROOT / "_site"
 BRT = timezone(timedelta(hours=-3))
 MESES = ["jan", "fev", "mar", "abr", "mai", "jun", "jul", "ago", "set", "out", "nov", "dez"]
@@ -413,6 +415,7 @@ def main():
         cand.sort(key=lambda t: (t[0], t[1]), reverse=True)
         d["leia_tambem"] = [x for _, _, x in cand[:3]]
         artigos_side = [x for x in por_ed["artigos"] if x is not d][:3]
+        d["eh_deal"] = d["href"] in DEAL_LINKS
         write(d["href"], render("drop.html", active=d["editoria"], title=d["titulo"], d=d, rel=rel, artigos_side=artigos_side))
 
     for d in patrocinados:
