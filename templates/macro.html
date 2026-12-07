@@ -1,0 +1,66 @@
+{% extends "base.html" %}
+{% block desc %}Painel macro do StartupDrops: Selic, IPCA, PIB e dólar com as projeções do Boletim Focus, atualizado toda segunda.{% endblock %}
+{% macro linha(sem, a, b, la, lb, ymin, ymax, ref=none, lref='') -%}
+{%- set W=640 -%}{%- set H=240 -%}{%- set L=56 -%}{%- set R=16 -%}{%- set T=14 -%}{%- set B=36 -%}
+{%- set n = sem|length -%}
+{%- macro px(i) -%}{{ (L + i*(W-L-R)/(n-1))|round(1) }}{%- endmacro -%}
+{%- macro py(v) -%}{{ (T + (ymax-v)*(H-T-B)/(ymax-ymin))|round(1) }}{%- endmacro -%}
+<svg viewBox="0 0 {{W}} {{H}}" class="mc-svg" role="img" aria-label="{{ la }} e {{ lb }}">
+{% for k in range(5) %}{% set v = ymin + k*(ymax-ymin)/4 %}<line x1="{{L}}" x2="{{W-R}}" y1="{{ py(v) }}" y2="{{ py(v) }}" stroke="#e6eaf2"/><text x="{{L-8}}" y="{{ py(v)|float + 4 }}" text-anchor="end" class="mc-ax">{{ '%.1f'|format(v)|replace('.',',') }}</text>{% endfor %}
+{% if ref is not none %}<line x1="{{L}}" x2="{{W-R}}" y1="{{ py(ref) }}" y2="{{ py(ref) }}" stroke="#c0392b" stroke-dasharray="5 4"/><text x="{{W-R}}" y="{{ py(ref)|float - 6 }}" text-anchor="end" class="mc-ax" fill="#c0392b">{{ lref }}</text>{% endif %}
+{% for s in sem %}<text x="{{ px(loop.index0) }}" y="{{H-8}}" text-anchor="middle" class="mc-ax">{{ s }}</text>{% endfor %}
+<polyline fill="none" stroke="#9aa6bf" stroke-width="3" points="{% for v in a %}{{ px(loop.index0) }},{{ py(v) }} {% endfor %}"/>
+<polyline fill="none" stroke="#0131cd" stroke-width="3.5" points="{% for v in b %}{{ px(loop.index0) }},{{ py(v) }} {% endfor %}"/>
+{% for v in b %}<circle cx="{{ px(loop.index0) }}" cy="{{ py(v) }}" r="4.5" fill="#0131cd"/>{% endfor %}
+<text x="{{ px(n-1)|float - 6 }}" y="{{ py(b[-1])|float - 10 }}" text-anchor="end" class="mc-vl" fill="#0131cd">{{ '%.2f'|format(b[-1])|replace('.',',') }}%</text>
+</svg>
+<div class="mc-lg"><span><i style="background:#9aa6bf"></i>{{ la }}</span><span><i style="background:#0131cd"></i>{{ lb }}</span></div>
+{%- endmacro %}
+{% block og %}<style>
+.mc-wrap{max-width:960px}
+.mc-upd{font-size:14px;color:#5a6785;margin:0 0 18px}
+.mc-kpis{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin:0 0 26px}
+.mc-k{background:#06112f;color:#fff;border-radius:14px;padding:16px}
+.mc-k span{display:block;font-size:12px;letter-spacing:.06em;text-transform:uppercase;color:#9aa6bf}
+.mc-k b{display:block;font-size:30px;line-height:1.15;margin:6px 0 4px}
+.mc-k small{font-size:13px;color:#b9fc01}
+.mc-k small.neg{color:#ff8a7a}
+.mc-read{background:#f3f6fc;border-left:4px solid #b9fc01;border-radius:10px;padding:16px 18px;font-size:16px;line-height:1.55;margin:0 0 28px;color:#06112f}
+.mc-read a{color:#0131cd;font-weight:600}
+.mc-grid{display:grid;grid-template-columns:1fr 1fr;gap:18px;margin:0 0 28px}
+.mc-card{background:#fff;border:1px solid #dce2ee;border-radius:14px;padding:16px 16px 12px}
+.mc-card h3{margin:0 0 2px;font-size:17px;color:#06112f}
+.mc-card p{margin:0 0 8px;font-size:13px;color:#5a6785}
+.mc-svg{width:100%;height:auto;display:block}
+.mc-ax{font-size:19px;fill:#5a6785}
+.mc-vl{font-size:22px;font-weight:700}
+.mc-lg{display:flex;gap:16px;font-size:13px;color:#5a6785;margin-top:4px}
+.mc-lg i{display:inline-block;width:12px;height:4px;border-radius:2px;margin-right:6px;vertical-align:middle}
+.mc-tb{width:100%;border-collapse:collapse;font-size:15px;margin:0 0 10px}
+.mc-tb th,.mc-tb td{padding:11px 10px;border-bottom:1px solid #dce2ee;text-align:right}
+.mc-tb th:first-child,.mc-tb td:first-child{text-align:left}
+.mc-tb thead th{font-size:12px;letter-spacing:.06em;text-transform:uppercase;color:#5a6785}
+.mc-src{font-size:13px;color:#5a6785}
+@media(max-width:720px){.mc-kpis{grid-template-columns:1fr 1fr}.mc-grid{grid-template-columns:1fr}.mc-k b{font-size:26px}}
+</style>{% endblock %}
+{% block intro %}<section class="intro compact"><div class="wrap"><div><div class="eyebrow">PAINEL MACRO</div><h1>A economia que afeta <em>a sua startup.</em></h1></div><p class="intro-desc">Juros, inflação, crescimento e dólar, com as projeções do mercado no Boletim Focus. Atualizado toda segunda.</p></div></section>{% endblock %}
+{% block main %}{% set s = mc.series %}
+<div class="mc-wrap">
+<p class="mc-upd">Boletim Focus de {{ mc.atualizado_br }}.</p>
+<div class="mc-kpis">
+ <div class="mc-k"><span>Selic hoje</span><b>{{ '%.2f'|format(mc.selic_atual)|replace('.',',') }}%</b><small>Copom decide na quarta (9)</small></div>
+ <div class="mc-k"><span>IPCA 2026</span><b>{{ '%.2f'|format(s.ipca26[-1])|replace('.',',') }}%</b><small class="neg">acima do teto de {{ '%.1f'|format(mc.teto)|replace('.',',') }}%</small></div>
+ <div class="mc-k"><span>PIB 2027</span><b>{{ '%.2f'|format(s.pib27[-1])|replace('.',',') }}%</b><small class="neg">{{ '%+.2f'|format(s.pib27[-1]-s.pib27[-2])|replace('.',',') }} p.p. na semana</small></div>
+ <div class="mc-k"><span>Dólar fim de 2026</span><b>R$ 5,60</b><small>estável na semana</small></div>
+</div>
+<div class="mc-read"><b>Nossa leitura.</b> {{ mc.leitura }} <a href="{{ mc.materia }}">Leia a matéria da semana →</a></div>
+<div class="mc-grid">
+ <div class="mc-card"><h3>Inflação esperada (IPCA)</h3><p>Mediana do Focus, em %</p>{{ linha(mc.semanas, s.ipca26, s.ipca27, '2026', '2027', 4.0, 5.6, mc.teto, 'teto da meta') }}</div>
+ <div class="mc-card"><h3>Crescimento esperado (PIB)</h3><p>Mediana do Focus, em %</p>{{ linha(mc.semanas, s.pib26, s.pib27, '2026', '2027', 0.4, 2.0) }}</div>
+ <div class="mc-card"><h3>Selic esperada no fim do ano</h3><p>Mediana do Focus, em %</p>{{ linha(mc.semanas, s.selic26, s.selic27, '2026', '2027', 12.0, 14.4) }}</div>
+ <div class="mc-card"><h3>Projeções da semana</h3><p>Boletim Focus de {{ mc.atualizado_br }}</p>
+  <table class="mc-tb"><thead><tr><th></th><th>2026</th><th>2027</th><th>2028</th></tr></thead><tbody>{% for r in mc.tabela %}<tr>{% for c in r %}<td>{% if loop.first %}<b>{{ c }}</b>{% else %}{{ c }}{% endif %}</td>{% endfor %}</tr>{% endfor %}</tbody></table></div>
+</div>
+<p class="mc-src">Fonte: {{ mc.fonte }} (<a href="{{ mc.link_fonte }}" target="_blank" rel="noopener">bcb.gov.br</a>). Meta de inflação: {{ '%.1f'|format(mc.meta)|replace('.',',') }}%, com tolerância até {{ '%.1f'|format(mc.teto)|replace('.',',') }}%.</p>
+</div>
+{% endblock %}

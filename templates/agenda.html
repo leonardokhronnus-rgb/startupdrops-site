@@ -1,0 +1,49 @@
+{% extends "base.html" %}
+{% block desc %}Agenda de oportunidades para fundadores: editais, aceleradoras, desafios e eventos de startups, com prazo e link oficial.{% endblock %}
+{% block og %}<style>
+.ag-wrap{max-width:900px}
+.ag-upd{font-size:14px;color:#5a6785;margin:0 0 18px}
+.ag-chips{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 22px}
+.ag-chips button{border:1.5px solid #0131cd;background:#fff;color:#0131cd;border-radius:999px;padding:7px 14px;font:600 13px/1 inherit;cursor:pointer}
+.ag-chips button.on{background:#0131cd;color:#fff}
+.ag-list{list-style:none;margin:0 0 40px;padding:0;display:grid;gap:12px}
+.ag-item{display:grid;grid-template-columns:92px 1fr;gap:16px;align-items:center;background:#fff;border:1px solid #dce2ee;border-radius:14px;padding:16px 18px;text-decoration:none;color:inherit;transition:border-color .15s}
+.ag-item:hover{border-color:#0131cd}
+.ag-d{text-align:center;border-radius:10px;background:#06112f;color:#fff;padding:10px 4px}
+.ag-d b{display:block;font-size:26px;line-height:1}
+.ag-d span{font-size:11px;letter-spacing:.06em;text-transform:uppercase;color:#b9fc01}
+.ag-d.urg{background:#b9fc01;color:#06112f}.ag-d.urg span{color:#06112f}
+.ag-d.cont b{font-size:15px;padding:5px 0}
+.ag-t{font-size:11px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:#0131cd}
+.ag-n{font-size:18px;font-weight:700;margin:3px 0 4px;color:#06112f}
+.ag-m{font-size:14px;color:#5a6785}
+.ag-h2{font-size:24px;margin:8px 0 14px;color:#06112f}
+.ag-ev{list-style:none;margin:0 0 30px;padding:0;border-top:1px solid #dce2ee}
+.ag-ev li a{display:flex;justify-content:space-between;gap:12px;padding:14px 2px;border-bottom:1px solid #dce2ee;text-decoration:none;color:#06112f}
+.ag-ev b{font-size:16px}.ag-ev span{font-size:14px;color:#5a6785;text-align:right}
+.ag-cta{background:#06112f;color:#fff;border-radius:14px;padding:20px 22px;font-size:15px}
+.ag-cta a{color:#b9fc01}
+@media(max-width:560px){.ag-item{grid-template-columns:72px 1fr;gap:12px}.ag-d b{font-size:22px}.ag-ev li a{flex-direction:column;gap:2px}.ag-ev span{text-align:left}}
+</style>{% endblock %}
+{% block intro %}<section class="intro compact"><div class="wrap"><div><div class="eyebrow">AGENDA</div><h1>Oportunidades <em>com prazo.</em></h1></div><p class="intro-desc">Editais, aceleradoras, desafios e eventos para fundadores, ordenados pelo prazo que fecha primeiro.</p></div></section>{% endblock %}
+{% block main %}
+<div class="ag-wrap">
+<p class="ag-upd">Atualizada em {{ ag.atualizado_br }}. Confira sempre as regras no link oficial antes de se inscrever.</p>
+<div class="ag-chips" role="group" aria-label="Filtrar por tipo"><button type="button" class="on" data-f="">Todos</button>{% for t in ag.tipos %}<button type="button" data-f="{{ t }}">{{ t }}</button>{% endfor %}</div>
+<ul class="ag-list">
+{% for x in ag.itens %}<li data-t="{{ x.tipo }}"><a class="ag-item" href="{{ x.link }}" target="_blank" rel="noopener">
+ {% if x.dias is none %}<div class="ag-d cont"><b>Aberto</b><span>contínuo</span></div>
+ {% else %}<div class="ag-d{% if x.dias <= 14 %} urg{% endif %}"><b>{{ x.dias }}</b><span>{{ 'dia' if x.dias == 1 else 'dias' }}</span></div>{% endif %}
+ <div><div class="ag-t">{{ x.tipo }} · {{ x.local }}</div><div class="ag-n">{{ x.nome }}</div><div class="ag-m">{{ x.org }} · {{ x.valor }}{% if x.prazo_br %} · até {{ x.prazo_br }}{% endif %}</div></div>
+</a></li>{% endfor %}
+</ul>
+<h2 class="ag-h2">Eventos de 2027</h2>
+<ul class="ag-ev">{% for e in ag.eventos %}<li><a href="{{ e.link }}" target="_blank" rel="noopener"><b>{{ e.nome }}</b><span>{{ e.data }} · {{ e.local }}</span></a></li>{% endfor %}</ul>
+<div class="ag-cta">Tem um edital, programa ou evento para incluir? Escreva para <a href="mailto:redacao@startupdrops.com.br">redacao@startupdrops.com.br</a>.</div>
+</div>
+{% endblock %}
+{% block scripts %}<script>
+document.querySelectorAll('.ag-chips button').forEach(function(b){b.addEventListener('click',function(){
+document.querySelectorAll('.ag-chips button').forEach(function(x){x.classList.toggle('on',x===b)});
+document.querySelectorAll('.ag-list li').forEach(function(li){li.hidden=!!b.dataset.f&&li.dataset.t!==b.dataset.f})})});
+</script>{% endblock %}

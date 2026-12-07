@@ -457,6 +457,34 @@ def main():
     write("/contato/", render("contato.html", active=None, title="Fale conosco"))
     write("/termos/", render("termos.html", active=None, title="Termos de uso"))
     write("/metodologia/", render("metodologia.html", active="sobre", title="Metodologia"))
+    # Agenda de oportunidades e Painel macro
+    from datetime import date as _date
+    _br = lambda iso: f"{iso[8:10]}/{iso[5:7]}/{iso[:4]}"
+    _ag = ROOT / "content" / "paginas" / "agenda.json"
+    if _ag.exists():
+        ag = json.loads(_ag.read_text(encoding="utf-8"))
+        hoje_d = _date.today()
+        itens = []
+        for x in ag["itens"]:
+            if x["prazo"]:
+                dias = (_date.fromisoformat(x["prazo"]) - hoje_d).days
+                if dias < 0:
+                    continue
+                x["dias"], x["prazo_br"] = dias, _br(x["prazo"])
+            else:
+                x["dias"], x["prazo_br"] = None, ""
+            itens.append(x)
+        itens.sort(key=lambda x: (x["dias"] is None, x["dias"] or 0))
+        ag["itens"] = itens
+        ag["tipos"] = list(dict.fromkeys(x["tipo"] for x in itens))
+        ag["eventos"] = [e for e in ag["eventos"] if _date.fromisoformat(e["ini"]) >= hoje_d]
+        ag["atualizado_br"] = _br(ag["atualizado"])
+        write("/agenda/", render("agenda.html", active=None, title="Agenda de oportunidades", ag=ag))
+    _mc = ROOT / "content" / "paginas" / "macro.json"
+    if _mc.exists():
+        mc = json.loads(_mc.read_text(encoding="utf-8"))
+        mc["atualizado_br"] = _br(mc["atualizado"])
+        write("/painel-macro/", render("macro.html", active="economia", title="Painel macro", mc=mc))
     write("/cookies/", render("cookies.html", active=None, title="Política de cookies"))
     write("/404.html", render("404.html", active=None, title="Página não encontrada"))
 

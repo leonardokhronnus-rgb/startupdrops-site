@@ -1,0 +1,22 @@
+{
+ "atualizado": "2026-12-07",
+ "itens": [
+  {"tipo":"Edital","nome":"Dr. Empreendedor Capixaba (2ª chamada)","org":"Fapes","local":"ES","valor":"R$ 355 mil no total","prazo":"2026-12-16","link":"https://capitaai.com.br/editais-abertos/para-startup"},
+  {"tipo":"Edital","nome":"Amabio 002/2026: projetos de bioeconomia","org":"Banco da Amazônia","local":"Amazônia","valor":"R$ 300 mil no total","prazo":"2026-12-18","link":"https://capitaai.com.br/editais-abertos/para-startup"},
+  {"tipo":"Edital","nome":"Bolsa de Inovação Tecnológica (INT) 2026","org":"Faperj","local":"RJ","valor":"Bolsas","prazo":"2026-12-24","link":"https://capitaai.com.br/editais-abertos/para-startup"},
+  {"tipo":"Pré-incubação","nome":"Pré-Incubação 2027.1 (100 vagas, 10 semanas)","org":"Porto Digital e Sebrae","local":"PE","valor":"Gratuito, sem aporte","prazo":"2027-01-11","link":"https://www.terra.com.br/noticias/educacao/carreira/porto-digital-e-sebrae-abrem-100-vagas-para-programa-de-pre-incubacao-de-startups-em-pernambuco-veja-como-se-inscrever,eef6295690fe2f53e45300f36cb48c0fylf482pp.html"},
+  {"tipo":"Desafio","nome":"NIA Start-Up Challenge 2027 (envelhecimento)","org":"National Institute on Aging","local":"EUA","valor":"Até US$ 994 mil em prêmios","prazo":"2027-01-15","link":"https://www.bwcoconsulting.com/fod/nia-start-up-challenge-2027"},
+  {"tipo":"Edital","nome":"PIPE Jornada Tecnológica, 2ª rodada, Fase 1","org":"Fapesp","local":"SP","valor":"Até R$ 500 mil","prazo":"2027-01-26","link":"https://capitaai.com.br/editais-abertos/para-startup"},
+  {"tipo":"Edital","nome":"Pró-Startups: Mulheres que Inovam","org":"Facepe","local":"PE","valor":"R$ 60 mil","prazo":"2027-03-05","link":"https://capitaai.com.br/editais-abertos/para-startup"},
+  {"tipo":"Fluxo contínuo","nome":"PIPE: Pesquisa Inovativa em Pequenas Empresas (Fases 1 e 2)","org":"Fapesp","local":"SP","valor":"Até R$ 1,5 mi","prazo":"","link":"https://capitaai.com.br/editais-abertos/para-startup"},
+  {"tipo":"Fluxo contínuo","nome":"Finep CooperaMais Brasil (subvenção)","org":"Finep, MCTI e FNDCT","local":"Nacional","valor":"R$ 20 mi no total","prazo":"","link":"https://capitaai.com.br/editais-abertos/para-startup"},
+  {"tipo":"Fluxo contínuo","nome":"Programa Centelha 3","org":"Fapeal","local":"AL","valor":"Consultar edital","prazo":"","link":"https://capitaai.com.br/editais-abertos/para-startup"}
+ ],
+ "eventos": [
+  {"nome":"GITEX AI LATAM","data":"16 e 17/mar/2027","ini":"2027-03-16","local":"São Paulo (Anhembi)","link":"https://en.wikipedia.org/wiki/GITEX_AI_LATAM"},
+  {"nome":"Rio2C","data":"12 a 17/abr/2027","ini":"2027-04-12","local":"Rio de Janeiro","link":"https://www.aleguimas.com.br/blog/principais-eventos-2027-tecnologia-inovacao-marketing-digital-e-commerce/"},
+  {"nome":"South Summit Brazil","data":"14 a 16/abr/2027","ini":"2027-04-14","local":"Porto Alegre (Cais Embarcadero)","link":"https://www.southsummit.io/e/brazil-2027/pt"},
+  {"nome":"Gramado Summit","data":"5 a 7/mai/2027","ini":"2027-05-05","local":"Gramado (Serra Park)","link":"https://www.aleguimas.com.br/blog/principais-eventos-2027-tecnologia-inovacao-marketing-digital-e-commerce/"},
+  {"nome":"Web Summit Rio","data":"14 a 17/jun/2027","ini":"2027-06-14","local":"Rio de Janeiro (Riocentro)","link":"https://portalradar.com.br/agenda/web-summit-rio-2027/"}
+ ]
+}
