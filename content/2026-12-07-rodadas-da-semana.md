@@ -1,4 +1,5 @@
 ---
+posicao: lateral-1
 titulo: "As rodadas da semana: IA levou 78% do dinheiro"
 linha_fina: "De 30 de novembro a 6 de dezembro, oito startups brasileiras divulgaram rodadas que somam cerca de R$ 138 milhões. Quatro delas são de inteligência artificial e ficaram com R$ 107 milhões."
 editoria: rodadas

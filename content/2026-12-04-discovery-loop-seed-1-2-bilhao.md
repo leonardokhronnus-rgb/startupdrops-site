@@ -14,7 +14,6 @@ empresas: [Discovery Loop, Google, Radical Ventures, Khosla Ventures, Lightspeed
 na_pratica: "Nenhum fundador comum capta US$ 1,2 bilhão sem produto. O que está sendo financiado aqui é o histórico das pessoas, que criaram partes centrais da infraestrutura e da pesquisa de IA do Google. É o extremo de uma regra que vale em qualquer escala: no estágio inicial, o investidor compra o time antes do negócio. Por isso o slide de time do seu pitch precisa provar que vocês já fizeram algo difícil."
 imagem: /static/img/drops/2026-12-04-discovery-loop-seed-1-2-bilhao.jpg
 credito_imagem: "Foto: Reprodução"
-posicao: manchete
 ---
 A Discovery Loop, laboratório de inteligência artificial fundado por quatro nomes históricos do Google, anunciou na quarta-feira (2) uma rodada seed de US$ 1,2 bilhão, o maior seed de que se tem registro. Os fundadores são Jeff Dean e Sanjay Ghemawat, que criaram boa parte da infraestrutura do Google, e os pesquisadores Oriol Vinyals e Quoc Le, do Google DeepMind.
 

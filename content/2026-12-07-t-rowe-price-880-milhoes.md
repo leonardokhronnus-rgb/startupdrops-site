@@ -11,7 +11,8 @@ fonte: TechCrunch
 link_fonte: https://techcrunch.com/2026/12/03/t-rowe-price-raises-880m-for-late-stage-startups/
 empresas: [T. Rowe Price, Anthropic, Databricks, Revolut, K2 Space]
 na_pratica: "O dinheiro de crossover, de gestoras que investem tanto em bolsa quanto em empresas fechadas, está voltando para o estágio pré-IPO. Para startups que ainda estão longe disso, o efeito é indireto: quando esses fundos compram participações nas fases finais, fundos de venture recebem liquidez e voltam a ter caixa para novas rodadas."
-rascunho: true
+imagem: /static/img/drops/2026-12-07-t-rowe-price-880-milhoes.jpg
+credito_imagem: "Imagem: Reprodução"
 ---
 A T. Rowe Price, gestora americana de 89 anos conhecida pelos fundos mútuos, fechou o Private Opportunities Fund com cerca de US$ 880 milhões captados de clientes no mundo todo. É o primeiro fundo da casa dedicado a empresas fechadas em estágio avançado. A informação é do TechCrunch, publicada na quarta-feira (3).
 

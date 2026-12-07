@@ -11,7 +11,8 @@ fonte: TechCrunch
 link_fonte: https://techcrunch.com/2026/12/01/khosla-ventures-files-to-raise-more-than-6b-across-three-new-funds/
 empresas: [Khosla Ventures, OpenAI, DoorDash, Stripe, Cognition, Physical Intelligence]
 na_pratica: "Fundos americanos maiores significam cheques maiores nas rodadas de IA nos Estados Unidos, o que puxa os valuations de referência para cima. Se você usa empresas americanas como comparáveis no seu pitch, lembre que o investidor brasileiro vai descontar essa diferença de capital disponível."
-rascunho: true
+imagem: /static/img/drops/2026-12-07-khosla-6-bilhoes-tres-fundos.jpg
+credito_imagem: "Foto: Reprodução"
 ---
 A Khosla Ventures registrou na SEC, a CVM americana, em 30 de novembro, documentos para captar três novos fundos que somam cerca de US$ 6,2 bilhões, segundo o TechCrunch. São US$ 4 bilhões para o Fund X, de venture capital, US$ 1,5 bilhão para o Opportunity Fund IV, que acompanha empresas em estágio mais avançado, e US$ 700 milhões para um fundo de seed.
 

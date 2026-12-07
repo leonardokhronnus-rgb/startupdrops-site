@@ -10,7 +10,8 @@ fonte: Bloomberg
 link_fonte: https://news.bgov.com/us-law-week/huang-says-nvidia-chips-diverted-to-china-reversing-denials-2
 empresas: [Nvidia, Megaspeed]
 na_pratica: "O que um fundador fala em público vira registro. Se você responde a investidores, clientes ou reguladores, tenha cuidado com negativas categóricas sobre o que não controla por completo, como o uso que distribuidores ou clientes fazem do seu produto. Prefira dizer o que você faz para evitar o problema e o que acontece quando ele aparece."
-rascunho: true
+imagem: /static/img/drops/2026-12-07-nvidia-huang-depoimento-processos.jpg
+credito_imagem: "Foto: Reprodução"
 ---
 O CEO da Nvidia, Jensen Huang, reconheceu sob juramento que chips de inteligência artificial da empresa foram desviados para a China, apesar das restrições de exportação dos Estados Unidos. A admissão veio na terça-feira (1º), durante mais de 11 horas de perguntas a portas fechadas na Comissão de Relações Exteriores da Câmara e no comitê especial sobre a China, segundo relato dos parlamentares divulgado pela Bloomberg.
 

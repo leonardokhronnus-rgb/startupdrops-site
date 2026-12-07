@@ -1,4 +1,5 @@
 ---
+posicao: lateral-2
 titulo: "Contrate a pessoa, depois invente o cargo"
 linha_fina: "Um texto da a16z defende que as startups de IA mais fortes inverteram a contratação: primeiro escolhem quem querem no time, depois desenham a função em volta dessa pessoa."
 editoria: artigos

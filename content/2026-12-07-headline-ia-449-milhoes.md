@@ -11,7 +11,8 @@ fonte: Headline, via Exame
 link_fonte: https://exame.com/negocios/startups-brasileiras-de-ia-captam-us-449-milhoes-e-94-vao-para-ai-native/
 empresas: [Headline, AWS]
 na_pratica: "Se a sua startup usa IA, descreva com honestidade onde ela está no produto. Para o investidor, a pergunta agora é se a empresa existiria sem a IA ou se a IA é um recurso a mais. Se for um recurso, vale mostrar outra vantagem que sustente a tese, como distribuição, dados próprios ou eficiência de receita."
-rascunho: true
+imagem: /static/img/drops/2026-12-07-headline-ia-449-milhoes.jpg
+credito_imagem: "Imagem: Reprodução"
 ---
 As startups brasileiras de inteligência artificial captaram US$ 449 milhões em 2026 até 26 de agosto, cerca de 58% a mais do que os US$ 285 milhões de todo o ano de 2025. Os dados são do relatório "Brazil's AI Ecosystem Report 2026", da gestora Headline, feito com apoio da AWS e divulgado pela Exame na quarta-feira (2).
 

@@ -10,7 +10,8 @@ fonte: Bloomberg, via The Next Web
 link_fonte: https://thenextweb.com/news/openai-brockman-memo-revenue-north-star-ipo
 empresas: [OpenAI, Anthropic]
 na_pratica: "Revise qual é a métrica que guia as decisões do seu time. Se é usuário ativo, download ou seguidor, pergunte quantos passos separam esse número de receita. Uma forma prática de fazer o que a OpenAI está fazendo: antes de aprovar um projeto, estime quanto ele traz de receita e em quanto tempo, e compare os projetos por esse critério."
-rascunho: true
+imagem: /static/img/drops/2026-12-07-openai-receita-north-star.jpg
+credito_imagem: "Foto: Reprodução"
 ---
 A OpenAI mudou a métrica que orienta suas decisões. Em memorando enviado aos funcionários na quinta-feira (3), o presidente da empresa, Greg Brockman, disse que a nova "estrela-guia" será a receita descontada no tempo, e não mais o número de usuários ativos semanais. A informação foi revelada pela Bloomberg e pela CNBC, que tiveram acesso ao documento.
 

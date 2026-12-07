@@ -10,7 +10,8 @@ fonte: Bloomberg
 link_fonte: https://www.bloomberg.com/news/newsletters/
 empresas: [Apple, Agent.Shop]
 na_pratica: "Se o seu produto depende de um app, comece a perguntar como ele seria usado por um agente, e não só por uma pessoa: que ações o agente precisaria executar, com que permissões e como você cobraria por isso. Quem tiver essas respostas prontas chega antes quando as lojas abrirem espaço para agentes."
-rascunho: true
+imagem: /static/img/drops/2026-12-07-apple-app-store-agentes.jpg
+credito_imagem: "Imagem: Divulgação/Apple"
 ---
 A Apple está discutindo internamente a criação de uma App Store para agentes de inteligência artificial, programas que executam tarefas em nome do usuário, como reservar um voo ou fazer uma compra. A informação foi publicada pela Bloomberg no sábado (6). Não há anúncio oficial nem data de lançamento.
 

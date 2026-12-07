@@ -14,7 +14,6 @@ empresas: [Next Fit, ABC Fitness, Thoma Bravo, Cloud9 Capital, DOMO.VC, Parceiro
 na_pratica: "A Next Fit foi comprada pelo que um estratégico mais valoriza: liderança num nicho, base grande e fiel e margem alta. O fundador resumiu assim: líder de mercado, 20 mil clientes, margem boa e churn baixo. Se você sonha em vender, esses quatro números são o roteiro. Comprador estratégico paga caro por receita previsível que encaixa na plataforma dele, não por crescimento a qualquer custo."
 imagem: /static/img/drops/2026-12-04-next-fit-vendida-abc-fitness.jpg
 credito_imagem: "Foto: Reprodução"
-posicao: lateral-1
 ---
 A Next Fit, software de gestão para academias, estúdios e boxes de Criciúma (SC), foi comprada pela americana ABC Fitness, empresa de tecnologia para o setor fitness controlada pelo fundo Thoma Bravo. A ABC levou 100% da empresa, e o valor não foi divulgado. Com a venda, saem do capital os fundos Cloud9 Capital, que liderou a Série A de R$ 50 milhões em maio de 2025, DOMO.VC e Parceiro Ventures. A informação foi publicada pela NeoFeed.
 
