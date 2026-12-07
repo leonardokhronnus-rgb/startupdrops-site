@@ -2,6 +2,24 @@
  "atualizado": "2026-12-07",
  "deals": [
   {
+   "data": "2026-12-07",
+   "empresa": "Zenity",
+   "tipo": "M&A",
+   "regiao": "Exterior",
+   "setor": "IA",
+   "valor": "US$ 700 mi",
+   "link": "/rodadas/f5-compra-a-zenity-seguranca-agentes-ia-cerca-700-milhoes/"
+  },
+  {
+   "data": "2026-12-07",
+   "empresa": "Cia de Talentos",
+   "tipo": "M&A",
+   "regiao": "Brasil",
+   "setor": "HR Tech",
+   "valor": "Não divulgado",
+   "link": "/rodadas/ada-e-cia-talentos-fundem-e-criam-o-grupo-ada/"
+  },
+  {
    "data": "2026-12-04",
    "empresa": "Model ML",
    "tipo": "Rodada",
