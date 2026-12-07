@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-05",
+ "atualizado": "2026-12-07",
  "deals": [
   {
    "data": "2026-12-04",
@@ -241,8 +241,8 @@
    "tipo": "Rodada",
    "regiao": "Brasil",
    "setor": "IA",
-   "valor": "R$ 12 mi",
-   "link": "/rodadas/agent-shop-capta-12-milhoes-vender-whatsapp-ia-e-mira/"
+   "valor": "US$ 2 mi",
+   "link": "/rodadas/agent-shop-capta-11-milhoes-vender-whatsapp-ia-e-mira/"
   },
   {
    "data": "2026-12-01",
@@ -846,15 +846,6 @@
    "setor": "Mobilidade",
    "valor": "R$ 65 mi",
    "link": "/rodadas/grupo-lev-estreia-mercado-capitais-65-milhoes-notas/"
-  },
-  {
-   "data": "2026-11-05",
-   "empresa": "Better Drinks",
-   "tipo": "M&A",
-   "regiao": "Brasil",
-   "setor": "Bens de consumo",
-   "valor": "R$ 500 mi",
-   "link": "/rodadas/heineken-compra-o-controle-better-drinks-dona-praya-e-mamba/"
   }
  ]
 }
