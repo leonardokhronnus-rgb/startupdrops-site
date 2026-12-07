@@ -10,7 +10,8 @@ fonte: Fundação IA Brasil, via Valor Econômico
 link_fonte: https://iabrasil.com/bolsa
 empresas: [Fundação IA Brasil, Brex, Wildlife Studios, Diffusion, Capital One, Pagar.me, Benchmark]
 na_pratica: "Se você conhece um jovem que programa, constrói robôs ou ganha olimpíadas de ciência, indique a bolsa. Não é preciso ter empresa nem ideia de negócio, e não há exigência de morar fora. Para quem contrata, o recado é outro: os melhores talentos técnicos brasileiros estão sendo disputados cada vez mais cedo, e quem quer atraí-los precisa oferecer problemas difíceis para resolver, não só salário."
-rascunho: true
+imagem: /static/img/drops/2026-12-07-fundacao-ia-brasil-bolsas.jpg
+credito_imagem: "Foto: Divulgação/Brazil at Silicon Valley"
 ---
 Os empreendedores Pedro Franceschi, fundador da Brex, e Victor Lazarte, cofundador da Wildlife Studios, anunciaram nesta segunda-feira (7) a criação da Fundação IA Brasil, segundo o [Valor Econômico](https://valor.globo.com/inovacao/noticia/2026/12/07/fundadores-de-unicornios-lancam-iniciativa-de-fomento-a-ia-no-brasil-com-bolsas-de-r-100-mil.ghtml). A primeira iniciativa é a IA Brasil Fellowship, uma bolsa de R$ 100 mil para brasileiros de 12 a 25 anos com talento técnico excepcional.
 

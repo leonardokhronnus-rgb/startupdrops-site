@@ -11,7 +11,8 @@ fonte: Thomson Reuters
 link_fonte: https://investors.thomsonreuters.com/news-releases/news-release-details/thomson-reuters-signs-agreement-acquire-brazilian-e-invoicing
 empresas: [Qive, Thomson Reuters, Monashees, Valor Capital Group, Riverwood Capital, Constellation, Gestta, Domínio Sistemas, Mastersaf]
 na_pratica: "A reforma tributária vai mudar a forma como toda empresa emite, recebe e confere notas fiscais até o fim da transição. Se você vende software para a área fiscal ou financeira, esse é o momento em que os grandes compradores estratégicos estão montando portfólio, e é quando uma base grande de clientes vale mais. Se você usa esse tipo de sistema, vale perguntar ao seu fornecedor como ele vai lidar com os novos tributos antes de renovar o contrato."
-rascunho: true
+imagem: /static/img/drops/2026-12-07-thomson-reuters-compra-qive.jpg
+credito_imagem: "Foto: Reprodução"
 ---
 A Thomson Reuters assinou um acordo definitivo para comprar a Qive, plataforma brasileira de gestão de notas fiscais eletrônicas, segundo comunicado divulgado pela empresa nesta segunda-feira (7). O valor não foi divulgado, e a conclusão está prevista para o primeiro trimestre de 2027, depois das aprovações regulatórias.
 

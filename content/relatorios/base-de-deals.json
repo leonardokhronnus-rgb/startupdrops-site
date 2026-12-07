@@ -3,6 +3,15 @@
  "deals": [
   {
    "data": "2026-12-07",
+   "empresa": "Qive",
+   "tipo": "M&A",
+   "regiao": "Brasil",
+   "setor": "Software fiscal",
+   "valor": "Não divulgado",
+   "link": "/rodadas/thomson-reuters-compra-a-qive-notas-fiscais-olho-reforma/"
+  },
+  {
+   "data": "2026-12-07",
    "empresa": "Suridata",
    "tipo": "Seed",
    "regiao": "Brasil",
