@@ -30,7 +30,7 @@
     <a href="/" {% if active=='home' %}class="selected"{% endif %}>Início</a>
     {% for k, ed in editorias.items() %}<a href="/{{ k }}/" {% if active==k %}class="selected"{% endif %}>{{ ed.nome }}</a>{% endfor %}
     <a href="/educacao/" {% if active=='educacao' %}class="selected"{% endif %}>Educação</a>
-    <div class="nav-dd"><a href="/relatorios/" {% if active in ('relatorios','macro') %}class="selected"{% endif %}>Dados <span class="dd-car">▾</span></a>
+    <div class="nav-dd"><a href="/relatorios/" {% if active in ('relatorios','macro') %}class="selected"{% endif %}>Relatórios <span class="dd-car">▾</span></a>
       <div class="dd-menu"><a href="/painel-macro/">Painel macro</a><a href="/relatorios/base-de-deals/">Base de deals</a><a href="/relatorios/investidores/">Ranking de investidores</a><a href="/relatorios/">Radar de Deals (PDF)</a></div></div>
     <a href="/agenda/" class="nav-new{% if active=='agenda' %} selected{% endif %}">Agenda <span class="nav-tag">NOVO</span></a>
   </nav>
