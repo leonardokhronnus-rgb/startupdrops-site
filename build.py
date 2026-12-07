@@ -479,12 +479,12 @@ def main():
         ag["tipos"] = list(dict.fromkeys(x["tipo"] for x in itens))
         ag["eventos"] = [e for e in ag["eventos"] if _date.fromisoformat(e["ini"]) >= hoje_d]
         ag["atualizado_br"] = _br(ag["atualizado"])
-        write("/agenda/", render("agenda.html", active=None, title="Agenda de oportunidades", ag=ag))
+        write("/agenda/", render("agenda.html", active="agenda", title="Agenda de oportunidades", ag=ag))
     _mc = ROOT / "content" / "paginas" / "macro.json"
     if _mc.exists():
         mc = json.loads(_mc.read_text(encoding="utf-8"))
         mc["atualizado_br"] = _br(mc["atualizado"])
-        write("/painel-macro/", render("macro.html", active="economia", title="Painel macro", mc=mc))
+        write("/painel-macro/", render("macro.html", active="macro", title="Painel macro", mc=mc))
     write("/cookies/", render("cookies.html", active=None, title="Política de cookies"))
     write("/404.html", render("404.html", active=None, title="Página não encontrada"))
 

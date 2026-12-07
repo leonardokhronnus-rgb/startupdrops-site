@@ -21,6 +21,7 @@
 <link rel="stylesheet" href="/static/style.css?v={{ css_v }}">
 <link rel="icon" href="/favicon.ico" sizes="48x48"><link rel="icon" type="image/png" sizes="48x48" href="/static/img/favicon-48.png"><link rel="icon" type="image/png" sizes="96x96" href="/static/img/favicon-96.png"><link rel="icon" type="image/png" sizes="144x144" href="/static/img/favicon-144.png"><link rel="apple-touch-icon" href="/static/img/icon-180.png">
 {% block schema %}{% if active=='home' %}<script type="application/ld+json">{{ {"@context":"https://schema.org","@graph":[{"@type":"WebSite","@id":site.url+"/#website","url":site.url+"/","name":site.name,"alternateName":"StartupDrops","inLanguage":"pt-BR","publisher":{"@id":site.url+"/#org"}},{"@type":"Organization","@id":site.url+"/#org","name":site.name,"url":site.url+"/","logo":{"@type":"ImageObject","url":site.url+"/static/img/favicon-144.png","width":144,"height":144},"sameAs":([site.linkedin, site.instagram]|select|list)}]} | tojson }}</script>{% endif %}{% endblock %}
+<style>.nav-dd{position:relative}.dd-car{font-size:10px;margin-left:2px}.dd-menu{display:none;position:absolute;top:100%;left:-14px;padding-top:14px;min-width:220px;z-index:20}.dd-menu::before{content:"";position:absolute;inset:14px 0 0;background:#fff;border-radius:12px;box-shadow:0 14px 30px #00104b40}.dd-menu a{position:relative;display:block;padding:11px 16px;color:#06112f!important;font-size:13px}.dd-menu a:first-child{padding-top:15px}.dd-menu a:last-child{padding-bottom:15px}.dd-menu a:hover{color:#0131cd!important}.nav-dd:hover .dd-menu,.nav-dd:focus-within .dd-menu{display:block}.nav-tag{background:var(--lime);color:var(--navy);font-size:9px;font-weight:900;padding:2px 5px;border-radius:4px;margin-left:4px;vertical-align:1px}@media(max-width:900px){.dd-car{display:none}.dd-menu{display:block;position:static;padding:0 0 4px 14px;min-width:0}.dd-menu::before{display:none}.dd-menu a{color:#b8c8ff!important;padding:6px 0!important;font-size:13px}}</style>
 </head>
 <body>
 <header class="header"><div class="wrap header-inner">
@@ -29,7 +30,9 @@
     <a href="/" {% if active=='home' %}class="selected"{% endif %}>Início</a>
     {% for k, ed in editorias.items() %}<a href="/{{ k }}/" {% if active==k %}class="selected"{% endif %}>{{ ed.nome }}</a>{% endfor %}
     <a href="/educacao/" {% if active=='educacao' %}class="selected"{% endif %}>Educação</a>
-    <a href="/relatorios/" {% if active=='relatorios' %}class="selected"{% endif %}>Relatórios</a>
+    <div class="nav-dd"><a href="/relatorios/" {% if active in ('relatorios','macro') %}class="selected"{% endif %}>Dados <span class="dd-car">▾</span></a>
+      <div class="dd-menu"><a href="/painel-macro/">Painel macro</a><a href="/relatorios/base-de-deals/">Base de deals</a><a href="/relatorios/investidores/">Ranking de investidores</a><a href="/relatorios/">Radar de Deals (PDF)</a></div></div>
+    <a href="/agenda/" class="nav-new{% if active=='agenda' %} selected{% endif %}">Agenda <span class="nav-tag">NOVO</span></a>
   </nav>
   <div class="nav-actions">
     <button class="icon-btn" id="searchToggle" aria-label="Abrir busca" aria-expanded="false"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="10.8" cy="10.8" r="6.8"/><path d="m16 16 5 5"/></svg></button>
