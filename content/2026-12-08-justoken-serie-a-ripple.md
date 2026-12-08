@@ -13,7 +13,6 @@ empresas: [JusToken, Ripple, Vox Capital, Bunge Ventures, Borderless Capital, Vi
 na_pratica: "Se você vende para o agro ou para energia renovável, a tokenização está virando uma forma prática de transformar estoque e recebíveis em garantia de crédito. Vale perguntar ao seu banco ou trading se ela já aceita ativos tokenizados como garantia, porque isso pode reduzir prazo e custo de financiamento. Para quem constrói fintech, o caso mostra que tokenização ganha tração quando resolve um problema de crédito real, não quando é vendida como tecnologia."
 imagem: /static/img/drops/2026-12-08-justoken-serie-a-ripple.jpg
 credito_imagem: "Foto: Divulgação"
-posicao: lateral-1
 ---
 A JusToken, plataforma de tokenização de ativos reais que nasceu como Agrotoken, fechou uma rodada Série A de US$ 10 milhões. A Ripple e a Vox Capital entram como novos investidores, e Bunge Ventures, Borderless Capital, Visa e Tuesday Capital, que já eram sócios, lideraram a rodada e aumentaram suas participações. Com o aporte, a empresa soma US$ 30 milhões captados desde a fundação. O valuation não foi divulgado.
 
