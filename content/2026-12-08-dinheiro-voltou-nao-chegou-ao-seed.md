@@ -10,7 +10,9 @@ fonte: Tracxn, TechCabal Insights, Africa The Big Deal, Crunchbase, Dealroom, KP
 link_fonte: https://e27.co/seed-rounds-outside-singapore-have-fallen-88-per-cent-since-2022-and-the-recovery-hasnt-reached-them-20261130/
 empresas: [Tracxn, TechCabal, Dealroom, Crunchbase, KPMG, Sling Hub]
 na_pratica: "Se você vai captar seed ou Série A em 2027, planeje para um mercado com menos cheques e mais critério. Três ajustes ajudam. Primeiro, estenda o runway para pelo menos 24 meses antes de começar a rodada, porque o processo está mais longo. Segundo, chegue com receita recorrente e retenção comprovadas, não só com tese. Terceiro, considere fontes que não dependem de fundo de venture: dívida atrelada a recebíveis, se você tem receita previsível, e investidores corporativos, que em 2025 responderam por quase metade do volume investido no Brasil."
-rascunho: true
+autor: Leonardo Brasil
+imagem: /static/img/drops/2026-12-08-dinheiro-seed.jpg
+credito_imagem: "Imagem: StartupDrops"
 ---
 Quem lê só as manchetes de venture capital em 2026 tem a impressão de que o mercado voltou. A Europa caminha para o melhor ano desde 2022. O Sudeste Asiático mais do que dobrou a captação. A África cresce pelo segundo ano seguido. Mas, quando se olha para quantas startups conseguem o primeiro cheque, a história é outra: o dinheiro voltou para quem já é grande, e a base do funil está secando.
 
