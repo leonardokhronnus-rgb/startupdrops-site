@@ -1,6 +1,6 @@
 ---
 titulo: "Fintechs têm até 31 de dezembro para cumprir a primeira etapa do novo capital mínimo"
-linha_fina: "Cerca de 500 instituições precisam elevar o capital somado de R$ 5,2 bilhões para R$ 9,1 bilhões até 2028. O primeiro degrau, de 25% da diferença, vence agora, junto com o prazo das regras de Banking as a Service."
+linha_fina: "Até o fim do ano, cada fintech precisa cobrir um quarto do aumento de capital exigido pelo Banco Central. No mesmo prazo vencem as novas regras para quem oferece serviços financeiros com a licença de outra empresa."
 editoria: economia
 data: 2026-12-08 12:40
 setor: Regulação
