@@ -13,7 +13,6 @@ empresas: [Blue Origin, Coatue, Amazon, Nvidia, OpenAI]
 na_pratica: "Quando OpenAI e Nvidia entram num cheque de foguete, o recado é que a disputa por capacidade de computação saiu da Terra. Para quem constrói em IA, isso reforça uma tendência: o custo de infraestrutura vai continuar alto e concentrado em poucos donos. Startups que dependem de computação devem negociar contratos longos agora e ter mais de um fornecedor, em vez de apostar que o preço vai cair sozinho."
 imagem: /static/img/drops/2026-12-08-blue-origin-10-bilhoes.jpg
 credito_imagem: "Foto: Divulgação/Blue Origin"
-posicao: manchete
 ---
 A Blue Origin, empresa aeroespacial de Jeff Bezos, anunciou nesta segunda-feira (7) que captou mais de US$ 10 bilhões em sua primeira rodada de investimento externo, uma Série A que elevou o valuation da companhia para mais de US$ 140 bilhões. A rodada foi liderada pela Coatue e pelo próprio Bezos, com participação de Amazon, Nvidia e OpenAI.
 

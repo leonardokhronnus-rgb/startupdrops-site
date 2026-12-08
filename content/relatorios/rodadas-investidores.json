@@ -15,6 +15,20 @@
  },
  {
   "data": "2026-12-08",
+  "empresa": "Mottu",
+  "tipo": "",
+  "estagio": "",
+  "setor": "Mobilidade",
+  "pais": "Brasil",
+  "valor": "US$ 125 mi",
+  "usd": 125,
+  "investidores": "Uber, Baillie Gifford, Valor Capital Group",
+  "link": "/rodadas/uber-lidera-aporte-125-milhoes-e-mottu-vira-o-mais-novo/",
+  "ext": false,
+  "fonte": ""
+ },
+ {
+  "data": "2026-12-08",
   "empresa": "JusToken",
   "tipo": "Série A",
   "estagio": "",
