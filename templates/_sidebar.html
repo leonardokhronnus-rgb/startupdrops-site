@@ -3,10 +3,10 @@
   <div class="side-section"><h3 class="side-heading">Explore por tema <span style="color:var(--blue)">✳︎</span></h3>
     <div class="topic-tags">{% for k, ed in editorias.items() %}<a href="/{{ k }}/" {% if active==k %}class="on"{% endif %}>{{ icon(k) }} {{ ed.nome }}</a>{% endfor %}<a href="/educacao/" {% if active=='educacao' %}class="on"{% endif %}>{{ icon('educacao') }} Educação</a><a href="/relatorios/" {% if active=='relatorios' %}class="on"{% endif %}>{{ icon('relatorios') }} Relatórios</a></div>
   </div>
-  {% if artigos_side %}
-  <div class="side-section"><h3 class="side-heading">Artigos</h3>
-    {% for a in artigos_side %}<a class="coluna-mini" href="{{ a.href }}"><small>{{ a.autor }}</small><strong>{{ a.titulo }}</strong></a>{% endfor %}
-    <a class="side-more" href="/artigos/">Ver todos os artigos</a>
+  {% if colunistas_ultimos %}
+  <div class="side-section"><h3 class="side-heading">Colunistas</h3>
+    {% for a in colunistas_ultimos %}<a class="coluna-mini" href="{{ a.href }}"><div class="cm-row"><img class="cm-av" src="{{ a.autor_avatar }}" alt="{{ a.autor }}" loading="lazy"><div class="cm-txt"><small>{{ a.autor }}{% if a.coluna %} · {{ a.coluna.nome }}{% endif %}</small></div></div><strong class="cm-titulo">{{ a.titulo }}</strong></a>{% endfor %}
+    <a class="side-more" href="/artigos/">Ver todos os artigos e colunas</a>
   </div>
   {% endif %}
   {% if site.newsletter_action %}

@@ -296,3 +296,8 @@ section .pager-num{margin-top:22px}
 .colunista-mais{margin:0 0 18px;font-size:14px}.colunista-mais a{color:var(--blue);font-weight:800}
 @media(max-width:600px){.colunista-box{grid-template-columns:60px minmax(0,1fr)}.colunista-box img,.colunista-ini{width:60px;height:60px;font-size:24px}}
 .prose img{display:block;max-width:100%;height:auto;border-radius:12px;margin:24px 0}
+
+.coluna-mini .cm-row{display:flex;gap:12px;align-items:center}
+.coluna-mini .cm-av{flex:0 0 44px;width:44px;height:44px;border-radius:50%;object-fit:cover}
+.coluna-mini .cm-txt{min-width:0}
+.coluna-mini .cm-titulo{margin-top:10px}

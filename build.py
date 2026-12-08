@@ -315,6 +315,12 @@ def main():
     env.globals["css_v"] = _h.md5((ROOT / "static" / "style.css").read_bytes()).hexdigest()[:8]
     now = datetime.now(BRT)
     por_ed = {k: [d for d in drops if d["editoria"] == k] for k in config.EDITORIAS}
+    # Sidebar "Colunistas": artigo mais recente de cada autor com foto (a Redação fica de fora)
+    _ult = {}
+    for _x in por_ed["artigos"]:
+        if _x.get("autor_avatar"):
+            _ult.setdefault(_x["autor"], _x)
+    env.globals["colunistas_ultimos"] = list(_ult.values())[:4]
     common = dict(
         site=config.SITE, editorias=config.EDITORIAS, year=now.year,
         hoje=f"{now.day} de {MESES_LONGOS[now.month - 1]} de {now.year}",
