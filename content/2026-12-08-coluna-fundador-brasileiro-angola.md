@@ -46,7 +46,7 @@ A ligação entre os dois mercados já pode ser observada em empresas que operam
 
 Um exemplo é a Mamboo, startup angolana de tecnologia e logística que nasceu em abril de 2020, em Luanda, e desenvolveu uma plataforma que integra comércio digital, entregas e serviços financeiros.
 
-A empresa tem ligação directa ao Brasil através do cofundador e COO, Kaê Carvalho, empresário brasileiro que vive em Angola há mais de uma década. A sua experiência e o conhecimento do mercado local contribuíram para o projecto, que conta também com investimento brasileiro.
+A empresa tem ligação directa ao Brasil através do cofundador e CEO, Kaê Carvalho, empresário brasileiro que vive em Angola há mais de uma década. A sua experiência e o conhecimento do mercado local contribuíram para o projecto, que conta também com investimento brasileiro.
 
 A Mamboo identificou uma necessidade no mercado angolano: melhorar a conveniência e a qualidade das compras e entregas. Construiu assim uma operação que envolve consumidores, comerciantes, tecnologia, pagamentos e logística.
 
