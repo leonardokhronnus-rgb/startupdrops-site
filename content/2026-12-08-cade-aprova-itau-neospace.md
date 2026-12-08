@@ -11,7 +11,8 @@ fonte: Cade (Diário Oficial da União), via Estadão
 link_fonte: https://mercadoeconsumo.com.br/07/12/2026/economia/cade-aprova-aquisicao-da-startup-de-ia-neospace-pelo-itau-unibanco/
 empresas: [Itaú Unibanco, NeoSpace, Zup]
 na_pratica: "O valor pago pela NeoSpace mostra quanto um grande banco aceita pagar por uma equipe que já entrega resultado dentro de casa. Se você presta serviço de IA para um grande cliente, documente o impacto que gera no negócio dele, porque é esse histórico que transforma um fornecedor em alvo de aquisição. E repare na estrutura: boa parte do valor vem em parcelas condicionadas, o que mantém os fundadores presos ao resultado por anos."
-rascunho: true
+imagem: /static/img/drops/2026-12-08-cade-aprova-itau-neospace.jpg
+credito_imagem: "Imagem: Reprodução"
 ---
 A Superintendência-Geral do Cade aprovou, sem restrições, a compra da NeoSpace A.I. Technologies pelo Itaú Unibanco. O despacho foi publicado no Diário Oficial da União nesta segunda-feira (7). Com a aprovação, o negócio, anunciado em outubro, fica perto do fechamento.
 

@@ -10,7 +10,8 @@ fonte: Bloomberg Línea
 link_fonte: https://www.bloomberglinea.com.br/startups/decade-chega-a-r-25-bi-monitorados-e-abre-execucao-de-ordens-com-ia-via-btg-pactual/
 empresas: [Decade, BTG Pactual, Nubank, XP, C6, Ágora, Avenue, Benchmark, Diffusion, Greenoaks, Atlantico, Norte Ventures]
 na_pratica: "A Decade está levando para R$ 50 a R$ 200 por mês um serviço que antes custava caro e era reservado a quem tinha patrimônio alto. Se você tem um negócio de serviço premium, pergunte quanto dele um agente de IA consegue entregar a um preço dez vezes menor, porque alguém vai fazer essa conta no seu mercado. E note a estratégia de distribuição: integrar com quem já tem a custódia, em vez de competir com ela."
-rascunho: true
+imagem: /static/img/drops/2026-12-08-decade-ordens-ia-btg.jpg
+credito_imagem: "Foto: Divulgação"
 ---
 A Decade, startup de gestão de patrimônio com IA fundada por Vitor Olivier, ex-CTO do Nubank, e Felipe Meneses, cofundador da Hyperplane, passou a permitir que os clientes enviem ordens de compra e venda direto da plataforma, com execução feita por inteligência artificial. A funcionalidade começa com uma integração com o BTG Pactual, que mantém a custódia dos ativos, segundo a Bloomberg Línea.
 

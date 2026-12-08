@@ -1,5 +1,4 @@
 ---
-posicao: manchete
 titulo: "CTO demitido usou IA para tentar copiar o código da própria startup"
 linha_fina: "Caso da dinamarquesa Float, revelado pela Bloomberg, mostra o risco de acesso amplo e saída mal planejada em times pequenos que programam com IA. Mais de 15 mil comandos do ex-executivo viraram prova."
 editoria: modelos

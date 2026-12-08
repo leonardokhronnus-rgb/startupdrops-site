@@ -10,7 +10,8 @@ fonte: Tesla e SpaceX (documentos à SEC), via Bloomberg Línea
 link_fonte: https://www.bloomberglinea.com.br/mercados/tesla-e-spacex-encerram-negociacoes-sobre-fusao-apos-impasse-em-valuation/
 empresas: [Tesla, SpaceX, xAI]
 na_pratica: "Mesmo com o mesmo controlador dos dois lados, a fusão travou no preço. Se você pensa em juntar duas empresas suas ou fundir com um parceiro, comece pelo método de valuation, e não pela tese estratégica: é ali que os acordos morrem. Combinar antes quem avalia, com qual método e qual intervalo é aceitável economiza meses de negociação."
-rascunho: true
+imagem: /static/img/drops/2026-12-08-tesla-spacex-encerram-fusao.jpg
+credito_imagem: "Imagem: Reprodução"
 ---
 A Tesla e a SpaceX encerraram as negociações para uma possível fusão, depois de não chegarem a um acordo sobre os termos, incluindo o valuation das empresas. O anúncio foi feito em documentos regulatórios enviados nesta segunda-feira (7), e os comitês especiais que as duas companhias tinham formado para estudar a operação foram dissolvidos.
 

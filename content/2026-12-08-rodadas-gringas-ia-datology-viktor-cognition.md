@@ -10,7 +10,8 @@ fonte: Comunicados das empresas, via AI.info, StartupCorners e The CODEW
 link_fonte: https://ai.info/news/datologyai-100-million-series-b-valuation
 empresas: [DatologyAI, Bain Capital Ventures, NEA, Viktor, DST Global, Cognition, Founders Fund, General Catalyst, Lightspeed, Khosla Ventures, Avenir]
 na_pratica: "As três rodadas apontam para onde o dinheiro de IA está indo: dados de qualidade, agentes que fazem trabalho completo e ferramentas de programação. Se você constrói nessas áreas, os comparáveis estão subindo rápido, e isso ajuda a negociar valuation. Se você é cliente dessas ferramentas, espere preços mais altos: empresas que captam a esses valuations precisam crescer receita depressa."
-rascunho: true
+imagem: /static/img/drops/2026-12-08-rodadas-gringas-ia-datology-viktor-cognition.jpg
+credito_imagem: "Imagem: Reprodução"
 ---
 Três rodadas grandes de IA fora do Brasil chamaram atenção nos últimos dias.
 

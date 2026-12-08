@@ -10,7 +10,8 @@ fonte: Euronews
 link_fonte: https://www.euronews.com/2026/12/08/who-decides-when-ai-should-slow-down-openai-and-anthropic-agree-on-measuring-not-on-the-li
 empresas: [OpenAI, Anthropic, Google DeepMind]
 na_pratica: "O debate sobre desacelerar a IA parece distante, mas afeta quem constrói sobre esses modelos. Pausas de treino e atrasos de lançamento já aconteceram neste ano, e podem voltar. Se o seu produto depende de um único modelo, tenha um plano B com outro fornecedor testado, e evite prometer a clientes funcionalidades que dependem de um lançamento que ainda não saiu."
-rascunho: true
+imagem: /static/img/drops/2026-12-08-openai-anthropic-regua-desacelerar-ia.jpg
+credito_imagem: "Foto: Reprodução"
 ---
 A OpenAI e a Anthropic estão debatendo em público uma forma comum de medir o progresso dos seus modelos de IA, segundo a Euronews. As duas passaram a divulgar dados sobre a rapidez com que seus sistemas evoluem, algo que os laboratórios costumavam guardar, mas discordam sobre a unidade de medida e sobre o momento de desacelerar. Como cada uma testa seus modelos de um jeito, os números não são comparáveis, e a Anthropic considera o indicador da OpenAI fácil de manipular.
 

@@ -1,6 +1,33 @@
 {
- "atualizado": "2026-12-07",
+ "atualizado": "2026-12-08",
  "deals": [
+  {
+   "data": "2026-12-08",
+   "empresa": "Blue Origin",
+   "tipo": "Série A",
+   "regiao": "Exterior",
+   "setor": "Espaço e infraestrutura",
+   "valor": "US$ 10 bi",
+   "link": "/rodadas/blue-origin-capta-mais-10-bilhoes-e-passa-a-valer-140/"
+  },
+  {
+   "data": "2026-12-08",
+   "empresa": "JusToken",
+   "tipo": "Série A",
+   "regiao": "Brasil",
+   "setor": "Fintech e agro",
+   "valor": "US$ 10 mi",
+   "link": "/rodadas/justoken-capta-10-milhoes-ripple-e-vox-capital-tokenizar/"
+  },
+  {
+   "data": "2026-12-08",
+   "empresa": "DatologyAI",
+   "tipo": "Série B",
+   "regiao": "Exterior",
+   "setor": "Inteligência artificial",
+   "valor": "US$ 100 mi",
+   "link": "/rodadas/datologyai-viktor-e-cognition-rodadas-ia-marcaram-a-semana/"
+  },
   {
    "data": "2026-12-07",
    "empresa": "Qive",
@@ -873,15 +900,6 @@
    "setor": "Indústria",
    "valor": "R$ 12,74 bi",
    "link": "/rodadas/csn-vende-a-csn-cimentos-a-chinesa-huaxin-12-74-bilhoes/"
-  },
-  {
-   "data": "2026-11-07",
-   "empresa": "Grupo Lev",
-   "tipo": "Dívida e FIDC",
-   "regiao": "Brasil",
-   "setor": "Mobilidade",
-   "valor": "R$ 65 mi",
-   "link": "/rodadas/grupo-lev-estreia-mercado-capitais-65-milhoes-notas/"
   }
  ]
 }

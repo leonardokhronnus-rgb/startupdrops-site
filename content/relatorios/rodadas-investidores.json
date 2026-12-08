@@ -1,5 +1,47 @@
 [
  {
+  "data": "2026-12-08",
+  "empresa": "Blue Origin",
+  "tipo": "Série A",
+  "estagio": "",
+  "setor": "Espaço e infraestrutura",
+  "pais": "Estados Unidos",
+  "valor": "US$ 10 bi",
+  "usd": 10000,
+  "investidores": "Coatue, Jeff Bezos, Amazon, Nvidia, OpenAI",
+  "link": "/rodadas/blue-origin-capta-mais-10-bilhoes-e-passa-a-valer-140/",
+  "ext": false,
+  "fonte": ""
+ },
+ {
+  "data": "2026-12-08",
+  "empresa": "JusToken",
+  "tipo": "Série A",
+  "estagio": "",
+  "setor": "Fintech e agro",
+  "pais": "Brasil",
+  "valor": "US$ 10 mi",
+  "usd": 10,
+  "investidores": "Bunge Ventures, Borderless Capital, Visa, Tuesday Capital, Ripple, Vox Capital",
+  "link": "/rodadas/justoken-capta-10-milhoes-ripple-e-vox-capital-tokenizar/",
+  "ext": false,
+  "fonte": ""
+ },
+ {
+  "data": "2026-12-08",
+  "empresa": "DatologyAI",
+  "tipo": "Série B",
+  "estagio": "",
+  "setor": "Inteligência artificial",
+  "pais": "Exterior",
+  "valor": "US$ 100 mi",
+  "usd": 100,
+  "investidores": "Bain Capital Ventures, NEA",
+  "link": "/rodadas/datologyai-viktor-e-cognition-rodadas-ia-marcaram-a-semana/",
+  "ext": false,
+  "fonte": ""
+ },
+ {
   "data": "2026-12-07",
   "empresa": "Suridata",
   "tipo": "Seed",
