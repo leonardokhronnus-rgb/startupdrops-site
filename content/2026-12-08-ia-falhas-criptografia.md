@@ -10,7 +10,8 @@ fonte: OpenAI e Anthropic (comunicado conjunto), via TechCrunch e BleepingComput
 link_fonte: https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat/
 empresas: [OpenAI, Anthropic, Amazon, Apple, Cloudflare, Google, Meta, Microsoft, Oracle]
 na_pratica: "Se a sua empresa guarda dados sensíveis de clientes, como fintechs, healthtechs e plataformas de pagamento, coloque a migração para criptografia pós-quântica no plano de 2027. O primeiro passo é simples: pedir ao time ou ao fornecedor de tecnologia um inventário de onde vocês usam criptografia e quais algoritmos. Os grandes provedores de nuvem devem oferecer a troca primeiro, então vale perguntar ao seu qual é o cronograma."
-rascunho: true
+imagem: /static/img/drops/2026-12-08-ia-falhas-criptografia.jpg
+credito_imagem: "Imagem: Reprodução"
 ---
 Modelos de IA ainda não lançados da OpenAI e da Anthropic encontraram, de forma independente, falhas em parte da criptografia usada para proteger dados na internet. As duas empresas confirmaram a descoberta em um comunicado conjunto no sábado (5) e disseram que os achados são os que motivaram o alerta divulgado pelo governo americano no início da semana.
 
