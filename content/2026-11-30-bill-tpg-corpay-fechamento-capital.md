@@ -15,7 +15,6 @@ na_pratica: "Repare na estrutura: um fundo fica com o controle agora e um compra
 valor: US$ 6 bilhões
 valuation: US$ 6 bilhões
 deal_da_semana: true
-deal_atual: true
 leitura_valuation: "US$ 6 bilhões sobre os US$ 1,65 bilhão de receita do último ano fiscal (encerrado em junho de 2026) dá cerca de 3,6 vezes a receita. Sobre os US$ 323,7 milhões de lucro operacional ajustado, são cerca de 18,5 vezes. É um múltiplo de empresa madura, muito longe das 45 vezes a receita que a Palo Alto pagou pela Applied Compute na semana passada: a BILL cresce 13% ao ano, ainda fecha no prejuízo contábil e vinha negociando abaixo do mercado. O prêmio de 31% remunera o acionista pela saída, e a TPG aposta que, fora da bolsa, consegue acelerar a margem. Para a Corpay, a opção de comprar o resto em 2030 é a chance de testar a integração antes de pagar pelo todo."
 ---
 A BILL, plataforma americana de gestão financeira e pagamentos usada por cerca de 500 mil pequenas e médias empresas, aceitou ser comprada pela gestora de private equity TPG em parceria com a Corpay, empresa de pagamentos corporativos. O anúncio saiu em 19 de novembro. O acionista recebe US$ 63,25 por ação em dinheiro, o que avalia a companhia em cerca de US$ 6 bilhões e representa um prêmio de 31% sobre o preço médio dos 60 dias anteriores às primeiras notícias da negociação. A BILL vai deixar a bolsa de Nova York, onde estava listada desde 2019.
