@@ -5,7 +5,6 @@ editoria: artigos
 formato: coluna
 coluna: conexao-brasil-angola
 data: 2026-12-08 12:00
-setor: Angola
 simbolo: "Angola"
 imagem: /static/img/drops/2026-12-08-coluna-fundador-brasileiro-angola.jpg
 posicao: lateral-2
