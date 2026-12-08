@@ -1,20 +1,21 @@
 ---
 titulo: "Fintechs têm até 31 de dezembro para cumprir a primeira etapa do novo capital mínimo"
-linha_fina: "Cerca de 500 instituições de pagamento precisam elevar o capital somado de R$ 5,2 bilhões para R$ 9,1 bilhões até 2028. O primeiro degrau, de 25%, vence agora, junto com o prazo das regras de Banking as a Service."
+linha_fina: "Cerca de 500 instituições precisam elevar o capital somado de R$ 5,2 bilhões para R$ 9,1 bilhões até 2028. O primeiro degrau, de 25% da diferença, vence agora, junto com o prazo das regras de Banking as a Service."
 editoria: economia
 data: 2026-12-08 12:40
 setor: Regulação
 pais: Brasil
 simbolo: "25%"
-fonte: Banco Central e CMN, via IstoÉ Dinheiro
-link_fonte: https://istoedinheiro.com.br/bc-novas-regras-fintech
+fonte: Banco Central (Resolução Conjunta nº 14 e Resolução BCB nº 517)
+link_fonte: https://www.bcb.gov.br/conteudo/home-ptbr/TextosApresentacoes/ApresentacaoPropostaCapitalMinimo_ColetivadeImprensa_3.11.25.pdf
 empresas: [Banco Central, CMN]
-na_pratica: "Se você tem uma fintech regulada, confirme com o jurídico quanto falta para cumprir a etapa de dezembro e a de junho de 2027, e inclua a diferença no plano de captação: capital regulatório não pode ser gasto, então precisa ser somado ao dinheiro de crescimento. Se você oferece serviço financeiro dentro do seu produto usando a licença de outra empresa, peça ao seu parceiro a confirmação de que os contratos estão adequados às regras de Banking as a Service antes do fim do ano."
-rascunho: true
+na_pratica: "Se você tem uma fintech regulada, confirme com o jurídico quanto falta para cumprir a etapa atual e a de janeiro de 2027, e inclua a diferença no plano de captação: capital regulatório não pode ser gasto, então precisa ser somado ao dinheiro de crescimento. Se você oferece serviço financeiro dentro do seu produto usando a licença de outra empresa, peça ao seu parceiro a confirmação de que os contratos estão adequados às regras de Banking as a Service antes do fim do ano."
+imagem: /static/img/drops/2026-12-08-fintechs-prazo-capital-minimo.jpg
+credito_imagem: "Imagem: Reprodução"
 ---
-As fintechs reguladas pelo Banco Central entram na reta final para cumprir a primeira etapa das novas regras de capital mínimo, aprovadas pelo Conselho Monetário Nacional em novembro de 2025. Até dezembro de 2026, as instituições precisam integralizar 25% do aumento exigido. Depois vêm 50% até junho de 2027, 75% até dezembro de 2027 e 100% a partir de janeiro de 2028.
+As fintechs reguladas pelo Banco Central entram na reta final para cumprir a primeira etapa das novas regras de capital mínimo, publicadas em 3 de novembro de 2025 na Resolução Conjunta nº 14 e na Resolução BCB nº 517. Desde 1º de julho, as instituições precisam incorporar 25% da diferença entre o capital antigo e o novo, etapa que vale até 31 de dezembro de 2026. Depois vêm 50% a partir de janeiro de 2027, 75% a partir de julho de 2027 e a regra integral a partir de janeiro de 2028.
 
-As regras atingem cerca de 500 instituições, que, juntas, terão de elevar o capital de R$ 5,2 bilhões para R$ 9,1 bilhões. O capital mínimo de uma instituição de pagamento passou de R$ 1 milhão para R$ 9,2 milhões, e o das instituições de serviço, de R$ 400 mil para R$ 5,6 milhões.
+As regras atingem cerca de 500 instituições, que, juntas, terão de elevar o capital de R$ 5,2 bilhões para R$ 9,1 bilhões. O capital mínimo das instituições de pagamento, que ia de R$ 1 milhão a R$ 9 milhões, passa a uma faixa de R$ 9,2 milhões a R$ 32,8 milhões, conforme as atividades exercidas. As sociedades de crédito passam de R$ 1 milhão para R$ 9,8 milhões.
 
 No mesmo prazo, até 31 de dezembro, vence a adequação às regras de Banking as a Service, o modelo em que uma empresa oferece serviços financeiros usando a licença de uma instituição autorizada. A norma exige contas individualizadas em nome dos clientes finais e proíbe que o dinheiro passe pelas contas da empresa que contrata o serviço.
 
