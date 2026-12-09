@@ -1,5 +1,19 @@
 [
  {
+  "data": "2026-12-09",
+  "empresa": "Turbi",
+  "tipo": "Rodada",
+  "estagio": "",
+  "setor": "Mobilidade",
+  "pais": "Brasil",
+  "valor": "R$ 300 mi",
+  "usd": 52.63,
+  "investidores": "ARC Capital, Cláudio Halaban",
+  "link": "/rodadas/turbi-levanta-750-milhoes-e-negocia-parceria-montadoras/",
+  "ext": false,
+  "fonte": ""
+ },
+ {
   "data": "2026-12-08",
   "empresa": "Blue Origin",
   "tipo": "Série A",
