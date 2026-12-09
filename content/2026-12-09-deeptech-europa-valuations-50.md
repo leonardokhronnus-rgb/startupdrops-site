@@ -1,5 +1,5 @@
 ---
-titulo: "Valuation de deeptech na Europa sobe mais de 50% em um ano no pré-seed, seed e Série A"
+titulo: "Valuation de deeptech na Europa sobe mais de 50% em um ano"
 linha_fina: "Relatório da First Momentum com 130 rodadas de startups de hardware mostra pré-seed a € 13 milhões e Série A a € 72,5 milhões. Os fundadores venderam de 22% a 26% da empresa por rodada."
 editoria: modelos
 data: 2026-12-09 13:30

@@ -1,5 +1,5 @@
 ---
-titulo: "Além dos laboratórios de IA, robótica, aeroespacial e infraestrutura dobraram o funding em 2026"
+titulo: "Robótica, aeroespacial e infraestrutura de IA dobram o funding em 2026"
 linha_fina: "Os laboratórios de IA levantaram US$ 325 bilhões no ano, quase quatro vezes mais que em 2025. Mesmo sem OpenAI e Anthropic, foram US$ 97 bilhões. IA física e infraestrutura de IA também mais que dobraram."
 editoria: modelos
 data: 2026-12-09 13:00

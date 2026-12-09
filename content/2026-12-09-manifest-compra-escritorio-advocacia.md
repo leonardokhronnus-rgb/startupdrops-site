@@ -1,5 +1,5 @@
 ---
-titulo: "Startup de IA jurídica Manifest compra escritório de advocacia e testa o roll-up com IA"
+titulo: "Manifest compra escritório de advocacia e testa o roll-up com IA"
 linha_fina: "A americana pagou cerca de US$ 5 milhões, quase tudo em ações, por um escritório de imigração de Nova York. Segundo o TechCrunch, os sócios recusaram propostas maiores de fundos de private equity."
 editoria: rodadas
 data: 2026-12-09 12:30

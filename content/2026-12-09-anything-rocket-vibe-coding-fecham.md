@@ -1,5 +1,5 @@
 ---
-titulo: "Anything e Rocket fecham: por que apps de vibe coding sobem e caem tão rápido"
+titulo: "Anything e Rocket fecham: a queda rápida do vibe coding"
 linha_fina: "A americana Anything chegou a valer US$ 100 milhões duas semanas depois de lançar o produto e vai desligar tudo 15 meses depois. Dias antes, a indiana Rocket anunciou o fim após ter uma rodada cancelada."
 editoria: modelos
 data: 2026-12-09 12:00
