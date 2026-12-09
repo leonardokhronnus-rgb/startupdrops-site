@@ -19,6 +19,8 @@ credito_imagem: "Imagem: StartupDrops"
 
 Antes dos números, um aviso importante sobre o que eles podem e não podem dizer.
 
+![Resumo: valuation, rodada mediana e diluição por estágio em 2026](/static/img/drops/2026-12-09-valuation-infografico.jpg)
+
 ## De onde vêm os dados
 
 O ponto de partida é a base de deals do StartupDrops, que registra as rodadas e aquisições de startups brasileiras noticiadas desde 2025. De janeiro a novembro de 2026, ela tem 81 rodadas com valor e estágio informados. É com elas que medimos o tamanho típico de cada estágio.
@@ -37,7 +39,7 @@ A dispersão dentro de cada estágio é grande. Metade das rodadas seed ficou en
 
 ## Quanto vale cada estágio
 
-Com os valuations em mãos, os degraus ficam claros. No pré-seed e nas rodadas com investidores-anjo, os valores divulgados ficaram entre R$ 10 milhões e cerca de R$ 35 milhões. A Samax, de otimização de custos de nuvem, fechou o pré-seed a R$ 10 milhões. A Ailum, de IA para clínicas, a R$ 12 milhões. A Passabot, agência de viagens no WhatsApp, a R$ 15 milhões. A Granto, de seguro garantia, a R$ 33 milhões com o BR Angels. E a Zippy, de proteção infantil digital, a US$ 6,5 milhões, perto de R$ 35 milhões.
+Com os valuations em mãos, os degraus ficam claros. No pré-seed e nas rodadas com investidores-anjo, os valores divulgados ficaram entre R$ 10 milhões e cerca de R$ 35 milhões. A Samax, de otimização de custos de nuvem, fechou o pré-seed a R$ 10 milhões. A Ailum, de IA para clínicas, a R$ 12 milhões. A Passabot, agência de viagens no WhatsApp, a R$ 15 milhões. A Granto, de seguro garantia, a R$ 33 milhões com o BR Angels. E a Zippy, de proteção infantil digital, a US$ 6,5 milhões, perto de R$ 35 milhões. Um cuidado ao ler esses números: as rodadas de pré-seed que divulgaram valuation são pequenas, de R$ 0,6 milhão a R$ 2,4 milhões, quase todas com anjos ou aceleradoras. A rodada mediana do estágio na nossa base é maior, de US$ 0,9 milhão, e com a diluição típica do pré-seed corresponderia a um valuation de R$ 60 milhões a R$ 100 milhões. Ou seja, a faixa de R$ 10 milhões a R$ 35 milhões retrata o pré-seed com anjos, não toda rodada que leva esse nome.
 
 No seed, o salto é grande e a faixa se abre. A NBS, de pagamentos internacionais, saiu a R$ 50 milhões. A Maggu AI, de IA para farmácias, a R$ 138 milhões. A Mova Protocol, a R$ 180 milhões. A Inner AI chegou a R$ 500 milhões. E há os pontos fora da curva, como a Kesh Bank, avaliada em US$ 626 milhões numa rodada que misturou ações e dívida.
 
