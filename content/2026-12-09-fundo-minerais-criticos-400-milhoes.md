@@ -2,7 +2,7 @@
 titulo: "Primeiro fundo de minerais críticos do país levanta R$ 400 milhões com BNDES e Vale"
 linha_fina: "O fundo gerido por Régia Capital, BB Asset e Ore Investments mira R$ 1 bilhão e já mapeou cerca de 400 oportunidades. Pode entrar com participação, crédito estruturado ou debêntures conversíveis."
 editoria: rodadas
-data: 2026-12-09 10:30
+data: 2026-12-09 09:40
 setor: Venture capital
 pais: Brasil
 simbolo: "Fundo"
@@ -11,7 +11,8 @@ fonte: Régia Capital, BB Asset e Ore Investments, via Capital Aberto, Bloomberg
 link_fonte: https://capitalaberto.com.br/economia-e-financas/2026/12/fundo-de-minerais-criticos-levanta-r-400-mi-no-1-closing
 empresas: [Régia Capital, BB Asset, Ore Investments, JGP, BNDES, Vale, Banco do Nordeste]
 na_pratica: "Se a sua startup atua em mineração, materiais para baterias, reciclagem de metais ou tecnologia para exploração mineral, há um novo comprador de risco no mercado, com instrumentos flexíveis: participação, crédito estruturado e debêntures conversíveis. Os gestores falam em projetos de exploração na casa de dezenas de milhões de reais, então o fundo tende a olhar empresas com ativo mineral ou tecnologia já validada, não ideias no papel."
-rascunho: true
+imagem: /static/img/drops/2026-12-09-fundo-minerais-criticos-400-milhoes.jpg
+credito_imagem: "Imagem: StartupDrops"
 ---
 A Régia Capital, a BB Asset e a Ore Investments concluíram o primeiro fechamento do Ore Régia Minerais Críticos FIP Multiestratégia, com R$ 400 milhões comprometidos. Apresentado como o primeiro fundo brasileiro dedicado ao tema, o veículo começa agora a investir e segue captando para chegar a R$ 1 bilhão.
 

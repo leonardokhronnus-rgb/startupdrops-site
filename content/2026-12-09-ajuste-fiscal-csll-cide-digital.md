@@ -2,7 +2,7 @@
 titulo: "Ajuste fiscal: CSLL maior fica com os bancos, e nova Cide de 5% mira só gigantes digitais"
 linha_fina: "O projeto que o Congresso vota nesta quarta eleva a contribuição dos bancos de 20% para 25%, mas não muda automaticamente a alíquota de fintechs. A Cide-Digital só alcança quem fatura mais de € 750 milhões no mundo e R$ 100 milhões com serviços digitais no Brasil."
 editoria: economia
-data: 2026-12-09 10:00
+data: 2026-12-09 09:35
 setor: Tributação
 pais: Brasil
 simbolo: "5%"
@@ -10,7 +10,8 @@ fonte: PL 6.155/2026, via Gazeta do Povo, Estadão Conteúdo e BM&C News
 link_fonte: https://www.gazetadopovo.com.br/economia/camara-aprova-urgencia-de-projeto-de-ajuste-fiscal-que-taxa-big-techs-e-bancos/
 empresas: [Câmara dos Deputados, Ministério da Fazenda, Receita Federal, Banco Central]
 na_pratica: "Para a maioria das startups, nada muda no imposto: os limites da Cide-Digital deixam de fora praticamente todo o ecossistema brasileiro. Se você opera marketplace, publicidade digital ou dados e tem um grande parceiro de distribuição, como loja de aplicativos ou rede de anúncios, vale acompanhar se ele vai repassar o novo custo nas taxas. Se você tem uma fintech com licença de instituição de pagamento, sua alíquota de CSLL segue a regra já aprovada em 2025: 12% até o fim de 2027 e 15% a partir de 2028."
-rascunho: true
+imagem: /static/img/drops/2026-12-09-ajuste-fiscal-csll-cide-digital.jpg
+credito_imagem: "Imagem: StartupDrops"
 ---
 O Congresso vota nesta quarta-feira (9) o projeto de lei que concentra a parte de arrecadação do novo ajuste fiscal do governo. A Câmara aprovou o regime de urgência na noite de terça, por 318 votos a 153, o que permite levar o texto direto ao plenário, sem passar pelas comissões. O PL 6.155/2026 foi apresentado pelo líder do governo, Paulo Pimenta (PT-RS), e é relatado por Cláudio Cajado (PP-BA).
 
