@@ -1,4 +1,5 @@
 ---
+posicao: manchete
 titulo: "Ajuste fiscal: CSLL maior fica com os bancos, e nova Cide de 5% mira só gigantes digitais"
 linha_fina: "O projeto que o Congresso vota nesta quarta eleva a contribuição dos bancos de 20% para 25%, mas não muda automaticamente a alíquota de fintechs. A Cide-Digital só alcança quem fatura mais de € 750 milhões no mundo e R$ 100 milhões com serviços digitais no Brasil."
 editoria: economia

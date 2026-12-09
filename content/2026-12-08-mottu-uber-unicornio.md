@@ -1,5 +1,4 @@
 ---
-posicao: manchete
 titulo: "Uber lidera aporte de US$ 125 milhões e Mottu vira o mais novo unicórnio brasileiro"
 linha_fina: "A empresa de aluguel de motos para entregadores passa a valer US$ 1,2 bilhão, mais que o dobro de 2023. Junto com o cheque vem um acordo comercial: motoristas e entregadores da Uber terão acesso facilitado à frota de 250 mil motos."
 editoria: rodadas
