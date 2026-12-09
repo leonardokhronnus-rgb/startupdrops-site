@@ -6,8 +6,8 @@ data: 2026-12-09 13:30
 setor: Dados
 pais: Europa
 simbolo: "+63%"
-fonte: First Momentum Ventures (Deep Tech Hardware Napkin 2026), via The Next Web e Sifted
-link_fonte: https://thenextweb.com/news/deep-tech-valuations-first-momentum-napkin-2026
+fonte: Sifted (exclusiva), com dados da First Momentum Ventures
+link_fonte: https://sifted.eu/articles/early-stage-deeptech-valuations-soaring-report
 empresas: [First Momentum Ventures]
 na_pratica: "Se você tem uma startup de hardware ou ciência, use estes números como referência ao conversar com investidores estrangeiros, que são cada vez mais comuns nas rodadas maiores. Compare também com o nosso levantamento brasileiro: na Europa, a deeptech cede mais da empresa por rodada (22% a 26%) do que as startups brasileiras que divulgaram valuation em 2026. Para chegar à Série A, o investidor europeu espera demonstração em escala industrial e, cada vez mais, receita."
 rascunho: true

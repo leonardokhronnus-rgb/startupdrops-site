@@ -6,8 +6,8 @@ data: 2026-12-09 12:00
 setor: Inteligência artificial
 pais: Exterior
 simbolo: "15 meses"
-fonte: TechCrunch e Tech Startups
-link_fonte: https://techstartups.com/2026/12/07/anything-vibe-coding-startup-shutdown
+fonte: TechCrunch
+link_fonte: https://techcrunch.com/2026/12/06/vibe-coding-startup-anything-shuts-down-its-ai-app-builder-a-year-after-reaching-100m-valuation/
 empresas: [Anything, Rocket, Replit, Lovable, Bessemer Venture Partners, Footwork, Uncork Capital, M13]
 na_pratica: "Se a sua startup roda em cima de uma plataforma de IA de terceiros, garanta que dá para exportar código, dados e domínio a qualquer momento, e teste isso antes de precisar. Se você está construindo uma ferramenta de IA, desconfie de receita que chega rápido demais: pergunte quanto dela se repete no mês seguinte e quanto custa em computação cada cliente que fica. E mantenha caixa para pelo menos 18 meses, porque a próxima rodada pode não vir no prazo que você planejou."
 rascunho: true

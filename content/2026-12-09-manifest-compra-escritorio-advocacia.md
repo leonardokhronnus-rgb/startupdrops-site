@@ -7,8 +7,8 @@ setor: M&A
 pais: Estados Unidos
 simbolo: "US$ 5 mi"
 valor: "US$ 5 milhões"
-fonte: TechCrunch, via Techbytes e Under30CEO
-link_fonte: https://www.under30ceo.com/ai-law-firm-manifest-roll-up/
+fonte: TechCrunch
+link_fonte: https://techcrunch.com/2026/12/02/ai-legal-startup-manifest-buys-a-boutique-law-firm-launching-what-could-be-a-bigger-roll-up-trend/
 empresas: [Manifest, DiRaimondo & Schroeder, Menlo Ventures, Kleiner Perkins, Lawhive, Aries Global]
 na_pratica: "Se você vende software para um setor de serviços, como contabilidade, advocacia ou corretagem, vale considerar o caminho inverso: comprar um cliente tradicional e operar com a sua tecnologia. A receita vira sua, não do cliente. Antes, cheque a regulação: no Brasil, só advogados podem ser sócios de escritórios de advocacia, então esse modelo não se copia aqui sem adaptação. Em setores sem essa restrição, como contabilidade e corretagem de seguros, a porta está mais aberta."
 rascunho: true
