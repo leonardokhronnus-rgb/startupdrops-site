@@ -19,8 +19,6 @@ credito_imagem: "Imagem: StartupDrops"
 
 Antes dos números, um aviso importante sobre o que eles podem e não podem dizer.
 
-![Resumo: valuation, rodada mediana e diluição por estágio em 2026](/static/img/drops/2026-12-09-valuation-infografico.jpg)
-
 ## De onde vêm os dados
 
 O ponto de partida é a base de deals do StartupDrops, que registra as rodadas e aquisições de startups brasileiras noticiadas desde 2025. De janeiro a novembro de 2026, ela tem 81 rodadas com valor e estágio informados. É com elas que medimos o tamanho típico de cada estágio.
