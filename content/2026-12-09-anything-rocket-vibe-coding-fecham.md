@@ -2,7 +2,7 @@
 titulo: "Anything e Rocket fecham: a queda rápida do vibe coding"
 linha_fina: "A americana Anything chegou a valer US$ 100 milhões duas semanas depois de lançar o produto e vai desligar tudo 15 meses depois. Dias antes, a indiana Rocket anunciou o fim após ter uma rodada cancelada."
 editoria: modelos
-data: 2026-12-09 12:00
+data: 2026-12-09 11:25
 setor: Inteligência artificial
 pais: Exterior
 simbolo: "15 meses"
@@ -10,7 +10,8 @@ fonte: TechCrunch
 link_fonte: https://techcrunch.com/2026/12/06/vibe-coding-startup-anything-shuts-down-its-ai-app-builder-a-year-after-reaching-100m-valuation/
 empresas: [Anything, Rocket, Replit, Lovable, Bessemer Venture Partners, Footwork, Uncork Capital, M13]
 na_pratica: "Se a sua startup roda em cima de uma plataforma de IA de terceiros, garanta que dá para exportar código, dados e domínio a qualquer momento, e teste isso antes de precisar. Se você está construindo uma ferramenta de IA, desconfie de receita que chega rápido demais: pergunte quanto dela se repete no mês seguinte e quanto custa em computação cada cliente que fica. E mantenha caixa para pelo menos 18 meses, porque a próxima rodada pode não vir no prazo que você planejou."
-rascunho: true
+imagem: /static/img/drops/2026-12-09-anything-rocket-vibe-coding-fecham.jpg
+credito_imagem: "Imagem: Divulgação/Rocket"
 ---
 A Anything, startup de San Francisco que permite criar aplicativos descrevendo o que se quer em linguagem comum, o chamado vibe coding, vai encerrar seu construtor de apps. A empresa avisou os clientes por e-mail na sexta (5) que deixaria de ser uma ferramenta de criação de aplicativos, segundo o TechCrunch. Fundada por Dhruv Amin e Marcus Lowe, ex-colegas do Google, a Anything tinha sido avaliada em US$ 100 milhões havia pouco mais de um ano.
 

@@ -2,7 +2,7 @@
 titulo: "Valuation de deeptech na Europa sobe mais de 50% em um ano"
 linha_fina: "Relatório da First Momentum com 130 rodadas de startups de hardware mostra pré-seed a € 13 milhões e Série A a € 72,5 milhões. Os fundadores venderam de 22% a 26% da empresa por rodada."
 editoria: modelos
-data: 2026-12-09 13:30
+data: 2026-12-09 11:35
 setor: Dados
 pais: Europa
 simbolo: "+63%"
@@ -10,7 +10,8 @@ fonte: Sifted (exclusiva), com dados da First Momentum Ventures
 link_fonte: https://sifted.eu/articles/early-stage-deeptech-valuations-soaring-report
 empresas: [First Momentum Ventures]
 na_pratica: "Se você tem uma startup de hardware ou ciência, use estes números como referência ao conversar com investidores estrangeiros, que são cada vez mais comuns nas rodadas maiores. Compare também com o nosso levantamento brasileiro: na Europa, a deeptech cede mais da empresa por rodada (22% a 26%) do que as startups brasileiras que divulgaram valuation em 2026. Para chegar à Série A, o investidor europeu espera demonstração em escala industrial e, cada vez mais, receita."
-rascunho: true
+imagem: /static/img/drops/2026-12-09-deeptech-europa-valuations-50.jpg
+credito_imagem: "Foto: Reprodução"
 ---
 O valuation das startups de deeptech de hardware em estágio inicial na Europa subiu mais de 50% em um ano, segundo a terceira edição do Deep Tech Hardware Napkin, relatório da gestora alemã First Momentum Ventures antecipado pela Sifted. O levantamento cobre 130 rodadas fechadas entre julho de 2025 e setembro de 2026, com dados de 25 fundos em 15 países europeus. Biotech ficou de fora.
 

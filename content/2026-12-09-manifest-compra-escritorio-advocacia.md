@@ -2,7 +2,7 @@
 titulo: "Manifest compra escritório de advocacia e testa o roll-up com IA"
 linha_fina: "A americana pagou cerca de US$ 5 milhões, quase tudo em ações, por um escritório de imigração de Nova York. Segundo o TechCrunch, os sócios recusaram propostas maiores de fundos de private equity."
 editoria: rodadas
-data: 2026-12-09 12:30
+data: 2026-12-09 11:30
 setor: M&A
 pais: Estados Unidos
 simbolo: "US$ 5 mi"
@@ -11,7 +11,8 @@ fonte: TechCrunch
 link_fonte: https://techcrunch.com/2026/12/02/ai-legal-startup-manifest-buys-a-boutique-law-firm-launching-what-could-be-a-bigger-roll-up-trend/
 empresas: [Manifest, DiRaimondo & Schroeder, Menlo Ventures, Kleiner Perkins, Lawhive, Aries Global]
 na_pratica: "Se você vende software para um setor de serviços, como contabilidade, advocacia ou corretagem, vale considerar o caminho inverso: comprar um cliente tradicional e operar com a sua tecnologia. A receita vira sua, não do cliente. Antes, cheque a regulação: no Brasil, só advogados podem ser sócios de escritórios de advocacia, então esse modelo não se copia aqui sem adaptação. Em setores sem essa restrição, como contabilidade e corretagem de seguros, a porta está mais aberta."
-rascunho: true
+imagem: /static/img/drops/2026-12-09-manifest-compra-escritorio-advocacia.jpg
+credito_imagem: "Imagem: Divulgação/Manifest"
 ---
 A Manifest, startup americana que usa IA para operar escritórios de advocacia, comprou o DiRaimondo & Schroeder, escritório de direito de imigração de Nova York com 14 anos de atuação. O anúncio foi feito em 2 de dezembro. Segundo o TechCrunch, a empresa pagou cerca de US$ 5 milhões, a maior parte em ações. Os sócios do escritório teriam recusado ofertas de fundos de private equity acima de US$ 10 milhões para entrar no projeto.
 

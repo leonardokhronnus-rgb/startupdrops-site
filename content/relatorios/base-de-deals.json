@@ -1,6 +1,15 @@
 {
- "atualizado": "2026-12-08",
+ "atualizado": "2026-12-09",
  "deals": [
+  {
+   "data": "2026-12-09",
+   "empresa": "Manifest",
+   "tipo": "M&A",
+   "regiao": "Exterior",
+   "setor": "Jurídico",
+   "valor": "US$ 5 mi",
+   "link": "/rodadas/manifest-compra-escritorio-advocacia-e-testa-o-roll-up-ia/"
+  },
   {
    "data": "2026-12-08",
    "empresa": "Blue Origin",
@@ -900,15 +909,6 @@
    "setor": "Bens de consumo",
    "valor": "R$ 2,97 bi",
    "link": "/rodadas/jbs-compra-a-flora-dona-minuano-e-neutrox-2-97-bilhoes/"
-  },
-  {
-   "data": "2026-11-08",
-   "empresa": "CSN Cimentos",
-   "tipo": "M&A",
-   "regiao": "Brasil",
-   "setor": "Indústria",
-   "valor": "R$ 12,74 bi",
-   "link": "/rodadas/csn-vende-a-csn-cimentos-a-chinesa-huaxin-12-74-bilhoes/"
   }
  ]
 }
