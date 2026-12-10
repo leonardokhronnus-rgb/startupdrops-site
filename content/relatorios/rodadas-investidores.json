@@ -1,5 +1,19 @@
 [
  {
+  "data": "2026-12-10",
+  "empresa": "Exa",
+  "tipo": "Rodada",
+  "estagio": "Série D",
+  "setor": "IA",
+  "pais": "Estados Unidos",
+  "valor": "US$ 500 mi",
+  "usd": 500,
+  "investidores": "Menlo Ventures",
+  "link": "/rodadas/exa-a-busca-agentes-ia-vale-7-bilhoes/",
+  "ext": false,
+  "fonte": ""
+ },
+ {
   "data": "2026-12-09",
   "empresa": "Turbi",
   "tipo": "Rodada",

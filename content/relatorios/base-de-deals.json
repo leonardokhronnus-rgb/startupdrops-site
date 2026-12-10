@@ -1,6 +1,15 @@
 {
- "atualizado": "2026-12-09",
+ "atualizado": "2026-12-10",
  "deals": [
+  {
+   "data": "2026-12-10",
+   "empresa": "Exa",
+   "tipo": "Rodada",
+   "regiao": "Exterior",
+   "setor": "IA",
+   "valor": "US$ 500 mi",
+   "link": "/rodadas/exa-a-busca-agentes-ia-vale-7-bilhoes/"
+  },
   {
    "data": "2026-12-09",
    "empresa": "Manifest",
@@ -900,33 +909,6 @@
    "setor": "Fintech",
    "valor": "US$ 105 mi",
    "link": "/rodadas/clara-capta-105-milhoes-juntando-equity-e-divida-e-poe/"
-  },
-  {
-   "data": "2026-11-09",
-   "empresa": "PlayBPO",
-   "tipo": "M&A",
-   "regiao": "Brasil",
-   "setor": "Software B2B",
-   "valor": "Não divulgado",
-   "link": "/rodadas/conta-azul-compra-a-playbpo-startup-ja-tinha-investido-2021/"
-  },
-  {
-   "data": "2026-11-09",
-   "empresa": "Britvic Brasil",
-   "tipo": "M&A",
-   "regiao": "Brasil",
-   "setor": "Bens de consumo",
-   "valor": "R$ 500 mi",
-   "link": "/rodadas/grupo-jav-compra-a-dona-maguary-e-flying-horse-cerca-500/"
-  },
-  {
-   "data": "2026-11-09",
-   "empresa": "Flora",
-   "tipo": "M&A",
-   "regiao": "Brasil",
-   "setor": "Bens de consumo",
-   "valor": "R$ 2,97 bi",
-   "link": "/rodadas/jbs-compra-a-flora-dona-minuano-e-neutrox-2-97-bilhoes/"
   }
  ]
 }

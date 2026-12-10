@@ -13,8 +13,7 @@ link_fonte: https://exa.ai/blog/announcing-series-d
 empresas: [Exa, Menlo Ventures, Andreessen Horowitz, Benchmark, Lightspeed, Y Combinator, Cursor, Cognition]
 na_pratica: "Se você constrói produto com agentes, a busca na web deixou de ser um detalhe técnico e virou insumo com fornecedor e preço próprios, como a nuvem ou o modelo de linguagem. Vale colocar esse custo na conta da margem desde já. E vale olhar o padrão: quem vende a camada que todos os agentes precisam usar está sendo avaliado mais rápido do que quem constrói o agente em cima dela."
 imagem: /static/img/drops/2026-12-10-exa-500-milhoes-busca-agentes.jpg
-credito_imagem: "Imagem: StartupDrops"
-rascunho: true
+credito_imagem: "Foto: Divulgação/Exa"
 ---
 A Exa, startup americana que faz um buscador pensado para agentes de inteligência artificial, e não para pessoas, levantou US$ 500 milhões numa rodada Série D liderada pela Menlo Ventures. A operação avalia a empresa em US$ 7 bilhões. O anúncio foi feito no blog da própria Exa. A negociação tinha sido antecipada em novembro pelo Newcomer.
 

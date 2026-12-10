@@ -12,7 +12,6 @@ empresas: [EloGroup, ABVCAP, ApexBrasil, Global Corporate Venturing, Vale, Petro
 na_pratica: "Se você está chegando à Série A e vende para grandes empresas, o fundo corporativo de um cliente ou de um parceiro pode ser o investidor mais fácil de convencer hoje, porque ele avalia o negócio conjunto além do retorno. Antes de pedir o cheque, mostre o que a startup já entrega para a área de negócio da corporação: um piloto pago ou um contrato vale mais do que a apresentação. Para quem ainda está no seed, o CVC raramente é a porta de entrada."
 imagem: /static/img/drops/2026-12-10-cvc-brasil-volta-a-acelerar.jpg
 credito_imagem: "Imagem: StartupDrops"
-rascunho: true
 ---
 Enquanto o venture capital tradicional encolheu no Brasil, o capital corporativo voltou a crescer. Entre julho de 2025 e junho de 2026, os fundos de corporate venture capital (CVC) de empresas brasileiras participaram de 82 rodadas, contra 66 no ciclo anterior, uma alta de 24%. O dinheiro divulgado nessas rodadas somou US$ 812 milhões, 17% a mais. Os números são da segunda edição do relatório CVC in Brazil, da consultoria EloGroup, publicado em novembro com ABVCAP, ApexBrasil e Global Corporate Venturing.
 
