@@ -1,5 +1,5 @@
 ---
-titulo: "Exa, a busca feita para agentes de IA, capta US$ 500 milhões e vale US$ 7 bilhões"
+titulo: "Exa, a busca dos agentes de IA, vale US$ 7 bilhões"
 linha_fina: "A Série D foi liderada pela Menlo Ventures. Em maio, a empresa valia US$ 2,2 bilhões: o valuation mais que triplicou em sete meses."
 editoria: rodadas
 data: 2026-12-10 10:00
