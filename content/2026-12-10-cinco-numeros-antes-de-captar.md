@@ -3,7 +3,7 @@ titulo: "Cinco números para olhar antes de captar em 2027"
 linha_fina: "Com juro alto, menos cheques e investidores mais exigentes, a rodada se decide antes da primeira reunião. Estes são os números que o fundo vai pedir, e que você precisa saber de cor."
 editoria: artigos
 formato: leitura
-data: 2026-12-11 14:00
+data: 2026-12-10 11:05
 setor: 6 min de leitura
 simbolo: "5"
 fonte: StartupDrops
@@ -11,9 +11,8 @@ link_fonte: /artigos/
 empresas: [Banco Central]
 na_pratica: "Monte uma planilha simples com os cinco números dos últimos 12 meses, mês a mês, e atualize antes de qualquer conversa com investidor. Se algum deles estiver ruim, não esconda: chegue com a explicação e o plano. Um número fraco com diagnóstico convence mais do que um bom número que o fundador não sabe explicar."
 autor: Leonardo Brasil
-imagem: /static/img/drops/2026-12-11-cinco-numeros-antes-de-captar.jpg
+imagem: /static/img/drops/2026-12-10-cinco-numeros-antes-de-captar.jpg
 credito_imagem: "Imagem: StartupDrops"
-rascunho: true
 ---
 Em 2021, uma boa história e um mercado grande bastavam para abrir uma rodada. Em 2027, não vão bastar. Com a Selic em 13,75%, a renda fixa compete com qualquer aposta de risco, e o investidor de venture capital passou a fazer mais perguntas, com mais calma, antes de assinar. A consequência para o fundador é simples: a rodada é decidida pelos números que você leva para a primeira reunião.
 

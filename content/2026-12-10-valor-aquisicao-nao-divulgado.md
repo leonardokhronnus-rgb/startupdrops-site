@@ -3,7 +3,7 @@ titulo: "Por que ninguém divulga o valor das aquisições"
 linha_fina: "Seis em cada dez compras de empresas no Brasil saem sem preço. O silêncio quase sempre tem uma razão, e dá para estimar o valor mesmo assim."
 editoria: artigos
 formato: leitura
-data: 2026-12-11 07:30
+data: 2026-12-10 10:55
 setor: 6 min de leitura
 simbolo: "17 de 29"
 fonte: Base de deals StartupDrops (26/10 a 09/12/2026)
@@ -11,9 +11,8 @@ link_fonte: /relatorios/
 empresas: [Thomson Reuters, Qive, VTEX, Troquecommerce, Loovi, Justos, Itaú, NeoSpace, Banco ABC Brasil, Angá Asset, CSN, Huaxin, Cade]
 na_pratica: "Se você vai vender, decida antes da assinatura o que será divulgado, e coloque isso no contrato. Se o preço ficou abaixo do que os investidores colocaram, o silêncio protege a próxima captação do fundador, mas não engana quem lê o mercado. Se você está comprando ou avaliando um comparável, não use o valor das rodadas anteriores como referência: procure múltiplos de negócios com preço aberto no mesmo setor, olhe o protocolo no Cade e pergunte sempre quanto do preço é pago à vista."
 autor: Leonardo Brasil
-imagem: /static/img/drops/2026-12-11-valor-aquisicao-nao-divulgado.jpg
+imagem: /static/img/drops/2026-12-10-valor-aquisicao-nao-divulgado.jpg
 credito_imagem: "Imagem: StartupDrops"
-rascunho: true
 ---
 Nas últimas seis semanas, a base de deals do StartupDrops registrou 29 fusões e aquisições envolvendo empresas brasileiras. Em 17 delas, o valor não foi divulgado. A Thomson Reuters comprou a Qive, a VTEX comprou a Troquecommerce, a Constellation comprou a Penso, a Conta Azul comprou a PlayBPO: nenhuma informou o preço. Entre as startups, a regra é ainda mais forte. Dos 12 negócios com preço aberto, 9 tiveram como comprador ou alvo uma empresa listada em bolsa, obrigada a informar o mercado quando o negócio é relevante.
 

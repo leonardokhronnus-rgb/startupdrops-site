@@ -3,7 +3,7 @@ titulo: "Quem compra startup no Brasil hoje"
 linha_fina: "Com menos rodadas, a venda virou saída real para muitos fundadores. Mas os compradores são poucos, procuram coisas diferentes e pagam de formas diferentes. Conhecer cada perfil muda a negociação."
 editoria: artigos
 formato: leitura
-data: 2026-12-11 10:00
+data: 2026-12-10 11:00
 setor: 7 min de leitura
 simbolo: "5 perfis"
 fonte: Base de deals StartupDrops, Startups.com.br e Questum
@@ -11,9 +11,8 @@ link_fonte: /relatorios/
 empresas: [Constellation Software, Vela LatAm, nstech, Grupo Limber, VTEX, Conta Azul, BonifiQ, Thomson Reuters, ABC Fitness, Thoma Bravo, GyanSys, Itaú, Nubank, QI Tech, iFood, Loovi, Justos, Ada, Cia de Talentos]
 na_pratica: "Antes de pensar em vender, monte a lista de quem poderia comprar e em qual perfil cada um se encaixa. Um consolidador de software olha margem e recorrência; uma plataforma olha quanto você soma ao produto dela; um estrangeiro olha quanto tempo você economiza para ele entrar no país. Prepare a empresa para o perfil mais provável: números limpos, contratos organizados e uma resposta clara para a pergunta que esse comprador vai fazer primeiro."
 autor: Leonardo Brasil
-imagem: /static/img/drops/2026-12-11-quem-compra-startup-brasil.jpg
+imagem: /static/img/drops/2026-12-10-quem-compra-startup-brasil.jpg
 credito_imagem: "Imagem: StartupDrops"
-rascunho: true
 ---
 Com menos dinheiro de venture capital disponível, mais fundadores estão olhando para a venda da empresa como caminho, e não como fracasso. Só que o mercado de compradores também encolheu e ficou mais seletivo. Segundo a Questum, o ecossistema brasileiro teve 87 transações de M&A no primeiro semestre de 2026, 33% menos que um ano antes, e a inteligência artificial virou o principal critério de compra.
 
