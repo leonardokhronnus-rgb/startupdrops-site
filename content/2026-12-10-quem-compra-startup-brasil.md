@@ -11,6 +11,7 @@ link_fonte: /relatorios/
 empresas: [Constellation Software, Vela LatAm, nstech, Grupo Limber, VTEX, Conta Azul, BonifiQ, Thomson Reuters, ABC Fitness, Thoma Bravo, GyanSys, Itaú, Nubank, QI Tech, iFood, Loovi, Justos, Ada, Cia de Talentos]
 na_pratica: "Antes de pensar em vender, monte a lista de quem poderia comprar e em qual perfil cada um se encaixa. Um consolidador de software olha margem e recorrência; uma plataforma olha quanto você soma ao produto dela; um estrangeiro olha quanto tempo você economiza para ele entrar no país. Prepare a empresa para o perfil mais provável: números limpos, contratos organizados e uma resposta clara para a pergunta que esse comprador vai fazer primeiro."
 autor: Leonardo Brasil
+posicao: lateral-1
 imagem: /static/img/drops/2026-12-10-quem-compra-startup-brasil.jpg
 credito_imagem: "Imagem: StartupDrops"
 ---
