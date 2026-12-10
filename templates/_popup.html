@@ -1,0 +1,52 @@
+<div class="sd-pop" id="sdPop" role="dialog" aria-modal="false" aria-labelledby="sdPopT" hidden>
+  <div class="sd-pop-card">
+    <button type="button" class="sd-pop-x" id="sdPopX" aria-label="Fechar">&times;</button>
+    <span class="tag">&#x2733;&#xFE0E; NEWSLETTER GRATUITA</span>
+    <h3 id="sdPopT">Editais e rodadas da semana, <em>toda segunda.</em></h3>
+    <p>O essencial do ecossistema para quem empreende, direto no seu e-mail.</p>
+    <form action="{{ site.newsletter_action }}" method="post" target="_blank" data-umami-event="newsletter-popup">
+      <input type="email" name="email" aria-label="Seu e-mail" required placeholder="Seu melhor e-mail"><button type="submit">QUERO RECEBER</button>
+    </form>
+    <p class="sd-pop-note">Ao assinar, você concorda com a <a href="/privacidade/">Política de Privacidade</a>. Cancele quando quiser.</p>
+  </div>
+</div>
+<script>
+(function(){
+  var pop=document.getElementById('sdPop');if(!pop)return;
+  var KEY='sd_pop',SUB='sd_sub',DAYS=30,ACTION="{{ site.newsletter_action }}";
+  function get(k){try{return localStorage.getItem(k)}catch(e){return null}}
+  function set(k,v){try{localStorage.setItem(k,v)}catch(e){}}
+  function silenced(){
+    if(get(SUB))return true;
+    var t=parseInt(get(KEY)||'0',10);
+    return t&&(Date.now()-t)<DAYS*864e5;
+  }
+  if(silenced())return;
+  var desktop=matchMedia('(hover:hover) and (pointer:fine)').matches,shown=false,t0=Date.now();
+  function track(n){try{window.umami&&umami.track(n)}catch(e){}}
+  function show(){
+    if(shown||silenced())return;
+    if(document.querySelector('.news-ok'))return;
+    shown=true;set(KEY,String(Date.now()));
+    pop.classList.add(desktop?'sd-pop-modal':'sd-pop-bar');pop.hidden=false;
+    track(desktop?'popup-newsletter-visto-desktop':'popup-newsletter-visto-mobile');
+  }
+  function hide(){pop.hidden=true}
+  document.getElementById('sdPopX').addEventListener('click',hide);
+  pop.addEventListener('click',function(e){if(e.target===pop)hide()});
+  addEventListener('keydown',function(e){if(e.key==='Escape')hide()});
+  document.addEventListener('submit',function(e){if(e.target&&e.target.action===ACTION)set(SUB,'1')},true);
+  if(desktop){
+    /* computador: intenção de saída (mouse sobe para fora da janela), depois de 8 s na página */
+    document.addEventListener('mouseout',function(e){
+      if(e.clientY<=0&&!e.relatedTarget&&Date.now()-t0>8000)show();
+    });
+  }else{
+    /* celular: aviso discreto no rodapé após ler 60% da página, nunca em tela cheia */
+    addEventListener('scroll',function(){
+      var d=document.documentElement,p=(d.scrollTop+innerHeight)/d.scrollHeight;
+      if(p>=.6&&Date.now()-t0>15000)show();
+    },{passive:true});
+  }
+})();
+</script>

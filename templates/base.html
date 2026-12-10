@@ -61,6 +61,7 @@
   </div>
   <div class="footer-bottom"><span>© {{ year }} STARTUPDROPS · PUBLICADO PELA {{ site.responsavel | upper }} · CNPJ {{ site.cnpj }} · <a href="mailto:{{ site.contato_email }}">{{ site.contato_email | upper }}</a></span><a href="/feed.xml">RSS</a></div>
 </div></footer>
+{% block popup %}{% if site.newsletter_action %}{% include "_popup.html" %}{% endif %}{% endblock %}
 <script>
 if('scrollRestoration' in history)history.scrollRestoration='manual';(()=>{const top=()=>{if(!location.hash){window.scrollTo(0,0);document.documentElement.scrollTop=0;document.body.scrollTop=0;}};top();addEventListener('DOMContentLoaded',top);addEventListener('load',()=>{top();setTimeout(top,60);setTimeout(top,300)});addEventListener('pageshow',top);})();
 (()=>{const m=document.getElementById('menuToggle'),n=document.getElementById('mainnav'),s=document.getElementById('searchToggle'),p=document.getElementById('searchPanel'),i=document.getElementById('searchInput');
