@@ -5,9 +5,9 @@ editoria: rodadas
 data: 2026-12-01 08:30
 setor: M&A
 pais: Brasil
-simbolo: "R$ 459,6 mi"
-valor: "até R$ 459,6 milhões"
-fonte: Brazil Journal, O Povo e ADVFN
+simbolo: "R$ 490,2 mi"
+valor: "até R$ 490,2 milhões"
+fonte: Brazil Journal, O Povo, ADVFN, InvestNews e Revista Cultivar
 link_fonte: https://braziljournal.com/breaking-mubadala-anuncia-opa-para-chegar-a-45-da-kepler-weber
 empresas: [Mubadala Capital, Kepler Weber, Brazil Galáxia FIP, Zamp, Raízen]
 na_pratica: "Repare no prêmio: R$ 7,50 por ação, 1,4% acima do último fechamento. Numa OPA parcial que não busca controle, o comprador não precisa pagar o prêmio de controle que se vê em aquisições completas, porque o acionista que vende não está entregando o comando da empresa. Quando alguém propuser comprar uma fatia minoritária da sua empresa, use a mesma régua: minoritário vale menos por ação que controle."
@@ -15,6 +15,10 @@ imagem: /static/img/drops/2026-12-01-mubadala-opa-kepler-weber.jpg
 credito_imagem: "Foto: Reprodução"
 ---
 O Mubadala Capital, gestora de ativos alternativos ligada ao fundo soberano de Abu Dhabi, lançou uma oferta pública voluntária e parcial (OPA) para comprar até 61,28 milhões de ações da Kepler Weber, equivalentes a 35% do capital, a R$ 7,50 cada. Se a oferta for totalmente aceita, a operação soma R$ 459,6 milhões. O veículo da compra é o Brazil Galáxia FIP, que já detém 9,32% da companhia, e o leilão na B3 está previsto para 17 de dezembro.
+
+*Atualizado em 11/12: o Mubadala elevou o preço da oferta para R$ 8 por ação.*
+
+No domingo, 6 de dezembro, o fundo elevou o preço de R$ 7,50 para R$ 8 por ação, uma alta de 6,7%, e o desembolso máximo passou para R$ 490,2 milhões. A mudança aparece no primeiro aditamento ao edital e, segundo a Kepler Weber, atende a exigências da CVM. O fundo também informou que pretende indicar até três membros para o conselho. O leilão segue marcado para 17 de dezembro, com liquidação em 6 de janeiro de 2027. A Trígono Capital, uma das principais acionistas, manteve a posição contrária: o prêmio sobre o preço de mercado continua considerado pequeno.
 
 O Mubadala vinha montando posição nos últimos dois meses e chegou a 4,9% antes de acelerar as compras na sexta-feira. A meta é terminar a OPA com uma fatia entre 20% e 45%. A ação da Kepler Weber, maior fabricante de equipamentos para armazenagem de grãos da América Latina, fechou em alta de 4,6% no dia do anúncio.
 
