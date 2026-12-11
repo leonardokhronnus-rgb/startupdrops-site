@@ -12,8 +12,7 @@ link_fonte: https://radarstartups.com.br/materia/grana-ai-capta-r-2-1-milhoes-co
 empresas: [Grana.ai, DOMO.VC, Criatec 4, Crescera Capital, Triaxis Capital, SC Angels, WOW Aceleradora]
 na_pratica: "Se a sua empresa vende no cartão e precisa de capital de giro, o recebível virou garantia que vale mais do que parece, e há cada vez mais credores disputando esse ativo. Vale comparar ofertas de antecipação e de crédito com garantia antes de aceitar a primeira taxa. Para quem constrói fintech, o caso mostra um caminho com menos concorrência: vender a infraestrutura para quem empresta, em vez de disputar o cliente final."
 imagem: /static/img/drops/2026-12-11-grana-ai-2-milhoes.jpg
-credito_imagem: "Imagem: StartupDrops"
-rascunho: true
+credito_imagem: "Foto: Divulgação/Grana.ai"
 ---
 A Grana.ai, techfin de Porto Alegre que faz a infraestrutura de operações com recebíveis de cartão, captou R$ 2,1 milhões numa rodada pré-seed liderada pela DOMO.VC, por meio do seu Fundo Anjo. O Criatec 4, cogerido pela Crescera Capital e pela Triaxis Capital, entrou na rodada, e os investidores anteriores SC Angels e WOW Aceleradora acompanharam. Com o aporte, a empresa soma R$ 3,2 milhões captados desde o primeiro cheque de anjo, de R$ 100 mil.
 

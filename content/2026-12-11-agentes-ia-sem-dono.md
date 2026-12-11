@@ -11,8 +11,7 @@ link_fonte: https://startups.com.br/negocios/inteligencia-artificial/maioria-das
 empresas: [Insi, Fundação Dom Cabral, Instituto Caldeira]
 na_pratica: "Se você vende IA para empresas, controle virou argumento de venda: mostre quem aprova o que o agente faz, onde ficam os registros e como desligar com um clique. Ajude o cliente a medir o antes, para provar o resultado depois. E se a sua startup usa agentes internamente, dê um dono para cada um, com login próprio e limite de gasto, antes que um deles comece a consumir tokens ou tomar decisões sem ninguém olhar."
 imagem: /static/img/drops/2026-12-11-agentes-ia-sem-dono.jpg
-credito_imagem: "Imagem: StartupDrops"
-rascunho: true
+credito_imagem: "Imagem: Reprodução"
 ---
 Os agentes de inteligência artificial já saíram do laboratório nas empresas brasileiras, mas andam sem supervisão. Segundo a quarta edição do Índice de Transformação Digital (DXi), da Insi com a Fundação Dom Cabral, dois terços das empresas têm agentes em produção, mas só uma em cada cinco sabe dizer quem autoriza, monitora e interrompe esses sistemas. Mais de 40% dos entrevistados dizem que o controle sobre as ferramentas de IA não é claro ou não existe.
 

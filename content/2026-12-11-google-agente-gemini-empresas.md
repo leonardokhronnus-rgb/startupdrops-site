@@ -11,8 +11,7 @@ link_fonte: https://www.usecarly.com/blog/ai-news-2026-12-10/
 empresas: [Google, Anthropic, OpenAI, Slack]
 na_pratica: "Se você vende um agente genérico para tarefas de escritório, como resumir e-mails, organizar documentos ou marcar reuniões, o seu concorrente agora vem embutido no software que o cliente já paga. A defesa é ir mais fundo num setor: dados que o Google não tem, regras de um mercado específico e integração com sistemas que ficam fora do Workspace. Se você usa Workspace na sua startup, vale testar os agentes nas tarefas internas antes de contratar mais gente para elas."
 imagem: /static/img/drops/2026-12-11-google-agente-gemini-empresas.jpg
-credito_imagem: "Imagem: StartupDrops"
-rascunho: true
+credito_imagem: "Imagem: Google"
 ---
 O Google começou a liberar para empresas de todos os portes o agente do Gemini para o Workspace, o pacote que reúne Gmail, Docs, Planilhas e Drive. O anúncio foi feito em 10 de dezembro, dois meses depois de o programa de acesso antecipado ter sido aberto. A distribuição será em fases, e o Google não divulgou preço nem datas por país.
 

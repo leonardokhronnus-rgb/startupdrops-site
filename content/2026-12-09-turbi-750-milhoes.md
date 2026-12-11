@@ -1,5 +1,4 @@
 ---
-posicao: manchete
 titulo: "Turbi levanta R$ 750 milhões e negocia parceria com montadoras para carros autônomos"
 linha_fina: "A locadora por aplicativo captou R$ 450 milhões em dívida e R$ 300 milhões em equity, a um valuation de R$ 900 milhões. O dinheiro compra carros e troca dívida cara por barata, e a empresa diz que entra em 2027 com lucro."
 editoria: rodadas
