@@ -12,7 +12,7 @@ empresas: [Nvidia, OpenAI, Anthropic, Hugging Face, Broadcom, SB Energy, Nscale]
 na_pratica: "Se o seu produto depende de um único fornecedor de modelo ou de nuvem, trate isso como risco de negócio, e não só como escolha técnica. A cadeia da IA está mais alavancada do que parece, e um problema de financiamento num data center pode virar falta de capacidade ou aumento de preço lá na frente. Ter um plano para trocar de modelo, e saber quanto isso custaria, é seguro barato."
 posicao: manchete
 imagem: /static/img/drops/2026-12-11-nvidia-conta-da-ia.jpg
-credito_imagem: "Foto: Michael Vi/Adobe Stock"
+credito_imagem: "Foto: Reprodução"
 ---
 A Nvidia entregou na quarta-feira (9), horas antes do prazo, o seu relatório trimestral à SEC, a CVM americana. O documento, que estava atrasado, ajuda a entender quanto dinheiro está comprometido para sustentar a corrida da inteligência artificial e quem está bancando essa conta.
 
