@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-10",
+ "atualizado": "2026-12-11",
  "deals": [
   {
    "data": "2026-12-10",
@@ -403,7 +403,7 @@
    "tipo": "M&A",
    "regiao": "Brasil",
    "setor": "Indústria",
-   "valor": "R$ 459,6 mi",
+   "valor": "R$ 490,2 mi",
    "link": "/rodadas/mubadala-lanca-opa-comprar-ate-35-kepler-weber-mas-nao-quer/"
   },
   {
@@ -891,24 +891,6 @@
    "setor": "IA",
    "valor": "Não divulgado",
    "link": "/rodadas/americana-gyansys-compra-a-upbi-consultoria-brasileira-dados/"
-  },
-  {
-   "data": "2026-11-10",
-   "empresa": "Aaru",
-   "tipo": "Rodada",
-   "regiao": "Exterior",
-   "setor": "IA",
-   "valor": "US$ 50 mi",
-   "link": "/modelos/aaru-vale-1-bilhao-vendendo-pesquisas-mercado-feitas-agentes/"
-  },
-  {
-   "data": "2026-11-10",
-   "empresa": "Clara",
-   "tipo": "Rodada",
-   "regiao": "América Latina",
-   "setor": "Fintech",
-   "valor": "US$ 105 mi",
-   "link": "/rodadas/clara-capta-105-milhoes-juntando-equity-e-divida-e-poe/"
   }
  ]
 }
