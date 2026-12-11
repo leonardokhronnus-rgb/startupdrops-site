@@ -12,8 +12,7 @@ link_fonte: https://finsidersbrasil.com.br/giro-noticias/bndes-libera-r-200-mi-p
 empresas: [QI Tech, BNDES]
 na_pratica: "Se a sua empresa já fatura e tem um projeto de inovação claro, crédito de fomento pode financiar P&D sem diluir. O BNDES Mais Inovação financia diretamente a partir de R$ 20 milhões (R$ 10 milhões no Norte e no Nordeste), mas há linhas menores por agentes financeiros e na Finep. O processo é mais lento e burocrático que uma rodada, então vale começar antes de precisar do dinheiro."
 imagem: /static/img/drops/2026-12-11-bndes-qi-tech-200-milhoes.jpg
-credito_imagem: "Imagem: StartupDrops"
-rascunho: true
+credito_imagem: "Foto: Reprodução"
 ---
 O BNDES aprovou um financiamento de R$ 200 milhões para a QI Tech, fintech que fornece infraestrutura para bancos, fintechs e empresas oferecerem crédito, contas e seguros aos próprios clientes. O anúncio foi feito na terça-feira (8). O dinheiro vem do programa BNDES Mais Inovação e vai para ampliar o uso de inteligência artificial em áreas como crédito, prevenção a fraudes e atendimento, para projetos de tokenização de ativos e para a vertical de seguros. Taxa, prazo e valor total do projeto não foram divulgados.
 

@@ -11,8 +11,7 @@ link_fonte: https://www.prnewswire.com/news-releases/mesh-acquires-aurex-to-conn
 empresas: [Mesh, Aurex Capital, Banco Central, Visa]
 na_pratica: "Se a sua empresa recebe de clientes no exterior ou paga fornecedores lá fora, a rota stablecoin-Pix está virando alternativa real ao câmbio tradicional, com liquidação mais rápida. Antes de usar, confira se o fornecedor já tem autorização do Banco Central como prestador de serviços de ativos virtuais, e não só o pedido feito, e compare o custo total da operação com o do seu banco."
 imagem: /static/img/drops/2026-12-11-mesh-compra-aurex.jpg
-credito_imagem: "Imagem: StartupDrops"
-rascunho: true
+credito_imagem: "Imagem: Divulgação/Mesh"
 ---
 A Mesh, empresa americana de infraestrutura de pagamentos com criptoativos, comprou a Aurex Capital, plataforma de São Paulo que conecta a América Latina à economia global por meio de stablecoins e câmbio. O anúncio foi feito na quinta-feira (10), e o valor não foi divulgado. A compra dá origem à Mesh Brasil, a operação local da empresa, com infraestrutura ligada ao Pix.
 

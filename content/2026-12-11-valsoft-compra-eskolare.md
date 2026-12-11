@@ -11,8 +11,7 @@ link_fonte: https://www.valsoftcorp.com/news/valsoft%E2%80%99s-lighthouse-softwa
 empresas: [Valsoft, Lighthouse Software Group, Eskolare, Fast Medic, Centria Partners, Lefosse]
 na_pratica: "Se você tem um software de nicho com receita recorrente, clientes fiéis e pagamentos embutidos, existe comprador para você mesmo sem crescimento de unicórnio. Consolidadores como a Valsoft olham caixa, margem e quanto o cliente depende do produto. Vale organizar desde já contratos, números de retenção e a parte de pagamentos, que costuma ser o que mais valoriza esse tipo de negócio."
 imagem: /static/img/drops/2026-12-11-valsoft-compra-eskolare.jpg
-credito_imagem: "Imagem: StartupDrops"
-rascunho: true
+credito_imagem: "Foto: Divulgação/Valsoft"
 ---
 A canadense Valsoft comprou a Eskolare, startup de São Bernardo do Campo (SP) que faz software de vendas, pagamentos e gestão financeira para escolas particulares. A compra foi feita pela Lighthouse Software Group, um dos grupos operacionais da Valsoft, e anunciada na quinta-feira (10). O valor não foi divulgado.
 

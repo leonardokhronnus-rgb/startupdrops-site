@@ -12,8 +12,7 @@ link_fonte: https://brazileconomy.com.br/financas/2026/12/tmb-estrutura-fidc-par
 empresas: [TMB, Credit Saison, VERT]
 na_pratica: "Se você vende parcelado e financia o cliente com o próprio caixa, um FIDC é o caminho para crescer sem travar o capital de giro: os recebíveis viram garantia e o investidor adianta o dinheiro. Para chegar lá, o pré-requisito é histórico. O fundo só sai quando você tem dados de pagamento, inadimplência e cobrança organizados para mostrar a quem vai comprar esses recebíveis."
 imagem: /static/img/drops/2026-12-11-tmb-fidc-credit-saison.jpg
-credito_imagem: "Imagem: StartupDrops"
-rascunho: true
+credito_imagem: "Foto: Divulgação/TMB"
 ---
 A TMB, fintech de pagamento parcelado via boleto e Pix, estruturou um fundo de investimento em direitos creditórios (FIDC) para antecipar recebíveis de produtores digitais, como quem vende cursos e mentorias online. O fundo começa com R$ 70 milhões da japonesa Credit Saison e, segundo a empresa, pode viabilizar até R$ 150 milhões em antecipações nos próximos 12 meses. A VERT participa da estruturação e da administração.
 

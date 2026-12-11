@@ -11,8 +11,7 @@ link_fonte: https://neofeed.com.br/insiders/opiniao-o-risco-regulatorio-que-amea
 empresas: [Cade, Digesto, Jusbrasil, NVCA]
 na_pratica: "Antes de assinar o acordo de acionistas da próxima rodada, peça ao advogado para olhar os vetos com a lente do Cade: veto sobre orçamento anual, plano de negócios e dívida acima de um valor são os que mais pesam. Se o investidor tem participação relevante em empresas do seu setor, ou se é o braço de investimento de um concorrente, o risco de a operação precisar de aprovação prévia aumenta, e isso pode atrasar o dinheiro em meses. Conversar sobre isso no term sheet sai mais barato do que descobrir depois do fechamento."
 imagem: /static/img/drops/2026-12-11-cade-veto-rodadas.jpg
-credito_imagem: "Imagem: StartupDrops"
-rascunho: true
+credito_imagem: "Foto: Divulgação/Cade"
 ---
 O Conselho Administrativo de Defesa Econômica (Cade) encerrou em 18 de novembro a consulta pública sobre a revisão da Resolução 33/2022, a norma que define quais operações precisam ser notificadas ao órgão antes de fechar. O texto final ainda não saiu, e um dos pontos que mais preocupam o mercado de venture capital é como o Cade vai tratar os direitos de veto de investidores minoritários.
 
