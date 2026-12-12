@@ -18,7 +18,7 @@ As startups de tecnologia de defesa captaram US$ 38,6 bilhões em venture capita
 
 O dinheiro está concentrado em poucos nomes. A Anduril, que faz drones e sistemas autônomos, levantou US$ 5 bilhões em maio, a um valuation de US$ 61 bilhões. A Shield AI, de pilotos automáticos para aeronaves, captou US$ 2 bilhões em março, e a Saronic, de embarcações não tripuladas, US$ 1,75 bilhão no fim do mesmo mês. Também entraram na lista a Covenant (US$ 500 milhões), a Mach Industries (US$ 300 milhões) e a Auterion (US$ 150 milhões).
 
-Por trás do salto estão orçamentos militares maiores nos Estados Unidos e na Europa, as guerras em curso e a percepção de que software, IA e autonomia vão definir os próximos conflitos. Fundos que evitavam o setor por questões de reputação, como Thrive Capital e Andreessen Horowitz, passaram a liderar rodadas.
+Por trás do salto estão orçamentos militares maiores nos Estados Unidos e na Europa, as guerras em curso e a percepção de que software, IA e autonomia vão definir os próximos conflitos.
 
 ## Por que importa?
 
