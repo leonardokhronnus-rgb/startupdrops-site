@@ -1,6 +1,15 @@
 {
- "atualizado": "2026-12-11",
+ "atualizado": "2026-12-12",
  "deals": [
+  {
+   "data": "2026-12-12",
+   "empresa": "Rogo",
+   "tipo": "Rodada",
+   "regiao": "Exterior",
+   "setor": "IA para finanças",
+   "valor": "US$ 400 mi",
+   "link": "/rodadas/rogo-a-ia-bancos-investimento-vale-3-75-bilhoes/"
+  },
   {
    "data": "2026-12-11",
    "empresa": "Grana.ai",
@@ -909,24 +918,6 @@
    "setor": "Serviços",
    "valor": "Não divulgado",
    "link": "/rodadas/francesa-gl-events-compra-a-topico-armazens-temporarios/"
-  },
-  {
-   "data": "2026-11-11",
-   "empresa": "Penso",
-   "tipo": "M&A",
-   "regiao": "Brasil",
-   "setor": "Cibersegurança",
-   "valor": "Não divulgado",
-   "link": "/rodadas/constellation-chega-a-sexta-compra-brasil-2026-e-mira/"
-  },
-  {
-   "data": "2026-11-11",
-   "empresa": "UPBI",
-   "tipo": "M&A",
-   "regiao": "Brasil",
-   "setor": "IA",
-   "valor": "Não divulgado",
-   "link": "/rodadas/americana-gyansys-compra-a-upbi-consultoria-brasileira-dados/"
   }
  ]
 }

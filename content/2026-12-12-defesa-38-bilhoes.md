@@ -12,7 +12,6 @@ empresas: [Anduril, Shield AI, Saronic, Covenant, Mach Industries, Auterion, Thr
 na_pratica: "Defesa ainda é um mercado pequeno para startups brasileiras, mas a lição vale para qualquer setor que vende para governo: o contrato pesa mais que a rodada. Antes de captar, mostre um cliente público pagando, mesmo que seja um piloto. E olhe para a cadeia: quem fornece componentes, software embarcado, logística e manufatura para os grandes do setor pega carona no orçamento sem precisar vender armas."
 imagem: /static/img/drops/2026-12-12-defesa-38-bilhoes.jpg
 credito_imagem: "Imagem: Reprodução"
-rascunho: true
 ---
 As startups de tecnologia de defesa captaram US$ 38,6 bilhões em venture capital em 2026, segundo dados da Crunchbase. É cerca de quatro vezes os US$ 9,6 bilhões de 2025, que já tinha sido o recorde do setor. Até 2024, o investimento anual girava entre US$ 2,8 bilhões e US$ 3,8 bilhões. Foram pelo menos 237 rodadas no ano, 30% a mais que em 2025.
 

@@ -1,5 +1,19 @@
 [
  {
+  "data": "2026-12-12",
+  "empresa": "Rogo",
+  "tipo": "Rodada",
+  "estagio": "Série E",
+  "setor": "IA para finanças",
+  "pais": "Estados Unidos",
+  "valor": "US$ 400 mi",
+  "usd": 400,
+  "investidores": "Bessemer Venture Partners, General Catalyst, Sapphire Ventures, Pershing Square, Hedosophia",
+  "link": "/rodadas/rogo-a-ia-bancos-investimento-vale-3-75-bilhoes/",
+  "ext": false,
+  "fonte": ""
+ },
+ {
   "data": "2026-12-11",
   "empresa": "Grana.ai",
   "tipo": "Pré-seed",
