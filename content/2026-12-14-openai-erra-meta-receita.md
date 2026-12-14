@@ -9,7 +9,6 @@ simbolo: "-42%"
 fonte: The Wall Street Journal, via Gizmodo e Motley Fool; Reuters
 link_fonte: https://gizmodo.com/openai-has-reportedly-had-a-bad-couple-months-business-wise-2000852109
 empresas: [OpenAI, Anthropic, Google, Amazon, Broadcom]
-posicao: manchete
 na_pratica: "Se você vende IA para empresas, a disputa por esse cliente ficou mais acirrada do que nunca, e nem a OpenAI está imune. Não aposte a sua estratégia em um único fornecedor de modelo: troque de modelo quando outro entregar mais por menos, e construa a sua vantagem no que fica em cima dele, como dados do cliente, fluxo de trabalho e atendimento. Crescimento de receita só se sustenta quando o cliente volta a comprar."
 imagem: /static/img/drops/2026-12-14-openai-erra-meta-receita.jpg
 credito_imagem: "Foto: Reprodução"

@@ -15,7 +15,6 @@ imagem: /static/img/drops/2026-12-07-thomson-reuters-compra-qive.jpg
 credito_imagem: "Foto: Reprodução"
 valuation: "~R$ 1 bilhão"
 deal_da_semana: true
-deal_atual: true
 leitura_valuation: "O preço não foi divulgado, mas há duas referências públicas. A primeira: em junho, os próprios fundadores estimavam o valuation perto de R$ 1 bilhão. A segunda: a Qive captou mais de R$ 400 milhões em 13 anos. Se a venda saiu perto de R$ 1 bilhão, o dinheiro investido volta cerca de 2,5 vezes no total, um retorno modesto para fundos que entraram nas rodadas mais tardias e bom para quem entrou cedo. É aí que entram as preferências de liquidação: quanto mais perto o preço ficar do capital captado, maior a fatia que vai primeiro para os investidores e menor a que sobra para fundadores e time. O que sustenta o preço é a posição: cerca de 20% das notas fiscais do país passam pela plataforma, e a reforma tributária obriga todas as empresas a refazer esse fluxo. Para a Thomson Reuters, que já comprou cerca de dez empresas fiscais no Brasil desde 2010, a Qive é a peça que liga o compliance tributário ao dia a dia do contas a pagar."
 ---
 A Thomson Reuters assinou um acordo definitivo para comprar a Qive, plataforma brasileira de gestão de notas fiscais eletrônicas, segundo comunicado divulgado pela empresa nesta segunda-feira (7). O valor não foi divulgado, e a conclusão está prevista para o primeiro trimestre de 2027, depois das aprovações regulatórias.

@@ -2,6 +2,8 @@
 titulo: "Samsung paga US$ 14,5 bi para resfriar a IA"
 linha_fina: "A compra da Modexus, que faz sistemas de refrigeração para data centers, é a maior da história da Samsung e a maior aquisição já feita no exterior por uma empresa coreana."
 editoria: rodadas
+deal_atual: true
+deal_da_semana: true
 data: 2026-12-14 08:00
 setor: Infraestrutura de IA
 pais: Estados Unidos
