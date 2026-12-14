@@ -1,0 +1,26 @@
+---
+titulo: "Jornada de 42 horas começa hoje"
+linha_fina: "Com o fim da escala 6x1, o limite semanal cai de 44 para 42 horas, com duas folgas remuneradas e sem corte de salário. A hora extra fica cerca de 4,8% mais cara."
+editoria: economia
+data: 2026-12-16 07:00
+setor: Trabalho
+pais: Brasil
+simbolo: "42h"
+fonte: Emenda Constitucional 141/2026 e decreto de regulamentação, via IstoÉ, Folha PE e brapi
+link_fonte: https://www.folhape.com.br/economia/entenda-o-decreto-que-regulamenta-o-fim-da-escala-6x1/525173/
+empresas: []
+na_pratica: "Se a sua empresa tem time em escala, revise hoje as escalas, os acordos de banco de horas e o custo da hora extra, que subiu. Atualize os contratos no eSocial até janeiro. Refaça a conta da folha para 2027 considerando a próxima redução, para 40 horas em dezembro de 2027, e decida desde já onde automatizar ou reorganizar turnos. Se você é pequena empresa, acompanhe o PLC 201/2026, que pode criar regras de transição próprias."
+imagem: /static/img/drops/2026-12-16-jornada-42-horas-comeca.jpg
+rascunho: true
+---
+Começa a valer nesta quarta-feira (16) a primeira etapa do fim da escala 6x1. A jornada normal máxima cai de 44 para 42 horas semanais, e todo empregado passa a ter direito a dois dias de repouso semanal remunerado, sem redução de salário. A regra está na Emenda Constitucional 141/2026, promulgada em outubro. A segunda etapa vem em 16 de dezembro de 2027, quando o limite cai para 40 horas.
+
+O decreto que regulamenta a transição reduz o divisor usado para calcular o valor da hora de 220 para 210, o que encarece a hora extra em cerca de 4,8% já nesta primeira etapa. O texto também traz regras para turnos de revezamento e para a escala 12x36, que passa a seguir o limite de 42 horas, nas condições definidas em convenção ou acordo coletivo.
+
+Cláusulas de banco de horas incompatíveis com a emenda perdem efeito a partir de hoje, e a folga compensatória tem de ser dada em dia de trabalho, não nos dois repousos. As empresas precisam atualizar os contratos no eSocial até janeiro de 2027. Micro e pequenas empresas ainda não têm regra própria: uma lei complementar poderá criar medidas de transição, e o tema está no PLC 201/2026, no Senado.
+
+O calendário segue mantido por uma liminar do ministro Flávio Dino, do STF, enquanto ações sobre a mudança aguardam julgamento no tribunal.
+
+## Por que importa?
+
+Para empresas com equipes operacionais, como varejo, alimentação, logística e serviços, a mudança aumenta o custo por hora trabalhada de uma vez e exige reorganizar escalas. Quem já trabalhava em 5x2 com 44 horas também é afetado pela redução do limite. O efeito vai além da folha: muda o cálculo de margem, o preço e a decisão de automatizar tarefas. Para startups que vendem software de gestão de escala, ponto ou automação, é uma janela de demanda que dura pelo menos até a próxima redução, em 2027.
