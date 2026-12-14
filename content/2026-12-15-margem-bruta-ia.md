@@ -7,9 +7,9 @@ data: 2026-12-15 08:00
 setor: Inteligência artificial
 pais: Mundo
 simbolo: "53%"
-fonte: ICONIQ (State of AI 2026), Bessemer Venture Partners, Forbes e Tomasz Tunguz
+fonte: ICONIQ (State of AI 2026), OpenRouter (State of AI 2026), Bessemer Venture Partners, Forbes e Tomasz Tunguz
 link_fonte: https://www.forbes.com/sites/neha-mehra/2026/12/07/how-to-keep-ai-inference-costs-from-eating-your-startups-margins/
-empresas: [ICONIQ, Bessemer Venture Partners, Theory Ventures, Lovable, Replit]
+empresas: [ICONIQ, OpenRouter, Bessemer Venture Partners, Theory Ventures, Lovable, Replit]
 na_pratica: "Coloque o custo de inferência no custo do produto vendido, não em despesa de tecnologia, e calcule a margem bruta por cliente e por funcionalidade. Descubra quais clientes e quais usos consomem mais modelo do que pagam. Depois ataque pela engenharia: mande as tarefas simples para modelos menores, use cache e processe em lote o que não precisa de resposta imediata. Só então mexa no preço, cobrando por uso nas partes que mais custam."
 imagem: /static/img/drops/2026-12-15-margem-bruta-ia.jpg
 rascunho: true
@@ -44,7 +44,9 @@ A boa notícia é que margem de IA virou resultado de engenharia, e não só de 
 - **Modelos abertos menores:** para tarefas específicas e repetitivas, um modelo pequeno ajustado costuma sair muito mais barato.
 - **Cobrança por uso:** medir o consumo e cobrar a mais de quem usa muito, em vez de absorver o custo.
 
-O preço da inferência também cai rápido. A Andreessen Horowitz estimou que, para um modelo de desempenho equivalente, o custo cai cerca de dez vezes por ano. Mas a queda não chega sozinha à margem: os clientes passam a usar mais, e os produtos passam a usar modelos melhores e mais caros.
+O preço da inferência também cai rápido. Segundo o relatório anual da OpenRouter, plataforma que distribui chamadas para centenas de modelos, publicado em 8 de dezembro, o preço médio por milhão de tokens pagos caiu 84% de janeiro a novembro de 2026, de US$ 0,88 para US$ 0,14. Mas o corte de preço dos laboratórios explica só uma pequena parte da queda: o principal veio do uso de cache, dos modelos abertos e de chamadas com muito mais texto de entrada do que de saída. Entre as chamadas feitas por agentes, a fatia de texto lida do cache subiu de 55% para 91% no ano.
+
+E aqui está a armadilha. No mesmo período, o número de tokens pagos cresceu 52 vezes, e o gasto total, 8,4 vezes. O custo unitário despencou, mas a conta subiu, porque o uso explodiu, sobretudo com agentes, que passaram a consumir mais tokens que pessoas em fevereiro. Para quem precifica um produto de IA, a lição é clara: calcule a margem pelo uso que vai crescer, e não pelo custo por token de hoje.
 
 ## Por que importa?
 
