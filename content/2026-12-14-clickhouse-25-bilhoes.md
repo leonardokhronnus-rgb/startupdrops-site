@@ -13,7 +13,7 @@ link_fonte: https://techcrunch.com/2026/12/14/clickhouse-raises-500m-at-25b-valu
 empresas: [ClickHouse, Goldman Sachs, Dragoneer, Langfuse]
 na_pratica: "A corrida da IA está pagando bem quem vende a pá, não só quem garimpa. Agentes geram e consultam muito mais dados do que um usuário humano, e quem guarda e devolve esses dados rápido virou peça essencial. Se você constrói com IA, olhe para o custo de dados e de observabilidade como olha para o custo de tokens: ele cresce junto com o uso. E se você vende infraestrutura, repare na estratégia da ClickHouse de comprar ferramentas próximas, como a Langfuse, para ocupar mais espaço no mesmo cliente."
 imagem: /static/img/drops/2026-12-14-clickhouse-25-bilhoes.jpg
-rascunho: true
+credito_imagem: "Foto: Divulgação/ClickHouse"
 ---
 A ClickHouse, empresa americana de banco de dados, captou US$ 500 milhões em uma rodada Série E liderada pela área de growth equity do Goldman Sachs Alternatives. A empresa passou a valer US$ 25 bilhões, segundo o [TechCrunch](https://techcrunch.com/2026/12/14/clickhouse-raises-500m-at-25b-valuation-from-goldman-sachs/). Em janeiro, ela havia levantado US$ 400 milhões numa Série D liderada pela Dragoneer, avaliada em US$ 15 bilhões.
 

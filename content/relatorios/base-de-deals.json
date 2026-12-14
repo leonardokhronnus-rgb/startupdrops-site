@@ -38,6 +38,15 @@
    "link": "/rodadas/locagora-paga-30-mi-fabricar-motos/"
   },
   {
+   "data": "2026-12-14",
+   "empresa": "ClickHouse",
+   "tipo": "Rodada",
+   "regiao": "Exterior",
+   "setor": "Infraestrutura de dados",
+   "valor": "US$ 500 mi",
+   "link": "/rodadas/clickhouse-passa-a-valer-25-bilhoes/"
+  },
+  {
    "data": "2026-12-12",
    "empresa": "Rogo",
    "tipo": "Rodada",

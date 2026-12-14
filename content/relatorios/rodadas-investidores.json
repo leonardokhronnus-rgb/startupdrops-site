@@ -14,6 +14,20 @@
   "fonte": ""
  },
  {
+  "data": "2026-12-14",
+  "empresa": "ClickHouse",
+  "tipo": "Rodada",
+  "estagio": "Série E",
+  "setor": "Infraestrutura de dados",
+  "pais": "Estados Unidos",
+  "valor": "US$ 500 mi",
+  "usd": 500,
+  "investidores": "Goldman Sachs Alternatives",
+  "link": "/rodadas/clickhouse-passa-a-valer-25-bilhoes/",
+  "ext": false,
+  "fonte": ""
+ },
+ {
   "data": "2026-12-12",
   "empresa": "Rogo",
   "tipo": "Rodada",
