@@ -2,7 +2,6 @@
 titulo: "Gestoras de VC estão fechando as portas"
 linha_fina: "A Maveron, de Howard Schultz, não vai levantar um novo fundo, e a Dawn Capital desistiu do próximo. O dinheiro está indo para poucas gestoras grandes e para a IA."
 editoria: economia
-posicao: manchete
 data: 2026-12-14 14:00
 setor: Venture capital
 pais: Mundo
