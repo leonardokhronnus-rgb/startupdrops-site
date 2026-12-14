@@ -16,7 +16,7 @@ rascunho: true
 ---
 A Mynd, agência de marketing de influência e entretenimento fundada em 2017, teve o controle comprado por uma operação de private equity dedicada à economia dos criadores, liderada por Marcello Azevedo, fundador da Liga Entretenimento, empresa de gestão de talentos e música. O valor não foi divulgado. O negócio foi anunciado na quinta-feira (11).
 
-Fátima Pissarra, cofundadora, segue como CEO e passa a conduzir sozinha a gestão. O outro cofundador, Carlos Scappini, deixa a sociedade e o cargo de diretor de operações. Em 2023, o empresário Marcus Buaiz já tinha vendido a participação que tinha na agência.
+Fátima Pissarra, cofundadora, segue como CEO e passa a conduzir sozinha a gestão. O outro cofundador, Carlos Scappini, deixa a sociedade e o cargo de diretor de operações. Antes, o empresário Marcus Buaiz já tinha vendido a participação que tinha na agência.
 
 O dinheiro novo vai para tecnologia. A Mynd quer ampliar dois sistemas próprios baseados em dados e inteligência artificial: o Mynd Map, que usa o histórico de campanhas para tornar a escolha de influenciadores mais rápida e precisa, e o Mynd Monitor Intelligence, que acompanha tendências e oportunidades para as marcas. A ideia é juntar a operação da agência com o que a Liga construiu em música e gestão de talentos.
 
