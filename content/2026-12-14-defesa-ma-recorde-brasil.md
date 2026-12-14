@@ -11,7 +11,7 @@ link_fonte: https://investnews.com.br/negocios/fusoes-aquisicoes-industria-defes
 empresas: [Edge, Akaer, Siatt, Condor, Avibras, Globe Investimentos, Embraer, Safran, Lockheed Martin]
 na_pratica: "Defesa no Brasil ainda é um mercado de poucos clientes e muito governo, e quem compra sabe disso. O recado do CFO da Edge vale para qualquer setor: empresa com um cliente só vale menos e corre mais risco. Se você fornece para o governo, diversifique a carteira antes de pensar em vender a empresa. E se o seu produto tem uso civil e militar, documente as duas frentes, porque é isso que o comprador estrangeiro vai querer ver."
 imagem: /static/img/drops/2026-12-14-defesa-ma-recorde-brasil.jpg
-rascunho: true
+credito_imagem: "Foto: Reprodução"
 ---
 As fusões e aquisições na indústria de defesa somam US$ 74,4 bilhões em 2026, um recorde mundial, segundo dados da Dealogic publicados pelo Financial Times e reunidos pelo InvestNews. São 403 negócios anunciados até agora, valor 86% acima dos US$ 40 bilhões de todo o ano passado. O movimento vem dos pedidos militares recordes desde a guerra na Ucrânia e da queda das ações do setor, que barateou os alvos.
 

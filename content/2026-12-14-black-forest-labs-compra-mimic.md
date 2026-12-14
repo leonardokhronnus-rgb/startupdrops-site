@@ -12,7 +12,7 @@ link_fonte: https://tech.eu/2026/12/10/black-forest-labs-buys-mimic-robotics-in-
 empresas: [Black Forest Labs, Mimic Robotics, Audi, ETH Zurich]
 na_pratica: "A próxima onda da IA é física: robôs que aprendem tarefas assistindo vídeos. Se você tem uma indústria, vale testar agora, em uma tarefa repetitiva e cara, para aprender antes do concorrente. Se você tem uma startup de software, preste atenção em como a Black Forest Labs usou parcerias antes de comprar: primeiro construíram um produto juntos, depois fizeram a aquisição. Parceria é a melhor diligência que existe."
 imagem: /static/img/drops/2026-12-14-black-forest-labs-compra-mimic.jpg
-rascunho: true
+credito_imagem: "Foto: Divulgação/Mimic Robotics"
 ---
 A Black Forest Labs, laboratório alemão de IA criador dos modelos de imagem FLUX, comprou a Mimic Robotics, startup de Zurique que desenvolve mãos robóticas e modelos que ensinam robôs a partir de vídeos. O negócio, anunciado na quarta-feira (10), foi descrito pela empresa como de nove dígitos, ou seja, acima de US$ 100 milhões, sem valor exato divulgado. Segundo a companhia, é a maior aquisição de uma startup de robótica já feita na Europa.
 

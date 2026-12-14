@@ -11,7 +11,7 @@ link_fonte: https://www.geekwire.com/2026/why-consumer-vc-pioneer-maveron-is-don
 empresas: [Maveron, Dawn Capital, NFX, Foundry]
 na_pratica: "Antes de aceitar um cheque, pergunte ao investidor quando ele levanta o próximo fundo e quanto ainda tem reservado para acompanhar as investidas. Uma gestora que está encerrando não vai liderar nem completar a sua próxima rodada, e outros investidores vão estranhar a ausência dela. Se você já tem um investidor nessa situação, comece a construir relação com novos fundos antes de precisar do dinheiro."
 imagem: /static/img/drops/2026-12-14-gestoras-vc-fecham.jpg
-rascunho: true
+credito_imagem: "Foto: Reprodução"
 ---
 A Maveron, gestora de venture capital de Seattle cofundada por Howard Schultz, ex-CEO da Starbucks, avisou investidores e fundadores que não vai levantar um nono fundo, depois de 28 anos. A empresa vai fazer mais alguns investimentos com o fundo de 2022 nos próximos sete meses e depois vai se dedicar só às 41 empresas da carteira. Ao longo da história, levantou cerca de US$ 1,3 bilhão em oito fundos.
 

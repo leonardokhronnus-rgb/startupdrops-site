@@ -11,7 +11,7 @@ link_fonte: https://news.crunchbase.com/venture/funding-concentration-liquidity-
 empresas: [Mighty Capital, Carta, PitchBook, Oura, SpaceX, Cursor, Nvidia, Groq]
 na_pratica: "Antes da próxima rodada, faça a conta ao contrário: quem compraria a sua empresa, por quanto e daqui a quanto tempo? Se a resposta for uma venda de algumas centenas de milhões, um investidor que exige retorno de 100 vezes não é o seu sócio ideal. Capte o suficiente para provar a próxima etapa, a um preço que você já justifica, e prefira investidores que abrem portas para compradores."
 imagem: /static/img/drops/2026-12-14-vender-por-1-bi-ipo.jpg
-rascunho: true
+credito_imagem: "Foto: Reprodução"
 ---
 Para a maioria das startups, vender a empresa por US$ 1 bilhão em três a cinco anos é um resultado melhor do que abrir capital por US$ 10 bilhões daqui a 12 ou 15 anos. A tese é de SC Moatti, sócia-fundadora da gestora Mighty Capital, em artigo de previsões para 2027 publicado pela Crunchbase News em 10 de dezembro.
 

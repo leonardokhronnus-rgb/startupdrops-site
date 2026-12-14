@@ -11,7 +11,7 @@ link_fonte: https://seudinheiro.com/2026/empresas/nubank-roxo34-promete-lucrar-c
 empresas: [Nubank, BTG Pactual, Itaú BBA, UBS, Citi]
 na_pratica: "A lição do Nubank para qualquer fundador é a ordem das coisas: primeiro ganhar o cliente, depois aumentar quanto cada um gera. Antes de buscar o próximo milhão de clientes, olhe para a receita média por cliente e para o custo de atendê-lo. Se você não sabe esses dois números, comece por eles. E repare que a meta de eficiência de 15% é o que sustenta o ROE: crescer gastando menos para cada real de receita é o que o investidor premia."
 imagem: /static/img/drops/2026-12-14-nubank-investor-day.jpg
-rascunho: true
+credito_imagem: "Foto: Divulgação/Nubank"
 ---
 O Nubank fez seu primeiro Investor Day na terça-feira (8), em Miami, e prometeu ao mercado uma rentabilidade sobre o patrimônio (ROE) acima de 40% em 2031. Para chegar lá, o banco quer levar a receita média por cliente a US$ 30 por mês, contra cerca de US$ 18 hoje, com margem financeira ajustada ao risco de cerca de 12% e índice de eficiência de 15%, contra 19% atualmente. O índice de eficiência mede quanto da receita é gasto para manter a operação, então quanto menor, melhor.
 

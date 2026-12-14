@@ -1,6 +1,15 @@
 {
- "atualizado": "2026-12-12",
+ "atualizado": "2026-12-14",
  "deals": [
+  {
+   "data": "2026-12-14",
+   "empresa": "Mimic Robotics",
+   "tipo": "M&A",
+   "regiao": "Exterior",
+   "setor": "Robótica",
+   "valor": "Não divulgado",
+   "link": "/rodadas/criadora-flux-compra-startup-robos/"
+  },
   {
    "data": "2026-12-12",
    "empresa": "Rogo",
@@ -855,69 +864,6 @@
    "setor": "Fintech",
    "valor": "Não divulgado",
    "link": "/rodadas/nubank-recebe-aval-banco-central-comprar-o-banco-porto-real/"
-  },
-  {
-   "data": "2026-11-13",
-   "empresa": "Agile Robots",
-   "tipo": "Rodada",
-   "regiao": "Exterior",
-   "setor": "Robótica",
-   "valor": "US$ 500 mi",
-   "link": "/rodadas/agile-robots-capta-500-milhoes-softbank-e-nvidia-e-passa/"
-  },
-  {
-   "data": "2026-11-13",
-   "empresa": "Alta",
-   "tipo": "Rodada",
-   "regiao": "Exterior",
-   "setor": "Fintech",
-   "valor": "US$ 47,5 mi",
-   "link": "/rodadas/alta-capta-47-5-milhoes-criar-blockchain-sob-medida-bancos/"
-  },
-  {
-   "data": "2026-11-13",
-   "empresa": "Cocos",
-   "tipo": "Rodada",
-   "regiao": "América Latina",
-   "setor": "Fintech",
-   "valor": "US$ 34 mi",
-   "link": "/rodadas/cocos-capta-34-milhoes-a-kaszek-e-espera-o-banco-central/"
-  },
-  {
-   "data": "2026-11-13",
-   "empresa": "Imprint",
-   "tipo": "Rodada",
-   "regiao": "Exterior",
-   "setor": "Fintech",
-   "valor": "US$ 130 mi",
-   "link": "/rodadas/imprint-capta-130-milhoes-e-passa-a-valer-1-9-bilhao-cartoes/"
-  },
-  {
-   "data": "2026-11-13",
-   "empresa": "Rox",
-   "tipo": "Rodada",
-   "regiao": "Exterior",
-   "setor": "IA",
-   "valor": "US$ 100 mi",
-   "link": "/rodadas/rox-capta-100-milhoes-e-passa-a-valer-1-3-bilhao-enfrentar/"
-  },
-  {
-   "data": "2026-11-13",
-   "empresa": "Biso",
-   "tipo": "M&A",
-   "regiao": "Brasil",
-   "setor": "Software B2B",
-   "valor": "R$ 30 mi",
-   "link": "/rodadas/bonifiq-compra-a-biso-ate-30-milhoes-e-quer-dobrar/"
-  },
-  {
-   "data": "2026-11-13",
-   "empresa": "Tópico",
-   "tipo": "M&A",
-   "regiao": "Brasil",
-   "setor": "Serviços",
-   "valor": "Não divulgado",
-   "link": "/rodadas/francesa-gl-events-compra-a-topico-armazens-temporarios/"
   }
  ]
 }

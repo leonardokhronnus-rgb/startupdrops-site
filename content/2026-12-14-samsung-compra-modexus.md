@@ -12,7 +12,7 @@ link_fonte: https://thenextweb.com/news/samsung-modexus-14-5bn-data-centre-cooli
 empresas: [Samsung, Modexus, FläktGroup]
 na_pratica: "O dinheiro da IA não vai só para quem faz modelo ou chip. Energia, calor, construção e manutenção de data centers viraram gargalo, e gargalo é onde se paga prêmio. Se você tem uma empresa de engenharia, serviços ou software ligada a infraestrutura, vale olhar para esse cliente. E, se um dia vender, lembre que o comprador estratégico paga pelo que você destrava para ele, não pelo seu lucro de hoje."
 imagem: /static/img/drops/2026-12-14-samsung-compra-modexus.jpg
-rascunho: true
+credito_imagem: "Foto: Reprodução"
 ---
 A Samsung Electronics fechou acordo para comprar a americana Modexus Solutions, que fabrica sistemas de resfriamento para data centers, por cerca de US$ 14,5 bilhões. A sul-coreana vai pagar US$ 267,35 por ação em dinheiro, um prêmio de 87% sobre a cotação de antes de a Bloomberg noticiar a negociação. O anúncio saiu na terça-feira (8) e a conclusão está prevista para meados de 2027, sujeita a aprovações.
 

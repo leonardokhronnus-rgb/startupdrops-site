@@ -11,7 +11,7 @@ link_fonte: https://www.cmswire.com/digital-experience/who-won-black-friday-conv
 empresas: [Adobe, Shopify, Amazon, Google, OpenAI, Meta, Stripe]
 na_pratica: "Se você vende online, comece a pensar em como um agente de IA enxerga a sua loja. Títulos claros, ficha técnica completa, preço e estoque atualizados e avaliações organizadas viram o novo SEO. Teste perguntar ao ChatGPT e ao Gemini pelo seu tipo de produto e veja se você aparece. E, se você vende em marketplace, saiba que cada plataforma está escolhendo se deixa ou não os agentes entrarem, e isso vai mudar de onde vem o seu tráfego."
 imagem: /static/img/drops/2026-12-14-ia-vitrine-ecommerce.jpg
-rascunho: true
+credito_imagem: "Imagem: Reprodução"
 ---
 O tráfego vindo de ferramentas de inteligência artificial para lojas virtuais americanas dobrou na Black Friday, em 27 de novembro, segundo a Adobe Analytics. O número inclui cliques em links de chatbots e de navegadores com IA. E esses visitantes compraram mais: converteram 68% mais que os vindos de outros canais, como redes sociais e busca paga, em um dia com vendas online recordes de US$ 13,1 bilhões.
 
