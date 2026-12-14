@@ -12,7 +12,7 @@ link_fonte: https://meioemensagem.com.br/midia/mynd-tem-controle-adquirido-por-f
 empresas: [Mynd, Liga Entretenimento]
 na_pratica: "Se você tem uma agência ou uma empresa de serviços, o caso da Mynd mostra o que um comprador valoriza: dados próprios, ferramentas e processos que funcionam sem depender só dos sócios. Transforme o conhecimento do time em sistema, como uma base de campanhas e resultados. E, se houver mais de um sócio, alinhe cedo o que cada um quer em uma venda, porque é comum um sair e o outro ficar."
 imagem: /static/img/drops/2026-12-14-mynd-private-equity.jpg
-rascunho: true
+credito_imagem: "Foto: Arthur Nobre"
 ---
 A Mynd, agência de marketing de influência e entretenimento fundada em 2017, teve o controle comprado por uma operação de private equity dedicada à economia dos criadores, liderada por Marcello Azevedo, fundador da Liga Entretenimento, empresa de gestão de talentos e música. O valor não foi divulgado. O negócio foi anunciado na quinta-feira (11).
 

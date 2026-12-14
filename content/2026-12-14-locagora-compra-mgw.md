@@ -12,7 +12,7 @@ link_fonte: https://dealroom.co/news/181208-locagora-buys-mgw-motos-for-5-2m-to-
 empresas: [LocAgora, MGW Motos, Mobilli Rentals, Honda]
 na_pratica: "Antes de verticalizar, faça a conta que a LocAgora fez: quanto do seu custo está em um fornecedor que você poderia substituir? Se a resposta for grande e você controla a demanda, comprar ou fabricar pode fazer sentido. Mas fábrica exige capital, gente e escala. Antes de assumir esse risco, veja se dá para comprar um atalho pronto, como a LocAgora fez com um modelo de moto já desenvolvido."
 imagem: /static/img/drops/2026-12-14-locagora-compra-mgw.jpg
-rascunho: true
+credito_imagem: "Foto: Divulgação/LocAgora"
 ---
 A LocAgora, rede de aluguel de motos por franquias, comprou a MGW Motos por R$ 30 milhões para começar a fabricar as próprias motocicletas em Manaus a partir de 2027. A MGW pertencia à concorrente Mobilli Rentals e já tinha um modelo de moto desenvolvido, o que, segundo a LocAgora, acelerou os planos. A negociação levou seis meses, e o negócio foi divulgado na quinta-feira (11).
 
