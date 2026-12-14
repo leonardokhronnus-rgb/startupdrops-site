@@ -2,7 +2,7 @@
 titulo: "A margem da IA não é a do SaaS"
 linha_fina: "Produtos de IA rodam com margem bruta média de 45% a 53%, contra 75% a 80% do software tradicional. Entenda por que, como calcular e o que fazer para recuperar margem."
 editoria: artigos
-formato: Análise
+formato: leitura
 data: 2026-12-15 08:00
 setor: Inteligência artificial
 pais: Mundo

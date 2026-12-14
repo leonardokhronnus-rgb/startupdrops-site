@@ -2,7 +2,7 @@
 titulo: "Gamma: criadores trazem 1 em 3 clientes"
 linha_fina: "A startup de apresentações com IA chegou a US$ 100 milhões de receita recorrente com criadores de conteúdo como principal canal de aquisição. Veja como o programa funciona e o que dá errado."
 editoria: artigos
-formato: Estudo de caso
+formato: leitura
 data: 2026-12-18 08:00
 setor: Marketing
 pais: Estados Unidos

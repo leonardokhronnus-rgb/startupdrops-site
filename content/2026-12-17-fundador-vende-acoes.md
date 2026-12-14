@@ -2,7 +2,7 @@
 titulo: "Como o fundador vende ações antes do IPO"
 linha_fina: "Tender offers e vendas secundárias viraram a forma mais comum de o fundador ter liquidez antes da saída. Veja como funcionam, quanto se vende e o que observar."
 editoria: artigos
-formato: Guia
+formato: leitura
 data: 2026-12-17 08:00
 setor: Venture capital
 pais: Mundo

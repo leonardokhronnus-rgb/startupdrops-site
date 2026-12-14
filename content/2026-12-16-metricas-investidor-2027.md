@@ -2,7 +2,7 @@
 titulo: "Os números que o investidor vai pedir"
 linha_fina: "Retenção líquida, payback de CAC, burn multiple e receita por funcionário: o que cada métrica mede, como calcular e quais são as faixas de referência de 2026."
 editoria: artigos
-formato: Guia
+formato: leitura
 data: 2026-12-16 08:00
 setor: Software
 pais: Mundo
