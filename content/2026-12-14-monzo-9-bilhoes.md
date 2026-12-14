@@ -13,7 +13,7 @@ link_fonte: https://hotminute.co.uk/2026/12/14/monzos-valuation-soars-60-to-7-2-
 empresas: [Monzo, D.E. Shaw, Amex Ventures, Nubank, Advent International, TPG, CVC]
 na_pratica: "O Monzo mostra que ter mais de uma saída na mesa protege o preço. Quando o Nubank recuou e o private equity travou, a empresa ainda tinha investidores de venture dispostos a entrar, e captou acima da última avaliação. Se você negocia uma venda, mantenha a captação como plano B vivo até assinar: comprador que sabe que você não tem alternativa paga menos. E repare na estrutura: parte do dinheiro é secundária, ou seja, compra ações de quem já está dentro, o que dá liquidez a funcionários e investidores antigos sem IPO."
 imagem: /static/img/drops/2026-12-14-monzo-9-bilhoes.jpg
-rascunho: true
+credito_imagem: "Imagem: Divulgação/Monzo"
 ---
 O Monzo, banco digital britânico, captou US$ 500 milhões (£ 378 milhões) e passou a valer US$ 9,4 bilhões (£ 7,2 bilhões). A rodada foi liderada pela D.E. Shaw, que já era investidora, com participação da Amex Ventures. A operação combina dinheiro novo no caixa com a compra de ações de acionistas atuais, prevista para o começo de 2027.
 

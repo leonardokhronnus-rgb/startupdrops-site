@@ -11,7 +11,7 @@ link_fonte: https://pitchbook.com/news/articles/european-vc-fundraising-rebounds
 empresas: [PitchBook, Jeito Capital, Highland Europe, Plural, Creandum, Bullhound Capital]
 na_pratica: "Se você vai captar em 2027, conte com menos fundos na praça e fundos maiores. Fundo grande tem cheque mínimo alto e pouca paciência para rodadas pequenas, então o seed e o pré-seed ficam mais disputados. Mapeie cedo os gestores novos que ainda estão investindo, porque costumam estar mais dispostos a entrar cedo, e considere anjos e family offices como parte da rodada, não como plano B."
 imagem: /static/img/drops/2026-12-14-fundos-europa-menos-gestoras.jpg
-rascunho: true
+credito_imagem: "Foto: Reprodução"
 ---
 Os fundos de venture capital europeus voltaram a captar mais dinheiro em 2026, mas para um grupo menor de gestoras. Segundo a [PitchBook](https://pitchbook.com/news/articles/european-vc-fundraising-rebounds-but-emerging-managers-miss-out), os fundos da região levantaram € 18,2 bilhões até agora, 27% a mais que em 2025. Ao mesmo tempo, foram fechados 153 fundos, e a projeção é que o ano termine com cerca de 22% menos fundos que o anterior.
 
