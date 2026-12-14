@@ -2,7 +2,6 @@
 titulo: "A IA virou a vitrine do e-commerce"
 linha_fina: "Na Black Friday americana, os cliques vindos de ferramentas de IA dobraram e converteram 68% mais. Shopify abre as lojas para os agentes, e a Amazon fecha a porta."
 editoria: modelos
-posicao: lateral-1
 data: 2026-12-14 12:00
 setor: E-commerce
 pais: Mundo

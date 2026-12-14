@@ -11,6 +11,7 @@ fonte: NeoFeed (exclusiva)
 link_fonte: https://neofeed.com.br/startups/rebels-ventures-de-rony-meisler-investe-na-pixel-ai-para-escalar-os-funcionarios-de-ia/
 empresas: [Pixel AI, Rebels Ventures, Reserva, Micro-SaaS]
 na_pratica: "Se você está montando uma startup, repare na ordem que a Pixel AI seguiu: primeiro juntou uma comunidade, depois vendeu um produto simples e barato para ela, e só então montou a empresa. Comunidade reduz o custo de aquisição e mostra o que as pessoas querem comprar. E, na hora de escolher sócio, um parceiro que sabe construir marca e vender pode valer mais do que um cheque maior de quem só traz dinheiro."
+posicao: lateral-1
 imagem: /static/img/drops/2026-12-14-rebels-ventures-pixel-ai.jpg
 credito_imagem: "Foto: Divulgação"
 ---
