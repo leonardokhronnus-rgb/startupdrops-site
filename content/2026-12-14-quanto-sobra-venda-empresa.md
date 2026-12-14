@@ -4,7 +4,7 @@ linha_fina: "O preço que sai na notícia não é o que cai na conta do fundador
 editoria: artigos
 formato: leitura
 autor: Leonardo Brasil
-data: 2026-12-19 08:00
+data: 2026-12-14 11:00
 setor: M&A
 pais: Brasil
 simbolo: "61%"
@@ -12,7 +12,7 @@ fonte: Ártica Clairfield, BZCP e Insper; SRS Acquiom; Seyfarth; Receita Federal
 link_fonte: https://startups.com.br/negocios/ma/no-ma-fundadores-nem-sempre-recebem-tudo-que-foi-negociado/
 na_pratica: "Antes de assinar a carta de intenções, peça ao comprador a ponte completa do preço anunciado até o valor das quotas e monte a sua própria cascata até o líquido no bolso. Negocie quatro pontos que mexem mais no resultado do que alguns milhões no preço: a meta de capital de giro, o tamanho e o prazo do escrow, a métrica e o controle do earn-out e a ordem de recebimento entre os sócios. Leve um tributarista para a conversa antes de fechar a estrutura, não depois."
 imagem: /static/img/drops/2026-12-19-quanto-sobra-venda-empresa.jpg
-rascunho: true
+credito_imagem: "Imagem: StartupDrops"
 ---
 Quando uma venda de empresa vira notícia, o número que aparece é quase sempre o *enterprise value*: quanto o comprador diz que o negócio vale. Esse número não é o que o fundador recebe. Entre o preço anunciado e o dinheiro na conta há uma sequência de descontos, retenções e condições. Cada uma foi negociada em uma cláusula que, na hora da euforia, parecia detalhe.
 

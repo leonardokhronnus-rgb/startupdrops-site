@@ -10,7 +10,7 @@ fonte: Banco Central (Boletim Focus), via InfoMoney
 link_fonte: https://www.infomoney.com.br/mercados/boletim-focus-projecoes-14122026/
 na_pratica: "O cenário para 2027 continua o mesmo, só um pouco pior a cada semana: crescimento perto de zero, inflação acima de 5% e juro alto o ano inteiro. Use esse quadro como base do seu orçamento e revise preços e contratos com reajuste pela inflação. Se você precisa de crédito ou de uma rodada no primeiro semestre, comece a conversa agora, porque o dinheiro vai continuar caro e seletivo."
 imagem: /static/img/drops/2026-12-14-focus-pib-2027-nona-queda.jpg
-rascunho: true
+credito_imagem: "Imagem: Reprodução"
 ---
 O mercado financeiro cortou de novo a previsão de crescimento da economia brasileira em 2027. Segundo o Boletim Focus divulgado pelo Banco Central nesta segunda-feira (14), a estimativa para o PIB do ano que vem caiu de 0,71% para 0,70%, na nona semana seguida de queda. A projeção para 2028 também recuou. Para 2026, a previsão de crescimento ficou em 1,70%.
 
