@@ -53,6 +53,23 @@ ICONES.update({
     "unit-economics": '<rect x="5" y="3" width="14" height="18" rx="2"/><path d="M8 7h8M8 12h.01M12 12h.01M16 12h.01M8 16h.01M12 16h.01M16 16h.01"/>',
     "conselho-consultivo": '<circle cx="12" cy="7" r="3"/><circle cx="5" cy="10" r="2.200"/><circle cx="19" cy="10" r="2.200"/><path d="M7 20c0-3 2-5 5-5s5 2 5 5M1.500 18c0-2 1.500-3.500 3.500-3.500M22.500 18c0-2-1.500-3.500-3.500-3.500"/>',
 })
+ICONES.update({
+    "lideranca-democratica": '<path d="M4 5h16v10H9l-5 4z"/><path d="M8 9h8M8 12h5"/>',
+    "lideranca-transformacional": '<path d="M12 3l2.200 5.500 5.800.500-4.400 3.800 1.400 5.700L12 15.500 6.999 18.500l1.400-5.700L4 9l5.800-.500z"/>',
+    "lideranca-situacional": '<circle cx="12" cy="12" r="9"/><path d="M15.500 8.500l-2 5-5 2 2-5z"/>',
+    "feedback": '<path d="M3 5h12v8H8l-5 4z"/><path d="M18 9h3v8l-3-2h-6v-2"/>',
+    "one-on-one": '<circle cx="7" cy="8" r="3"/><circle cx="17" cy="8" r="3"/><path d="M2 20c0-3 2-5 5-5s5 2 5 5M12 20c0-3 2-5 5-5s5 2 5 5"/>',
+    "pdi": '<path d="M4 20h16M6 20v-4h4v4M10 16v-4h4v8M14 12V8h4v12"/><path d="M5 9l4-4"/>',
+    "onboarding": '<path d="M13 3h6a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2h-6M3 12h12M11 8l4 4-4 4"/>',
+    "turnover": '<path d="M3 12a9 9 0 0 1 15-6.700L21 8M21 3v5h-5M21 12a9 9 0 0 1-15 6.700L3 16M3 21v-5h5"/>',
+    "enps": '<circle cx="12" cy="12" r="9"/><path d="M8.500 14.500a4.500 4.500 0 0 0 7 0M9 9.500h.010M15 9.500h.010"/><path d="M19 3v4M17 5h4"/>',
+    "employer-branding": '<path d="M3 10v4l11 4V6z"/><path d="M14 9a3 3 0 0 1 0 6M6 15v4h3v-3"/>',
+    "cultura-organizacional": '<path d="M3 21h18M5 21V9l7-5 7 5v12M9 21v-6h6v6"/>',
+    "microlearning": '<rect x="4" y="3" width="16" height="18" rx="2"/><path d="M10 9l5 3-5 3z"/>',
+    "stock-options": '<path d="M3 17l5-5 4 3 9-9"/><path d="M15 6h6v6"/><path d="M3 21h18"/>',
+    "planejamento-tributario": '<path d="M6 3h12v18l-3-2-3 2-3-2-3 2z"/><path d="M9 8h6M9 12h6M9 16h3"/>',
+    "tipos-de-inovacao": '<path d="M9 18h6M10 21h4M12 3a6 6 0 0 0-4 10.500c.700.700 1 1.500 1 2.500h6c0-1 .300-1.800 1-2.500A6 6 0 0 0 12 3z"/><path d="M12 1v1M4 5l.700.700M20 5l-.700.700"/>',
+})
 _PADRAO = '<path d="M4 5a2 2 0 0 1 2-2h13v16H6a2 2 0 0 0-2 2z"/><path d="M4 21a2 2 0 0 0 2 2h13v-4M9 8h6"/>'
 
 
@@ -67,6 +84,7 @@ def carregar():
             tambem=meta.get("tambem") or [], rel=meta.get("relacionados") or [],
             corpo=markdown.markdown(m.group(2).strip(), extensions=["extra", "sane_lists"]),
             inicial=meta["termo"][0].upper(),
+            sem_link=bool(meta.get("sem_link")),
             icone=ICONES.get(slug, _PADRAO),
         )
     for t in termos.values():
@@ -78,6 +96,8 @@ def padroes(termos):
     """(regex, href) do nome mais longo para o mais curto, para 'pré-seed' vencer 'seed'."""
     itens = []
     for t in termos.values():
+        if t["sem_link"]:
+            continue  # palavra comum demais para virar link automático
         nomes = [t["termo"]] + t["tambem"] if " e " not in t["termo"] else t["tambem"]
         for n in nomes:
             itens.append((n, t["href"]))
