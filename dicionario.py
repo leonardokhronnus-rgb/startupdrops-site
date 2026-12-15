@@ -70,14 +70,41 @@ ICONES.update({
     "planejamento-tributario": '<path d="M6 3h12v18l-3-2-3 2-3-2-3 2z"/><path d="M9 8h6M9 12h6M9 16h3"/>',
     "tipos-de-inovacao": '<path d="M9 18h6M10 21h4M12 3a6 6 0 0 0-4 10.500c.700.700 1 1.500 1 2.500h6c0-1 .300-1.800 1-2.500A6 6 0 0 0 12 3z"/><path d="M12 1v1M4 5l.700.700M20 5l-.700.700"/>',
 })
+ICONES.update({
+    "tag-along": '<circle cx="8" cy="8" r="3"/><circle cx="17" cy="9" r="2.5"/><path d="M2 20c0-3.500 2.500-6 6-6s6 2.500 6 6M14 15c3.500-1 7 1 7 5"/>',
+    "drag-along": '<path d="M3 12h13M12 8l4 4-4 4"/><path d="M19 5v14"/>',
+    "liquidation-preference": '<path d="M4 6h16M4 12h10M4 18h6"/><path d="M18 11v8M15 16l3 3 3-3"/>',
+    "anti-diluicao": '<path d="M12 2l8 3v6c0 5-3.500 9-8 11-4.500-2-8-6-8-11V5z"/><path d="M12 8s3 3 3 5a3 3 0 0 1-6 0c0-2 3-5 3-5z"/>',
+    "down-round": '<path d="M3 7l6 6 4-4 8 8"/><path d="M15 17h6v-6"/>',
+    "bridge-round": '<path d="M2 17h20M5 17V8M19 17V8M5 8c3 5 11 5 14 0M9 17v-5.500M12 17v-6M15 17v-5.500"/>',
+    "pro-rata": '<circle cx="12" cy="12" r="9"/><path d="M12 3v9l6.500 6"/>',
+    "lock-up": '<rect x="5" y="11" width="14" height="10" rx="2"/><path d="M8 11V7a4 4 0 0 1 8 0v4M12 15v2"/>',
+    "data-room": '<path d="M3 6a2 2 0 0 1 2-2h4l2 3h8a2 2 0 0 1 2 2v9a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/><path d="M8 13h8M8 16h5"/>',
+    "pitch-deck": '<rect x="3" y="4" width="18" height="12" rx="1.500"/><path d="M12 16v4M8 21h8M7 12l3-3 2 2 4-4"/>',
+    "corporate-venture-capital": '<path d="M3 21h18M5 21V7l7-4v18M12 9h7v12M8 9v.010M8 13v.010M8 17v.010M15.500 13v.010M15.500 17v.010"/>',
+    "venture-debt": '<path d="M12 3v18M16 7H10.500a2.500 2.500 0 0 0 0 5h3a2.500 2.500 0 0 1 0 5H8"/>',
+    "investidor-anjo": '<ellipse cx="12" cy="4.500" rx="4" ry="1.500"/><circle cx="12" cy="10" r="2.500"/><path d="M7 21c0-3.500 2-6 5-6s5 2.500 5 6M7 15c-2.500-.500-4-2.500-4-5 2 0 3.500 1 4.500 2.500M17 15c2.500-.500 4-2.500 4-5-2 0-3.500 1-4.500 2.500"/>',
+    "acqui-hire": '<circle cx="9" cy="8" r="3.500"/><path d="M2 21c0-4 3-6.500 7-6.500 1.500 0 2.800.300 4 1M18 14v6M15 17h6"/>',
+    "bootstrapping": '<path d="M7 3v9l-3 5v3h14v-3c0-2-2-3-5-3.500V3z"/><path d="M7 7h6M7 10h6"/>',
+    "tam-sam-som": '<circle cx="12" cy="12" r="9.500"/><circle cx="12" cy="14" r="6"/><circle cx="12" cy="16" r="2.500"/>',
+    "go-to-market": '<path d="M5 21c0-5 1-9 4-13 2-2.500 5-4 9-5-1 4-2.500 7-5 9-4 3-8 4-8 9z"/><circle cx="14" cy="9" r="1.500"/><path d="M9 8L5 9l-2 3 4 1M15 14l-1 4-3 2-1-4"/>',
+    "plg": '<path d="M12 2l9 5v10l-9 5-9-5V7z"/><path d="M8 13l4-4 4 4M12 9v8"/>',
+    "nrr": '<path d="M20 12a8 8 0 1 1-3-6.200"/><path d="M20 4v5h-5"/><path d="M9 13l2 2 4-4"/>',
+    "gmv-e-take-rate": '<path d="M3 9l1.500-5h15L21 9M3 9v11h18V9M3 9c0 1.700 1.300 3 3 3s3-1.300 3-3c0 1.700 1.300 3 3 3s3-1.300 3-3c0 1.700 1.300 3 3 3s3-1.300 3-3"/>',
+    "oaas": '<circle cx="12" cy="12" r="9"/><path d="M8 12l3 3 5-6"/>',
+    "media-for-equity": '<rect x="3" y="6" width="18" height="12" rx="2"/><path d="M8 21h8M12 18v3M8 3l4 3 4-3"/>',
+    "equity-crowdfunding": '<circle cx="6" cy="7" r="2"/><circle cx="12" cy="5" r="2"/><circle cx="18" cy="7" r="2"/><path d="M6 10v3l6 4 6-4v-3M12 8v9M12 17v4"/>',
+    "secundaria": '<path d="M4 8h13l-3-3M20 16H7l3 3"/><circle cx="12" cy="12" r="1"/>',
+    "ipo": '<path d="M3 21h18M5 21V10M9 21V10M15 21V10M19 21V10M2 10l10-6 10 6z"/>',
+})
 _PADRAO = '<path d="M4 5a2 2 0 0 1 2-2h13v16H6a2 2 0 0 0-2 2z"/><path d="M4 21a2 2 0 0 0 2 2h13v-4M9 8h6"/>'
 
 # Categoria de cada verbete, usada no filtro do índice
 CATEGORIAS = {
-    "Captação e sociedade": ["valuation", "cap-table", "vesting", "cliff", "term-sheet", "due-diligence", "safe", "mutuo-conversivel", "diluicao", "pre-seed", "seed", "serie-a", "earn-out", "stock-options", "conselho-consultivo"],
-    "Finanças": ["burn-rate", "runway", "ebitda", "margem-bruta", "capital-de-giro", "fluxo-de-caixa", "ponto-de-equilibrio", "payback", "roi", "unit-economics", "planejamento-tributario", "mrr-e-arr"],
-    "Vendas e clientes": ["cac", "ltv", "churn", "nps", "csat", "inside-sales", "sdr", "icp", "funil-de-vendas", "ticket-medio", "upsell-e-cross-sell"],
-    "Produto e gestão": ["product-market-fit", "mvp", "okr", "kpi", "tipos-de-inovacao"],
+    "Captação e sociedade": ["valuation", "cap-table", "vesting", "cliff", "term-sheet", "due-diligence", "safe", "mutuo-conversivel", "diluicao", "pre-seed", "seed", "serie-a", "earn-out", "stock-options", "conselho-consultivo", "tag-along", "drag-along", "liquidation-preference", "anti-diluicao", "down-round", "bridge-round", "pro-rata", "lock-up", "data-room", "pitch-deck", "corporate-venture-capital", "venture-debt", "investidor-anjo", "acqui-hire", "media-for-equity", "equity-crowdfunding", "secundaria", "ipo"],
+    "Finanças": ["burn-rate", "runway", "ebitda", "margem-bruta", "capital-de-giro", "fluxo-de-caixa", "ponto-de-equilibrio", "payback", "roi", "unit-economics", "planejamento-tributario", "mrr-e-arr", "nrr", "gmv-e-take-rate"],
+    "Vendas e clientes": ["cac", "ltv", "churn", "nps", "csat", "inside-sales", "sdr", "icp", "funil-de-vendas", "ticket-medio", "upsell-e-cross-sell", "go-to-market", "plg"],
+    "Produto e gestão": ["product-market-fit", "mvp", "okr", "kpi", "tipos-de-inovacao", "bootstrapping", "tam-sam-som", "oaas"],
     "Pessoas e liderança": ["lideranca-democratica", "lideranca-transformacional", "lideranca-situacional", "feedback", "one-on-one", "pdi", "onboarding", "turnover", "enps", "employer-branding", "cultura-organizacional", "microlearning"],
 }
 _CAT = {s: c for c, ss in CATEGORIAS.items() for s in ss}
