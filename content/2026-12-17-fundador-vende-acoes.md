@@ -30,6 +30,8 @@ Uma venda secundária é a venda de ações que já existem. O fundador ou um fu
 
 A Carta administrou 71 tender offers no primeiro semestre de 2026, somando cerca de US$ 3 bilhões, o maior volume de um primeiro semestre em pelo menos seis anos. A liquidez também está chegando mais cedo: levantamentos do setor apontam que quase metade dos programas de tender acontece entre a Seed e a Série C.
 
+Os fundos também estão criando suas próprias saídas. A Sequoia [monta um veículo dedicado só à Stripe](/modelos/sequoia-monta-fundo-so-stripe/), avaliada em cerca de US$ 159 bilhões, para que cotistas possam vender ou aumentar a posição sem esperar um IPO.
+
 Mas o mercado é concentrado. Na plataforma Hiive, as 20 empresas mais negociadas responderam por 86% do valor transacionado no segundo trimestre, e as cinco maiores por metade. Em outubro, a PitchBook avaliou que o mercado secundário já passou do pico, com a saída de nomes como SpaceX para a bolsa. E, segundo o Financial Times, investidores institucionais venderam participações antigas em fundos de venture com grandes descontos para financiar novos veículos focados em IA.
 
 ## Quanto o fundador costuma vender
