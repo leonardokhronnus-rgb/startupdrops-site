@@ -31,6 +31,28 @@ ICONES = {
     "product-market-fit": '<path d="M10 3H5a2 2 0 0 0-2 2v5a2 2 0 0 1 0 4v5a2 2 0 0 0 2 2h5a2 2 0 0 1 4 0h5a2 2 0 0 0 2-2v-5a2 2 0 0 1 0-4V5a2 2 0 0 0-2-2h-5a2 2 0 0 1-4 0z"/>',
     "earn-out": '<path d="M8 21h8M12 17v4M7 4h10v5a5 5 0 0 1-10 0zM7 6H4a3 3 0 0 0 3 4M17 6h3a3 3 0 0 1-3 4"/>',
 }
+ICONES.update({
+    "nps": '<path d="M7 11v9H4v-9zM7 11l4-8a2 2 0 0 1 3 2l-1 4h5a2 2 0 0 1 2 2l-1.5 7a2 2 0 0 1-2 2H7"/>',
+    "csat": '<circle cx="12" cy="12" r="9"/><path d="M8.5 14.5a4.5 4.5 0 0 0 7 0M9 9.5h.01M15 9.5h.01"/>',
+    "inside-sales": '<path d="M4 15v-3a8 8 0 0 1 16 0v3"/><rect x="2" y="14" width="4" height="6" rx="1.5"/><rect x="18" y="14" width="4" height="6" rx="1.5"/><path d="M20 20c0 1.5-2 2-5 2"/>',
+    "sdr": '<path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2z"/>',
+    "icp": '<circle cx="12" cy="8" r="4"/><path d="M4 21c0-4 3.5-7 8-7s8 3 8 7"/><path d="M18 3l1 2 2 .3-1.5 1.4.4 2.1-1.9-1-1.9 1 .4-2.1L15 5.300l2-.3z"/>',
+    "funil-de-vendas": '<path d="M3 4h18l-7 8.500V19l-4 2v-8.500z"/>',
+    "ticket-medio": '<path d="M3 9V6a1 1 0 0 1 1-1h16a1 1 0 0 1 1 1v3a3 3 0 0 0 0 6v3a1 1 0 0 1-1 1H4a1 1 0 0 1-1-1v-3a3 3 0 0 0 0-6zM14 5v14"/>',
+    "upsell-e-cross-sell": '<path d="M7 17V7M3 11l4-4 4 4"/><path d="M13 15h8M17 11v8"/>',
+    "okr": '<path d="M5 21V4M5 4h12l-2.500 4 2.500 4H5"/>',
+    "kpi": '<path d="M4 15a8 8 0 0 1 16 0"/><path d="M12 15l4-5"/><circle cx="12" cy="15" r="1.2"/><path d="M4 19h16"/>',
+    "ebitda": '<path d="M3 3v18h18"/><path d="M7 17v-5M12 17V7M17 17v-8"/>',
+    "margem-bruta": '<path d="M19 5L5 19"/><circle cx="7" cy="7" r="2.500"/><circle cx="17" cy="17" r="2.500"/>',
+    "capital-de-giro": '<path d="M20 11a8 8 0 0 0-14.500-4.500L4 8M4 4v4h4M4 13a8 8 0 0 0 14.500 4.500L20 16M20 20v-4h-4"/>',
+    "fluxo-de-caixa": '<path d="M3 8h13l-3-3M21 16H8l3 3"/><circle cx="12" cy="12" r="1.500"/>',
+    "ponto-de-equilibrio": '<path d="M3 20L21 6M3 8l18 10"/><circle cx="12.500" cy="13" r="2"/>',
+    "payback": '<circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/>',
+    "roi": '<path d="M3 17l6-6 4 4 8-8"/><path d="M15 7h6v6"/>',
+    "mvp": '<path d="M12 2l9 5v10l-9 5-9-5V7z"/><path d="M3 7l9 5 9-5M12 12v10"/>',
+    "unit-economics": '<rect x="5" y="3" width="14" height="18" rx="2"/><path d="M8 7h8M8 12h.01M12 12h.01M16 12h.01M8 16h.01M12 16h.01M16 16h.01"/>',
+    "conselho-consultivo": '<circle cx="12" cy="7" r="3"/><circle cx="5" cy="10" r="2.200"/><circle cx="19" cy="10" r="2.200"/><path d="M7 20c0-3 2-5 5-5s5 2 5 5M1.500 18c0-2 1.500-3.500 3.500-3.500M22.500 18c0-2-1.500-3.500-3.500-3.500"/>',
+})
 _PADRAO = '<path d="M4 5a2 2 0 0 1 2-2h13v16H6a2 2 0 0 0-2 2z"/><path d="M4 21a2 2 0 0 0 2 2h13v-4M9 8h6"/>'
 
 
