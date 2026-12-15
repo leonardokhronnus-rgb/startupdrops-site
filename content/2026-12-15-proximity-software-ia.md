@@ -11,7 +11,7 @@ link_fonte: https://www.eu-startups.com/2026/12/italys-proximity-capital-secures
 empresas: [Proximity Capital, CDP Venture Capital, Grace-X]
 na_pratica: "Pergunte o que impede seu cliente de trocar você por uma ferramenta feita com IA em um fim de semana. Se a resposta for só funcionalidade, ela não protege. Dados que só você tem, integração no processo do cliente e conhecimento do setor são o que investidores estão começando a cobrar no pitch."
 imagem: /static/img/drops/2026-12-15-proximity-software-ia.jpg
-rascunho: true
+credito_imagem: "Foto: Reprodução"
 ---
 A Proximity Capital, gestora italiana de venture capital, fez o primeiro fechamento de € 40 milhões de um novo fundo que mira € 60 milhões, segundo o [EU-Startups](https://www.eu-startups.com/2026/12/italys-proximity-capital-secures-e40-million-to-back-b2b-software-startups-built-to-withstand-ai-disruption/). O fundo vai investir em startups de software B2B em estágio pre-seed e seed, na Itália e no resto da Europa.
 

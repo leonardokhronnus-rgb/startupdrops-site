@@ -11,7 +11,7 @@ link_fonte: https://startups.com.br/negocios/busup-capta-r-214m-em-credito-com-b
 empresas: [Busup, BBVA Spark, Bonsai Partners]
 na_pratica: "Dívida para startup deixou de ser exceção. Se você já tem receita recorrente e previsível, venture debt pode financiar expansão sem vender participação. A condição é ter caixa para pagar as parcelas mesmo se o crescimento atrasar."
 imagem: /static/img/drops/2026-12-15-busup-credito-bbva.jpg
-rascunho: true
+credito_imagem: "Foto: Reprodução"
 ---
 A Busup, startup de transporte corporativo fundada em Barcelona, levantou cerca de R$ 21,4 milhões em crédito com o BBVA Spark, unidade do banco espanhol voltada a startups e empresas de alto crescimento, segundo o [Startups](https://startups.com.br/negocios/busup-capta-r-214m-em-credito-com-bbva-spark/). O financiamento conta com apoio do programa NextGenerationEU, da União Europeia, e do Fundo Europeu de Investimento, por meio do InvestEU.
 

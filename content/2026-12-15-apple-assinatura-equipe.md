@@ -11,7 +11,7 @@ link_fonte: https://techcrunch.com/2026/12/15/apple-expands-the-app-stores-busin
 empresas: [Apple]
 na_pratica: "Se o seu produto é vendido por usuário e tem app para iPhone, você ganhou um canal de venda para equipes sem precisar de time comercial. Vale testar um plano por assento dentro do app, mas faça a conta: a comissão da Apple incide sobre cada venda, e o mesmo plano vendido pelo seu site pode sair mais barato para o cliente e mais rentável para você."
 imagem: /static/img/drops/2026-12-15-apple-assinatura-equipe.jpg
-rascunho: true
+credito_imagem: "Foto: Reprodução"
 ---
 A Apple lançou nesta terça-feira (15) o Group Purchases na App Store, segundo o [TechCrunch](https://techcrunch.com/2026/12/15/apple-expands-the-app-stores-business-model-by-letting-devs-offer-group-subscriptions/). O recurso permite comprar vários assentos de uma assinatura numa única compra dentro do app, pensado para equipes e empresas.
 
