@@ -3,7 +3,6 @@ titulo: "Quanto sobra quando você vende a empresa"
 linha_fina: "O preço que sai na notícia não é o que cai na conta do fundador. Dívida, capital de giro, escrow, earn-out, custos e imposto mudam o valor. Em uma venda típica de R$ 50 milhões, sobram cerca de R$ 30 milhões."
 editoria: artigos
 formato: leitura
-posicao: lateral-2
 autor: Leonardo Brasil
 data: 2026-12-14 11:00
 setor: M&A

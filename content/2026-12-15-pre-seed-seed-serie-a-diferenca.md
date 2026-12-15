@@ -11,6 +11,7 @@ fonte: StartupDrops
 link_fonte: /relatorios/base-de-deals/
 na_pratica: "Antes de dizer qual rodada você está abrindo, escreva em uma frase o que o dinheiro vai provar. Se a prova é que alguém paga pelo produto, é seed. Se é que o crescimento se repete com previsibilidade, é série A. O nome da rodada vem da prova, não do valor."
 autor: Leonardo Brasil
+posicao: lateral-2
 imagem: /static/img/drops/2026-12-15-pre-seed-seed-serie-a-diferenca.jpg
 credito_imagem: "Imagem: StartupDrops"
 ---
