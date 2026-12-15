@@ -1,6 +1,69 @@
 {
- "atualizado": "2026-12-14",
+ "atualizado": "2026-12-15",
  "deals": [
+  {
+   "data": "2026-12-15",
+   "empresa": "Jumpad",
+   "tipo": "Rodada",
+   "regiao": "Brasil",
+   "setor": "IA para empresas",
+   "valor": "US$ 2,6 mi",
+   "link": "/rodadas/jumpad-fundador-mb-capta-2-6-mi/"
+  },
+  {
+   "data": "2026-12-15",
+   "empresa": "Karman Industries",
+   "tipo": "Rodada",
+   "regiao": "Exterior",
+   "setor": "Infraestrutura de IA",
+   "valor": "US$ 320 mi",
+   "link": "/rodadas/karman-pivota-e-vale-1-6-bi/"
+  },
+  {
+   "data": "2026-12-15",
+   "empresa": "Zinco",
+   "tipo": "Rodada",
+   "regiao": "Exterior",
+   "setor": "Serviços profissionais",
+   "valor": "€ 23 mi",
+   "link": "/modelos/comprar-escritorios-e-automatizar-ia/"
+  },
+  {
+   "data": "2026-12-15",
+   "empresa": "ZaiNar",
+   "tipo": "Rodada",
+   "regiao": "Exterior",
+   "setor": "IA física",
+   "valor": "US$ 190 mi",
+   "link": "/rodadas/zainar-localizacao-robos-vale-3-5-bi/"
+  },
+  {
+   "data": "2026-12-15",
+   "empresa": "Valkai",
+   "tipo": "Rodada",
+   "regiao": "Exterior",
+   "setor": "Saúde",
+   "valor": "Não divulgado",
+   "link": "/rodadas/valkai-ia-farmaceuticas-vale-1-5-bi/"
+  },
+  {
+   "data": "2026-12-15",
+   "empresa": "Setpoint",
+   "tipo": "Rodada",
+   "regiao": "Exterior",
+   "setor": "Fintech",
+   "valor": "US$ 330 mi",
+   "link": "/rodadas/setpoint-recebe-330-mi-hg/"
+  },
+  {
+   "data": "2026-12-15",
+   "empresa": "Karta",
+   "tipo": "Rodada",
+   "regiao": "Exterior",
+   "setor": "Fintech",
+   "valor": "US$ 50 mi",
+   "link": "/rodadas/karta-capta-50-mi-cartao-estrangeiros/"
+  },
   {
    "data": "2026-12-14",
    "empresa": "Mimic Robotics",

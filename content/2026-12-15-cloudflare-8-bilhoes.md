@@ -11,7 +11,7 @@ link_fonte: https://www.sec.gov/Archives/edgar/data/0001477333/00014773332600006
 empresas: [Cloudflare, Akamai, Anthropic]
 na_pratica: "Se você roda agentes de IA, o custo não está só no modelo. Cada agente que navega, chama APIs e executa tarefas consome processamento comum por trás, e essa conta cresce com o uso. Meça o custo de computação por tarefa concluída, não só o gasto com tokens, antes de definir o preço do seu produto."
 imagem: /static/img/drops/2026-12-15-cloudflare-8-bilhoes.jpg
-rascunho: true
+credito_imagem: "Foto: Reprodução"
 ---
 A Cloudflare anunciou um contrato de sete anos e mais de US$ 8,6 bilhões com uma empresa americana de inteligência artificial que não teve o nome divulgado. Segundo o [comunicado enviado à SEC](https://www.sec.gov/Archives/edgar/data/0001477333/000147733326000063/net8k12142026exhibit991.htm), o acordo inclui US$ 7,9 bilhões em infraestrutura de processadores comuns (CPU) e mais de US$ 750 milhões em serviços de nuvem.
 

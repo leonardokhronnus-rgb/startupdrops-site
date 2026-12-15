@@ -12,7 +12,7 @@ link_fonte: https://startupcorners.com/digest/funding-digest-2026-12-15
 empresas: [Zinco, Left Lane Capital, Concept Ventures, Aries Global, General Catalyst, Numica, Cynch AI]
 na_pratica: "Se você tem uma empresa de serviços com carteira fiel e muito trabalho repetitivo, ela acabou de virar alvo de um novo tipo de comprador, que paga pela base de clientes e lucra com a automação. Isso vale para vender e para comprar. Se você tem produto de IA para um setor de serviços, comprar um escritório pequeno pode ser um jeito mais rápido de conquistar clientes do que vender licença para ele."
 imagem: /static/img/drops/2026-12-15-zinco-roll-up-contabilidade.jpg
-rascunho: true
+credito_imagem: "Imagem: Reprodução"
 ---
 A Zinco, startup de Madri fundada em 2025, captou € 23 milhões (cerca de US$ 25 milhões) numa rodada Série A liderada pela Left Lane Capital, com participação da Concept Ventures. A empresa compra escritórios de contabilidade e assessoria de pequenas e médias empresas e moderniza a operação com inteligência artificial. A primeira aquisição foi a Berenguela, escritório de Madri com mais de 800 clientes, segundo a Dealroom.
 

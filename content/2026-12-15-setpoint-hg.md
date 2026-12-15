@@ -12,7 +12,7 @@ link_fonte: https://www.abfjournal.com/setpoint-secures-330mm-strategic-investme
 empresas: [Setpoint, Hg, FT Partners, Andreessen Horowitz]
 na_pratica: "A Setpoint vende infraestrutura para um mercado que cresce longe dos holofotes: o crédito privado lastreado em recebíveis, estoques e contratos. No Brasil, FIDCs e securitizadoras vivem o mesmo boom e ainda rodam muito em planilha. Se você conhece esse mercado por dentro, há espaço para software que organize lastro, cobrança e relatórios."
 imagem: /static/img/drops/2026-12-15-setpoint-hg.jpg
-rascunho: true
+credito_imagem: "Imagem: Divulgação/Setpoint"
 ---
 A Setpoint, de Austin, no Texas, vai receber um investimento de cerca de US$ 330 milhões da Hg, gestora europeia especializada em software. A empresa desenvolve uma plataforma para crédito lastreado em ativos, o mercado de empréstimos garantidos por recebíveis, estoques e outros ativos. Os fundadores Stuart Wall, Ben Rubenstein e Michael Lam continuam no comando e seguem com participações relevantes, segundo o [ABF Journal](https://www.abfjournal.com/setpoint-secures-330mm-strategic-investment-from-hg/).
 

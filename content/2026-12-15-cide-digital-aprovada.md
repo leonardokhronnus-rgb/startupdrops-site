@@ -11,7 +11,7 @@ link_fonte: https://neofeed.com.br/negocios/o-bastidor-de-como-ifood-e-empresas-
 empresas: [iFood, Mercado Livre, Keeta, 99Food]
 na_pratica: "Se a sua startup vende por marketplace ou depende de app de delivery, conte com taxas maiores e menos promoções a partir de abril: as plataformas já avisaram que vão repassar parte do custo. Revise a margem por canal agora e veja quanto do seu faturamento depende de um único intermediário. Se você é a plataforma, a regra da mão de obra com carteira assinada passa a valer dinheiro, e o desenho da sua equipe pode mudar a alíquota que você paga."
 imagem: /static/img/drops/2026-12-15-cide-digital-aprovada.jpg
-rascunho: true
+credito_imagem: "Imagem: Reprodução"
 ---
 O Congresso aprovou na semana passada o projeto de lei 6.155/2026, que cria a Cide-Digital, uma contribuição de 5% sobre a receita das grandes empresas de serviços digitais no Brasil. O texto, parte do pacote de ajuste fiscal do governo, segue para sanção. [Mostramos aqui](/economia/ajuste-fiscal-csll-maior-fica-bancos-e-nova-cide-5-mira-so/) o desenho original, antes da votação.
 

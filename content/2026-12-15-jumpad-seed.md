@@ -12,7 +12,7 @@ link_fonte: https://www.spacemoney.com.br/tecnologia/jumpad-capta-us-26-milhoes-
 empresas: [Jumpad, Citrino Ventures, Totvs, Headline, Linx Ventures, Mercado Bitcoin]
 na_pratica: "Ter um fundo corporativo na rodada vale tanto pela distribuição quanto pelo dinheiro. Com a Citrino, a Jumpad ganha uma porta para a base de clientes da Totvs, algo que levaria anos de vendas. Se o seu produto vende para empresas, mapeie quais grandes grupos têm fundo de corporate venture e para quem eles vendem: um CVC com sinergia comercial pode encurtar o seu ciclo de vendas mais do que um cheque maior."
 imagem: /static/img/drops/2026-12-15-jumpad-seed.jpg
-rascunho: true
+credito_imagem: "Imagem: Divulgação/Jumpad"
 ---
 A Jumpad, startup criada por Maurício Chamati, cofundador do Mercado Bitcoin, fechou uma rodada seed de US$ 2,6 milhões, segundo o Brazil Journal. A rodada foi liderada pela Citrino, gestora cujo principal cotista é a Totvs, com participação da Headline e da Linx Ventures.
 

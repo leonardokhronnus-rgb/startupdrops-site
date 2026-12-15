@@ -13,7 +13,7 @@ link_fonte: https://thenextweb.com/news/zainar-190m-series-a2-3-5b-valuation-phy
 empresas: [ZaiNar, Steve Jurvetson, IfMagic Ventures, Samsung, SoftBank]
 na_pratica: "A ZaiNar não pede ao cliente que instale nada novo: ela tira mais valor de uma infraestrutura que já existe. Esse tipo de produto vende mais rápido, porque elimina o maior custo de adoção. Olhe para os ativos que os seus clientes já pagaram e usam pouco: há espaço para um software que os faça render mais."
 imagem: /static/img/drops/2026-12-15-zainar-3-bilhoes.jpg
-rascunho: true
+credito_imagem: "Foto: Steve Jurvetson/Reprodução"
 ---
 A ZaiNar, de Belmont, na Califórnia, captou US$ 190 milhões numa rodada Série A2 que avaliou a empresa em US$ 3,5 bilhões, segundo o [The Next Web](https://thenextweb.com/news/zainar-190m-series-a2-3-5b-valuation-physical-ai). A rodada foi liderada por Steve Jurvetson, conselheiro da SpaceX, e pela IfMagic Ventures. Samsung e SoftBank também estão entre os investidores.
 

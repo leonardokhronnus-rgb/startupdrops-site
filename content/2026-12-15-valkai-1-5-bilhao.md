@@ -12,7 +12,7 @@ link_fonte: https://www.aichatdaily.com/ai-business/valkai-reaches-1-5-billion-v
 empresas: [Valkai, Index Ventures, Sequoia Capital, Andreessen Horowitz, AbbVie, Bausch + Lomb]
 na_pratica: "A Valkai não descobre remédios: automatiza a papelada de quem os descobre. Em setores regulados, o trabalho de documentação, conformidade e relatório costuma ser maior e mais caro do que a parte técnica. Se você atende um setor assim, procure o processo burocrático que trava o cliente, porque é ali que ele paga para ganhar tempo."
 imagem: /static/img/drops/2026-12-15-valkai-1-5-bilhao.jpg
-rascunho: true
+credito_imagem: "Foto: Divulgação/Valkai"
 ---
 A Valkai, startup de Nova York que desenvolve agentes de inteligência artificial para a indústria farmacêutica, passou a valer US$ 1,5 bilhão em uma nova rodada liderada pela Index Ventures. A Sequoia e a Andreessen Horowitz também investiram. O valuation foi confirmado pelo TechCrunch e pela Reuters.
 

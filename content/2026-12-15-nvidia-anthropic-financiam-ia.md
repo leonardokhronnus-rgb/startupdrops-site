@@ -11,7 +11,7 @@ link_fonte: https://www.tokenpost.com/news/technology/75305
 empresas: [Nvidia, Anthropic, Amazon, Meta, TeraWulf, Nscale, Google]
 na_pratica: "Prazo de pagamento é financiamento, e as gigantes da IA estão usando isso para vender mais. Na sua empresa, a mesma lógica vale em escala menor: oferecer prazo ao cliente aumenta a venda, mas transforma você em banco dele. Antes de alongar prazos para crescer, calcule quanto capital de giro isso consome e quem paga se o cliente atrasar."
 imagem: /static/img/drops/2026-12-15-nvidia-anthropic-financiam-ia.jpg
-rascunho: true
+credito_imagem: "Imagem: Reprodução"
 ---
 As duas empresas no centro da corrida da inteligência artificial passaram a financiar a cadeia ao redor delas. Segundo o [TokenPost](https://www.tokenpost.com/news/technology/75305), a Nvidia ofereceu à Amazon até 364 dias para pagar pelos chips e deu prazo de 90 dias à Meta. A fabricante também avalia dar uma garantia financeira à Nscale, operadora de data centers.
 

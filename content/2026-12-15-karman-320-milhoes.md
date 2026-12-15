@@ -13,7 +13,7 @@ link_fonte: https://techcrunch.com/2026/12/11/spacex-inspired-heat-pump-startup-
 empresas: [Karman Industries, Interlagos, Riot Ventures, Google, Microsoft, Jane Street]
 na_pratica: "A Karman não abandonou a tecnologia, só trocou o mercado. Quando a sua solução resolve um problema técnico que aparece em outro setor com mais urgência e mais dinheiro, mudar de cliente pode valer mais do que melhorar o produto. Antes de pivotar o que você faz, teste pivotar para quem você vende."
 imagem: /static/img/drops/2026-12-15-karman-320-milhoes.jpg
-rascunho: true
+credito_imagem: "Imagem: Divulgação/Karman Industries"
 ---
 A Karman Industries, de Los Angeles, captou US$ 320 milhões numa rodada Série B que avaliou a empresa em US$ 1,6 bilhão, segundo o [TechCrunch](https://techcrunch.com/2026/12/11/spacex-inspired-heat-pump-startup-raises-320m-to-cool-data-centers/). A rodada foi liderada pela Interlagos e pela Riot Ventures, com participação de Google, Microsoft e Jane Street.
 

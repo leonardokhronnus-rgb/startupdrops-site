@@ -12,7 +12,7 @@ link_fonte: https://techcrunch.com/2026/12/09/karta-raises-50m-series-b-to-help-
 empresas: [Karta, Norwest, Galaxy Ventures, F-Prime, VanEck]
 na_pratica: "A Karta encontrou um cliente rico que o sistema financeiro rejeita por um detalhe burocrático: não ter histórico de crédito no país. Bons nichos costumam estar onde a regra padrão exclui alguém que tem dinheiro. Procure no seu setor o cliente que paga bem, mas que os grandes não conseguem atender por causa de um processo engessado."
 imagem: /static/img/drops/2026-12-15-karta-50-milhoes.jpg
-rascunho: true
+credito_imagem: "Foto: Divulgação/Karta"
 ---
 A Karta, fintech de Miami, captou US$ 50 milhões numa rodada Série B liderada pela Norwest, com participação de Galaxy Ventures, Illuminate, Canary, F-Prime e VanEck, segundo o [TechCrunch](https://techcrunch.com/2026/12/09/karta-raises-50m-series-b-to-help-rich-foreigners-use-american-credit-cards/).
 
