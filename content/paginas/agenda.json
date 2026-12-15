@@ -2,7 +2,7 @@
   "atualizado": "2026-12-15",
   "itens": [
     {
-      "link": "https://goias.gov.br/inovacao/",
+      "link": "https://www.hubgoias.org",
       "local": "Nacional",
       "nome": "Epicentro da IA (2ª edição) · inscrições até fev/2027",
       "org": "Governo de Goiás / Hub Goiás / AKCIT",
@@ -25,8 +25,8 @@
       "org": "Fapes",
       "local": "ES",
       "valor": "R$ 355 mil no total",
-      "prazo": "2026-12-16",
-      "link": "https://capitaai.com.br/editais-abertos/para-startup"
+      "prazo": "2026-12-15",
+      "link": "https://fapes.es.gov.br/Media/fapes/Editais/EDITAL_10-2026_-_DR._EMPREENDEDOR_CAPIXABA.pdf"
     },
     {
       "tipo": "Edital",
@@ -35,16 +35,7 @@
       "local": "Amazônia",
       "valor": "R$ 300 mil no total",
       "prazo": "2026-12-18",
-      "link": "https://capitaai.com.br/editais-abertos/para-startup"
-    },
-    {
-      "tipo": "Edital",
-      "nome": "Bolsa de Inovação Tecnológica (INT) 2026",
-      "org": "Faperj",
-      "local": "RJ",
-      "valor": "Bolsas",
-      "prazo": "2026-12-24",
-      "link": "https://capitaai.com.br/editais-abertos/para-startup"
+      "link": "https://www.bancoamazonia.com.br/programa-amabio"
     },
     {
       "tipo": "Pré-incubação",
@@ -53,7 +44,7 @@
       "local": "PE",
       "valor": "Gratuito, sem aporte",
       "prazo": "2027-01-11",
-      "link": "https://www.terra.com.br/noticias/educacao/carreira/porto-digital-e-sebrae-abrem-100-vagas-para-programa-de-pre-incubacao-de-startups-em-pernambuco-veja-como-se-inscrever,eef6295690fe2f53e45300f36cb48c0fylf482pp.html"
+      "link": "https://www.portodigital.org"
     },
     {
       "tipo": "Desafio",
@@ -62,7 +53,7 @@
       "local": "EUA",
       "valor": "Até US$ 994 mil em prêmios",
       "prazo": "2027-01-15",
-      "link": "https://www.bwcoconsulting.com/fod/nia-start-up-challenge-2027"
+      "link": "https://www.nih.gov/challenges/2027-nia-start-challenge-accelerator"
     },
     {
       "tipo": "Edital",
@@ -74,22 +65,13 @@
       "link": "https://fapesp.br/calls"
     },
     {
-      "tipo": "Edital",
-      "nome": "Pró-Startups: Mulheres que Inovam",
-      "org": "Facepe",
-      "local": "PE",
-      "valor": "R$ 60 mil",
-      "prazo": "2027-03-05",
-      "link": "https://capitaai.com.br/editais-abertos/para-startup"
-    },
-    {
       "tipo": "Fluxo contínuo",
       "nome": "PIPE: Pesquisa Inovativa em Pequenas Empresas (Fases 1 e 2)",
       "org": "Fapesp",
       "local": "SP",
       "valor": "Até R$ 1,5 mi",
       "prazo": "",
-      "link": "https://capitaai.com.br/editais-abertos/para-startup"
+      "link": "https://fapesp.br/pipe"
     },
     {
       "tipo": "Fluxo contínuo",
@@ -97,17 +79,8 @@
       "org": "Finep, MCTI e FNDCT",
       "local": "Nacional",
       "valor": "R$ 20 mi no total",
-      "prazo": "",
-      "link": "https://capitaai.com.br/editais-abertos/para-startup"
-    },
-    {
-      "tipo": "Fluxo contínuo",
-      "nome": "Programa Centelha 3",
-      "org": "Fapeal",
-      "local": "AL",
-      "valor": "Consultar edital",
-      "prazo": "",
-      "link": "https://capitaai.com.br/editais-abertos/para-startup"
+      "prazo": "2027-04-30",
+      "link": "http://www.finep.gov.br/chamadas-publicas"
     }
   ],
   "eventos": [
@@ -123,7 +96,7 @@
       "data": "12 a 17/abr/2027",
       "ini": "2027-04-12",
       "local": "Rio de Janeiro",
-      "link": "https://www.aleguimas.com.br/blog/principais-eventos-2027-tecnologia-inovacao-marketing-digital-e-commerce/"
+      "link": "https://www.rio2c.com"
     },
     {
       "nome": "South Summit Brazil",
@@ -137,14 +110,14 @@
       "data": "5 a 7/mai/2027",
       "ini": "2027-05-05",
       "local": "Gramado (Serra Park)",
-      "link": "https://www.aleguimas.com.br/blog/principais-eventos-2027-tecnologia-inovacao-marketing-digital-e-commerce/"
+      "link": "https://gramadosummit.com"
     },
     {
       "nome": "Web Summit Rio",
       "data": "14 a 17/jun/2027",
       "ini": "2027-06-14",
       "local": "Rio de Janeiro (Riocentro)",
-      "link": "https://portalradar.com.br/agenda/web-summit-rio-2027/"
+      "link": "https://rio.websummit.com"
     }
   ]
 }
