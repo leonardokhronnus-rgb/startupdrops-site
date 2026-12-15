@@ -1,10 +1,10 @@
 {% extends "base.html" %}
 {% block robots %}{% if e.noindex %}noindex, follow{% else %}max-image-preview:large{% endif %}{% endblock %}
 {% block desc %}{{ e.desc }}{% endblock %}
-{% block og %}<link rel="stylesheet" href="/static/perfis.css?v=7"><link rel="stylesheet" href="/static/relatorios.css">{% endblock %}
+{% block og %}<link rel="stylesheet" href="/static/perfis.css?v=8"><link rel="stylesheet" href="/static/relatorios.css">{% endblock %}
 {% block schema %}{% set crumbs = [{"@type":"ListItem","position":1,"name":"Início","item":site.url ~ "/"},{"@type":"ListItem","position":2,"name":"Empresas","item":site.url ~ "/empresas/"},{"@type":"ListItem","position":3,"name":e.nome,"item":site.url ~ e.href}] %}{% include "_crumbs.html" %}{% endblock %}
 {% block intro %}
-<section class="intro compact"><div class="wrap"><div><div class="eyebrow"><a href="/empresas/" style="color:inherit;text-decoration:none">EMPRESAS</a></div><h1>{{ e.nome }}<em>.</em></h1>
+<section class="intro compact"><div class="wrap"><div><div class="eyebrow"><a href="/empresas/" style="color:inherit;text-decoration:none">EMPRESAS</a></div><div class="pf-tit"><span class="av xl"><i>{{ e.ini }}</i>{% if e.logo %}<img src="{{ e.logo }}" alt="Logo {{ e.nome }}" loading="lazy" onerror="this.remove()">{% endif %}</span><h1>{{ e.nome }}<em>.</em></h1></div>
 <div class="pf-head">{% if e.setor_pag %}<a class="pf-chip" href="{{ e.setor_pag.href }}">{{ e.setor_pag.nome }}</a>{% elif e.setor %}<span class="pf-chip">{{ e.setor }}</span>{% endif %}{% if e.pais %}<span class="pf-chip">{{ e.pais }}</span>{% endif %}</div></div>
 <p class="intro-desc">Rodadas, valores, investidores e notícias sobre {{ e.nome }}.</p></div></section>
 {% endblock %}

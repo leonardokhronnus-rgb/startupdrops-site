@@ -2,7 +2,8 @@
 
 Não altera a base: o agrupamento de setores é feito aqui, só para as páginas.
 """
-import statistics
+import json, re, statistics
+from pathlib import Path
 from collections import Counter, defaultdict
 
 # Setores da base agrupados em páginas (a base usa nomes livres; aqui eles viram poucos grupos estáveis)
@@ -20,6 +21,22 @@ GRUPOS = {
     "Alimentos e foodtech": ["Foodtech", "Alimentos"],
     "Agro": ["Agro"],
     "RH": ["HR Tech"],
+}
+# Ícone de cada setor (traço, 24x24)
+ICONES = {
+    "Fintech": '<rect x="2" y="5" width="20" height="14" rx="2"/><path d="M2 10h20M6 15h4"/>',
+    "Inteligência artificial": '<rect x="6" y="6" width="12" height="12" rx="2"/><path d="M9 2v4M15 2v4M9 18v4M15 18v4M2 9h4M2 15h4M18 9h4M18 15h4"/><circle cx="12" cy="12" r="2"/>',
+    "Software B2B": '<path d="M8 6l-6 6 6 6M16 6l6 6-6 6M14 4l-4 16"/>',
+    "Saúde": '<path d="M12 21s-8-5-8-11a5 5 0 0 1 8-3 5 5 0 0 1 8 3c0 6-8 11-8 11z"/><path d="M9 11h6M12 8v6"/>',
+    "Varejo e e-commerce": '<path d="M3 4h3l2.5 11h10L21 7H7"/><circle cx="10" cy="19" r="1.5"/><circle cx="17" cy="19" r="1.5"/>',
+    "Mobilidade e logística": '<path d="M2 6h11v10H2zM13 9h5l4 4v3h-9"/><circle cx="6" cy="18" r="2"/><circle cx="17" cy="18" r="2"/>',
+    "Clima e energia": '<path d="M13 2L4 14h7l-1 8 9-12h-7z"/>',
+    "Educação": '<path d="M2 9l10-5 10 5-10 5z"/><path d="M6 11v5c0 1.5 2.7 3 6 3s6-1.5 6-3v-5"/>',
+    "Imobiliário": '<path d="M3 11l9-8 9 8M5 10v10h14V10M10 20v-6h4v6"/>',
+    "Seguros": '<path d="M12 2l8 3v6c0 5-3.5 9-8 11-4.5-2-8-6-8-11V5z"/><path d="M9 12l2 2 4-4"/>',
+    "Alimentos e foodtech": '<path d="M6 2v8a2 2 0 0 0 4 0V2M8 10v12M17 2c-2 2-3 5-3 8h3v12"/>',
+    "Agro": '<path d="M12 22V10M12 14c-4 0-6-2-6-6 4 0 6 2 6 6zM12 10c0-4 2-6 6-6 0 4-2 6-6 6z"/>',
+    "RH": '<circle cx="9" cy="8" r="3.5"/><path d="M2 21c0-4 3-6 7-6s7 2 7 6M17 5a3.5 3.5 0 0 1 0 7M19 15c2 1 3 3 3 6"/>',
 }
 MIN_SETOR = 5  # setor com menos operações que isso não ganha página
 _DE = {s: g for g, ss in GRUPOS.items() for s in ss}
@@ -41,6 +58,10 @@ def _br(iso):
     return f"{iso[8:10]}/{iso[5:7]}/{iso[:4]}"
 
 
+_f = Path(__file__).parent / "content" / "empresas.json"
+DOMINIOS = json.loads(_f.read_text(encoding="utf-8"))["dominios"] if _f.exists() else {}
+
+
 def indice(rodadas, slugify):
     """Monta empresas e setores. `rodadas` já vem com r["inv"] (lista de investidores) preenchida por perfis.indice."""
     emp, usados = {}, {}
@@ -56,7 +77,10 @@ def indice(rodadas, slugify):
             continue  # nome sem letras ou endereço repetido: fica sem página
         usados[slug] = nome
         rs.sort(key=lambda r: r["data"], reverse=True)
-        emp[nome] = dict(nome=nome, slug=slug, href=f"/empresas/{slug}/", rodadas=rs)
+        dom = DOMINIOS.get(nome, "")
+        emp[nome] = dict(nome=nome, slug=slug, href=f"/empresas/{slug}/", rodadas=rs,
+                         logo=f"https://www.google.com/s2/favicons?domain={dom}&sz=128" if dom else "",
+                         ini="".join(w[0] for w in re.findall(r"[A-Za-zÀ-ú0-9]+", nome)[:2]).upper())
     setores = {}
     por_set = defaultdict(list)
     for r in rodadas:
@@ -66,7 +90,7 @@ def indice(rodadas, slugify):
     for g, rs in por_set.items():
         if len(rs) >= MIN_SETOR:
             rs.sort(key=lambda r: r["data"], reverse=True)
-            setores[g] = dict(nome=g, slug=slugify(g), href=f"/setores/{slugify(g)}/", rodadas=rs)
+            setores[g] = dict(nome=g, slug=slugify(g), href=f"/setores/{slugify(g)}/", rodadas=rs, icone=ICONES.get(g, ""))
     emp_href = {n.lower(): e["href"] for n, e in emp.items()}
     setor_href = {s.lower(): setores[g]["href"] for s, g in _DE.items() if g in setores}
     setor_href.update({g.lower(): s["href"] for g, s in setores.items()})

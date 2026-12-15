@@ -10,7 +10,8 @@ fonte: StartupDrops
 link_fonte: /relatorios/base-de-deals/
 na_pratica: "Antes de dizer qual rodada você está abrindo, escreva em uma frase o que o dinheiro vai provar. Se a prova é que alguém paga pelo produto, é seed. Se é que o crescimento se repete com previsibilidade, é série A. O nome da rodada vem da prova, não do valor."
 autor: Leonardo Brasil
-rascunho: true
+imagem: /static/img/drops/2026-12-15-pre-seed-seed-serie-a-diferenca.jpg
+credito_imagem: "Imagem: StartupDrops"
 ---
 Pré-seed, seed e série A são os nomes das primeiras rodadas de investimento de uma startup. A diferença entre elas não é só o tamanho do cheque. Cada uma financia uma etapa e exige uma prova diferente de quem está captando.
 

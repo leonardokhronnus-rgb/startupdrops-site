@@ -1,10 +1,10 @@
 {% extends "base.html" %}
 {% block desc %}Rodadas de investimento por setor: fintech, inteligência artificial, saúde, software B2B e outros. Volume, mediana, investidores mais ativos e empresas de cada mercado.{% endblock %}
-{% block og %}<link rel="stylesheet" href="/static/perfis.css?v=7"><link rel="stylesheet" href="/static/relatorios.css">{% endblock %}
+{% block og %}<link rel="stylesheet" href="/static/perfis.css?v=8"><link rel="stylesheet" href="/static/relatorios.css">{% endblock %}
 {% block intro %}
 <section class="intro compact"><div class="wrap"><div><div class="eyebrow">RELATÓRIOS</div><h1>Setores<em>.</em></h1></div><p class="intro-desc">Rodadas, investidores e empresas de cada mercado, a partir da base de deals do StartupDrops.</p></div></section>
 {% endblock %}
 {% block main %}
-<div class="pf-dir" style="margin-bottom:34px">{% for s in setores %}<a class="pf-card" href="{{ s.href }}"><span class="r">{{ '%02d' % loop.index }}</span><div><b>{{ s.nome }}</b><small>{{ s.n }} operações · {{ s.total }} divulgados</small></div><span class="r">→</span></a>{% endfor %}</div>
+<div class="st-grid">{% for s in setores %}<a class="st-card" href="{{ s.href }}"><span class="st-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">{{ s.icone | safe }}</svg></span><b>{{ s.nome }}</b><small>{{ s.n }} operações · {{ s.total }}</small>{% if s.top_inv %}<em>{{ s.top_inv[:2] | map(attribute="nome") | join(", ") }}</em>{% endif %}</a>{% endfor %}</div>
 <div class="pf-cta"><div><b>Procurando uma empresa ou um fundo?</b><p>Veja a página de cada empresa e o ranking de investidores.</p></div><a href="/empresas/">VER EMPRESAS</a></div>
 {% endblock %}

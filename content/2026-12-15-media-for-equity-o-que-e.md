@@ -11,11 +11,12 @@ link_fonte: /artigos/
 empresas: [Globo Ventures, 4Equity, RBS Ventures]
 na_pratica: "Antes de aceitar mídia em troca de participação, calcule quanto essa mídia custaria se você pagasse em dinheiro com o desconto normal de mercado, e compare com o valor da fatia que está entregando. Se você ainda não sabe quanto cada real de mídia traz de receita, não está na hora."
 autor: Leonardo Brasil
-rascunho: true
+imagem: /static/img/drops/2026-12-15-media-for-equity-o-que-e.jpg
+credito_imagem: "Foto: Divulgação"
 ---
 Media for equity é um acordo em que um grupo de mídia investe em uma empresa com espaço publicitário em vez de dinheiro. A startup recebe inserções em TV, rádio, portais ou mídia externa. Em troca, o grupo de mídia fica com uma participação na empresa. Em português, é mídia por participação.
 
-O modelo nasceu na Europa nos anos 2000 e chegou ao Brasil pelas mãos dos próprios grupos de comunicação. A lógica é simples dos dois lados. Para o veículo, é uma forma de transformar inventário de mídia em participação em empresas que podem valer muito mais no futuro. Para a startup, é uma forma de fazer campanha de massa sem queimar o caixa da rodada.
+O modelo é usado há anos por grupos de mídia na Europa e chegou ao Brasil pelas mãos dos próprios grupos de comunicação. A lógica é simples dos dois lados. Para o veículo, é uma forma de transformar inventário de mídia em participação em empresas que podem valer muito mais no futuro. Para a startup, é uma forma de fazer campanha de massa sem queimar o caixa da rodada.
 
 ## Quem faz no Brasil
 
@@ -33,7 +34,7 @@ Outros pontos que costumam ir para o contrato:
 
 - **Prazo de uso.** A mídia normalmente precisa ser usada em um período definido. Crédito que vence sem uso é participação entregue de graça.
 - **Tipo de inventário.** Horário nobre e madrugada não valem a mesma coisa. O contrato precisa dizer o que você pode comprar com o crédito.
-- **Liberação em parcelas.** É comum a participação ser entregue conforme a mídia é usada, o que protege a startup se a parceria parar no meio.
+- **Liberação em parcelas.** Vale negociar para que a participação seja entregue conforme a mídia é usada, o que protege a startup se a parceria parar no meio.
 
 ## Para quem faz sentido
 

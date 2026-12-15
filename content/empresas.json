@@ -1,0 +1,18 @@
+{
+ "_nota": "Domínio do site de cada empresa, usado só para mostrar a logo. Empresa sem domínio aqui aparece com as iniciais.",
+ "dominios": {
+  "Anthropic": "anthropic.com", "Blue Origin": "blueorigin.com", "Clara": "clara.com", "ClickHouse": "clickhouse.com",
+  "Creditas": "creditas.com", "Perplexity": "perplexity.ai", "Revolut": "revolut.com", "Monzo": "monzo.com",
+  "Mottu": "mottu.com.br", "Nomad": "nomadglobal.com", "Mercado Bitcoin": "mercadobitcoin.com.br", "LangChain": "langchain.com",
+  "Sierra": "sierra.ai", "Baseten": "baseten.co", "Exa": "exa.ai", "Isomorphic Labs": "isomorphiclabs.com",
+  "QI Tech": "qitech.com.br", "Tractian": "tractian.com", "Turbi": "turbi.com.br", "Alice": "alice.com.br",
+  "Azos": "azos.com.br", "Jusfy": "jusfy.com.br", "Kanastra": "kanastra.com.br", "Pagaleve": "pagaleve.com.br",
+  "NG.Cash": "ng.cash", "Next Fit": "nextfit.com.br", "Suridata": "suridata.com.br", "OmniChat": "omni.chat",
+  "Riverlane": "riverlane.com", "Aikido Security": "aikido.dev", "Agile Robots": "agile-robots.com", "Rogo": "rogo.ai",
+  "Imprint": "imprint.co", "Vammo": "vammo.com", "Gabriel": "gabriel.com.br", "Justos": "justos.com.br",
+  "Iniciador": "iniciador.com.br", "Fractile": "fractile.ai", "Hero Seguros": "heroseguros.com.br", "Kevel": "kevel.com",
+  "Eon": "eon.io", "ZaiNar": "zainar.com", "DatologyAI": "datologyai.com", "Aaru": "aaru.com", "Setpoint": "setpoint.io",
+  "Trii": "trii.com.br", "Nubank": "nubank.com.br", "QuintoAndar": "quintoandar.com.br", "OpenAI": "openai.com",
+  "Stripe": "stripe.com", "Kaszek Fundo VII": "kaszek.com"
+ }
+}
