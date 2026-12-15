@@ -12,7 +12,7 @@ link_fonte: https://techcrunch.com/2026/12/14/perplexity-raises-at-35-billion-va
 empresas: [Perplexity, Nvidia]
 na_pratica: "Quando uma empresa anuncia o valuation e esconde o tamanho da rodada, o número diz mais sobre a narrativa do que sobre o negócio. Ao usar esses casos como comparação para a sua própria captação, olhe para receita, margem e quanto dinheiro de fato entrou. E repare no movimento da Perplexity: o crescimento veio quando ela trocou o consumidor pelo cliente corporativo e a busca pelos agentes."
 imagem: /static/img/drops/2026-12-15-perplexity-35-bilhoes.jpg
-rascunho: true
+credito_imagem: "Foto: Divulgação/Perplexity"
 ---
 A Perplexity fechou uma nova rodada que avalia a empresa em US$ 35 bilhões, segundo o [TechCrunch](https://techcrunch.com/2026/12/14/perplexity-raises-at-35-billion-valuation-with-participation-from-nvidia/). O anúncio foi feito pelo CEO, Aravind Srinivas, em uma publicação no LinkedIn nesta segunda-feira (14). Ele citou "apoio substancial da Nvidia", mas não disse quanto a empresa captou nem quem mais participou.
 
