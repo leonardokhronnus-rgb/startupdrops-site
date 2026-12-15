@@ -1,6 +1,6 @@
 {% extends "base.html" %}
 {% block desc %}{{ s.desc }}{% endblock %}
-{% block og %}<link rel="stylesheet" href="/static/perfis.css?v=9"><link rel="stylesheet" href="/static/relatorios.css">{% endblock %}
+{% block og %}<link rel="stylesheet" href="/static/perfis.css?v=10"><link rel="stylesheet" href="/static/relatorios.css">{% endblock %}
 {% block schema %}{% set crumbs = [{"@type":"ListItem","position":1,"name":"Início","item":site.url ~ "/"},{"@type":"ListItem","position":2,"name":"Setores","item":site.url ~ "/setores/"},{"@type":"ListItem","position":3,"name":s.nome,"item":site.url ~ s.href}] %}{% include "_crumbs.html" %}{% endblock %}
 {% block intro %}
 <section class="intro compact"><div class="wrap"><div><div class="eyebrow"><a href="/setores/" style="color:inherit;text-decoration:none">SETORES</a></div><div class="pf-tit"><span class="st-ico xl"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">{{ s.icone | safe }}</svg></span><h1>{{ s.nome }}<em>.</em></h1></div></div>

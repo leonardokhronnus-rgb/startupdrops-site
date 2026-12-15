@@ -1,12 +1,12 @@
 {% extends "base.html" %}
 {% block desc %}{{ t.curta }}{% endblock %}
-{% block og %}<link rel="stylesheet" href="/static/perfis.css?v=9">{% endblock %}
+{% block og %}<link rel="stylesheet" href="/static/perfis.css?v=10">{% endblock %}
 {% block schema %}
 <script type="application/ld+json">{{ {"@context":"https://schema.org","@type":"DefinedTerm","name":t.termo,"description":t.curta,"url":site.url ~ t.href,"inDefinedTermSet":site.url ~ "/dicionario/"} | tojson }}</script>
 {% set crumbs = [{"@type":"ListItem","position":1,"name":"Início","item":site.url ~ "/"},{"@type":"ListItem","position":2,"name":"Dicionário de startup","item":site.url ~ "/dicionario/"},{"@type":"ListItem","position":3,"name":t.termo,"item":site.url ~ t.href}] %}{% include "_crumbs.html" %}
 {% endblock %}
 {% block intro %}
-<section class="intro compact"><div class="wrap"><div><div class="eyebrow"><a href="/dicionario/" style="color:inherit;text-decoration:none">DICIONÁRIO DE STARTUP</a></div><h1>{{ t.termo }}<em>.</em></h1></div><p class="intro-desc">{{ t.curta }}</p></div></section>
+<section class="intro compact"><div class="wrap"><div><div class="eyebrow"><a href="/dicionario/" style="color:inherit;text-decoration:none">DICIONÁRIO DE STARTUP</a></div><div class="pf-tit"><span class="st-ico xl"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">{{ t.icone | safe }}</svg></span><h1>{{ t.termo }}<em>.</em></h1></div></div><p class="intro-desc">{{ t.curta }}</p></div></section>
 {% endblock %}
 {% block main %}
 <div class="news-layout">

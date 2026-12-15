@@ -8,6 +8,31 @@ import yaml
 ROOT = Path(__file__).parent
 MAX_LINKS = 3  # links automáticos para o dicionário por matéria
 
+# Ícone de cada verbete (traço, 24x24), no mesmo estilo dos setores
+ICONES = {
+    "burn-rate": '<path d="M12 2c1 4 5 6 5 11a5 5 0 0 1-10 0c0-2 1-3 2-4 0 2 1 3 2 3 0-4-1-6 1-10z"/>',
+    "runway": '<path d="M4 21L9 3M20 21L15 3M12 5v3M12 11v3M12 17v3"/>',
+    "valuation": '<path d="M12 3v18M5 7h14M5 7l-3 7a3.5 3.5 0 0 0 6 0zM19 7l-3 7a3.5 3.5 0 0 0 6 0zM8 21h8"/>',
+    "cap-table": '<path d="M12 3a9 9 0 1 0 9 9h-9z"/><path d="M15 3.5A9 9 0 0 1 20.5 9H15z"/>',
+    "vesting": '<rect x="3" y="5" width="18" height="16" rx="2"/><path d="M3 10h18M8 3v4M16 3v4M8 15l3 3 5-5"/>',
+    "cliff": '<path d="M2 20h8V9h5V4h7"/><path d="M15 14l3 3 3-3M18 9v8"/>',
+    "term-sheet": '<path d="M14 3H6a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V9z"/><path d="M14 3v6h6M8 13h8M8 17h5"/>',
+    "due-diligence": '<circle cx="11" cy="11" r="7"/><path d="M21 21l-4.5-4.5M8.5 11l2 2 3.5-4"/>',
+    "safe": '<rect x="3" y="4" width="18" height="15" rx="2"/><circle cx="12" cy="11.5" r="3"/><path d="M12 8.5v-1M12 15.5v-1M7 19v2M17 19v2"/>',
+    "mutuo-conversivel": '<path d="M4 8h13l-3-3M20 16H7l3 3"/>',
+    "diluicao": '<path d="M12 3s6 6.5 6 11a6 6 0 0 1-12 0c0-4.5 6-11 6-11z"/><path d="M9 14a3 3 0 0 0 3 3"/>',
+    "pre-seed": '<path d="M9 18h6M10 21h4M12 3a6 6 0 0 0-4 10.5c.7.7 1 1.5 1 2.5h6c0-1 .3-1.8 1-2.5A6 6 0 0 0 12 3z"/>',
+    "seed": '<path d="M12 21v-9M12 12c0-4 3-7 8-7 0 5-3 7-8 7zM12 15c0-3-2-5-7-5 0 4 2 5 7 5z"/>',
+    "serie-a": '<path d="M3 20h18M6 20v-5M11 20v-9M16 20v-6"/><path d="M4 9l6-5 4 3 6-4"/>',
+    "cac": '<circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="5"/><circle cx="12" cy="12" r="1"/>',
+    "ltv": '<path d="M12 21s-8-5-8-11a5 5 0 0 1 8-3 5 5 0 0 1 8 3c0 6-8 11-8 11z"/>',
+    "churn": '<path d="M9 21H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h4M16 17l5-5-5-5M21 12H9"/>',
+    "mrr-e-arr": '<path d="M17 2l4 4-4 4"/><path d="M3 11V9a3 3 0 0 1 3-3h15M7 22l-4-4 4-4"/><path d="M21 13v2a3 3 0 0 1-3 3H3"/>',
+    "product-market-fit": '<path d="M10 3H5a2 2 0 0 0-2 2v5a2 2 0 0 1 0 4v5a2 2 0 0 0 2 2h5a2 2 0 0 1 4 0h5a2 2 0 0 0 2-2v-5a2 2 0 0 1 0-4V5a2 2 0 0 0-2-2h-5a2 2 0 0 1-4 0z"/>',
+    "earn-out": '<path d="M8 21h8M12 17v4M7 4h10v5a5 5 0 0 1-10 0zM7 6H4a3 3 0 0 0 3 4M17 6h3a3 3 0 0 1-3 4"/>',
+}
+_PADRAO = '<path d="M4 5a2 2 0 0 1 2-2h13v16H6a2 2 0 0 0-2 2z"/><path d="M4 21a2 2 0 0 0 2 2h13v-4M9 8h6"/>'
+
 
 def carregar():
     termos = {}
@@ -20,6 +45,7 @@ def carregar():
             tambem=meta.get("tambem") or [], rel=meta.get("relacionados") or [],
             corpo=markdown.markdown(m.group(2).strip(), extensions=["extra", "sane_lists"]),
             inicial=meta["termo"][0].upper(),
+            icone=ICONES.get(slug, _PADRAO),
         )
     for t in termos.values():
         t["relacionados"] = [termos[s] for s in t["rel"] if s in termos]
