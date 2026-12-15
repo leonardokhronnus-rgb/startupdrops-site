@@ -81,7 +81,7 @@ COLUNAS = json.loads(COLUNAS_ARQ.read_text(encoding="utf-8")) if COLUNAS_ARQ.exi
 CAMPOS = {"titulo", "linha_fina", "editoria", "formato", "data", "autor", "setor", "pais", "imagem",
           "credito_imagem", "fonte", "link_fonte", "valor", "valuation", "deal_da_semana", "deal_atual", "leitura_valuation",
           "empresas", "destaque", "na_pratica", "rascunho", "slug", "simbolo",
-          "patrocinado", "patrocinador", "aviso", "link_cta", "texto_cta", "site", "logo", "posicao", "coluna"}
+          "patrocinado", "patrocinador", "aviso", "link_cta", "texto_cta", "site", "logo", "posicao", "coluna", "hrefs_antigos"}
 
 
 def parse_header(text):
@@ -193,6 +193,7 @@ def load_drops():
             "file": f.name,
             "slug": slug,
             "href_antigo": f"/{meta['editoria']}/{slug_antigo}/" if slug_antigo and slug_antigo != slug else None,
+            "hrefs_antigos": [h.strip().strip('"\'') for h in (re.split(r"[,\s]+", meta["hrefs_antigos"].strip("[] ")) if isinstance(meta.get("hrefs_antigos"), str) else (meta.get("hrefs_antigos") or [])) if h.strip().strip('"\'')],
             "href": f"/{meta['editoria']}/{slug}/",
             "titulo": str(meta["titulo"]).strip(),
             "linha_fina": str(meta.get("linha_fina") or "").strip(),
@@ -500,9 +501,11 @@ def main():
     # Endereços antigos (antes de dez/2026) redirecionam para os novos
     novos = {d["href"] for d in todos}
     for d in todos:
-        if d.get("href_antigo") and d["href_antigo"] not in novos:
+        for ha in [d.get("href_antigo"), *d.get("hrefs_antigos", [])]:
+            if not ha or ha in novos:
+                continue
             dest = config.SITE["url"].rstrip("/") + d["href"]
-            write(d["href_antigo"], f'<!doctype html><html lang="pt-BR"><meta charset="utf-8"><title>{escape(d["titulo"])}</title>'
+            write(ha, f'<!doctype html><html lang="pt-BR"><meta charset="utf-8"><title>{escape(d["titulo"])}</title>'
                   f'<link rel="canonical" href="{dest}"><meta name="robots" content="noindex,follow">'
                   f'<meta http-equiv="refresh" content="0;url={d["href"]}"><script>location.replace("{d["href"]}"+location.search+location.hash)</script>'
                   f'<a href="{d["href"]}">{escape(d["titulo"])}</a></html>')

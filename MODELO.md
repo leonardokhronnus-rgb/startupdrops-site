@@ -15,6 +15,7 @@ setor: Fintech             # opcional: só use quando acrescentar informação (
 imagem: /static/img/2026-11-11-assunto.jpg   # opcional; sem imagem, o site mostra o bloco com o símbolo
 simbolo: 2,7×              # opcional: texto curto do bloco visual (ex.: YC↗, 13,75%, R$30M)
 credito_imagem: Ilustração StartupDrops      # opcional
+hrefs_antigos: ["/rodadas/endereco-antigo/"]   # opcional: endereços antigos desta matéria (título ou editoria mudou depois de publicada); viram redirecionamento
 fonte: Pipeline Valor      # quem apurou
 link_fonte: https://...    # link para o original
 valor: R$ 30 milhões       # rodadas: valor da rodada ou da transação

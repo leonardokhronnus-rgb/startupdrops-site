@@ -1,5 +1,6 @@
 ---
 titulo: "Fundadores da Brex e da Wildlife criam bolsa de R$ 100 mil para jovens talentos em IA"
+hrefs_antigos: ["/rodadas/fundadores-brex-e-wildlife-criam-bolsa-100-mil-jovens/"]
 linha_fina: "Pedro Franceschi e Victor Lazarte lançaram a Fundação IA Brasil. O primeiro programa dá R$ 100 mil, mentoria e uma semana em São Francisco para brasileiros de 12 a 25 anos com talento técnico excepcional."
 editoria: modelos
 data: 2026-12-07 17:00
