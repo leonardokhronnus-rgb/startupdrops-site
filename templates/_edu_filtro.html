@@ -1,0 +1,22 @@
+<script>
+(function(){
+  var bts=document.querySelectorAll('[data-f]'),its=document.querySelectorAll('[data-c]'),q=document.getElementById('eduBusca'),vazio=document.getElementById('eduVazio'),f='*';
+  function norm(s){return s.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,'')}
+  function aplica(){
+    var t=q?norm(q.value.trim()):'',n=0;
+    its.forEach(function(el){
+      var ok=(f==='*'||el.dataset.c===f)&&(!t||norm(el.textContent).indexOf(t)>-1);
+      el.hidden=!ok;if(ok)n++;
+    });
+    document.querySelectorAll('[data-grupo]').forEach(function(g){g.hidden=!g.querySelector('[data-c]:not([hidden])')});
+    if(vazio)vazio.hidden=n>0;
+  }
+  bts.forEach(function(b){b.addEventListener('click',function(){
+    f=b.dataset.f;bts.forEach(function(x){x.classList.toggle('active',x===b)});aplica();
+    try{window.umami&&umami.track('educacao-filtro',{filtro:b.textContent.trim()})}catch(e){}
+  })});
+  if(q)q.addEventListener('input',aplica);
+  var h=decodeURIComponent(location.hash.slice(1));
+  if(h){bts.forEach(function(b){if(b.dataset.f===h)b.click()})}
+})();
+</script>

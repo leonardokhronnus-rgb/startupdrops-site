@@ -72,6 +72,16 @@ ICONES.update({
 })
 _PADRAO = '<path d="M4 5a2 2 0 0 1 2-2h13v16H6a2 2 0 0 0-2 2z"/><path d="M4 21a2 2 0 0 0 2 2h13v-4M9 8h6"/>'
 
+# Categoria de cada verbete, usada no filtro do índice
+CATEGORIAS = {
+    "Captação e sociedade": ["valuation", "cap-table", "vesting", "cliff", "term-sheet", "due-diligence", "safe", "mutuo-conversivel", "diluicao", "pre-seed", "seed", "serie-a", "earn-out", "stock-options", "conselho-consultivo"],
+    "Finanças": ["burn-rate", "runway", "ebitda", "margem-bruta", "capital-de-giro", "fluxo-de-caixa", "ponto-de-equilibrio", "payback", "roi", "unit-economics", "planejamento-tributario", "mrr-e-arr"],
+    "Vendas e clientes": ["cac", "ltv", "churn", "nps", "csat", "inside-sales", "sdr", "icp", "funil-de-vendas", "ticket-medio", "upsell-e-cross-sell"],
+    "Produto e gestão": ["product-market-fit", "mvp", "okr", "kpi", "tipos-de-inovacao"],
+    "Pessoas e liderança": ["lideranca-democratica", "lideranca-transformacional", "lideranca-situacional", "feedback", "one-on-one", "pdi", "onboarding", "turnover", "enps", "employer-branding", "cultura-organizacional", "microlearning"],
+}
+_CAT = {s: c for c, ss in CATEGORIAS.items() for s in ss}
+
 
 def carregar():
     termos = {}
@@ -85,6 +95,7 @@ def carregar():
             corpo=markdown.markdown(m.group(2).strip(), extensions=["extra", "sane_lists"]),
             inicial=meta["termo"][0].upper(),
             sem_link=bool(meta.get("sem_link")),
+            categoria=meta.get("categoria") or _CAT.get(slug, "Produto e gestão"),
             icone=ICONES.get(slug, _PADRAO),
         )
     for t in termos.values():
@@ -136,5 +147,6 @@ def gerar(termos, site_url, render, write):
     lista = sorted(termos.values(), key=lambda t: t["termo"].lower())
     for t in lista:
         write(t["href"], render("verbete.html", active="educacao", title=f"{t['termo']}: o que é e como funciona", t=t))
-    write("/dicionario/", render("dicionario.html", active="educacao", title="Dicionário de startup", termos=lista))
+    cats = [c for c in CATEGORIAS if any(t["categoria"] == c for t in lista)]
+    write("/dicionario/", render("dicionario.html", active="educacao", title="Dicionário de startup", termos=lista, categorias=cats))
     return ["/dicionario/"] + [t["href"] for t in lista]

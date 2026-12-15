@@ -6,6 +6,10 @@
 <section class="intro compact"><div class="wrap"><div><div class="eyebrow"><a href="/educacao/" style="color:inherit;text-decoration:none">EDUCAÇÃO</a></div><h1>Dicionário de <em>startup.</em></h1></div><p class="intro-desc">{{ termos | length }} termos de captação, finanças, vendas, gestão e pessoas, explicados com fórmula, exemplo e o erro mais comum.</p></div></section>
 {% endblock %}
 {% block main %}
-<div class="st-grid" style="margin-bottom:34px">{% for t in termos %}<a class="st-card" href="{{ t.href }}"><span class="st-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">{{ t.icone | safe }}</svg></span><b>{{ t.termo }}</b><small class="dc-txt">{{ t.curta }}</small></a>{% endfor %}</div>
+{% set aba = "dic" %}{% include "_edu_tabs.html" %}
+<div class="edu-bar"><div class="filters"><button type="button" class="filter active" data-f="*">Todos</button>{% for c in categorias %}<button type="button" class="filter" data-f="{{ c }}">{{ c }}</button>{% endfor %}</div><input type="search" id="eduBusca" placeholder="Buscar termo" aria-label="Buscar termo"></div>
+<div class="st-grid" style="margin-bottom:34px">{% for t in termos %}<a class="st-card" href="{{ t.href }}" data-c="{{ t.categoria }}"><span class="st-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">{{ t.icone | safe }}</svg></span><b>{{ t.termo }}</b><small class="dc-txt">{{ t.curta }}</small><em>{{ t.categoria }}</em></a>{% endfor %}</div>
+<p id="eduVazio" class="edu-vazio" hidden>Nenhum termo encontrado. Tente outra palavra ou outro filtro.</p>
 <div class="pf-cta"><div><b>Prefere aprender em pílulas?</b><p>Os drops de educação trazem dicas de menos de 1 minuto para fundadores.</p></div><a href="/educacao/">VER OS DROPS</a></div>
+{% include "_edu_filtro.html" %}
 {% endblock %}

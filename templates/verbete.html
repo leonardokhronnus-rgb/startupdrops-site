@@ -9,6 +9,7 @@
 <section class="intro compact"><div class="wrap"><div><div class="eyebrow"><a href="/dicionario/" style="color:inherit;text-decoration:none">DICIONÁRIO DE STARTUP</a></div><div class="pf-tit"><span class="st-ico xl"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">{{ t.icone | safe }}</svg></span><h1>{{ t.termo }}<em>.</em></h1></div></div><p class="intro-desc">{{ t.curta }}</p></div></section>
 {% endblock %}
 {% block main %}
+{% set aba = "dic" %}{% include "_edu_tabs.html" %}
 <div class="news-layout">
   <div>
     <article class="article">
