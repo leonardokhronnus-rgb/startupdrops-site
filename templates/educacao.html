@@ -4,6 +4,7 @@
 <section class="intro compact"><div class="wrap"><div><div class="eyebrow">EDUCAÇÃO</div><h1>Drops de <em>educação.</em></h1></div><p class="intro-desc">{{ edu.drops | length }} dicas rápidas para empreendedores, em {{ edu.modulos | length }} módulos. Cada uma leva menos de 1 minuto para ler.</p></div></section>
 {% endblock %}
 {% block main %}
+<a class="edu-dic" href="/dicionario/"><div><span>NOVO</span><b>Dicionário de startup</b><p>Burn rate, cap table, vesting, SAFE e outros termos explicados com fórmula e exemplo.</p></div><em>ABRIR →</em></a>
 <div class="filters">{% for m in edu.modulos %}<a class="filter" href="#modulo-{{ m.id }}">{{ m.nome }}</a>{% endfor %}</div>
 {% for m in edu.modulos %}
 <section class="edu-mod" id="modulo-{{ m.id }}">

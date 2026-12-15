@@ -140,6 +140,8 @@ def parse_header(text):
 def load_drops():
     drops, erros = [], []
     for f in sorted((ROOT / "content").rglob("*.md")):
+        if f.parent.name == "dicionario":
+            continue  # verbetes têm gerador próprio (dicionario.py)
         raw = f.read_text(encoding="utf-8")
         m = re.match(r"^---\s*\n(.*?)\n---\s*\n?(.*)$", raw, re.S)
         if not m:
@@ -411,8 +413,13 @@ def main():
                 "editoria.html", active=k, title=ed["nome"], ed=ed, ed_slug=k, itens=chunk,
                 page=n, pages=len(paginas), base=f"/{k}/"))
 
+    import dicionario
+    DIC = dicionario.carregar()
+    _pads = dicionario.padroes(DIC)
     # Drops
     for d in drops:
+        if not d.get("patrocinado"):
+            d["corpo"] = dicionario.linkar(d["corpo"], _pads)
         rel = [x for x in por_ed[d["editoria"]] if x is not d][:4]
         # Leia também: matérias que citam as mesmas empresas (links internos para o Google e para o leitor)
         emp = {str(e).strip().lower() for e in (d.get("empresas") or [])}
@@ -456,6 +463,7 @@ def main():
             write(e["href"], ir(f"/relatorios/?abrir={e['slug']}"))
     inv_urls = perfis.gerar(INV, inv_data, drops, render, write)
     inv_urls += entidades.gerar(EMP, SETORES, INV, drops, render, write)
+    inv_urls += dicionario.gerar(DIC, config.SITE["url"], render, write)
     write("/busca/", render("busca.html", active=None, title="Busca"))
     write("/busca.json", json.dumps([{"t": d["titulo"], "f": d["linha_fina"], "k": d["kicker"], "u": d["href"],
                                       "d": d["data_curta"]} for d in drops], ensure_ascii=False))

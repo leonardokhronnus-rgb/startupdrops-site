@@ -1,0 +1,23 @@
+{% extends "base.html" %}
+{% block desc %}{{ t.curta }}{% endblock %}
+{% block og %}<link rel="stylesheet" href="/static/perfis.css?v=9">{% endblock %}
+{% block schema %}
+<script type="application/ld+json">{{ {"@context":"https://schema.org","@type":"DefinedTerm","name":t.termo,"description":t.curta,"url":site.url ~ t.href,"inDefinedTermSet":site.url ~ "/dicionario/"} | tojson }}</script>
+{% set crumbs = [{"@type":"ListItem","position":1,"name":"Início","item":site.url ~ "/"},{"@type":"ListItem","position":2,"name":"Dicionário de startup","item":site.url ~ "/dicionario/"},{"@type":"ListItem","position":3,"name":t.termo,"item":site.url ~ t.href}] %}{% include "_crumbs.html" %}
+{% endblock %}
+{% block intro %}
+<section class="intro compact"><div class="wrap"><div><div class="eyebrow"><a href="/dicionario/" style="color:inherit;text-decoration:none">DICIONÁRIO DE STARTUP</a></div><h1>{{ t.termo }}<em>.</em></h1></div><p class="intro-desc">{{ t.curta }}</p></div></section>
+{% endblock %}
+{% block main %}
+<div class="news-layout">
+  <div>
+    <article class="article">
+      <div class="dc-def"><b>EM UMA FRASE</b><p>{{ t.curta }}</p></div>
+      <div class="prose">{{ t.corpo | safe }}</div>
+      {% if t.relacionados %}<div class="dc-rel"><b>Termos relacionados</b><div class="pf-tags">{% for r in t.relacionados %}<a href="{{ r.href }}">{{ r.termo }}</a>{% endfor %}<a href="/dicionario/">Ver todos →</a></div></div>{% endif %}
+    </article>
+    {% include "_news_end.html" %}
+  </div>
+  {% include "_sidebar.html" %}
+</div>
+{% endblock %}
