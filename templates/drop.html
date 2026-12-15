@@ -3,6 +3,7 @@
 {% block ogtype %}article{% endblock %}
 {% block ogimg %}{{ d.og }}{% endblock %}
 {% block schema %}
+{% set crumbs = [{"@type":"ListItem","position":1,"name":"Início","item":site.url ~ "/"},{"@type":"ListItem","position":2,"name":d.ed_nome,"item":site.url ~ "/" ~ d.editoria ~ "/"},{"@type":"ListItem","position":3,"name":d.titulo,"item":site.url ~ d.href}] %}{% include "_crumbs.html" %}
 <script type="application/ld+json">
 {"@context":"https://schema.org","@type":"NewsArticle","headline":{{ d.titulo | tojson }},"description":{{ (d.linha_fina or "") | tojson }},"image":[{{ (site.url ~ d.og) | tojson }}],"datePublished":{{ d.dt.isoformat() | tojson }},"dateModified":{{ d.dt.isoformat() | tojson }},"author":{"@type":"{{ "Person" if d.colunista else "Organization" }}","name":{{ d.autor | tojson }}},"publisher":{"@type":"Organization","name":{{ site.name | tojson }},"logo":{"@type":"ImageObject","url":{{ (site.url ~ "/static/img/logo.png") | tojson }}}},"mainEntityOfPage":{"@type":"WebPage","@id":{{ (site.url ~ d.href) | tojson }}}}
 </script>
@@ -12,7 +13,7 @@
   <div>
     <article class="article {% if d.patrocinado %}sponsored{% endif %}">
       {% if d.patrocinado %}<div class="disclosure"><b>BRANDED CONTENT</b> · Oferecido por {{ d.patrocinador }}. {{ d.aviso }}</div>{% endif %}
-      {% if not d.patrocinado %}<div><span class="pill blue">{{ d.kicker | upper }}{% if d.setor %} · {{ d.setor | upper }}{% endif %}</span>{% if d.valor %}<span class="amount">{{ d.valor }}</span>{% endif %}</div>{% endif %}
+      {% if not d.patrocinado %}<div><span class="pill blue"><a href="/{{ d.editoria }}/">{{ d.kicker | upper }}</a>{% if d.setor %} · {% set sh = setor_href.get(d.setor | lower) %}{% if sh %}<a href="{{ sh }}">{{ d.setor | upper }}</a>{% else %}{{ d.setor | upper }}{% endif %}{% endif %}</span>{% if d.valor %}<span class="amount">{{ d.valor }}</span>{% endif %}</div>{% endif %}
       <h1>{{ d.titulo }}</h1>
       {% if d.linha_fina %}<p class="lead">{{ d.linha_fina }}</p>{% endif %}
       <div class="meta-row"><div class="article-meta">{% if d.autor_avatar %}<img class="autor-avatar" src="{{ d.autor_avatar }}" alt="{{ d.autor }}" loading="lazy" decoding="async">{% endif %}POR {{ d.autor | upper }} · {{ d.data_longa | upper }}</div>{% set share_cls = "share-top" %}{% set share_label = "" %}{% set share_google = true %}{% include "_share.html" %}</div>
@@ -27,7 +28,7 @@
       </div>
       {% endif %}
       {% if d.na_pratica %}<div class="insight-strip"><span class="insight-icon">✳︎</span><div><b>INSIGHT</b><p>{{ d.na_pratica }}</p></div></div>{% endif %}
-      {% if d.empresas %}<div class="cos">{% for c in d.empresas %}{% set h = inv_href.get(c | lower) %}{% if h %}<a href="{{ h }}">{{ c }}</a>{% else %}<span>{{ c }}</span>{% endif %}{% endfor %}</div>{% endif %}
+      {% if d.empresas %}<div class="cos">{% for c in d.empresas %}{% set h = inv_href.get(c | lower) or emp_href.get(c | lower) %}{% if h %}<a href="{{ h }}">{{ c }}</a>{% else %}<span>{{ c }}</span>{% endif %}{% endfor %}</div>{% endif %}
       {% if d.patrocinado and d.link_cta %}<div class="cta-box">{% if d.logo %}<span class="cta-logo"><img src="{{ d.logo }}" alt="{{ d.patrocinador }}"></span>{% endif %}<div class="cta-txt"><b>{{ d.texto_cta }}</b><p>Conheça a {{ d.patrocinador }} em <a href="{{ d.link_cta }}" target="_blank" rel="noopener sponsored" data-umami-event="cta-patrocinado" data-umami-event-marca="{{ d.patrocinador }}">{{ d.site or d.link_cta }}</a></p></div><a class="btn-lime" href="{{ d.link_cta }}" target="_blank" rel="noopener sponsored" data-umami-event="cta-patrocinado" data-umami-event-marca="{{ d.patrocinador }}">FALE COM A {{ d.patrocinador | upper }}</a></div>{% endif %}
       {% if d.colunista %}{% set p = d.colunista %}{% set coluna = d.coluna %}{% include "_colunista.html" %}<p class="colunista-mais"><a href="{{ d.coluna.href }}">Ver todos os textos da coluna {{ d.coluna.nome }} →</a></p>{% endif %}
       {% if d.leia_tambem %}<div class="leia-tambem"><b>Leia também</b>{% for x in d.leia_tambem %}<a href="{{ x.href }}">{{ x.titulo }}</a>{% endfor %}</div>{% endif %}

@@ -1,7 +1,8 @@
 {% extends "base.html" %}
 {% block robots %}{% if p.noindex %}noindex, follow{% else %}max-image-preview:large{% endif %}{% endblock %}
 {% block desc %}{{ p.nome }} aparece em {{ p.n }} {{ "rodada" if p.n == 1 else "rodadas" }} no StartupDrops{% if p.rodadas %}: {{ p.rodadas[:3] | map(attribute="empresa") | join(", ") }}{% endif %}. Tese, estágios, contato e portfólio.{% endblock %}
-{% block og %}<link rel="stylesheet" href="/static/perfis.css?v=6"><link rel="stylesheet" href="/static/relatorios.css">{% endblock %}
+{% block og %}<link rel="stylesheet" href="/static/perfis.css?v=7"><link rel="stylesheet" href="/static/relatorios.css">{% endblock %}
+{% block schema %}{% set crumbs = [{"@type":"ListItem","position":1,"name":"Início","item":site.url ~ "/"},{"@type":"ListItem","position":2,"name":"Ranking de investidores","item":site.url ~ "/relatorios/investidores/"},{"@type":"ListItem","position":3,"name":p.nome,"item":site.url ~ p.href}] %}{% include "_crumbs.html" %}{% endblock %}
 {% block intro %}
 <section class="intro compact"><div class="wrap"><div><div class="eyebrow"><a href="/relatorios/investidores/" style="color:inherit;text-decoration:none">RANKING DE INVESTIDORES</a></div><div class="pf-tit"><span class="av xl"><i>{{ p.ini }}</i>{% if p.logo %}<img src="{{ p.logo }}" alt="Logo {{ p.nome }}" onerror="this.remove()">{% endif %}</span><h1>{{ p.nome }}<em>.</em></h1></div>
 <div class="pf-head">{% if p.tipo %}<span class="pf-chip">{{ p.tipo }}</span>{% endif %}{% if p.pais %}<span class="pf-chip">{{ p.pais }}</span>{% endif %}{% if p.estagios %}<span class="pf-chip">{{ p.estagios }}</span>{% endif %}</div></div>
@@ -23,8 +24,8 @@
 {% if p.linkedin %}<a href="{{ p.linkedin }}" target="_blank" rel="noopener" data-umami-event="investidor-linkedin">LinkedIn</a>{% endif %}
 </div>{% if not p.pitch %}<p class="pf-note">{% if p.email or p.contato %}O fundo não divulga um formulário de pitch. Use o contato acima ou peça a indicação de um fundador investido.{% else %}O caminho mais comum é a indicação de um fundador investido, que você encontra no portfólio abaixo.{% endif %}</p>{% endif %}</section>{% endif %}
 <section class="pf-sec"><h2>Rodadas no StartupDrops</h2><ul class="pf-tl">
-{% for r in p.rodadas %}<li><div class="d">{{ r.data[8:10] }}/{{ r.data[5:7] }}/{{ r.data[:4] }}{% if r.tipo == "Fundo" %} · Fundo{% elif r.estagio %} · {{ r.estagio }}{% endif %}{% if r.setor %} · {{ r.setor }}{% endif %}</div>
-<div class="t">{{ r.empresa }}{% if r.valor and r.valor != "Não divulgado" %} <em>{{ r.valor }}</em>{% endif %}</div>
+{% for r in p.rodadas %}<li><div class="d">{{ r.data[8:10] }}/{{ r.data[5:7] }}/{{ r.data[:4] }}{% if r.tipo == "Fundo" %} · Fundo{% elif r.estagio %} · {{ r.estagio }}{% endif %}{% if r.setor %} · {% set sh = setor_href.get(r.setor | lower) %}{% if sh %}<a href="{{ sh }}" style="color:inherit">{{ r.setor }}</a>{% else %}{{ r.setor }}{% endif %}{% endif %}</div>
+<div class="t">{% set eh = emp_href.get(r.empresa | lower) %}{% if eh %}<a href="{{ eh }}" style="color:inherit">{{ r.empresa }}</a>{% else %}{{ r.empresa }}{% endif %}{% if r.valor and r.valor != "Não divulgado" %} <em>{{ r.valor }}</em>{% endif %}</div>
 {% if r.ext %}<a class="lk" href="{{ r.link }}" target="_blank" rel="noopener nofollow">Fonte: {{ r.fonte or "link externo" }} ↗</a>{% else %}<a class="lk" href="{{ r.link }}">Ler a matéria →</a>{% endif %}</li>{% endfor %}
 </ul></section>
 {% if p.coinv %}<section class="pf-sec"><h2>Investe junto com</h2><div class="pf-tags">{% for i in p.coinv %}<a href="{{ i.href }}">{{ i.nome }}{% if i.vezes > 1 %}<span class="n">{{ i.vezes }}x</span>{% endif %}</a>{% endfor %}</div></section>{% endif %}

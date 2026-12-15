@@ -1,0 +1,26 @@
+{% extends "base.html" %}
+{% block desc %}{{ s.desc }}{% endblock %}
+{% block og %}<link rel="stylesheet" href="/static/perfis.css?v=7"><link rel="stylesheet" href="/static/relatorios.css">{% endblock %}
+{% block schema %}{% set crumbs = [{"@type":"ListItem","position":1,"name":"Início","item":site.url ~ "/"},{"@type":"ListItem","position":2,"name":"Setores","item":site.url ~ "/setores/"},{"@type":"ListItem","position":3,"name":s.nome,"item":site.url ~ s.href}] %}{% include "_crumbs.html" %}{% endblock %}
+{% block intro %}
+<section class="intro compact"><div class="wrap"><div><div class="eyebrow"><a href="/setores/" style="color:inherit;text-decoration:none">SETORES</a></div><h1>{{ s.nome }}<em>.</em></h1></div>
+<p class="intro-desc">Quem captou, quanto e com quais investidores. Dados de {{ s.desde }} a {{ s.ate }}.</p></div></section>
+{% endblock %}
+{% block main %}
+<div class="pf-stats">
+  <div class="pf-stat lime"><b>{{ s.n }}</b><span>Operações na base</span></div>
+  <div class="pf-stat"><b>{{ s.total }}</b><span>Volume divulgado</span></div>
+  <div class="pf-stat"><b>{{ s.mediana }}</b><span>Mediana ({{ s.n_valor }} com valor)</span></div>
+</div>
+{% if s.maiores %}<section class="pf-sec"><h2>Maiores operações</h2><ul class="pf-tl">
+{% for r in s.maiores %}<li><div class="d">{{ r.data[8:10] }}/{{ r.data[5:7] }}/{{ r.data[:4] }}{% if r.pais %} · {{ r.pais }}{% endif %}</div>
+<div class="t">{% set h = emp_href.get(r.empresa | lower) %}{% if h %}<a href="{{ h }}" style="color:inherit">{{ r.empresa }}</a>{% else %}{{ r.empresa }}{% endif %} <em>{{ r.valor }}</em></div></li>{% endfor %}
+</ul></section>{% endif %}
+{% if s.top_inv %}<section class="pf-sec"><h2>Investidores mais ativos em {{ s.nome }}</h2><div class="pf-tags">{% for i in s.top_inv %}<a href="{{ i.href }}">{{ i.nome }}{% if i.vezes > 1 %}<span class="n">{{ i.vezes }}x</span>{% endif %}</a>{% endfor %}</div></section>{% endif %}
+<section class="pf-sec"><h2>Rodadas mais recentes</h2><div class="ent-tab"><table><thead><tr><th>Data</th><th>Empresa</th><th>Valor</th><th class="pf-hide-m">Investidores</th></tr></thead><tbody>
+{% for r in s.rodadas[:40] %}<tr><td>{{ r.data[8:10] }}/{{ r.data[5:7] }}/{{ r.data[2:4] }}</td><td>{% set h = emp_href.get(r.empresa | lower) %}{% if h %}<a href="{{ h }}">{{ r.empresa }}</a>{% else %}{{ r.empresa }}{% endif %}</td><td>{{ r.valor or "—" }}</td><td class="pf-hide-m">{{ r.inv[:3] | join(", ") }}{% if r.inv | length > 3 %} e mais {{ r.inv | length - 3 }}{% endif %}</td></tr>{% endfor %}
+</tbody></table></div>{% if s.n > 40 %}<p class="pf-note">Mostrando as 40 mais recentes de {{ s.n }}. A lista completa está na <a href="/relatorios/base-de-deals/">Base de Deals</a> e nas páginas das empresas abaixo.</p>{% endif %}</section>
+{% if s.noticias %}<section class="pf-sec"><h2>Notícias de {{ s.nome }}</h2><div class="ent-news">{% for d in s.noticias %}<a href="{{ d.href }}"><small>{{ d.data_curta | upper }} · {{ d.ed_nome | upper }}</small><b>{{ d.titulo }}</b></a>{% endfor %}</div></section>{% endif %}
+{% if s.empresas %}<section class="pf-sec"><h2>Empresas de {{ s.nome }} na base</h2><div class="pf-tags">{% for x in s.empresas %}<a href="{{ x.href }}">{{ x.nome }}</a>{% endfor %}</div></section>{% endif %}
+<p class="pf-note" style="margin:-10px 0 30px">Operações extraídas das matérias do StartupDrops e de notícias públicas de outros veículos. O volume soma só as operações com valor divulgado. Veja a <a href="/metodologia/">metodologia</a>.</p>
+{% endblock %}

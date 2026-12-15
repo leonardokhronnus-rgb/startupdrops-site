@@ -324,3 +324,4 @@ section .pager-num{margin-top:22px}
 .sd-pop-bar .sd-pop-card input[type=email]{flex:1;min-width:0;padding:12px}
 .sd-pop-bar .sd-pop-card button[type=submit]{padding:12px 14px}
 .sd-pop-bar .sd-pop-card .sd-pop-note{margin-top:8px}
+.pill a{color:inherit;text-decoration:none}.pill a:hover{text-decoration:underline}

@@ -5,6 +5,7 @@ from pathlib import Path
 
 ROOT = Path(__file__).parent
 NOMES = None
+RODADAS = []
 
 
 def _fmt_usd(v):
@@ -30,8 +31,9 @@ def indice(slugify):
                 out.append(p)
         return out
 
-    global NOMES
+    global NOMES, RODADAS
     NOMES = nomes
+    RODADAS = rodadas
     inv = defaultdict(list)
     for r in rodadas:
         r["inv"] = nomes(r["investidores"])

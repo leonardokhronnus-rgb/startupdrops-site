@@ -1,0 +1,10 @@
+{% extends "base.html" %}
+{% block desc %}Startups e empresas com rodadas na base do StartupDrops: quanto cada uma captou, com quais investidores e as notícias sobre ela.{% endblock %}
+{% block og %}<link rel="stylesheet" href="/static/perfis.css?v=7"><link rel="stylesheet" href="/static/relatorios.css">{% endblock %}
+{% block intro %}
+<section class="intro compact"><div class="wrap"><div><div class="eyebrow">RELATÓRIOS</div><h1>Empresas<em>.</em></h1></div><p class="intro-desc">{{ empresas | length }} empresas com rodadas, investidores e notícias no StartupDrops.</p></div></section>
+{% endblock %}
+{% block main %}
+{% for letra, grupo in empresas | groupby("inicial") %}<section class="pf-sec"><h2>{{ letra }}</h2><div class="pf-tags">{% for e in grupo %}<a href="{{ e.href }}">{{ e.nome }}</a>{% endfor %}</div></section>{% endfor %}
+<div class="pf-cta"><div><b>Prefere ver por mercado?</b><p>Volume, mediana e investidores mais ativos de cada setor.</p></div><a href="/setores/">VER SETORES</a></div>
+{% endblock %}

@@ -1,0 +1,27 @@
+{% extends "base.html" %}
+{% block robots %}{% if e.noindex %}noindex, follow{% else %}max-image-preview:large{% endif %}{% endblock %}
+{% block desc %}{{ e.desc }}{% endblock %}
+{% block og %}<link rel="stylesheet" href="/static/perfis.css?v=7"><link rel="stylesheet" href="/static/relatorios.css">{% endblock %}
+{% block schema %}{% set crumbs = [{"@type":"ListItem","position":1,"name":"Início","item":site.url ~ "/"},{"@type":"ListItem","position":2,"name":"Empresas","item":site.url ~ "/empresas/"},{"@type":"ListItem","position":3,"name":e.nome,"item":site.url ~ e.href}] %}{% include "_crumbs.html" %}{% endblock %}
+{% block intro %}
+<section class="intro compact"><div class="wrap"><div><div class="eyebrow"><a href="/empresas/" style="color:inherit;text-decoration:none">EMPRESAS</a></div><h1>{{ e.nome }}<em>.</em></h1>
+<div class="pf-head">{% if e.setor_pag %}<a class="pf-chip" href="{{ e.setor_pag.href }}">{{ e.setor_pag.nome }}</a>{% elif e.setor %}<span class="pf-chip">{{ e.setor }}</span>{% endif %}{% if e.pais %}<span class="pf-chip">{{ e.pais }}</span>{% endif %}</div></div>
+<p class="intro-desc">Rodadas, valores, investidores e notícias sobre {{ e.nome }}.</p></div></section>
+{% endblock %}
+{% block main %}
+<div class="pf-stats">
+  <div class="pf-stat lime"><b>{{ e.n }}</b><span>{{ "Operação" if e.n == 1 else "Operações" }} na base</span></div>
+  <div class="pf-stat"><b>{{ e.total }}</b><span>Volume divulgado</span></div>
+  <div class="pf-stat"><b>{{ e.ultima }}</b><span>Operação mais recente</span></div>
+</div>
+<section class="pf-sec"><h2>Rodadas e operações</h2><ul class="pf-tl">
+{% for r in e.rodadas %}<li><div class="d">{{ r.data[8:10] }}/{{ r.data[5:7] }}/{{ r.data[:4] }}{% if r.tipo != "Rodada" %} · {{ r.tipo }}{% elif r.estagio %} · {{ r.estagio }}{% endif %}</div>
+<div class="t">{% if r.valor and r.valor != "Não divulgado" %}<em>{{ r.valor }}</em>{% else %}Valor não divulgado{% endif %}</div>
+{% if r.inv %}<div class="pf-tags" style="margin:0 0 8px">{% for n in r.inv %}{% set h = inv_href.get(n | lower) %}{% if h %}<a href="{{ h }}">{{ n }}</a>{% else %}<span>{{ n }}</span>{% endif %}{% endfor %}</div>{% endif %}
+{% if r.ext %}<a class="lk" href="{{ r.link }}" target="_blank" rel="noopener nofollow">Fonte: {{ r.fonte or "link externo" }} ↗</a>{% else %}<a class="lk" href="{{ r.link }}">Ler a matéria →</a>{% endif %}</li>{% endfor %}
+</ul></section>
+{% if e.noticias %}<section class="pf-sec"><h2>Notícias sobre {{ e.nome }}</h2><div class="ent-news">{% for d in e.noticias %}<a href="{{ d.href }}"><small>{{ d.data_curta | upper }} · {{ d.ed_nome | upper }}</small><b>{{ d.titulo }}</b></a>{% endfor %}</div></section>{% endif %}
+{% if e.pares %}<section class="pf-sec"><h2>Outras empresas de {{ e.setor_pag.nome }}</h2><div class="pf-tags">{% for x in e.pares %}<a href="{{ x.href }}">{{ x.nome }}</a>{% endfor %}<a href="{{ e.setor_pag.href }}">Ver o setor →</a></div></section>{% endif %}
+<p class="pf-note" style="margin:-10px 0 30px">Operações extraídas das matérias do StartupDrops e de notícias públicas de outros veículos, com link para a fonte. Valores como divulgados na época. Viu algo errado ou é desta empresa? <a href="/contato/">Fale com a redação</a>.</p>
+<div class="pf-cta"><div><b>Quer comparar com o mercado?</b><p>A base de deals reúne rodadas e M&As no Brasil e no mundo.</p></div><a href="/relatorios/base-de-deals/" data-umami-event="empresa-base-deals">VER A BASE DE DEALS</a></div>
+{% endblock %}
