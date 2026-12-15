@@ -10,7 +10,6 @@ fonte: Nairametrics e Africa.com
 link_fonte: https://nairametrics.com/2026/12/08/african-startups-raise-212-88-million-in-november-as-top-10-capture-91-7-of-funding/
 empresas: [Yoco, Trella, Okra Solar, Journify]
 na_pratica: "A África mostra a versão extrema de um padrão global: o dinheiro vai para poucas empresas já grandes, e muitas vezes em forma de dívida. Se você opera em mercado emergente, receita previsível abre a porta do crédito, que hoje é mais fácil de conseguir que equity. E se você pensa em expandir para a África, Angola incluída, olhe para fintech, energia e logística: são os setores que concentram os cheques."
-posicao: lateral-1
 imagem: /static/img/drops/2026-12-14-africa-concentracao-novembro.jpg
 credito_imagem: "Foto: Reprodução"
 ---

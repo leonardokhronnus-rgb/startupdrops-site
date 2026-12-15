@@ -10,6 +10,7 @@ fonte: NeoFeed, Gazeta do Povo e Agência Brasil
 link_fonte: https://neofeed.com.br/negocios/o-bastidor-de-como-ifood-e-empresas-de-delivery-chegaram-ao-cenario-menos-pior-da-cide-digital
 empresas: [iFood, Mercado Livre, Keeta, 99Food]
 na_pratica: "Se a sua startup vende por marketplace ou depende de app de delivery, conte com taxas maiores e menos promoções a partir de abril: as plataformas já avisaram que vão repassar parte do custo. Revise a margem por canal agora e veja quanto do seu faturamento depende de um único intermediário. Se você é a plataforma, a regra da mão de obra com carteira assinada passa a valer dinheiro, e o desenho da sua equipe pode mudar a alíquota que você paga."
+posicao: lateral-1
 imagem: /static/img/drops/2026-12-15-cide-digital-aprovada.jpg
 credito_imagem: "Imagem: Reprodução"
 ---
