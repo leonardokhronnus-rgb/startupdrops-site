@@ -1,6 +1,7 @@
 ---
 titulo: "Pré-seed, seed e série A: qual é a diferença"
 linha_fina: "Cada rodada compra uma prova diferente: do time, do produto ou do modelo de crescimento. Na base do StartupDrops, a mediana no Brasil vai de US$ 0,7 milhão no pré-seed a US$ 11,3 milhões na série A."
+slug: pre-seed-seed-serie-a-diferenca
 editoria: artigos
 formato: leitura
 data: 2026-12-15 12:10

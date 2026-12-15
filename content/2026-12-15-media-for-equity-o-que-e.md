@@ -1,6 +1,7 @@
 ---
 titulo: "Media for equity: o que é e quando vale a pena"
 linha_fina: "Em vez de dinheiro, o investidor entrega espaço de mídia e recebe uma fatia da empresa. O modelo cresceu no Brasil com a Globo Ventures e fundos regionais, mas só funciona para quem já sabe transformar audiência em venda."
+slug: media-for-equity-o-que-e
 editoria: artigos
 formato: leitura
 data: 2026-12-15 12:00
