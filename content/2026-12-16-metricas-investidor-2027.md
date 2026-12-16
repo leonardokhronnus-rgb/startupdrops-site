@@ -12,7 +12,7 @@ link_fonte: https://techsy.io/en/blog/saas-metrics-that-matter
 empresas: [Aleph, Benchmarkit, SaaS Capital, ICONIQ, Bessemer Venture Partners]
 na_pratica: "Monte hoje uma planilha com as quatro métricas, mês a mês, dos últimos 12 meses. Calcule com a mesma definição que o investidor usa: retenção pela receita, payback pela margem bruta e burn multiple com a queima líquida de caixa. Compare com as faixas deste texto e escolha uma única métrica para melhorar no próximo trimestre. Chegar à reunião com os números prontos e explicados vale mais do que qualquer slide."
 imagem: /static/img/drops/2026-12-16-metricas-investidor-2027.jpg
-rascunho: true
+credito_imagem: "Foto: Reprodução"
 ---
 Em 2021, bastava crescer. Em 2026, o investidor quer saber quanto custou cada real de crescimento e quanto dele fica. Quatro métricas aparecem em quase toda lista de diligência a partir da Série A. Este guia explica o que cada uma mede, como calcular e onde estão as faixas de referência mais recentes.
 
