@@ -19,7 +19,7 @@ O decreto que regulamenta a transição reduz o divisor usado para calcular o va
 
 Cláusulas de banco de horas incompatíveis com a emenda perdem efeito a partir de hoje, e a folga compensatória tem de ser dada em dia de trabalho, não nos dois repousos. As empresas precisam atualizar os contratos no eSocial até janeiro de 2027. Micro e pequenas empresas ainda não têm regra própria: uma lei complementar poderá criar medidas de transição, e o tema está no PLC 201/2026, no Senado.
 
-O calendário segue mantido por uma liminar do ministro Flávio Dino, do STF, enquanto ações sobre a mudança aguardam julgamento no tribunal.
+O calendário foi confirmado na véspera. Na terça-feira (15), o plenário do STF concluiu o julgamento das ações de entidades empresariais e decidiu, por maioria, manter o início da transição nesta quarta, segundo a [TVT News](https://tvtnews.com.br/stf-plenario-maioria-manter-transicao-escala-5x2/). Os ministros acompanharam o relator, Flávio Dino, e rejeitaram o adiamento defendido pela Procuradoria-Geral da República, que considerava insuficiente o prazo de adaptação. A decisão mantém a flexibilização definida por Dino: as 42 horas podem ser distribuídas em cinco dias de até 8h24, sem que os minutos a mais contem como hora extra.
 
 ## Por que importa?
 
