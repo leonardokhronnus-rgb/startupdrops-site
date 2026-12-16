@@ -13,7 +13,7 @@ link_fonte: https://www.globenewswire.com/news-release/2026/12/15/3421815/0/pt/h
 empresas: [Halter, Blackbird, ICONIQ, DST Global, Founders Fund, BOND]
 na_pratica: "Hardware com assinatura no campo pode virar empresa de software em valuation, desde que o produto resolva uma dor cara do produtor. E se a sua empresa já está madura, considere abrir uma janela de venda de ações para funcionários antigos: reter quem construiu a empresa custa menos do que substituir."
 imagem: /static/img/drops/2026-12-16-halter-255-milhoes.jpg
-rascunho: true
+credito_imagem: "Foto: Reprodução"
 ---
 A Halter, que fabrica coleiras inteligentes movidas a energia solar para gado, captou US$ 255 milhões em uma rodada Série F, com valuation de US$ 5,3 bilhões após o aporte, segundo [comunicado da empresa](https://www.globenewswire.com/news-release/2026/12/15/3421815/0/pt/halter-capta-us-255-milh%C3%B5es-para-seguir-construindo-mais-daquilo-que-os-produtores-pedem.html). O valor é mais que o dobro do valuation do início do ano. A rodada foi liderada pela Blackbird, com ICONIQ e DST Global como novos investidores e participação de Skip Capital, BOND, Founders Fund e Icehouse Ventures.
 

@@ -1,5 +1,47 @@
 [
  {
+  "data": "2026-12-16",
+  "empresa": "Halter",
+  "tipo": "Rodada",
+  "estagio": "Série F",
+  "setor": "Agtech",
+  "pais": "Nova Zelândia",
+  "valor": "US$ 255 mi",
+  "usd": 255,
+  "investidores": "Blackbird, ICONIQ, DST Global, Founders Fund, BOND",
+  "link": "/rodadas/coleira-vaca-vale-5-3-bi/",
+  "ext": false,
+  "fonte": ""
+ },
+ {
+  "data": "2026-12-16",
+  "empresa": "Irregular",
+  "tipo": "Rodada",
+  "estagio": "Série B",
+  "setor": "Segurança de IA",
+  "pais": "Estados Unidos",
+  "valor": "US$ 200 mi",
+  "usd": 200,
+  "investidores": "Greenoaks, Thrive, Sequoia, Redpoint",
+  "link": "/rodadas/testar-ia-virou-negocio-unicornio/",
+  "ext": false,
+  "fonte": ""
+ },
+ {
+  "data": "2026-12-16",
+  "empresa": "Freebuff",
+  "tipo": "Rodada",
+  "estagio": "Série A",
+  "setor": "Ferramentas de desenvolvimento",
+  "pais": "Estados Unidos",
+  "valor": "US$ 13,3 mi",
+  "usd": 13.3,
+  "investidores": "Standard Capital, Y Combinator, Vercel",
+  "link": "/modelos/ia-codigo-gratis-paga-anuncio/",
+  "ext": false,
+  "fonte": ""
+ },
+ {
   "data": "2026-12-15",
   "empresa": "Jumpad",
   "tipo": "Rodada",

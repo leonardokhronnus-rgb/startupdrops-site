@@ -11,7 +11,7 @@ link_fonte: https://startups.com.br/negocios/sankhya-demite-7-apos-garantir-r-93
 empresas: [Sankhya, BNDES, TOTVS, Senior Sistemas]
 na_pratica: "Se você está colocando IA no produto, refaça o plano de pessoas junto com o de tecnologia. Cortes mal explicados custam caro em reputação e em retenção de quem fica. Comunique antes, ofereça um pacote claro de saída e mostre ao time que fica para onde a empresa vai."
 imagem: /static/img/drops/2026-12-16-sankhya-demite-7.jpg
-rascunho: true
+credito_imagem: "Foto: Reprodução"
 ---
 A Sankhya, empresa mineira de software de gestão (ERP), demitiu 140 funcionários na sexta-feira (11), cerca de 7% de um quadro de mais de 2 mil pessoas, segundo o [Startups](https://startups.com.br/negocios/sankhya-demite-7-apos-garantir-r-936m-do-bndes-para-investimentos-em-ia). Em nota, a empresa disse ter feito "uma reestruturação organizacional, buscando alinhar a companhia às transformações do mercado e às prioridades estratégicas para 2027".
 

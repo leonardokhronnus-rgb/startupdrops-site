@@ -1,6 +1,51 @@
 {
- "atualizado": "2026-12-15",
+ "atualizado": "2026-12-16",
  "deals": [
+  {
+   "data": "2026-12-16",
+   "empresa": "Halter",
+   "tipo": "Rodada",
+   "regiao": "Exterior",
+   "setor": "Agtech",
+   "valor": "US$ 255 mi",
+   "link": "/rodadas/coleira-vaca-vale-5-3-bi/"
+  },
+  {
+   "data": "2026-12-16",
+   "empresa": "Irregular",
+   "tipo": "Rodada",
+   "regiao": "Exterior",
+   "setor": "Segurança de IA",
+   "valor": "US$ 200 mi",
+   "link": "/rodadas/testar-ia-virou-negocio-unicornio/"
+  },
+  {
+   "data": "2026-12-16",
+   "empresa": "Freebuff",
+   "tipo": "Rodada",
+   "regiao": "Exterior",
+   "setor": "Ferramentas de desenvolvimento",
+   "valor": "US$ 13,3 mi",
+   "link": "/modelos/ia-codigo-gratis-paga-anuncio/"
+  },
+  {
+   "data": "2026-12-16",
+   "empresa": "WTI Software",
+   "tipo": "M&A",
+   "regiao": "Brasil",
+   "setor": "Software",
+   "valor": "Não divulgado",
+   "link": "/rodadas/cervello-compra-a-wti-sem-earn-out/"
+  },
+  {
+   "data": "2026-12-16",
+   "empresa": "QualityStorm",
+   "tipo": "M&A",
+   "regiao": "Brasil",
+   "setor": "Indústria",
+   "valor": "Não divulgado",
+   "link": "/rodadas/forlogic-compra-a-qualitystorm/"
+  },
   {
    "data": "2026-12-15",
    "empresa": "Jumpad",

@@ -12,7 +12,7 @@ link_fonte: https://pomegra.io/startups/freebuff-series-a-2026-13-3m-to-fund-fre
 empresas: [Freebuff, Standard Capital, Y Combinator, Vercel, DeepSeek]
 na_pratica: "Modelos abertos baratos abrem espaço para produtos de IA gratuitos financiados por anúncios, como já aconteceu com busca e redes sociais. Se você cobra assinatura por uma ferramenta de IA, avalie se um concorrente grátis consegue entregar algo parecido e onde está a sua diferença: integração, qualidade ou atendimento."
 imagem: /static/img/drops/2026-12-16-freebuff-ia-gratis-anuncio.jpg
-rascunho: true
+credito_imagem: "Foto: Reprodução"
 ---
 A Freebuff, de São Francisco, captou US$ 13,3 milhões em uma Série A liderada pela Standard Capital, com participação de Y Combinator, Vercel e Pioneer, segundo o [Pomegra](https://pomegra.io/startups/freebuff-series-a-2026-13-3m-to-fund-free-ai-coding-2026-12-16). Com a rodada, o total captado chega a cerca de US$ 15 milhões. O valuation não foi divulgado.
 

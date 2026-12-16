@@ -11,7 +11,7 @@ link_fonte: https://brasilinovador.com.br/grafin-partners-assessora-compra-da-qu
 empresas: [ForLogic, QualityStorm, Grafin Partners]
 na_pratica: "Se a sua startup ainda fatura pouco, mas tem uma tecnologia que encaixa no produto de uma empresa maior, a venda pode ser negociada pela capacidade, e não pela receita. Mapeie quem ganharia tempo de desenvolvimento comprando você e quanto custaria para essa empresa construir o mesmo sozinha."
 imagem: /static/img/drops/2026-12-16-forlogic-compra-qualitystorm.jpg
-rascunho: true
+credito_imagem: "Foto: Reprodução"
 ---
 O Grupo ForLogic, de tecnologia, comprou a QualityStorm, startup paranaense de inspeção industrial com inteligência artificial, segundo o [Brasil Inovador](https://brasilinovador.com.br/grafin-partners-assessora-compra-da-qualitystorm-pelo-grupo-forlogic-no-setor-de-ia-industrial/). O negócio foi concluído em dezembro e o valor não foi divulgado. A boutique Grafin Partners, de Curitiba, assessorou a operação, conduzida pelo sócio Rodrigo Luchtenberg.
 

@@ -11,7 +11,7 @@ link_fonte: https://techcrunch.com/2026/12/15/goodfire-one-of-openais-safety-aud
 empresas: [Irregular, Goodfire, Greenoaks, NEA, Sequoia, OpenAI, Anthropic]
 na_pratica: "Se você vende produto com IA para empresas grandes, espere perguntas sobre testes de segurança e auditoria do modelo no processo de compra. Documente como você testa e monitora o que a IA faz. E se você constrói ferramentas de avaliação, monitoramento ou teste de modelos, o mercado está pagando múltiplos de unicórnio por isso."
 imagem: /static/img/drops/2026-12-16-seguranca-ia-unicornios.jpg
-rascunho: true
+credito_imagem: "Foto: Reprodução"
 ---
 Duas startups que vivem de testar modelos de inteligência artificial captaram US$ 200 milhões cada nesta terça-feira (15).
 

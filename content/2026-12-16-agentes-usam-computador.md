@@ -11,7 +11,7 @@ link_fonte: https://openai.com/index/meet-skydive/
 empresas: [OpenAI, Google, DeepSeek, Meta]
 na_pratica: "Se o seu produto depende de o usuário clicar nas telas, prepare-se para um usuário que manda um agente fazer isso. Teste se a sua interface funciona bem quando operada por IA e pense em oferecer integrações diretas. E reveja tarefas repetitivas do seu time que esses agentes já conseguem executar."
 imagem: /static/img/drops/2026-12-16-agentes-usam-computador.jpg
-rascunho: true
+credito_imagem: "Foto: Reprodução"
 ---
 Em 14 de dezembro, as três empresas lançaram agentes que deixam de responder perguntas para executar tarefas no lugar do usuário.
 

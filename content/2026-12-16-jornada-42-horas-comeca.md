@@ -11,7 +11,7 @@ link_fonte: https://www.folhape.com.br/economia/entenda-o-decreto-que-regulament
 empresas: []
 na_pratica: "Se a sua empresa tem time em escala, revise hoje as escalas, os acordos de banco de horas e o custo da hora extra, que subiu. Atualize os contratos no eSocial até janeiro. Refaça a conta da folha para 2027 considerando a próxima redução, para 40 horas em dezembro de 2027, e decida desde já onde automatizar ou reorganizar turnos. Se você é pequena empresa, acompanhe o PLC 201/2026, que pode criar regras de transição próprias."
 imagem: /static/img/drops/2026-12-16-jornada-42-horas-comeca.jpg
-rascunho: true
+credito_imagem: "Foto: Reprodução"
 ---
 Começa a valer nesta quarta-feira (16) a primeira etapa do fim da escala 6x1. A jornada normal máxima cai de 44 para 42 horas semanais, e todo empregado passa a ter direito a dois dias de repouso semanal remunerado, sem redução de salário. A regra está na Emenda Constitucional 141/2026, promulgada em outubro. A segunda etapa vem em 16 de dezembro de 2027, quando o limite cai para 40 horas.
 

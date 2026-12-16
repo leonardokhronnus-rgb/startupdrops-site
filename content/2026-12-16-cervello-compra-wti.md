@@ -11,7 +11,7 @@ link_fonte: https://exame.com/insight/startup-cervello-prepara-novas-aquisicoes-
 empresas: [Cervello, WTI Software, E3, MMK Partners]
 na_pratica: "Comprar uma empresa menor com caixa próprio e pagamento parcelado é uma forma de crescer sem diluir os sócios. Em vez de earn-out, que costuma gerar briga sobre metas, dá para amarrar parte do preço à manutenção da carteira de clientes. Antes de comprar, tenha claro o que você está levando: time, produto, clientes ou região."
 imagem: /static/img/drops/2026-12-16-cervello-compra-wti.jpg
-rascunho: true
+credito_imagem: "Foto: Reprodução"
 ---
 A Cervello, empresa paulista de software de gestão de serviços corporativos, comprou 100% da WTI Software, de Fortaleza, segundo a [Exame](https://exame.com/insight/startup-cervello-prepara-novas-aquisicoes-em-tecnologia-apos-compra-da-wti-software/p/). A operação foi concluída no início de novembro e o valor não foi divulgado.
 
