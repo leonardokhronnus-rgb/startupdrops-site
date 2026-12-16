@@ -11,7 +11,6 @@ link_fonte: https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/instituto-
 empresas: [Porto Digital, MCTI, Finep, UFPE]
 na_pratica: "Se a sua startup trabalha com IA em saúde, cibersegurança, dados ou nuvem, o Inia pode virar fonte de pesquisadores, de infraestrutura compartilhada e de parcerias para projetos com dinheiro público. Acompanhe as primeiras chamadas em 2027 e procure o Porto Digital cedo: programas novos costumam ter menos concorrência nas primeiras turmas."
 imagem: /static/img/drops/2026-12-15-inia-recife.jpg
-posicao: manchete
 credito_imagem: "Foto: Reprodução"
 ---
 O Ministério da Ciência, Tecnologia e Inovação (MCTI) e o Porto Digital lançaram nesta segunda-feira (14), no Recife, o Instituto Nacional de Inteligência Artificial (Inia). O investimento inicial é de R$ 120,65 milhões do Fundo Nacional de Desenvolvimento Científico e Tecnológico (FNDCT), operado pela Finep. É o maior investimento da história do Porto Digital, que vai gerir o instituto nos primeiros cinco anos.
