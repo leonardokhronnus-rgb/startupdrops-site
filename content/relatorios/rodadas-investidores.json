@@ -1,6 +1,20 @@
 [
  {
   "data": "2026-12-17",
+  "empresa": "Avla",
+  "tipo": "Rodada",
+  "estagio": "",
+  "setor": "Insurtech",
+  "pais": "Chile",
+  "valor": "US$ 47 mi",
+  "usd": 47,
+  "investidores": "DEG (KfW), Creation Investments, Altra",
+  "link": "/rodadas/avla-capta-47-mi/",
+  "ext": false,
+  "fonte": ""
+ },
+ {
+  "data": "2026-12-17",
   "empresa": "Databricks",
   "tipo": "Rodada",
   "estagio": "",

@@ -3,6 +3,15 @@
  "deals": [
   {
    "data": "2026-12-17",
+   "empresa": "Avla",
+   "tipo": "Rodada",
+   "regiao": "Exterior",
+   "setor": "Insurtech",
+   "valor": "US$ 47 mi",
+   "link": "/rodadas/avla-capta-47-mi/"
+  },
+  {
+   "data": "2026-12-17",
    "empresa": "Dynamox",
    "tipo": "M&A",
    "regiao": "Brasil",
