@@ -70,7 +70,7 @@ def gerar(perfis, pesquisado_em, drops, render, write):
         )
     lista = sorted(perfis.values(), key=lambda p: (-p["n"], p["nome"].lower()))
     for p in lista:
-        write(p["href"], render("perfil_investidor.html", active="relatorios", title=f"{p['nome']}: investimentos em startups", p=p,
+        write(p["href"], render("perfil_investidor.html", active="relatorios", title=(f"{p['nome']}: portfólio, rodadas e como enviar pitch" if (p.get("pitch") or p.get("email") or p.get("contato")) else f"{p['nome']}: portfólio, rodadas e coinvestidores"), p=p,
                                 pesquisado_em=pesquisado_em))
     # Ranking: os dados vão para a página e o filtro (mês, ano, origem) é calculado no navegador
     todas = list({(r["link"], r["empresa"], r["data"]): r for p in lista for r in p["rodadas"]}.values())
