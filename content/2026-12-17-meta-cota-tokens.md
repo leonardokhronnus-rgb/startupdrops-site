@@ -1,5 +1,6 @@
 ---
 titulo: "Meta põe cota de IA para funcionários"
+titulo_seo: "Meta vai dar cota mensal de tokens de IA a cada funcionário"
 linha_fina: "A partir de janeiro, cada funcionário terá um orçamento mensal de tokens de IA conforme a função. O gasto com IA de terceiros ajudou a subir as despesas da empresa."
 editoria: modelos
 data: 2026-12-17 18:00

@@ -31,6 +31,30 @@ MESES_LONGOS = ["janeiro", "fevereiro", "março", "abril", "maio", "junho", "jul
 OBRIGATORIOS = ("titulo", "editoria", "data")
 
 
+
+def titulo_seo(d, limite=100):
+    """Título do <title> no Google: o título curto do site mais o começo da linha fina, se couber."""
+    if d.get("titulo_seo"):
+        return d["titulo_seo"]
+    t = (d.get("titulo") or "").strip()
+    lf = (d.get("linha_fina") or "").strip()
+    if not lf:
+        return t
+    if t.endswith("?") or ":" in t or len(t) > 60:
+        return f"{t} · StartupDrops" if len(t) <= 60 else t
+    comuns = {"a", "o", "as", "os", "um", "uma", "é", "em", "com", "para", "no", "na", "nos", "nas", "segundo", "depois", "seis", "quatro", "três", "dois", "duas", "cada", "mais", "procuradores", "empresa", "startup", "fintech", "seguradora"}
+    frase = re.split(r"(?<=[.;])\s", lf)[0].rstrip(".;").strip()
+    opcoes = [frase] + [p.strip() for p in [re.split(r",\s", frase)[0]] if len(p.split()) >= 6]
+    for trecho in opcoes:
+        primeira = trecho.split()[0] if trecho else ""
+        if primeira.lower() in comuns:
+            trecho = trecho[0].lower() + trecho[1:]
+        cand = f"{t}: {trecho}"
+        if len(cand) <= limite:
+            return cand
+    return f"{t} · StartupDrops"
+
+
 def slugify_antigo(s, maxlen=80):
     """Formato usado até dez/2026 (cortava no meio da palavra). Mantido só para redirecionar links antigos."""
     s = unicodedata.normalize("NFKD", s).encode("ascii", "ignore").decode()
@@ -78,7 +102,7 @@ def parse_date(v):
 COLUNAS_ARQ = Path(__file__).parent / "content" / "colunas.json"
 COLUNAS = json.loads(COLUNAS_ARQ.read_text(encoding="utf-8")) if COLUNAS_ARQ.exists() else {"colunistas": {}, "colunas": {}}
 
-CAMPOS = {"titulo", "linha_fina", "editoria", "formato", "data", "autor", "setor", "pais", "imagem",
+CAMPOS = {"titulo", "titulo_seo", "linha_fina", "editoria", "formato", "data", "autor", "setor", "pais", "imagem",
           "credito_imagem", "fonte", "link_fonte", "valor", "valuation", "deal_da_semana", "deal_atual", "leitura_valuation",
           "empresas", "destaque", "na_pratica", "rascunho", "slug", "simbolo",
           "patrocinado", "patrocinador", "aviso", "link_cta", "texto_cta", "site", "logo", "posicao", "coluna", "hrefs_antigos"}
@@ -199,6 +223,7 @@ def load_drops():
             "href": f"/{meta['editoria']}/{slug}/",
             "titulo": str(meta["titulo"]).strip(),
             "linha_fina": str(meta.get("linha_fina") or "").strip(),
+            "titulo_seo": str(meta.get("titulo_seo") or "").strip(),
             "editoria": meta["editoria"],
             "ed_nome": ed["nome"],
             "cor": ed["cor"],
@@ -450,11 +475,11 @@ def main():
         d["leia_tambem"] = [x for _, _, x in cand[:3]]
         artigos_side = [x for x in por_ed["artigos"] if x is not d][:3]
         d["eh_deal"] = d["href"] in DEAL_LINKS
-        write(d["href"], render("drop.html", active=d["editoria"], title=d["titulo"], d=d, rel=rel, artigos_side=artigos_side))
+        write(d["href"], render("drop.html", active=d["editoria"], title=d["titulo"], seo_title=titulo_seo(d), d=d, rel=rel, artigos_side=artigos_side))
 
     for d in patrocinados:
         artigos_side = [x for x in por_ed["artigos"] if x is not d][:3]
-        write(d["href"], render("drop.html", active=None, title=d["titulo"], d=d, rel=[], artigos_side=artigos_side))
+        write(d["href"], render("drop.html", active=None, title=d["titulo"], seo_title=titulo_seo(d), d=d, rel=[], artigos_side=artigos_side))
     edu = json.loads((ROOT / "content" / "educacao.json").read_text(encoding="utf-8")) if (ROOT / "content" / "educacao.json").exists() else {"modulos": [], "drops": []}
     write("/educacao/", render("educacao.html", active="educacao", title="Educação", edu=edu))
     write("/deal-da-semana/", render("deals.html", active="rodadas", title="Deal da Semana", itens=deals_semana))
@@ -560,6 +585,7 @@ def main():
               f"<url><loc>{base}{d['href']}</loc><news:news><news:publication><news:name>{escape(config.SITE['name'])}</news:name>"
               f"<news:language>pt</news:language></news:publication><news:publication_date>{d['dt'].isoformat()}</news:publication_date>"
               f"<news:title>{escape(d['titulo'])}</news:title></news:news></url>" for d in recentes) + "</urlset>")
+    write("/114dc94b118f21210be58e25e4868ec0.txt", "114dc94b118f21210be58e25e4868ec0")  # chave do IndexNow (Bing, Yandex e outros)
     write("/robots.txt", f"User-agent: *\nAllow: /\nSitemap: {base}/sitemap.xml\nSitemap: {base}/news-sitemap.xml\n")
     print(f"Site gerado com {len(drops)} drops.")
 

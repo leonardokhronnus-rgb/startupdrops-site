@@ -1,5 +1,6 @@
 ---
 titulo: "For People se une à Ortep"
+titulo_seo: "For People e Ortep se fundem e chegam a 15 mil clientes"
 linha_fina: "A fusão de duas empresas mineiras de departamento pessoal e RH criou uma operação com mais de 15 mil clientes. A projeção é aumentar o faturamento anual em 42%."
 editoria: rodadas
 data: 2026-12-17 13:30

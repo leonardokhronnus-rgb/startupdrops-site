@@ -1,5 +1,6 @@
 ---
 titulo: "RD Medicine mira R$ 1 bi sem rodada"
+titulo_seo: "RD Medicine mira valuation de R$ 1 bilhão sem rodada de investimento"
 linha_fina: "A escola que prepara médicos brasileiros para trabalhar nos EUA saiu de R$ 44 milhões para R$ 100 milhões de receita em um ano. Abriu unidade no Rio e quer R$ 250 milhões em 2027."
 editoria: modelos
 data: 2026-12-17 12:00

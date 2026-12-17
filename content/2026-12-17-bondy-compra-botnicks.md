@@ -1,5 +1,6 @@
 ---
 titulo: "Bondy compra a Botnicks"
+titulo_seo: "Bondy, investida da Gupy, compra a Botnicks em troca de ações"
 linha_fina: "Seis meses depois de receber R$ 2,5 milhões da Gupy, a startup de agentes de IA para RH comprou uma concorrente de onboarding, com troca de ações. A empresa unida tem 52 clientes."
 editoria: rodadas
 data: 2026-12-17 13:00

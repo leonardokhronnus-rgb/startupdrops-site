@@ -1,5 +1,6 @@
 ---
 titulo: "Databricks vale US$ 236 bi"
+titulo_seo: "Databricks capta US$ 4 bilhões e passa a valer US$ 236 bilhões"
 linha_fina: "A empresa de dados e IA captou US$ 4 bilhões numa rodada liderada pela TPG. A receita anualizada passou de US$ 8 bilhões e cresce mais de 70% ao ano."
 editoria: rodadas
 data: 2026-12-17 09:30

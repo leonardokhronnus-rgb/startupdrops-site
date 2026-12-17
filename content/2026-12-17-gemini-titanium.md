@@ -1,5 +1,6 @@
 ---
 titulo: "IA do Google acha 100 falhas em 48 h"
+titulo_seo: "Gemini Titanium: IA do Google acha mais de 100 falhas em 48 horas"
 linha_fina: "O Gemini Titanium é um modelo feito só para segurança digital. Em um teste com cinco grupos de pesquisadores, encontrou mais de 100 vulnerabilidades desconhecidas."
 editoria: modelos
 data: 2026-12-17 18:30

@@ -7,6 +7,7 @@ O cabeçalho fica entre as linhas `---`. Depois dele vem o texto, em Markdown.
 ---
 titulo: Título do drop
 linha_fina: Uma ou duas frases que resumem e dão contexto.
+titulo_seo: (opcional) Título mais completo que aparece só no Google, até ~70 caracteres. Sem ele, o site tenta juntar o título com o começo da linha fina.
 editoria: rodadas          # rodadas | modelos | economia | artigos
 formato: coluna            # só em artigos: coluna | leitura | playbook | dados
 data: 2026-11-11 09:00

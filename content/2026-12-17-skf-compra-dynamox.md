@@ -1,5 +1,6 @@
 ---
 titulo: "SKF compra a Dynamox por US$ 110 mi"
+titulo_seo: "SKF compra a Dynamox, startup de Florianópolis, por US$ 110 milhões (R$ 637 mi)"
 linha_fina: "A gigante sueca de rolamentos pagou cerca de 3,3 vezes a receita pela startup de Florianópolis, que usa sensores sem fio e IA para prever falhas em máquinas industriais."
 editoria: rodadas
 data: 2026-12-17 08:30

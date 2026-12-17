@@ -1,5 +1,6 @@
 ---
 titulo: "Nvidia já vale metade do pico"
+titulo_seo: "Ações da Nvidia caem 50% desde o pico em meio à pressão sobre Jensen Huang"
 linha_fina: "A ação caiu 50% desde outubro e apagou cerca de US$ 2,9 trilhões em valor de mercado. O escândalo envolvendo Jensen Huang virou investigação e assunto de segurança nacional."
 editoria: modelos
 data: 2026-12-17 10:30

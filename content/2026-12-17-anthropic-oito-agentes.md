@@ -1,5 +1,6 @@
 ---
 titulo: "Anthropic: 8 agentes por funcionário"
+titulo_seo: "Anthropic tem 43 mil agentes de IA, 8 para cada funcionário"
 linha_fina: "A empresa tinha 43 mil agentes de IA rodando ao mesmo tempo em outubro, contra cerca de 5.300 funcionários. Eles escrevem mais de 90% do código e já trabalham em equipes."
 editoria: modelos
 data: 2026-12-17 11:00
