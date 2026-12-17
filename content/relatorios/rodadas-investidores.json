@@ -1,5 +1,47 @@
 [
  {
+  "data": "2026-12-17",
+  "empresa": "Databricks",
+  "tipo": "Rodada",
+  "estagio": "",
+  "setor": "Dados e IA",
+  "pais": "Estados Unidos",
+  "valor": "US$ 4 bi",
+  "usd": 4000,
+  "investidores": "TPG, Clearlake, J.P. Morgan Asset Management, T. Rowe Price",
+  "link": "/rodadas/databricks-vale-236-bi/",
+  "ext": false,
+  "fonte": ""
+ },
+ {
+  "data": "2026-12-17",
+  "empresa": "Cyera",
+  "tipo": "Série H",
+  "estagio": "",
+  "setor": "Cibersegurança",
+  "pais": "Estados Unidos",
+  "valor": "US$ 1 bi",
+  "usd": 1000,
+  "investidores": "Cyberstarts, Accel, Blackstone, Coatue, Goldman Sachs, Morgan Stanley IM, Sequoia, Temasek",
+  "link": "/rodadas/cyera-capta-1-bi-e-vale-20-bi/",
+  "ext": false,
+  "fonte": ""
+ },
+ {
+  "data": "2026-12-17",
+  "empresa": "Zero Industries",
+  "tipo": "Seed",
+  "estagio": "",
+  "setor": "Defesa",
+  "pais": "França",
+  "valor": "€ 3,2 mi",
+  "usd": 3.71,
+  "investidores": "Expeditions",
+  "link": "/rodadas/drone-sem-gps-capta-3-2-mi/",
+  "ext": false,
+  "fonte": ""
+ },
+ {
   "data": "2026-12-16",
   "empresa": "Halter",
   "tipo": "Rodada",

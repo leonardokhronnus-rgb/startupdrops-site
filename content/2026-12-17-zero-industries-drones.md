@@ -13,7 +13,7 @@ link_fonte: https://itbrief.co.uk/story/zero-industries-raises-3-2-million-for-g
 empresas: [Zero Industries, Expeditions]
 na_pratica: "A guerra na Ucrânia mostrou que depender de um único fornecedor de infraestrutura, como GPS ou Starlink, é um risco. Em defesa e em outros setores críticos, cresce a demanda por alternativas soberanas. Se o seu produto reduz a dependência do cliente de um fornecedor estrangeiro, essa é uma tese que investidores estão pagando."
 imagem: /static/img/drops/2026-12-17-zero-industries-drones.jpg
-rascunho: true
+credito_imagem: "Foto: Reprodução"
 ---
 A Zero Industries, startup de tecnologia de defesa sediada em Toulouse, na França, captou € 3,2 milhões numa rodada seed liderada pela gestora polonesa Expeditions, com valuation de € 25 milhões, segundo o [IT Brief](https://itbrief.co.uk/story/zero-industries-raises-3-2-million-for-gps-free-drones). A rodada foi anunciada no início de dezembro.
 

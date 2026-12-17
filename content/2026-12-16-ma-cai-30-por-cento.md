@@ -10,7 +10,6 @@ fonte: Acorn Advisory e TTR Data (via Capital Aberto) e UBS BB (via Brazil Journ
 link_fonte: https://capitalaberto.com.br/economia-e-financas/2026/12/m-and-a-recua-30-em-2026-e-capital-se-concentra-em-megadeals
 empresas: [Acorn Advisory, TTR Data, UBS BB]
 na_pratica: "Se você pensa em vender a empresa em 2027, o comprador mais provável é estrangeiro ou um grupo atrás de sinergia, e ele vai pagar com base em preço deprimido. Organize números, contratos e governança agora: em mercado concentrado, só os ativos prontos para diligência chegam à mesa. Para empresas pequenas, a saída mais realista continua sendo a venda estratégica para um player do setor."
-posicao: lateral-1
 imagem: /static/img/drops/2026-12-16-ma-cai-30-por-cento.jpg
 credito_imagem: "Foto: Reprodução"
 ---

@@ -13,7 +13,7 @@ link_fonte: https://www.databricks.com/company/newsroom/press-releases/databrick
 empresas: [Databricks, TPG, Clearlake, J.P. Morgan Asset Management, T. Rowe Price]
 na_pratica: "O dinheiro da IA corporativa está indo para quem organiza os dados da empresa, não só para quem tem o modelo. Se você constrói agentes para empresas, o diferencial está em conectar o agente aos dados e às regras do cliente com segurança. E observe que crescer 70% com US$ 8 bilhões de receita é o que sustenta esse valuation: a régua de crescimento subiu."
 imagem: /static/img/drops/2026-12-17-databricks-236-bilhoes.jpg
-rascunho: true
+credito_imagem: "Foto: Reprodução"
 ---
 A Databricks anunciou nesta quarta-feira (16) uma captação de US$ 4 bilhões com valuation de US$ 236 bilhões, segundo [comunicado da empresa](https://www.databricks.com/company/newsroom/press-releases/databricks-surpasses-8-billion-revenue-run-rate-growing-70-year). A rodada foi liderada pela TPG, com Clearlake, J.P. Morgan Asset Management e T. Rowe Price como colíderes.
 

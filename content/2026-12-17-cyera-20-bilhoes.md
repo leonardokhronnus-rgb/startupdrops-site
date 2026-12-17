@@ -13,7 +13,7 @@ link_fonte: https://www.cyera.com/press-releases/cyera-raises-1-billion-to-deliv
 empresas: [Cyera, Cyberstarts, Accel, Blackstone, Coatue, Goldman Sachs, Morgan Stanley, Sequoia, Temasek]
 na_pratica: "Quanto mais agentes de IA uma empresa usa, maior a pergunta sobre o que cada um pode acessar. Se você coloca agentes para trabalhar no seu negócio, defina desde já quais dados cada um enxerga e registre o que eles fazem. Se você vende para empresas grandes, espere essa pergunta no processo de compra."
 imagem: /static/img/drops/2026-12-17-cyera-20-bilhoes.jpg
-rascunho: true
+credito_imagem: "Foto: Divulgação/Cyera"
 ---
 A Cyera anunciou nesta quarta-feira (16) uma Série H de US$ 1 bilhão com valuation de US$ 20 bilhões, segundo [comunicado da empresa](https://www.cyera.com/press-releases/cyera-raises-1-billion-to-deliver-the-intelligent-platform-needed-to-secure-the-agentic-enterprise). A rodada foi liderada pela Cyberstarts, primeira investidora da empresa, com Accel, Blackstone, Coatue, Goldman Sachs, Morgan Stanley Investment Management, Sequoia, Temasek e todos os acionistas atuais.
 

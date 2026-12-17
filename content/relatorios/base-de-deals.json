@@ -1,6 +1,60 @@
 {
- "atualizado": "2026-12-16",
+ "atualizado": "2026-12-17",
  "deals": [
+  {
+   "data": "2026-12-17",
+   "empresa": "Dynamox",
+   "tipo": "M&A",
+   "regiao": "Brasil",
+   "setor": "Indústria",
+   "valor": "US$ 110 mi",
+   "link": "/rodadas/skf-compra-a-dynamox-110-mi/"
+  },
+  {
+   "data": "2026-12-17",
+   "empresa": "Cline",
+   "tipo": "M&A",
+   "regiao": "Exterior",
+   "setor": "Inteligência artificial",
+   "valor": "Não divulgado",
+   "link": "/rodadas/replit-compra-a-cline/"
+  },
+  {
+   "data": "2026-12-17",
+   "empresa": "Databricks",
+   "tipo": "Rodada",
+   "regiao": "Exterior",
+   "setor": "Dados e IA",
+   "valor": "US$ 4 bi",
+   "link": "/rodadas/databricks-vale-236-bi/"
+  },
+  {
+   "data": "2026-12-17",
+   "empresa": "Cyera",
+   "tipo": "Série H",
+   "regiao": "Exterior",
+   "setor": "Cibersegurança",
+   "valor": "US$ 1 bi",
+   "link": "/rodadas/cyera-capta-1-bi-e-vale-20-bi/"
+  },
+  {
+   "data": "2026-12-17",
+   "empresa": "Zero Industries",
+   "tipo": "Seed",
+   "regiao": "Exterior",
+   "setor": "Defesa",
+   "valor": "€ 3,2 mi",
+   "link": "/rodadas/drone-sem-gps-capta-3-2-mi/"
+  },
+  {
+   "data": "2026-12-17",
+   "empresa": "Botnicks",
+   "tipo": "M&A",
+   "regiao": "Brasil",
+   "setor": "RH",
+   "valor": "Não divulgado",
+   "link": "/rodadas/bondy-compra-a-botnicks/"
+  },
   {
    "data": "2026-12-16",
    "empresa": "Halter",
@@ -981,60 +1035,6 @@
    "setor": "Mídia e marketing",
    "valor": "Não divulgado",
    "link": "/rodadas/gestora-ex-presidente-google-brasil-compra-fatia-agencia-rp/"
-  },
-  {
-   "data": "2026-11-16",
-   "empresa": "First Answer",
-   "tipo": "Rodada",
-   "regiao": "Brasil",
-   "setor": "IA",
-   "valor": "R$ 0,65 mi",
-   "link": "/rodadas/first-answer-capta-650-mil-fazer-marcas-aparecerem-respostas/"
-  },
-  {
-   "data": "2026-11-16",
-   "empresa": "Fractile",
-   "tipo": "Rodada",
-   "regiao": "Exterior",
-   "setor": "Semicondutores",
-   "valor": "US$ 720 mi",
-   "link": "/rodadas/fractile-capta-720-milhoes-apoio-governo-britanico-fazer/"
-  },
-  {
-   "data": "2026-11-16",
-   "empresa": "LangChain",
-   "tipo": "Rodada",
-   "regiao": "Exterior",
-   "setor": "IA",
-   "valor": "US$ 300 mi",
-   "link": "/rodadas/langchain-capta-300-milhoes-e-passa-a-valer-3-bilhoes/"
-  },
-  {
-   "data": "2026-11-16",
-   "empresa": "Mirendil",
-   "tipo": "Rodada",
-   "regiao": "Exterior",
-   "setor": "IA",
-   "valor": "US$ 1 bi",
-   "link": "/rodadas/mirendil-ex-pesquisadores-anthropic-capta-1-bilhao-cinco/"
-  },
-  {
-   "data": "2026-11-16",
-   "empresa": "Angá Asset",
-   "tipo": "M&A",
-   "regiao": "Brasil",
-   "setor": "Serviços financeiros",
-   "valor": "R$ 690 mi",
-   "link": "/rodadas/banco-abc-brasil-compra-a-gestora-anga-690-milhoes-pagando/"
-  },
-  {
-   "data": "2026-11-16",
-   "empresa": "Banco Porto Real",
-   "tipo": "M&A",
-   "regiao": "Brasil",
-   "setor": "Fintech",
-   "valor": "Não divulgado",
-   "link": "/rodadas/nubank-recebe-aval-banco-central-comprar-o-banco-porto-real/"
   }
  ]
 }

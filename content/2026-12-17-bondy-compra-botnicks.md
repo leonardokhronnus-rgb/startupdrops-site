@@ -11,7 +11,7 @@ link_fonte: https://startups.com.br/negocios/ma/com-caixa-reforcado-pela-gupy-bo
 empresas: [Bondy, Botnicks, Gupy, Bossa Invest, FEA Angels, Smart Money Ventures]
 na_pratica: "Duas startups pequenas que disputam o mesmo cliente podem crescer mais juntas do que separadas, e a troca de ações permite fazer isso sem caixa. Se você conhece um concorrente com time bom e base de clientes complementar, vale conversar antes que alguém maior compre um dos dois. Ambientes como hubs de inovação ajudam a criar a confiança para isso."
 imagem: /static/img/drops/2026-12-17-bondy-compra-botnicks.jpg
-rascunho: true
+credito_imagem: "Foto: Divulgação/Bondy"
 ---
 A Bondy, startup que usa agentes de IA para conduzir processos de RH pelo WhatsApp, Slack e Teams, comprou a Botnicks, especializada em onboarding de funcionários com IA, segundo o [Startups](https://startups.com.br/negocios/ma/com-caixa-reforcado-pela-gupy-bondy-compra-botnicks/). O valor não foi divulgado, e a operação foi feita com troca de ações.
 

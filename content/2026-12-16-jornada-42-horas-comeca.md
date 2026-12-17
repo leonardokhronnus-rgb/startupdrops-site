@@ -10,7 +10,6 @@ fonte: Emenda Constitucional 141/2026 e decreto de regulamentação, via IstoÉ,
 link_fonte: https://www.folhape.com.br/economia/entenda-o-decreto-que-regulamenta-o-fim-da-escala-6x1/525173/
 empresas: []
 na_pratica: "Se a sua empresa tem time em escala, revise hoje as escalas, os acordos de banco de horas e o custo da hora extra, que subiu. Atualize os contratos no eSocial até janeiro. Refaça a conta da folha para 2027 considerando a próxima redução, para 40 horas em dezembro de 2027, e decida desde já onde automatizar ou reorganizar turnos. Se você é pequena empresa, acompanhe o PLC 201/2026, que pode criar regras de transição próprias."
-posicao: manchete
 imagem: /static/img/drops/2026-12-16-jornada-42-horas-comeca.jpg
 credito_imagem: "Foto: Reprodução"
 ---

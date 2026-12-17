@@ -10,8 +10,9 @@ fonte: Bloomberg Línea
 link_fonte: https://www.bloomberglinea.com.br/mercados/acoes-da-nvidia-acumulam-perda-de-50-desde-o-pico-em-meio-a-pressao-sobre-jensen-huang/
 empresas: [Nvidia, Megaspeed]
 na_pratica: "Quando o valor de uma empresa depende de uma pessoa, o risco também depende dela. Se você é fundador, construa uma liderança que funcione sem você e cuide de governança antes que alguém peça. Se o seu negócio depende de chips, nuvem ou modelos de um único fornecedor, acompanhe a saúde dele como acompanha a sua."
+posicao: lateral-1
 imagem: /static/img/drops/2026-12-17-nvidia-cai-metade.jpg
-rascunho: true
+credito_imagem: "Foto: Reprodução"
 ---
 As ações da Nvidia fecharam a terça-feira (15) a US$ 119,18, com queda de 3,6% no dia, segundo a [Bloomberg Línea](https://www.bloomberglinea.com.br/mercados/acoes-da-nvidia-acumulam-perda-de-50-desde-o-pico-em-meio-a-pressao-sobre-jensen-huang/). O preço está 50% abaixo do recorde de 6 de outubro, e a perda acumulada em valor de mercado chega a cerca de US$ 2,9 trilhões. É o menor valor da empresa desde maio de 2025.
 

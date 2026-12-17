@@ -11,7 +11,7 @@ link_fonte: https://startups.com.br/negocios/os-planos-da-rd-medicine-para-chega
 empresas: [RD Medicine, Gesher]
 na_pratica: "Um problema caro e urgente para um público com renda alta permite cobrar caro e crescer com o caixa do próprio negócio. Se o seu cliente ganha muito ao resolver o problema, como um médico que passa a trabalhar nos EUA, o preço do seu produto vira detalhe. Antes de buscar investidor, veja se o seu ticket já paga a expansão."
 imagem: /static/img/drops/2026-12-17-rd-medicine-sem-rodada.jpg
-rascunho: true
+credito_imagem: "Foto: Divulgação/RD Medicine"
 ---
 A RD Medicine, escola que prepara médicos para revalidar o diploma e trabalhar nos Estados Unidos, inaugurou em dezembro sua primeira unidade no Rio de Janeiro e quer chegar a um valuation de R$ 1 bilhão a R$ 1,2 bilhão até o fim de 2028, segundo o [Startups](https://startups.com.br/negocios/os-planos-da-rd-medicine-para-chegar-a-unicornio-e-ao-ipo/). A empresa também considera abrir capital na bolsa.
 

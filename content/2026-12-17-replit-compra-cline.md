@@ -11,7 +11,7 @@ link_fonte: https://startups.com.br/negocios/ma/replit-faz-sua-maior-aquisicao-e
 empresas: [Replit, Cline]
 na_pratica: "Grandes empresas querem decidir onde o agente de IA roda e qual modelo ele usa, por segurança e custo. Se você vende IA para esse público, ter uma opção que rode na infraestrutura do cliente pode valer mais que uma funcionalidade nova. E um produto de código aberto com muitos usuários pode valer como ativo mesmo com receita pequena."
 imagem: /static/img/drops/2026-12-17-replit-compra-cline.jpg
-rascunho: true
+credito_imagem: "Foto: Reprodução"
 ---
 A Replit, plataforma que permite criar software conversando com a IA, anunciou nesta quarta-feira (16) a compra da Cline, empresa de agentes de programação de código aberto, segundo o [Startups](https://startups.com.br/negocios/ma/replit-faz-sua-maior-aquisicao-e-leva-a-cline-para-emplacar-agentes-no-b2b/). É a quarta e maior aquisição da história da Replit.
 

@@ -10,8 +10,9 @@ fonte: Anthropic Institute e TechCrunch
 link_fonte: https://techcrunch.com/2026/12/15/ai-agents-are-running-into-a-busywork-problem/
 empresas: [Anthropic]
 na_pratica: "O gargalo deixa de ser fazer o trabalho e passa a ser revisar o que os agentes entregam. Antes de multiplicar agentes no seu time, defina quem revisa, como mede a qualidade e o que o agente pode fazer sem pedir permissão. Sem isso, você troca trabalho manual por burocracia automática."
+posicao: lateral-2
 imagem: /static/img/drops/2026-12-17-anthropic-oito-agentes.jpg
-rascunho: true
+credito_imagem: "Foto: Reprodução"
 ---
 A Anthropic, dona do Claude, publicou nesta terça-feira (15) um relatório sobre como usa agentes de IA dentro de casa, e os números chamam atenção. Em outubro, a principal plataforma interna da empresa tinha cerca de 43 mil agentes rodando ao mesmo tempo, contra cerca de 5.300 funcionários, segundo o [TechCrunch](https://techcrunch.com/2026/12/15/ai-agents-are-running-into-a-busywork-problem/). São cerca de oito agentes por pessoa. Em agosto, eram 30 mil.
 
