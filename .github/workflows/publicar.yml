@@ -25,6 +25,11 @@ jobs:
         with:
           python-version: "3.12"
       - run: pip install -r requirements.txt
+      - name: Atualizar as mais lidas (Umami)
+        continue-on-error: true
+        env:
+          UMAMI_API_KEY: ${{ secrets.UMAMI_API_KEY }}
+        run: python scripts/mais_lidas.py
       - name: Montar o site
         run: python build.py
       - uses: actions/configure-pages@v5

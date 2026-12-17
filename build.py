@@ -339,6 +339,22 @@ def main():
     import perfis
     INV, inv_mapa, inv_data = perfis.indice(slugify)
     env.globals["inv_href"] = inv_mapa
+    # Mais lidas: content/mais-lidas.json (gerado pelo scripts/mais_lidas.py no deploy, a partir do Umami)
+    _ml, _f = [], ROOT / "content" / "mais-lidas.json"
+    if _f.exists():
+        _por_href = {}
+        for d in drops:
+            _por_href[d["href"]] = d
+            for ha in [d.get("href_antigo"), *d.get("hrefs_antigos", [])]:
+                if ha:
+                    _por_href.setdefault(ha, d)
+        for p in json.loads(_f.read_text(encoding="utf-8")).get("paginas", []):
+            d = _por_href.get(str(p.get("path") or "").split("?")[0])
+            if d and not d.get("patrocinado") and d not in _ml:
+                _ml.append(d)
+            if len(_ml) == 5:
+                break
+    env.globals["mais_lidas"] = _ml if len(_ml) >= 3 else []
     import entidades
     EMP, SETORES, emp_href, setor_href = entidades.indice(perfis.RODADAS, slugify)
     env.globals["emp_href"] = emp_href

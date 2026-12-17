@@ -345,3 +345,11 @@ section .pager-num{margin-top:22px}
 .edu-vazio{text-align:center;color:#55617c;padding:30px 0 50px}
 [data-c][hidden],[data-grupo][hidden]{display:none!important}
 @media(max-width:760px){.edu-tabs{display:flex}.edu-tabs a{flex:1;text-align:center;padding:11px 8px;font-size:14px}.edu-bar{flex-direction:column-reverse}.edu-bar input{width:100%}}
+.mais-lidas{list-style:none;margin:6px 0 0;padding:0;counter-reset:none}
+.mais-lidas li+li{border-top:1px solid var(--border)}
+.mais-lidas a{display:flex;gap:14px;align-items:flex-start;padding:12px 0;text-decoration:none;color:var(--navy)}
+.mais-lidas b{font:800 26px/1 var(--display);color:var(--blue);min-width:22px}
+.mais-lidas span{font:700 15px/1.35 var(--display)}
+.mais-lidas small{display:block;font:800 10px var(--body,inherit);letter-spacing:.1em;color:#55617c;margin-bottom:4px}
+.mais-lidas a:hover span{color:var(--blue)}
+.article .insight-strip.por-que{margin:4px 0 26px}
