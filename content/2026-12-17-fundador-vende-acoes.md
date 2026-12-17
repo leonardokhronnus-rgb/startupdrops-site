@@ -12,7 +12,7 @@ link_fonte: https://microventures.com/founder-secondaries
 empresas: [Carta, PitchBook, Hiive, Forge, EquityZen, Spectra]
 na_pratica: "Antes de pensar em vender, leia o acordo de acionistas: direito de preferência, limites de venda e aprovação do conselho costumam estar lá. Se fizer sentido, negocie a venda junto com uma rodada nova, quando já existe preço e investidor interessado. Venda uma fatia pequena, algo entre 10% e 25% do que já é seu, e explique o motivo aos investidores. E calcule o imposto antes de fechar, porque ele pode mudar bastante a conta."
 imagem: /static/img/drops/2026-12-17-fundador-vende-acoes.jpg
-rascunho: true
+credito_imagem: "Foto: Reprodução"
 ---
 "Rico no papel, pobre na conta" é a situação de muito fundador de startup: a empresa vale centenas de milhões, mas o dinheiro está todo preso em ações que não podem ser vendidas até um IPO ou uma aquisição. A venda secundária, que antes era vista com desconfiança, virou a principal forma de resolver isso.
 
