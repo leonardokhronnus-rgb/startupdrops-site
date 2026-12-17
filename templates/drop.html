@@ -20,8 +20,8 @@
       {% set vis_sizes = "(max-width:900px) 100vw, 760px" %}{% include "_visual.html" %}
       {% if d.imagem and d.credito_imagem %}<div class="figcap">{{ d.credito_imagem }}</div>{% endif %}
       {% if d.patrocinado and d.link_cta %}<p class="cta-inline">Oferecido por <b>{{ d.patrocinador }}</b> · <a href="{{ d.link_cta }}" target="_blank" rel="noopener sponsored" data-umami-event="cta-patrocinado-topo" data-umami-event-marca="{{ d.patrocinador }}">{{ d.site or d.link_cta }}</a></p>{% endif %}
-      {% if d.na_pratica %}<div class="insight-strip por-que"><span class="insight-icon">✳︎</span><div><b>POR QUE IMPORTA</b><p>{{ d.na_pratica }}</p></div></div>{% endif %}
       <div class="prose">{{ d.corpo | safe }}</div>
+      {% if d.na_pratica %}<div class="insight-strip"><span class="insight-icon">✳︎</span><div><b>INSIGHT</b><p>{{ d.na_pratica }}</p></div></div>{% endif %}
       {% if d.deal_da_semana or d.leitura_valuation %}
       <div class="val-box"><span class="tag">{% if d.deal_da_semana %}$ DEAL DA SEMANA · {% endif %}LEITURA DE VALUATION</span>
         <div class="val-nums">{% if d.valor and d.valor != d.valuation %}<div><small>Valor</small><b>{{ d.valor }}</b></div>{% endif %}{% if d.valuation %}<div><small>Valuation</small><b>{{ d.valuation }}</b></div>{% endif %}</div>
