@@ -1,34 +1,42 @@
 {
- "fonte": "Search Console, cliques nos últimos 28 dias (substituído pelo Umami quando a chave for configurada)",
+ "fonte": "Umami, visitas do Brasil, últimos 7 dias (atualização manual)",
  "gerado": "2026-12-17",
  "paginas": [
   {
    "path": "/rodadas/canadense-valsoft-compra-a-eskolare-software-escolas/",
+   "views": 10
+  },
+  {
+   "path": "/rodadas/vtex-compra-a-troquecommerce-e-entra-mercado-trocas/",
+   "views": 5
+  },
+  {
+   "path": "/modelos/corporacoes-voltam-a-investir-startups/",
    "views": 4
+  },
+  {
+   "path": "/economia/secretaria-fazenda-piaui-abre-edital-200-mil-startups-todo/",
+   "views": 3
+  },
+  {
+   "path": "/rodadas/fundadores-reserva-compram-30-pixel-ai/",
+   "views": 3
+  },
+  {
+   "path": "/economia/sankhya-demite-7-apos-credito-ia/",
+   "views": 3
+  },
+  {
+   "path": "/rodadas/grana-ai-capta-2-1-milhoes-a-infraestrutura-recebiveis/",
+   "views": 3
+  },
+  {
+   "path": "/artigos/pre-seed-seed-serie-a-diferenca/",
+   "views": 2
   },
   {
    "path": "/rodadas/turbi-levanta-750-milhoes-e-negocia-parceria-montadoras/",
    "views": 2
-  },
-  {
-   "path": "/artigos/a-bolha-das-academias-e-um-alerta-pra-qualquer-negocio-fisico/",
-   "views": 2
-  },
-  {
-   "path": "/rodadas/konasense-fundador-tempest-capta-6-3-milhoes-controlar/",
-   "views": 2
-  },
-  {
-   "path": "/economia/divida-atrasada-empresas-bate-recorde-90-5-bilhoes-e-bancos/",
-   "views": 2
-  },
-  {
-   "path": "/artigos/oaas-muitas-vezes-e-prestacao-de-servico-disfarcada-de-software/",
-   "views": 1
-  },
-  {
-   "path": "/rodadas/next-fit-software-academias-criciuma-e-vendida-a-americana/",
-   "views": 1
   }
  ]
 }
