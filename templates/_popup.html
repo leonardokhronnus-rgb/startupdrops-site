@@ -21,6 +21,12 @@
     var t=parseInt(get(KEY)||'0',10);
     return t&&(Date.now()-t)<DAYS*864e5;
   }
+  /* botão do topo: sem bloco de newsletter na página, abre esta janela */
+  document.querySelectorAll('a[href="#newsletter"]').forEach(function(l){l.addEventListener('click',function(e){
+    if(document.getElementById('newsletter'))return;
+    e.preventDefault();pop.classList.remove('sd-pop-bar');pop.classList.add('sd-pop-modal');pop.hidden=false;
+  })});
+  document.getElementById('sdPopX').addEventListener('click',function(){pop.hidden=true});
   if(silenced())return;
   var desktop=matchMedia('(hover:hover) and (pointer:fine)').matches,shown=false,t0=Date.now();
   function track(n){try{window.umami&&umami.track(n)}catch(e){}}

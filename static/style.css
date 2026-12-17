@@ -353,3 +353,4 @@ section .pager-num{margin-top:22px}
 .mais-lidas small{display:block;font:800 10px var(--body,inherit);letter-spacing:.1em;color:#55617c;margin-bottom:4px}
 .mais-lidas a:hover span{color:var(--blue)}
 .article .insight-strip.por-que{margin:4px 0 26px}
+.pager-num a.nav{white-space:nowrap}
