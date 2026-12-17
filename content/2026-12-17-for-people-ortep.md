@@ -11,7 +11,7 @@ link_fonte: https://diariodocomercio.com.br/negocios/for-people-ortep-fusao/
 empresas: [For People, Ortep]
 na_pratica: "Em serviços com muitos clientes pequenos, como departamento pessoal, escala reduz custo por cliente e permite investir em tecnologia. Se você tem um parceiro com quem já divide projetos, ele pode ser o candidato natural a uma fusão. Planeje a integração com calma: manter a marca antiga durante a transição ajuda a não perder clientes."
 imagem: /static/img/drops/2026-12-17-for-people-ortep.jpg
-rascunho: true
+credito_imagem: "Foto: Divulgação/For People"
 ---
 As mineiras For People e Ortep se uniram numa fusão que junta tecnologia e serviços para departamento pessoal e recursos humanos, segundo o [Diário do Comércio](https://diariodocomercio.com.br/negocios/for-people-ortep-fusao/). A integração começou em janeiro e foi comunicada ao mercado em novembro. O valor e a divisão societária não foram divulgados.
 
