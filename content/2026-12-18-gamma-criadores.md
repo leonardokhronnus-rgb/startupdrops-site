@@ -1,5 +1,6 @@
 ---
 titulo: "Gamma: criadores trazem 1 em 3 clientes"
+titulo_seo: "Como a Gamma usa criadores de conteúdo para trazer 1 em cada 3 clientes"
 linha_fina: "A startup de apresentações com IA chegou a US$ 100 milhões de receita recorrente com criadores de conteúdo como principal canal de aquisição. Veja como o programa funciona e o que dá errado."
 editoria: artigos
 formato: leitura
@@ -12,7 +13,7 @@ link_fonte: https://www.growthunhinged.com/p/gamma-creator-playbook
 empresas: [Gamma]
 na_pratica: "Antes de pagar o primeiro criador, coloque no cadastro a pergunta obrigatória 'como você conheceu a gente?', com cada rede como opção separada, e ligue a resposta à receita. Comece com um orçamento fixo por seis meses, em uma ou duas redes, com criadores profissionais do seu nicho. Avalie por campanha e por mês, não por post. E troque os criadores com frequência, porque a audiência cansa."
 imagem: /static/img/drops/2026-12-18-gamma-criadores.jpg
-rascunho: true
+credito_imagem: "Foto: Divulgação/Gamma"
 ---
 A Gamma, startup americana que cria apresentações e documentos com inteligência artificial, chegou a US$ 100 milhões de receita recorrente anual com um canal que muita empresa B2B ainda trata como acessório: criadores de conteúdo. O passo a passo foi contado por Kristin Fracchia, presidente da empresa, no Growth Unhinged, newsletter de Kyle Poyar, em 9 de dezembro.
 
