@@ -2,6 +2,7 @@
 titulo: "A Fin pôs o time todo para programar"
 titulo_seo: "Como a Fin colocou o time de clientes para criar ferramentas com Claude Code"
 linha_fina: "A empresa de atendimento com IA liberou o Claude Code sem limite para áreas não técnicas. Seis meses depois, o time de sucesso do cliente publicou milhares de ferramentas próprias."
+autor: Leonardo Brasil
 editoria: artigos
 formato: leitura
 data: 2026-12-18 10:30

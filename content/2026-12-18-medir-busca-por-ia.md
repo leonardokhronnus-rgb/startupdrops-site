@@ -2,6 +2,7 @@
 titulo: "Como medir a busca por IA"
 titulo_seo: "Como medir o resultado da busca por IA (AEO): pare de olhar só o tráfego"
 linha_fina: "Quase ninguém clica nas fontes que o ChatGPT e o Google citam, e o tráfego que chega some nas métricas. Um especialista que atende Airbnb e Asana propõe outra forma de medir."
+autor: Leonardo Brasil
 editoria: artigos
 formato: leitura
 data: 2026-12-18 11:00
