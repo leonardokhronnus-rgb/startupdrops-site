@@ -98,6 +98,20 @@
   "fonte": ""
  },
  {
+  "data": "2026-12-16",
+  "empresa": "Sankhya",
+  "tipo": "Dívida e FIDC",
+  "estagio": "",
+  "setor": "Software B2B",
+  "pais": "Brasil",
+  "valor": "R$ 93,6 mi",
+  "usd": 16.42,
+  "investidores": "BNDES",
+  "link": "/economia/sankhya-demite-7-apos-credito-ia/",
+  "ext": false,
+  "fonte": ""
+ },
+ {
   "data": "2026-12-15",
   "empresa": "Jumpad",
   "tipo": "Rodada",
@@ -210,6 +224,20 @@
   "fonte": ""
  },
  {
+  "data": "2026-12-15",
+  "empresa": "Busup",
+  "tipo": "Dívida e FIDC",
+  "estagio": "",
+  "setor": "Mobilidade",
+  "pais": "Brasil",
+  "valor": "R$ 21,4 mi",
+  "usd": 3.75,
+  "investidores": "BBVA Spark",
+  "link": "/rodadas/busup-pega-21-mi-credito/",
+  "ext": false,
+  "fonte": ""
+ },
+ {
   "data": "2026-12-14",
   "empresa": "Pixel AI",
   "tipo": "Rodada",
@@ -290,6 +318,34 @@
   "usd": 100,
   "investidores": "Iconiq, Index Ventures, Creandum",
   "link": "/rodadas/conduct-usa-ia-decifrar-o-sap-vale-1-35-bilhao/",
+  "ext": false,
+  "fonte": ""
+ },
+ {
+  "data": "2026-12-11",
+  "empresa": "TMB",
+  "tipo": "Dívida e FIDC",
+  "estagio": "",
+  "setor": "Fintech",
+  "pais": "Brasil",
+  "valor": "R$ 70 mi",
+  "usd": 12.28,
+  "investidores": "Credit Saison",
+  "link": "/rodadas/tmb-cria-fidc-antecipar-ate-150-milhoes-a-produtores/",
+  "ext": false,
+  "fonte": ""
+ },
+ {
+  "data": "2026-12-11",
+  "empresa": "QI Tech",
+  "tipo": "Dívida e FIDC",
+  "estagio": "",
+  "setor": "Fintech",
+  "pais": "Brasil",
+  "valor": "R$ 200 mi",
+  "usd": 35.09,
+  "investidores": "BNDES",
+  "link": "/rodadas/bndes-aprova-200-milhoes-a-qi-tech/",
   "ext": false,
   "fonte": ""
  },

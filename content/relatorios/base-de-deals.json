@@ -128,6 +128,15 @@
    "link": "/rodadas/avenia-quer-comprar-a-woovi/"
   },
   {
+   "data": "2026-12-16",
+   "empresa": "Sankhya",
+   "tipo": "Dívida e FIDC",
+   "regiao": "Brasil",
+   "setor": "Software B2B",
+   "valor": "R$ 93,6 mi",
+   "link": "/economia/sankhya-demite-7-apos-credito-ia/"
+  },
+  {
    "data": "2026-12-15",
    "empresa": "Jumpad",
    "tipo": "Rodada",
@@ -198,6 +207,15 @@
    "setor": "Inteligência artificial",
    "valor": "Não divulgado",
    "link": "/rodadas/perplexity-passa-a-valer-35-bi/"
+  },
+  {
+   "data": "2026-12-15",
+   "empresa": "Busup",
+   "tipo": "Dívida e FIDC",
+   "regiao": "Brasil",
+   "setor": "Mobilidade",
+   "valor": "R$ 21,4 mi",
+   "link": "/rodadas/busup-pega-21-mi-credito/"
   },
   {
    "data": "2026-12-14",
@@ -297,6 +315,24 @@
    "setor": "IA",
    "valor": "US$ 100 mi",
    "link": "/rodadas/conduct-usa-ia-decifrar-o-sap-vale-1-35-bilhao/"
+  },
+  {
+   "data": "2026-12-11",
+   "empresa": "TMB",
+   "tipo": "Dívida e FIDC",
+   "regiao": "Brasil",
+   "setor": "Fintech",
+   "valor": "R$ 70 mi",
+   "link": "/rodadas/tmb-cria-fidc-antecipar-ate-150-milhoes-a-produtores/"
+  },
+  {
+   "data": "2026-12-11",
+   "empresa": "QI Tech",
+   "tipo": "Dívida e FIDC",
+   "regiao": "Brasil",
+   "setor": "Fintech",
+   "valor": "R$ 200 mi",
+   "link": "/rodadas/bndes-aprova-200-milhoes-a-qi-tech/"
   },
   {
    "data": "2026-12-10",
