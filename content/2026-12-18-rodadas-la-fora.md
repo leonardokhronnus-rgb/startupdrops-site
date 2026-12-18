@@ -13,7 +13,7 @@ link_fonte: https://techcrunch.com/2026/12/16/ramps-valuation-nearly-doubles-in-
 empresas: [Ramp, Physical Intelligence, Terray Therapeutics, Ribbit Capital, Coatue, Thrive Capital, Founders Fund, TPG, Avenir, Lux Capital, Apandion, Nvidia, Jane Street]
 na_pratica: "As três rodadas têm algo em comum: IA aplicada a um problema caro e com dados próprios. A Ramp tem os gastos de 100 mil empresas, a Physical Intelligence tem horas de robôs trabalhando e a Terray mede milhões de moléculas por chip. Se você vai captar com tese de IA, a pergunta que mais pesa é qual dado só você tem."
 imagem: /static/img/drops/2026-12-18-rodadas-la-fora.jpg
-rascunho: true
+credito_imagem: "Foto: Divulgação/Ramp"
 ---
 **Ramp: US$ 3 bilhões a US$ 78 bilhões.** A fintech de gestão de despesas corporativas fechou sua terceira rodada do ano, liderada pela Coatue, com Thrive Capital, Founders Fund e TPG como colíderes, segundo o [TechCrunch](https://techcrunch.com/2026/12/16/ramps-valuation-nearly-doubles-in-six-months-with-3b-raise/). O valuation subiu 30% em relação aos US$ 60 bilhões de outubro e quase dobrou desde junho, quando a empresa valia US$ 44 bilhões. A Ramp atende 100 mil empresas, processa mais de US$ 350 bilhões por ano em pagamentos, diz ter fluxo de caixa positivo e espera fechar 2026 com mais de US$ 2,5 bilhões de receita anualizada. O dinheiro vai para produtos de IA e expansão internacional.
 

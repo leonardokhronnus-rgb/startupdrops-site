@@ -12,7 +12,6 @@ fonte: Startups e SKF
 link_fonte: https://startups.com.br/negocios/ma/skf-compra-catarinense-dynamox-por-r-637m-para-acelerar-servicos-com-ia/
 empresas: [SKF, Dynamox]
 na_pratica: "Para quem vende tecnologia para a indústria, o comprador natural muitas vezes é o fornecedor tradicional do cliente, e não um fundo. Se o seu produto complementa o que uma multinacional já vende, comece a relação cedo, como parceiro comercial. E cuide da receita recorrente: é ela que sustenta um múltiplo de três vezes a receita num setor industrial."
-posicao: manchete
 imagem: /static/img/drops/2026-12-17-skf-compra-dynamox.jpg
 credito_imagem: "Foto: Divulgação/Dynamox"
 ---

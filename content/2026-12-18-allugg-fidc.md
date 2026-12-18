@@ -13,7 +13,7 @@ link_fonte: https://exame.com/negocios/startup-capta-r-30-milhoes-para-equipar-e
 empresas: [Allugg, Polo Capital, Mosaico Gestora]
 na_pratica: "Quem tem receita recorrente e previsível pode financiar o crescimento com recebíveis em vez de vender participação. O FIDC custa juros, mas não dilui o fundador. Para negócios intensivos em ativo, como aluguel de equipamentos, costuma ser a conta mais barata."
 imagem: /static/img/drops/2026-12-18-allugg-fidc.jpg
-rascunho: true
+credito_imagem: "Foto: Divulgação/Allugg"
 ---
 A Allugg, startup de locação de notebooks, desktops e outros equipamentos de tecnologia para empresas, fez uma nova emissão de R$ 30 milhões no seu Fundo de Investimento em Direitos Creditórios (FIDC), ancorada pela Polo Capital, gestora do Rio de Janeiro, segundo a [Exame](https://exame.com/negocios/startup-capta-r-30-milhoes-para-equipar-empresas-brasileiras-para-a-era-da-ia/).
 

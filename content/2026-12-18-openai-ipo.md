@@ -12,7 +12,8 @@ link_fonte: https://www.businessinsider.com/openai-hires-investor-relations-staf
 empresas: [OpenAI, Anthropic, SpaceX]
 na_pratica: "Um IPO dessas proporções muda a referência de valuation para todo o setor de IA. Se você capta com tese de IA, prepare-se para investidores comparando seus múltiplos com os de empresas listadas. E quem tem a OpenAI como fornecedora deve esperar mais pressão por receita, com preços e regras de uso mudando para agradar o mercado."
 imagem: /static/img/drops/2026-12-18-openai-ipo.jpg
-rascunho: true
+credito_imagem: "Foto: Reprodução"
+posicao: lateral-1
 ---
 A OpenAI abriu duas vagas de relações com investidores, com salário-base de até US$ 325 mil mais ações, enquanto se prepara para abrir o capital, segundo o [Business Insider](https://www.businessinsider.com/openai-hires-investor-relations-staff-ahead-of-ipo-2026-12). Uma das vagas cuida só do investidor pessoa física; a outra, dos institucionais e de Wall Street. As duas respondem a Jane Penner, chefe de RI que começou em novembro.
 

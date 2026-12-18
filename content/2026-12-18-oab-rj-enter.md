@@ -12,7 +12,8 @@ link_fonte: https://brasilemfolhas.com.br/2026/12/oab-rj-exige-mudancas-no-model
 empresas: [Enter, OAB-RJ, OAB-SP, OneVC, Atlantico]
 na_pratica: "Em setores regulados, a IA esbarra em quem tem a reserva da atividade: advogados, médicos, contadores. Se o seu produto faz o trabalho de um profissional com registro, deixe claro no desenho do produto quem revisa e quem responde pelo resultado. Isso protege a empresa e responde à pergunta que o investidor vai fazer."
 imagem: /static/img/drops/2026-12-18-oab-rj-enter.jpg
-rascunho: true
+credito_imagem: "Foto: Reprodução"
+posicao: lateral-2
 ---
 A seccional do Rio de Janeiro da OAB notificou a Enter, startup de inteligência artificial jurídica, e deu 30 dias úteis para que a empresa mude o seu modelo de atuação, segundo o [Brasil em Folhas](https://brasilemfolhas.com.br/2026/12/oab-rj-exige-mudancas-no-modelo-de-atuacao-da-startup-enter/).
 

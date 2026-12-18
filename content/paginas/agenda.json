@@ -1,123 +1,130 @@
 {
-  "atualizado": "2026-12-15",
-  "itens": [
-    {
-      "link": "https://www.hubgoias.org",
-      "local": "Nacional",
-      "nome": "Epicentro da IA (2ª edição) · inscrições até fev/2027",
-      "org": "Governo de Goiás / Hub Goiás / AKCIT",
-      "prazo": "",
-      "tipo": "Incubação",
-      "valor": "R$ 200 mil por startup (10 vagas), sem equity"
-    },
-    {
-      "tipo": "Bolsa",
-      "nome": "IA Brasil Fellowship (12 a 25 anos)",
-      "org": "Fundação IA Brasil",
-      "local": "Nacional",
-      "valor": "R$ 100 mil + mentoria + semana em São Francisco",
-      "prazo": "",
-      "link": "https://iabrasil.com/bolsa"
-    },
-    {
-      "tipo": "Edital",
-      "nome": "Dr. Empreendedor Capixaba (2ª chamada)",
-      "org": "Fapes",
-      "local": "ES",
-      "valor": "R$ 355 mil no total",
-      "prazo": "2026-12-15",
-      "link": "https://fapes.es.gov.br/Media/fapes/Editais/EDITAL_10-2026_-_DR._EMPREENDEDOR_CAPIXABA.pdf"
-    },
-    {
-      "tipo": "Edital",
-      "nome": "Amabio 002/2026: projetos de bioeconomia",
-      "org": "Banco da Amazônia",
-      "local": "Amazônia",
-      "valor": "R$ 300 mil no total",
-      "prazo": "2026-12-18",
-      "link": "https://www.bancoamazonia.com.br/programa-amabio"
-    },
-    {
-      "tipo": "Pré-incubação",
-      "nome": "Pré-Incubação 2027.1 (100 vagas, 10 semanas)",
-      "org": "Porto Digital e Sebrae",
-      "local": "PE",
-      "valor": "Gratuito, sem aporte",
-      "prazo": "2027-01-11",
-      "link": "https://www.portodigital.org"
-    },
-    {
-      "tipo": "Desafio",
-      "nome": "NIA Start-Up Challenge 2027 (envelhecimento)",
-      "org": "National Institute on Aging",
-      "local": "EUA",
-      "valor": "Até US$ 994 mil em prêmios",
-      "prazo": "2027-01-15",
-      "link": "https://www.nih.gov/challenges/2027-nia-start-challenge-accelerator"
-    },
-    {
-      "tipo": "Edital",
-      "nome": "PIPE Jornada Tecnológica, 2ª rodada, Fase 1",
-      "org": "Fapesp",
-      "local": "SP",
-      "valor": "Até R$ 500 mil (R$ 50 mi no total)",
-      "prazo": "2027-01-26",
-      "link": "https://fapesp.br/calls"
-    },
-    {
-      "tipo": "Fluxo contínuo",
-      "nome": "PIPE: Pesquisa Inovativa em Pequenas Empresas (Fases 1 e 2)",
-      "org": "Fapesp",
-      "local": "SP",
-      "valor": "Até R$ 1,5 mi",
-      "prazo": "",
-      "link": "https://fapesp.br/pipe"
-    },
-    {
-      "tipo": "Fluxo contínuo",
-      "nome": "Finep CooperaMais Brasil (subvenção)",
-      "org": "Finep, MCTI e FNDCT",
-      "local": "Nacional",
-      "valor": "R$ 20 mi no total",
-      "prazo": "2027-04-30",
-      "link": "http://www.finep.gov.br/chamadas-publicas"
-    }
-  ],
-  "eventos": [
-    {
-      "nome": "GITEX AI LATAM",
-      "data": "16 e 17/mar/2027",
-      "ini": "2027-03-16",
-      "local": "São Paulo (Anhembi)",
-      "link": "https://en.wikipedia.org/wiki/GITEX_AI_LATAM"
-    },
-    {
-      "nome": "Rio2C",
-      "data": "12 a 17/abr/2027",
-      "ini": "2027-04-12",
-      "local": "Rio de Janeiro",
-      "link": "https://www.rio2c.com"
-    },
-    {
-      "nome": "South Summit Brazil",
-      "data": "14 a 16/abr/2027",
-      "ini": "2027-04-14",
-      "local": "Porto Alegre (Cais Embarcadero)",
-      "link": "https://www.southsummit.io/e/brazil-2027/pt"
-    },
-    {
-      "nome": "Gramado Summit",
-      "data": "5 a 7/mai/2027",
-      "ini": "2027-05-05",
-      "local": "Gramado (Serra Park)",
-      "link": "https://gramadosummit.com"
-    },
-    {
-      "nome": "Web Summit Rio",
-      "data": "14 a 17/jun/2027",
-      "ini": "2027-06-14",
-      "local": "Rio de Janeiro (Riocentro)",
-      "link": "https://rio.websummit.com"
-    }
-  ]
+ "atualizado": "2026-12-18",
+ "itens": [
+  {
+   "link": "https://www.hubgoias.org",
+   "local": "Nacional",
+   "nome": "Epicentro da IA (2ª edição) · inscrições até fev/2027",
+   "org": "Governo de Goiás / Hub Goiás / AKCIT",
+   "prazo": "",
+   "tipo": "Incubação",
+   "valor": "R$ 200 mil por startup (10 vagas), sem equity"
+  },
+  {
+   "tipo": "Bolsa",
+   "nome": "IA Brasil Fellowship (12 a 25 anos)",
+   "org": "Fundação IA Brasil",
+   "local": "Nacional",
+   "valor": "R$ 100 mil + mentoria + semana em São Francisco",
+   "prazo": "",
+   "link": "https://iabrasil.com/bolsa"
+  },
+  {
+   "tipo": "Edital",
+   "nome": "Dr. Empreendedor Capixaba (2ª chamada)",
+   "org": "Fapes",
+   "local": "ES",
+   "valor": "R$ 355 mil no total",
+   "prazo": "2026-12-15",
+   "link": "https://fapes.es.gov.br/Media/fapes/Editais/EDITAL_10-2026_-_DR._EMPREENDEDOR_CAPIXABA.pdf"
+  },
+  {
+   "tipo": "Edital",
+   "nome": "Amabio 002/2026: projetos de bioeconomia",
+   "org": "Banco da Amazônia",
+   "local": "Amazônia",
+   "valor": "R$ 300 mil no total",
+   "prazo": "2026-12-18",
+   "link": "https://www.bancoamazonia.com.br/programa-amabio"
+  },
+  {
+   "tipo": "Pré-incubação",
+   "nome": "Pré-Incubação 2027.1 (100 vagas, 10 semanas)",
+   "org": "Porto Digital e Sebrae",
+   "local": "PE",
+   "valor": "Gratuito, sem aporte",
+   "prazo": "2027-01-11",
+   "link": "https://www.portodigital.org"
+  },
+  {
+   "tipo": "Desafio",
+   "nome": "NIA Start-Up Challenge 2027 (envelhecimento)",
+   "org": "National Institute on Aging",
+   "local": "EUA",
+   "valor": "Até US$ 994 mil em prêmios",
+   "prazo": "2027-01-15",
+   "link": "https://www.nih.gov/challenges/2027-nia-start-challenge-accelerator"
+  },
+  {
+   "tipo": "Edital",
+   "nome": "PIPE Jornada Tecnológica, 2ª rodada, Fase 1",
+   "org": "Fapesp",
+   "local": "SP",
+   "valor": "Até R$ 500 mil (R$ 50 mi no total)",
+   "prazo": "2027-01-26",
+   "link": "https://fapesp.br/calls"
+  },
+  {
+   "tipo": "Fluxo contínuo",
+   "nome": "PIPE: Pesquisa Inovativa em Pequenas Empresas (Fases 1 e 2)",
+   "org": "Fapesp",
+   "local": "SP",
+   "valor": "Até R$ 1,5 mi",
+   "prazo": "",
+   "link": "https://fapesp.br/pipe"
+  },
+  {
+   "tipo": "Fluxo contínuo",
+   "nome": "Finep CooperaMais Brasil (subvenção)",
+   "org": "Finep, MCTI e FNDCT",
+   "local": "Nacional",
+   "valor": "R$ 20 mi no total",
+   "prazo": "2027-04-30",
+   "link": "http://www.finep.gov.br/chamadas-publicas"
+  }
+ ],
+ "eventos": [
+  {
+   "nome": "GITEX AI LATAM",
+   "data": "16 e 17/mar/2027",
+   "ini": "2027-03-16",
+   "local": "São Paulo (Anhembi)",
+   "link": "https://en.wikipedia.org/wiki/GITEX_AI_LATAM"
+  },
+  {
+   "nome": "Demo Day Inova+Invest Norte",
+   "data": "abr/2027",
+   "ini": "2027-04-01",
+   "local": "Manaus",
+   "link": "https://abvcap.com.br/programas/inova-invest/"
+  },
+  {
+   "nome": "Rio2C",
+   "data": "12 a 17/abr/2027",
+   "ini": "2027-04-12",
+   "local": "Rio de Janeiro",
+   "link": "https://www.rio2c.com"
+  },
+  {
+   "nome": "South Summit Brazil",
+   "data": "14 a 16/abr/2027",
+   "ini": "2027-04-14",
+   "local": "Porto Alegre (Cais Embarcadero)",
+   "link": "https://www.southsummit.io/e/brazil-2027/pt"
+  },
+  {
+   "nome": "Gramado Summit",
+   "data": "5 a 7/mai/2027",
+   "ini": "2027-05-05",
+   "local": "Gramado (Serra Park)",
+   "link": "https://gramadosummit.com"
+  },
+  {
+   "nome": "Web Summit Rio",
+   "data": "14 a 17/jun/2027",
+   "ini": "2027-06-14",
+   "local": "Rio de Janeiro (Riocentro)",
+   "link": "https://rio.websummit.com"
+  }
+ ]
 }
