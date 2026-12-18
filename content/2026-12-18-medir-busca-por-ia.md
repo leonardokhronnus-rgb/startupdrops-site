@@ -14,7 +14,7 @@ link_fonte: https://www.growthunhinged.com/p/how-to-measure-the-impact-of-ai-sea
 empresas: [OpenAI, Google, Airbnb, Asana, Xero]
 na_pratica: "Escolha de 20 a 50 perguntas que um cliente seu faria a uma IA antes de comprar e mantenha a lista fixa por um mês. Rode essas perguntas toda semana no ChatGPT, no Gemini e no Perplexity e anote se a sua empresa aparece, em que posição e se a descrição está certa. No cadastro e no comercial, pergunte como o cliente conheceu você e inclua IA como opção."
 imagem: /static/img/drops/2026-12-18-medir-busca-por-ia.jpg
-rascunho: true
+credito_imagem: "Imagem: StartupDrops (gerada por IA)"
 ---
 Cada vez mais gente pesquisa produtos perguntando a uma IA. Segundo dados citados por Kevin Indig, consultor de crescimento orgânico que atende empresas como Airbnb, Asana e Xero, 71% dos compradores de software usam chatbots na pesquisa, as respostas com IA do Google passaram de 2,5 bilhões de usuários por mês e o ChatGPT chegou a 1 bilhão de usuários mensais. O problema, segundo ele, é que quase ninguém sabe medir o efeito disso. Indig explicou como faz no Growth Unhinged, newsletter de Kyle Poyar, em julho.
 
