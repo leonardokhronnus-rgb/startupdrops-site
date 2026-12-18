@@ -1,5 +1,5 @@
 ---
-titulo: "A IA de vendas que não esquece"
+titulo: "Como montar seu sistema de IA para GTM"
 titulo_seo: "Como montar um sistema de IA para marketing e vendas que melhora a cada uso"
 linha_fina: "A maioria dos times usa IA prompt a prompt, e nada melhora de uma tarefa para a outra. Um consultor que trabalha sozinho no ritmo de cinco pessoas mostra como organizar o contexto em quatro camadas."
 autor: Leonardo Brasil
