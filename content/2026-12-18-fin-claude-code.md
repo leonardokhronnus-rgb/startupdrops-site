@@ -14,7 +14,7 @@ link_fonte: https://www.growthunhinged.com/p/how-to-use-claude-code-as-a-gtm-lea
 empresas: [Fin, Intercom, Anthropic]
 na_pratica: "Para levar IA a um time que não é técnico, uma aula de duas horas com mais prática do que teoria resolve o começo. Libere o uso sem cota no início, crie um canal para dúvidas e marque plantões depois. Meça quem constrói, não quem faz login. E comece por uma tarefa repetitiva que alguém do time odeia, como o relatório de toda segunda."
 imagem: /static/img/drops/2026-12-18-fin-claude-code.jpg
-rascunho: true
+credito_imagem: "Imagem: StartupDrops (gerada por IA)"
 ---
 No começo de 2026, o time de engenharia de dados da Fin, empresa de atendimento ao cliente com IA, entregou a toda a empresa uma versão simplificada do Claude Code, ferramenta da Anthropic usada para programar. Sem cota de uso e sem ordem de cima. Seis meses depois, segundo Dee Kapila, diretora sênior de sucesso do cliente da Fin, o time dela publicou milhares de ferramentas próprias. Ela contou como foi no Growth Unhinged, newsletter de Kyle Poyar, em agosto.
 
