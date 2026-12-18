@@ -13,7 +13,7 @@ empresas: [Enter, OAB-RJ, OAB-SP, OneVC, Atlantico]
 na_pratica: "Em setores regulados, a IA esbarra em quem tem a reserva da atividade: advogados, médicos, contadores. Se o seu produto faz o trabalho de um profissional com registro, deixe claro no desenho do produto quem revisa e quem responde pelo resultado. Isso protege a empresa e responde à pergunta que o investidor vai fazer."
 imagem: /static/img/drops/2026-12-18-oab-rj-enter.jpg
 credito_imagem: "Foto: Reprodução"
-posicao: lateral-2
+posicao: lateral-1
 ---
 A seccional do Rio de Janeiro da OAB notificou na terça-feira (15) a Enter, startup de inteligência artificial jurídica, e deu 30 dias úteis para que a empresa adapte seu modelo de atuação, segundo [comunicado da própria OAB-RJ](https://oabrj.org.br/noticias/oabrj-notifica-empresa-tecnologia-garantir-respeito-as-prerrogativas-advocacia). O ofício foi enviado à Talisman AI Ltda., razão social da Enter.
 
