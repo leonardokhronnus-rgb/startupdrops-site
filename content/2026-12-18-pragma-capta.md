@@ -14,7 +14,6 @@ empresas: [Pragma, Caravela Capital, BluStone Capital, Magma Partners]
 na_pratica: "A maioria das empresas toma decisões de preço, desconto e investimento sem medir o efeito depois. Antes de comprar mais uma ferramenta de IA para automatizar tarefas, vale perguntar quais decisões grandes do último ano você consegue provar que deram certo. Se a resposta for quase nenhuma, é aí que está a margem escondida."
 imagem: /static/img/drops/2026-12-18-pragma-capta.jpg
 credito_imagem: "Imagem: Reprodução/Pragma"
-posicao: manchete
 ---
 A Pragma, startup paulista de "inteligência decisória", captou US$ 1,75 milhão (cerca de R$ 9,5 milhões) numa rodada seed liderada pela Caravela Capital, segundo o [NeoFeed](https://neofeed.com.br/startups/caravela-investe-em-startup-que-ataca-o-custo-oculto-das-mas-decisoes-com-ia-e-claro/). A BluStone Capital, a Magma Partners e investidores-anjo também entraram. O valuation não foi divulgado.
 
