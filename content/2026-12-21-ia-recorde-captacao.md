@@ -13,6 +13,7 @@ empresas: [MSW Capital, Tractian, Enter, Decade, Pax, Jota]
 na_pratica: "O número recorde esconde dois mercados. Para a maioria, ainda em pré-seed ou seed, o dinheiro continua escasso e exigente. Se você está nessa fase, não use o recorde como argumento no pitch: mostre receita e uso real do produto, que é o que separa quem recebe o cheque grande de quem fica no anjo."
 imagem: /static/img/drops/2026-12-21-ia-recorde-captacao.jpg
 credito_imagem: "Imagem: StartupDrops (gerada por IA)"
+posicao: lateral-1
 ---
 As startups brasileiras com inteligência artificial no centro do produto captaram R$ 3,27 bilhões em 2026, mais do que os R$ 2,85 bilhões de 2024 e 2025 somados, segundo a terceira edição do Mapa IA Brasil, da gestora MSW Capital, publicada pelo [TI Inside](https://tiinside.com.br/18/12/2026/startups-brasileiras-de-ia-captam-r327-bilhoes-em-2026/). Os dados vão até 15 de dezembro. A MSW investe em startups de IA e é, portanto, parte interessada no tema.
 

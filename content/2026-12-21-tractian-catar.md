@@ -18,7 +18,6 @@ empresas: [Tractian, Qatar Investment Authority, Sapphire Ventures, M&G Catalyst
 na_pratica: "Fundo soberano não entra só pelo retorno: entra pela porta que abre. Se você vende para indústria, energia ou infraestrutura, vale mapear quais investidores também são donos de grandes clientes no seu setor. O cheque estratégico costuma vir junto com contratos e mercados que seriam difíceis de abrir sozinho."
 imagem: /static/img/drops/2026-12-21-tractian-catar.jpg
 credito_imagem: "Foto: Divulgação/Tractian"
-posicao: manchete
 ---
 A Tractian, startup brasileira de sensores e inteligência artificial para manutenção industrial, recebeu mais US$ 40 milhões do Qatar Investment Authority (QIA), o fundo soberano do Catar, segundo o Pipeline, do Valor Econômico, reproduzido pelo [Negócios Agora](https://negociosagora.com.br/2026/12/21/tractian-capta-us-40-milhoes-com-fundo-soberano-do-catar/). As duas partes confirmam a transação, mas não validam o valor.
 

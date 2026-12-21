@@ -13,7 +13,7 @@ empresas: [Caju, iFood, iFood Benefícios]
 na_pratica: "O produto de entrada raramente é onde está o dinheiro. A Caju usou o vale-refeição para entrar em 70 mil empresas e agora quer vender o que tem margem: folha, conta e crédito. Pense no seu produto como porta: qual serviço mais rentável a sua base já confia em comprar de você?"
 imagem: /static/img/drops/2026-12-21-caju-folha.jpg
 credito_imagem: "Foto: Divulgação/Caju"
-posicao: lateral-1
+posicao: manchete
 ---
 A Caju, vendida ao iFood Benefícios em outubro, está testando com alguns clientes um software próprio de folha de pagamento e estuda oferecer crédito consignado privado, segundo entrevista do CEO Eduardo Del Giglio à [Exame](https://exame.com/negocios/empresa-de-vale-refeicao-vendida-ao-ifood-movimenta-r-20-bilhoes-por-ano-e-agora-mira-seu-salario/).
 
