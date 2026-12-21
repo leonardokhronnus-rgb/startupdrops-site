@@ -32,6 +32,17 @@ OBRIGATORIOS = ("titulo", "editoria", "data")
 
 
 
+
+def _so_link_principal(md, empresas):
+    """No texto, só a empresa principal (a primeira de `empresas`) leva link.
+    Investidores e outras empresas citadas viram texto simples; links de fonte continuam."""
+    outros = {str(e).strip().lower() for e in empresas[1:] if str(e).strip()}
+    principal = str(empresas[0]).strip().lower() if empresas else ""
+    outros.discard(principal)
+    if not outros:
+        return md
+    return re.sub(r"\[([^\]]+)\]\(([^)\s]+)\)", lambda mm: mm.group(1) if mm.group(1).strip().lower() in outros else mm.group(0), md)
+
 def titulo_seo(d, limite=100):
     """Título do <title> no Google: o título curto do site mais o começo da linha fina, se couber."""
     if d.get("titulo_seo"):
@@ -233,8 +244,8 @@ def load_drops():
             "data_curta": f"{dt.day} {MESES[dt.month - 1]} {dt.year}",
             "data_longa": f"{dt.day} de {MESES_LONGOS[dt.month - 1]} de {dt.year}",
             "hora": dt.strftime("%H:%M"),
-            "autor": (col_autor or {}).get("nome") or meta.get("autor") or config.AUTOR_PADRAO,
-            "autor_avatar": (col_autor or {}).get("foto") or config.AUTOR_AVATARES.get(meta.get("autor") or config.AUTOR_PADRAO),
+            "autor": (col_autor or {}).get("nome") or meta.get("autor") or (config.AUTOR_PATROCINADO if meta.get("patrocinado") else config.AUTOR_PADRAO),
+            "autor_avatar": (col_autor or {}).get("foto") or config.AUTOR_AVATARES.get(meta.get("autor") or (config.AUTOR_PATROCINADO if meta.get("patrocinado") else config.AUTOR_PADRAO)),
             "coluna": col, "colunista": col_autor,
             "imagem": meta.get("imagem"),
             "credito_imagem": meta.get("credito_imagem") or ("Ilustração StartupDrops" if meta.get("imagem") else ""),
@@ -258,7 +269,7 @@ def load_drops():
             "site": meta.get("site") or "",
             "logo": meta.get("logo") or "",
             "posicao": str(meta.get("posicao") or "").strip().lower(),
-            "corpo": markdown.markdown(m.group(2).strip(), extensions=["extra", "sane_lists"]),
+            "corpo": markdown.markdown(_so_link_principal(m.group(2).strip(), meta.get("empresas") or []), extensions=["extra", "sane_lists"]),
         }
         # A linha "Com informações de" aparece uma vez só, no rodapé da matéria.
         _m = re.search(r'<p>\s*Com informações de (.+?)\.?\s*</p>\s*', d["corpo"], re.S)

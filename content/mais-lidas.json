@@ -1,29 +1,9 @@
 {
- "fonte": "Umami, visitas do Brasil, últimos 7 dias (atualização manual)",
+ "fonte": "Umami, visitas do Brasil, últimos 3 dias (atualização manual)",
  "gerado": "2026-12-21",
  "paginas": [
   {
-   "path": "/rodadas/canadense-valsoft-compra-a-eskolare-software-escolas/",
-   "views": 9
-  },
-  {
    "path": "/rodadas/skf-compra-a-dynamox-110-mi/",
-   "views": 4
-  },
-  {
-   "path": "/rodadas/fundadores-reserva-compram-30-pixel-ai/",
-   "views": 4
-  },
-  {
-   "path": "/modelos/oab-rj-30-dias-a-enter-mudar/",
-   "views": 3
-  },
-  {
-   "path": "/economia/sankhya-demite-7-apos-credito-ia/",
-   "views": 3
-  },
-  {
-   "path": "/artigos/pre-seed-seed-serie-a-diferenca/",
    "views": 2
   },
   {
@@ -31,12 +11,32 @@
    "views": 2
   },
   {
-   "path": "/economia/m-a-cai-30-mas-2027-pode-virar/",
+   "path": "/rodadas/pragma-capta-1-75-mi/",
    "views": 2
   },
   {
-   "path": "/rodadas/pragma-capta-1-75-mi/",
-   "views": 2
+   "path": "/modelos/oab-rj-30-dias-a-enter-mudar/",
+   "views": 1
+  },
+  {
+   "path": "/economia/secretaria-fazenda-piaui-abre-edital-200-mil-startups-todo/",
+   "views": 1
+  },
+  {
+   "path": "/artigos/quanto-sobra-quando-voce-vende-a-empresa/",
+   "views": 1
+  },
+  {
+   "path": "/modelos/openai-monta-o-time-ipo/",
+   "views": 1
+  },
+  {
+   "path": "/rodadas/fundadores-reserva-compram-30-pixel-ai/",
+   "views": 1
+  },
+  {
+   "path": "/rodadas/kptl-refaz-fundo-a-amazonia-e-troca-o-modelo-venture-divida/",
+   "views": 1
   }
  ]
 }

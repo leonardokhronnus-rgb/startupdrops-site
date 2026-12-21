@@ -47,3 +47,13 @@ Toda matéria segue a mesma ordem na página:
 O site não publica uma matéria dessas editorias se faltar qualquer uma das quatro partes. No Deal da Semana, a leitura de valuation entra entre "Por que importa" e "Insight".
 
 Artigos (colunas, leituras, playbooks) têm estrutura livre.
+
+## Links no texto
+
+- Só a empresa principal da matéria (a primeira da lista `empresas`) leva link, para o site dela.
+- Investidores, fundos e outras empresas citadas ficam sem link. O build remove sozinho o link de qualquer nome que esteja em `empresas` depois do primeiro.
+- O link para a fonte ("segundo o Startups") continua.
+
+## Assinatura
+
+As matérias saem assinadas por Leonardo Brasil (padrão em `config.AUTOR_PADRAO`). Branded content sai como "Redação StartupDrops".

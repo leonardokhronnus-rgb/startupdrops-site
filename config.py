@@ -65,7 +65,8 @@ FORMATOS = {
 # Exemplo: {"nome": "Empresa X", "url": "https://...", "logo": "/static/img/patrocinadores/x.svg"}
 PATROCINADORES = []
 
-AUTOR_PADRAO = "Redação StartupDrops"
+AUTOR_PADRAO = "Leonardo Brasil"
+AUTOR_PATROCINADO = "Redação StartupDrops"  # branded content não sai assinado pelo editor
 
 # Avatar (foto pequena e redonda) por autor, usado ao lado do nome nas matérias/coluna.
 AUTOR_AVATARES = {
