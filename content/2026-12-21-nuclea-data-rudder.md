@@ -13,7 +13,7 @@ link_fonte: https://brasilinovador.com.br/nuclea-conclui-compra-da-data-rudder-a
 empresas: [Núclea, Data Rudder]
 na_pratica: "Em mercado regulado, a venda não termina na assinatura. Entre o anúncio e o fechamento da Data Rudder foram cinco meses de espera pelo Banco Central. Se você atua em fintech e pensa em vender, prepare a empresa para a análise do regulador desde já: governança, documentação e compliance em ordem encurtam esse prazo."
 imagem: /static/img/drops/2026-12-21-nuclea-data-rudder.jpg
-rascunho: true
+credito_imagem: "Foto: Divulgação/Data Rudder"
 ---
 A Núclea, empresa de infraestrutura tecnológica para o sistema financeiro, concluiu a compra de 100% da Data Rudder depois de receber a aprovação do Banco Central, segundo o [Brasil Inovador](https://brasilinovador.com.br/nuclea-conclui-compra-da-data-rudder-apos-aval-do-banco-central-para-reforco-antifraude/). O acordo tinha sido anunciado em julho, e o valor não foi divulgado.
 

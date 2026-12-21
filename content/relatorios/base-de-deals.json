@@ -1,6 +1,51 @@
 {
- "atualizado": "2026-12-18",
+ "atualizado": "2026-12-21",
  "deals": [
+  {
+   "data": "2026-12-21",
+   "empresa": "Tractian",
+   "tipo": "Rodada",
+   "regiao": "Brasil",
+   "setor": "Inteligência artificial",
+   "valor": "US$ 40 mi (extensão da Série D)",
+   "link": "/rodadas/catar-poe-40-mi-tractian/"
+  },
+  {
+   "data": "2026-12-21",
+   "empresa": "Soutag",
+   "tipo": "Rodada",
+   "regiao": "Brasil",
+   "setor": "Fintech",
+   "valor": "R$ 20 mi",
+   "link": "/rodadas/soutag-capta-20-mi/"
+  },
+  {
+   "data": "2026-12-21",
+   "empresa": "Data Rudder",
+   "tipo": "M&A",
+   "regiao": "Brasil",
+   "setor": "Fintech",
+   "valor": "Não divulgado",
+   "link": "/rodadas/nuclea-fecha-compra-data-rudder/"
+  },
+  {
+   "data": "2026-12-21",
+   "empresa": "Zeno",
+   "tipo": "M&A",
+   "regiao": "Exterior",
+   "setor": "Inteligência artificial",
+   "valor": "até € 30 mi",
+   "link": "/rodadas/zeno-vendida-10-vezes-a-receita/"
+  },
+  {
+   "data": "2026-12-21",
+   "empresa": "Clutch Security",
+   "tipo": "M&A",
+   "regiao": "Exterior",
+   "setor": "Cibersegurança",
+   "valor": "~US$ 500 mi (não confirmado)",
+   "link": "/rodadas/palo-alto-compra-a-clutch/"
+  },
   {
    "data": "2026-12-18",
    "empresa": "Pragma",

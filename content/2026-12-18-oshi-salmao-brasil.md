@@ -13,7 +13,6 @@ empresas: [Oshi, Meta Foods, Mr Veggy, Whole Foods]
 na_pratica: "Em vez de construir fábrica, a Oshi alugou capacidade de um fabricante local que já faz produtos parecidos. Se o seu produto físico precisa chegar a um mercado novo, procure quem já tem a linha montada e ociosa: é mais barato e mais rápido do que erguer a própria operação."
 imagem: /static/img/drops/2026-12-18-oshi-salmao-brasil.jpg
 credito_imagem: "Foto: Divulgação/Oshi"
-posicao: manchete
 ---
 A Oshi, foodtech que faz filés de salmão à base de plantas, vai produzir no Brasil. A empresa está adaptando uma fábrica em Santa Bárbara d'Oeste, no interior de São Paulo, em parceria com a Meta Foods, fabricante local dona da marca Mr Veggy, segundo a [Green Queen](https://www.greenqueen.com.hk/oshi-vegan-salmon-plant-based-seafood-fish-brazil-factory-whole-foods-funding/). A produção deve começar nas próximas semanas, com lançamento inicial na cidade de São Paulo.
 

@@ -13,7 +13,7 @@ link_fonte: https://securityweek.com/palo-alto-networks-confirms-clutch-security
 empresas: [Palo Alto Networks, Clutch Security, CyberArk, Cyera, Oasis Security]
 na_pratica: "Cada agente de IA que entra na empresa usa chaves, senhas de sistema e permissões que ninguém está vigiando. Antes de liberar agentes para mexer em dados de clientes ou sistemas financeiros, faça o inventário: quais agentes existem, com que credenciais e quem responde por eles."
 imagem: /static/img/drops/2026-12-21-palo-alto-clutch.jpg
-rascunho: true
+credito_imagem: "Imagem: Divulgação/Palo Alto Networks"
 ---
 A Palo Alto Networks anunciou na quinta-feira (17) a compra da Clutch Security, startup que ajuda empresas a encontrar os agentes de IA em uso e a proteger as credenciais que eles usam, segundo a [SecurityWeek](https://securityweek.com/palo-alto-networks-confirms-clutch-security-deal-following-reported-500m-talks). As empresas não divulgaram o valor, mas o site israelense Calcalist, que antecipou a negociação em novembro, fala em cerca de US$ 500 milhões.
 
