@@ -332,8 +332,14 @@ def main():
                     im = im.resize((largura, round(im.height * largura / im.width)), _Img.LANCZOS)
                 im.save(alvo, "WEBP", quality=qualidade, method=6)
                 d[campo] = f"/static/img/web/{alvo.name}"
+            # Google Discover pede imagem com pelo menos 1200 px de largura: as menores ganham uma versão ampliada
+            im = _Img.open(src)
+            if im.width < 1200:
+                alvo = webdir / f"{stem}-1200.jpg"
+                im.convert("RGB").resize((1200, round(im.height * 1200 / im.width)), _Img.LANCZOS).save(alvo, "JPEG", quality=88)
+                d["img_1200"] = f"/static/img/web/{alvo.name}"
     for d in todos:
-        d["og"] = d["imagem"] or f"/static/og/{d['slug']}.png"
+        d["og"] = d.get("img_1200") or d["imagem"] or f"/static/og/{d['slug']}.png"
         if not d["imagem"]:
             og.drop_image(d, OUT / "static" / "og" / f"{d['slug']}.png")
     og.home_image(config.SITE["tagline"], OUT / "static" / "og" / "home.png")
@@ -586,6 +592,23 @@ def main():
               f"<news:language>pt</news:language></news:publication><news:publication_date>{d['dt'].isoformat()}</news:publication_date>"
               f"<news:title>{escape(d['titulo'])}</news:title></news:news></url>" for d in recentes) + "</urlset>")
     write("/114dc94b118f21210be58e25e4868ec0.txt", "114dc94b118f21210be58e25e4868ec0")  # chave do IndexNow (Bing, Yandex e outros)
+    # llms.txt: resumo do site para ferramentas de IA (ChatGPT, Copilot, Perplexity)
+    llms = [f"# {config.SITE['name']}", "", f"> {config.SITE['tagline']}", "",
+            "Portal brasileiro de notícias e análises para fundadores e executivos: rodadas de investimento, fusões e aquisições, "
+            "economia e tendências de negócios, sempre com o que muda para quem empreende. Conteúdo em português, gratuito.", "",
+            "## Seções", ""]
+    llms += [f"- [{v['nome']}]({base}/{k}/): {v['descricao']}" for k, v in config.EDITORIAS.items()]
+    llms += [f"- [Deal da semana]({base}/deal-da-semana/): a operação da semana explicada em detalhe.",
+             f"- [Base de deals]({base}/relatorios/base-de-deals/): rodadas e aquisições registradas pelo StartupDrops.",
+             f"- [Ranking de investidores]({base}/relatorios/investidores/): fundos e investidores mais ativos, com portfólio e coinvestidores.",
+             f"- [Setores]({base}/setores/) e [Empresas]({base}/empresas/): páginas por setor e por empresa.",
+             f"- [Dicionário de startup]({base}/dicionario/): termos de captação, finanças, vendas e gestão explicados.",
+             f"- [Educação]({base}/educacao/): guias para fundadores.", "",
+             "## Matérias recentes", ""]
+    llms += [f"- [{d['titulo']}]({base}{d['href']}): {d['linha_fina']}" for d in drops[:40]]
+    llms += ["", "## Sobre", "", f"- [Sobre]({base}/sobre/)", f"- [Expediente]({base}/expediente/)", f"- [Metodologia]({base}/metodologia/)",
+             f"- [Feed RSS]({base}/feed.xml)", ""]
+    write("/llms.txt", "\n".join(llms))
     write("/robots.txt", f"User-agent: *\nAllow: /\nSitemap: {base}/sitemap.xml\nSitemap: {base}/news-sitemap.xml\n")
     print(f"Site gerado com {len(drops)} drops.")
 

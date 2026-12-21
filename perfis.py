@@ -31,6 +31,25 @@ def indice(slugify):
                 out.append(p)
         return out
 
+    # mesmo fundo escrito com caixa diferente (VOX Capital / Vox Capital) vira um perfil só:
+    # vale a grafia que tem ficha em investidores.json ou, senão, a mais usada
+    from collections import Counter as _C
+    _uso = _C(n for r in rodadas for n in nomes(r["investidores"]))
+    _grafia = {}
+    for n, _ in _uso.most_common():
+        k = slugify(n)
+        if k not in _grafia or (n in meta["perfis"] and _grafia[k] not in meta["perfis"]):
+            _grafia[k] = n
+    _nomes_brutos = nomes
+
+    def nomes(txt):
+        out = []
+        for n in _nomes_brutos(txt):
+            n = _grafia.get(slugify(n), n)
+            if n not in out:
+                out.append(n)
+        return out
+
     global NOMES, RODADAS
     NOMES = nomes
     RODADAS = rodadas

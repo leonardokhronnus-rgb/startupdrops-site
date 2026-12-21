@@ -1,1813 +1,1847 @@
 {
- "_pesquisado_em": "2026-12-04",
- "aliases": {
-  "Khosla": "Khosla Ventures",
-  "Thrive": "Thrive Capital",
-  "NVIDIA": "Nvidia",
-  "Valuatia": "Valutia",
-  "Google AI Future Fund": "Google AI Futures Fund",
-  "Redpoint Ventures": "Redpoint",
-  "MAYA Capital": "Maya Capital",
-  "Bossanova": "Bossa Invest",
-  "DST Global": "DST Global",
-  "ClockTower": "Clocktower Ventures",
-  "Domo.VC": "DOMO.VC",
-  "Sororité Ventures": "Sororitê",
-  "Crescera": "Crescera Capital",
-  "Valor Capital": "Valor Capital Group",
-  "Koinz Capital": "Koinz",
-  "Funses I": "Funses",
-  "Blustone": "BluStone",
-  "Pátria High Growth": "Patria Investimentos",
-  "Prosus": "Prosus Ventures",
-  "Leste Group": "Grupo Leste",
-  "Fiemg": "Fiemg Anjos",
-  "Scale Up by Endeavor": "Scale-Up Ventures",
-  "Headline XP": "Headline",
-  "Banco XP": "XP",
-  "Itaú BBA": "Itaú Unibanco",
-  "Bradesco BBI": "Bradesco Venture Capital",
-  "Plug & Pay": "Plug and Play",
-  "Spectra Investments": "Spectra Investimentos",
-  "ONEVC": "OneVC",
-  "Kaszek Ventures": "Kaszek",
-  "Endeavor Scale-Up Ventures": "Scale-Up Ventures",
-  "Atlantico": "Atlântico",
-  "a16z": "Andreessen Horowitz",
-  "Triaxis": "Triaxis Capital"
- },
- "excluir": [
-  "Family offices",
-  "Mercado de capitais",
-  "executivos",
-  "pessoas físicas",
-  "anjos",
-  "outros",
-  "Leonardo Midea",
-  "Kevin Efrusy",
-  "Anton Osika",
-  "Family office"
- ],
- "perfis": {
-  "Monashees": {
-   "tipo": "VC",
-   "pais": "Brasil",
-   "estagios": "Pré-seed a growth",
-   "setores": "IA, fintech, saúde, SaaS B2B",
-   "tese": "A maior gestora de venture capital do Brasil, fundada em 2005. Investe em fundadores de tecnologia da América Latina do pré-seed às rodadas de crescimento e mantém, com o Google, o Gama Fund para startups nativas em IA.",
-   "site": "https://www.monashees.com/",
-   "contato": "https://www.monashees.com/contact"
-  },
-  "14B": {
-   "tipo": "VC",
-   "pais": "Brasil",
-   "estagios": "Pré-seed a Série A",
-   "setores": "Fintech, saúde, SaaS B2B, IA",
-   "tese": "Fundo de estágio inicial criado por Rodrigo Baer, ex-Redpoint e ex-SoftBank, e Allan Panossian. Faz poucos investimentos, com alta convicção, em startups do Brasil e da América Latina com potencial de competir globalmente.",
-   "site": "https://www.14b.vc/",
-   "linkedin": "https://www.linkedin.com/company/14b-venture-capital"
-  },
-  "SaaSholic": {
-   "tipo": "VC",
-   "pais": "Brasil",
-   "estagios": "Seed",
-   "setores": "SaaS, IA B2B, fintech",
-   "tese": "Gestora especializada em software e SaaS na América Latina, hoje no terceiro fundo. Além do cheque, apoia os fundadores em vendas B2B, marketing, preço e contratação.",
-   "site": "https://www.saasholic.com/",
-   "pitch": "https://www.saasholic.com/founders"
-  },
-  "Canary": {
-   "tipo": "VC",
-   "pais": "Brasil",
-   "estagios": "Pré-seed e seed",
-   "tese": "Se apresenta como o primeiro sócio dos fundadores, entrando desde o início e apoiado por uma comunidade de empreendedores.",
-   "site": "https://www.canary.com.br/",
-   "pitch": "https://www.canary.com.br/founders/"
-  },
-  "Big Bets": {
-   "tipo": "VC",
-   "pais": "Brasil",
-   "estagios": "Estágio inicial",
-   "tese": "Investe desde o primeiro dia em startups intensivas em software e trabalha ao lado dos fundadores nas decisões iniciais do negócio.",
-   "site": "https://bigbets.tech/"
-  },
-  "Caravela Capital": {
-   "tipo": "VC",
-   "pais": "Brasil",
-   "estagios": "Estágio inicial",
-   "site": "https://caravela.capital/",
-   "email": "contato@caravela.capital",
-   "linkedin": "https://br.linkedin.com/company/caravelacapital"
-  },
-  "Norte Ventures": {
-   "tipo": "VC",
-   "pais": "Brasil",
-   "estagios": "Estágio inicial",
-   "tese": "Gestora latino-americana fundada em 2020, em São Paulo, que investe em startups de estágio inicial.",
-   "site": "https://www.norte.ventures/"
-  },
-  "Vivo Ventures": {
-   "tipo": "CVC",
-   "pais": "Brasil",
-   "estagios": "Série A em diante",
-   "setores": "Saúde, educação, casa conectada, entretenimento",
-   "tese": "Fundo de corporate venture capital da Vivo, criado em 2022, com até R$ 470 milhões para startups em estágio mais avançado em áreas estratégicas para a operadora.",
-   "site": "https://wayra.com/vivo-ventures",
-   "contato": "https://wayra.com/contact",
-   "dominio": "vivo.com.br"
-  },
-  "Alexia Ventures": {
-   "tipo": "VC",
-   "pais": "Brasil",
-   "estagios": "Estágio inicial",
-   "setores": "Software e IA",
-   "tese": "Investe em fundadores brasileiros e latino-americanos de software e IA no estágio inicial.",
-   "site": "https://www.alexia.vc/",
-   "linkedin": "https://www.linkedin.com/company/alexia-vc"
-  },
-  "BR Angels": {
-   "tipo": "Anjos",
-   "pais": "Brasil",
-   "estagios": "Pré-seed e seed",
-   "tese": "Grupo de investidores-anjo formado por executivos.",
-   "site": "https://brangels.global/"
-  },
-  "Bossa Invest": {
-   "tipo": "VC",
-   "pais": "Brasil",
-   "estagios": "Pré-seed e seed",
-   "site": "https://bossainvest.com/",
-   "linkedin": "https://www.linkedin.com/company/bossa-invest"
-  },
-  "L4 Venture Builder": {
-   "tipo": "VC",
-   "pais": "Brasil",
-   "estagios": "Estágio inicial",
-   "tese": "Fundo independente criado em 2023 com capital da B3, que investe e ajuda a construir startups.",
-   "site": "https://www.l4vb.com/"
-  },
-  "Maya Capital": {
-   "tipo": "VC",
-   "pais": "Brasil",
-   "estagios": "Estágio inicial",
-   "tese": "Gestora de estágio inicial focada na América Latina, cofundada por Lara Lemann.",
-   "site": "https://www.maya.capital/"
-  },
-  "Valutia": {
-   "tipo": "VC",
-   "pais": "Brasil",
-   "estagios": "Estágio inicial",
-   "tese": "Fundo de estágio inicial que investe em empresas de fundadores brasileiros com teses globais, estejam elas no Brasil, nos EUA ou na Europa.",
-   "site": "https://valutia.com/"
-  },
-  "Volpe Capital": {
-   "tipo": "VC",
-   "pais": "Brasil",
-   "estagios": "Crescimento",
-   "tese": "Investe em empresas de tecnologia e com tecnologia de alto crescimento na América Latina.",
-   "site": "https://volpecapital.com/"
-  },
-  "NXTP": {
-   "tipo": "VC",
-   "pais": "Argentina",
-   "estagios": "Estágio inicial",
-   "setores": "B2B",
-   "tese": "Fundo de estágio inicial que investe em fundadores de tecnologia B2B da América Latina, com cheques de US$ 500 mil a US$ 3 milhões.",
-   "site": "https://nxtp.vc/"
-  },
-  "Citius": {
-   "tipo": "VC",
-   "pais": "EUA",
-   "site": "https://citius.vc/"
-  },
-  "ACE Ventures": {
-   "tipo": "VC",
-   "pais": "Brasil",
-   "estagios": "Estágio inicial",
-   "site": "https://aceventures.com.br/"
-  },
-  "Redpoint": {
-   "tipo": "VC",
-   "pais": "EUA",
-   "dominio": "redpoint.com"
-  },
-  "BNDES": {
-   "tipo": "Fomento",
-   "pais": "Brasil",
-   "site": "https://www.bndes.gov.br/"
-  },
-  "Finep": {
-   "tipo": "Fomento",
-   "pais": "Brasil",
-   "site": "http://www.finep.gov.br/"
-  },
-  "Desenvolve SP": {
-   "tipo": "Fomento",
-   "pais": "Brasil",
-   "site": "https://www.desenvolvesp.com.br/"
-  },
-  "Sebrae SC": {
-   "tipo": "Fomento",
-   "pais": "Brasil",
-   "site": "https://www.sebrae.com.br/sites/PortalSebrae/ufs/sc"
-  },
-  "BID Lab": {
-   "tipo": "Fomento",
-   "pais": "Internacional",
-   "site": "https://bidlab.org/"
-  },
-  "Fundo Vale": {
-   "tipo": "Filantropia",
-   "pais": "Brasil",
-   "site": "https://www.fundovale.org/"
-  },
-  "Endeavor": {
-   "tipo": "Rede de empreendedores",
-   "pais": "Brasil",
-   "site": "https://endeavor.org.br/"
-  },
-  "Bradesco": {
-   "tipo": "Corporativo",
-   "pais": "Brasil",
-   "dominio": "bradesco.com.br"
-  },
-  "BV": {
-   "tipo": "Corporativo",
-   "pais": "Brasil",
-   "dominio": "bv.com.br"
-  },
-  "Itaú Asset": {
-   "tipo": "Gestora",
-   "pais": "Brasil",
-   "dominio": "itau.com.br"
-  },
-  "Neoenergia": {
-   "tipo": "Corporativo",
-   "pais": "Brasil",
-   "dominio": "neoenergia.com"
-  },
-  "LiveMode": {
-   "tipo": "Corporativo",
-   "pais": "Brasil",
-   "dominio": "livemode.com.br"
-  },
-  "Valetec": {
-   "tipo": "CVC",
-   "pais": "Brasil"
-  },
-  "Antler": {
-   "tipo": "Aceleradora",
-   "pais": "Internacional",
-   "site": "https://www.antler.co/"
-  },
-  "Sequoia": {
-   "tipo": "VC",
-   "pais": "EUA",
-   "site": "https://www.sequoiacap.com/"
-  },
-  "Lightspeed": {
-   "tipo": "VC",
-   "pais": "EUA",
-   "site": "https://lsvp.com/"
-  },
-  "General Catalyst": {
-   "tipo": "VC",
-   "pais": "EUA",
-   "site": "https://www.generalcatalyst.com/"
-  },
-  "Headline": {
-   "tipo": "VC",
-   "pais": "EUA",
-   "site": "https://headline.com/"
-  },
-  "Greenoaks": {
-   "tipo": "VC",
-   "pais": "EUA",
-   "site": "https://greenoaks.com/"
-  },
-  "Coatue": {
-   "tipo": "VC",
-   "pais": "EUA",
-   "site": "https://www.coatue.com/"
-  },
-  "Andreessen Horowitz": {
-   "tipo": "VC",
-   "pais": "EUA",
-   "site": "https://a16z.com/"
-  },
-  "GV": {
-   "tipo": "CVC",
-   "pais": "EUA",
-   "site": "https://www.gv.com/"
-  },
-  "Khosla Ventures": {
-   "tipo": "VC",
-   "pais": "EUA",
-   "site": "https://www.khoslaventures.com/"
-  },
-  "Kleiner Perkins": {
-   "tipo": "VC",
-   "pais": "EUA",
-   "site": "https://www.kleinerperkins.com/"
-  },
-  "Sapphire Ventures": {
-   "tipo": "VC",
-   "pais": "EUA",
-   "site": "https://sapphireventures.com/"
-  },
-  "Nvidia": {
-   "tipo": "CVC",
-   "pais": "EUA",
-   "dominio": "nvidia.com"
-  },
-  "Alphabet": {
-   "tipo": "Corporativo",
-   "pais": "EUA",
-   "dominio": "abc.xyz"
-  },
-  "Google": {
-   "tipo": "Corporativo",
-   "pais": "EUA",
-   "dominio": "google.com"
-  },
-  "Google AI Futures Fund": {
-   "tipo": "CVC",
-   "pais": "EUA",
-   "dominio": "google.com"
-  },
-  "Microsoft": {
-   "tipo": "Corporativo",
-   "pais": "EUA",
-   "dominio": "microsoft.com"
-  },
-  "M12": {
-   "tipo": "CVC",
-   "pais": "EUA",
-   "estagios": "Seed a Série B",
-   "setores": "IA",
-   "tese": "Fundo de venture capital da Microsoft, que investe em empresas de IA do seed à Série B.",
-   "site": "https://m12.vc/"
-  },
-  "Tether": {
-   "tipo": "Corporativo",
-   "pais": "Internacional",
-   "dominio": "tether.io"
-  },
-  "Radical Ventures": {
-   "tipo": "VC",
-   "pais": "Canadá",
-   "site": "https://radical.vc/"
-  },
-  "Altimeter": {
-   "tipo": "VC",
-   "pais": "EUA",
-   "site": "https://www.altimeter.com/"
-  },
-  "Sands Capital": {
-   "tipo": "VC",
-   "pais": "EUA",
-   "site": "https://www.sandscapital.com/"
-  },
-  "PSG": {
-   "tipo": "PE",
-   "pais": "EUA",
-   "site": "https://www.psgequity.com/"
-  },
-  "ADIA": {
-   "tipo": "Fundo soberano",
-   "pais": "Emirados Árabes",
-   "dominio": "adia.ae"
-  },
-  "FJ Labs": {
-   "tipo": "VC",
-   "pais": "EUA",
-   "site": "https://www.fjlabs.com/"
-  },
-  "Daphni": {
-   "tipo": "VC",
-   "pais": "França",
-   "site": "https://www.daphni.com/"
-  },
-  "Accel": {
-   "tipo": "VC",
-   "pais": "EUA",
-   "site": "https://www.accel.com/"
-  },
-  "Index Ventures": {
-   "tipo": "VC",
-   "pais": "Reino Unido",
-   "site": "https://www.indexventures.com/"
-  },
-  "Founders Fund": {
-   "tipo": "VC",
-   "pais": "EUA",
-   "site": "https://foundersfund.com/"
-  },
-  "Thrive Capital": {
-   "tipo": "VC",
-   "pais": "EUA",
-   "site": "https://thrivecap.com/"
-  },
-  "Canaan": {
-   "tipo": "VC",
-   "pais": "EUA",
-   "site": "https://www.canaan.com/"
-  },
-  "Quona": {
-   "tipo": "VC",
-   "pais": "EUA",
-   "site": "https://quona.com/"
-  },
-  "SoftBank": {
-   "tipo": "VC",
-   "pais": "Japão",
-   "dominio": "softbank.jp"
-  },
-  "Kaszek": {
-   "tipo": "VC",
-   "pais": "Brasil",
-   "site": "https://www.kaszek.com/"
-  },
-  "DOMO.VC": {
-   "pais": "Brasil",
-   "tipo": "VC",
-   "site": "https://domo.vc"
-  },
-  "DGF": {
-   "pais": "Brasil",
-   "tipo": "VC",
-   "site": "https://dgfinvestimentos.com"
-  },
-  "Triaxis Capital": {
-   "pais": "Brasil",
-   "tipo": "VC",
-   "site": "https://triaxiscapital.com"
-  },
-  "Parceiro Ventures": {
-   "pais": "EUA",
-   "tipo": "VC",
-   "site": "https://parceiro.vc"
-  },
-  "Endeavor Catalyst": {
-   "pais": "EUA",
-   "tipo": "VC",
-   "site": "https://endeavor.org/catalyst"
-  },
-  "Credit Saison": {
-   "pais": "Japão",
-   "tipo": "Corporativo",
-   "site": "https://www.saisoncard.co.jp"
-  },
-  "Coinbase Ventures": {
-   "pais": "EUA",
-   "tipo": "CVC",
-   "site": "https://www.coinbase.com/ventures"
-  },
-  "Clocktower Ventures": {
-   "pais": "EUA",
-   "tipo": "VC",
-   "site": "https://clocktower.vc"
-  },
-  "Caravela": {
-   "pais": "Brasil",
-   "tipo": "VC",
-   "site": "https://caravela.capital"
-  },
-  "Benchmark": {
-   "pais": "EUA",
-   "tipo": "VC",
-   "site": "https://www.benchmark.com"
-  },
-  "Actyus": {
-   "pais": "Brasil",
-   "tipo": "VC"
-  },
-  "Quartzo Capital": {
-   "pais": "Brasil",
-   "tipo": "VC"
-  },
-  "Prosus Ventures": {
-   "pais": "Holanda",
-   "tipo": "CVC",
-   "site": "https://www.prosus.com/ventures"
-  },
-  "Propel": {
-   "pais": "EUA",
-   "tipo": "VC",
-   "site": "https://propel.vc"
-  },
-  "Positive Ventures": {
-   "pais": "Brasil",
-   "tipo": "VC",
-   "site": "https://positiveventures.com.br"
-  },
-  "OneVC": {
-   "pais": "Brasil",
-   "tipo": "VC",
-   "site": "https://onevc.vc"
-  },
-  "MSW Capital": {
-   "pais": "Brasil",
-   "tipo": "VC",
-   "site": "https://mswcapital.com.br"
-  },
-  "Lux Capital": {
-   "pais": "EUA",
-   "tipo": "VC",
-   "site": "https://www.luxcapital.com"
-  },
-  "Latitud": {
-   "pais": "América Latina",
-   "tipo": "VC",
-   "site": "https://www.latitud.com"
-  },
-  "Investidores.vc": {
-   "pais": "Brasil",
-   "tipo": "Anjo",
-   "site": "https://investidores.vc"
-  },
-  "Hi Ventures": {
-   "pais": "México",
-   "tipo": "VC",
-   "site": "https://hiventures.com"
-  },
-  "Haun Ventures": {
-   "pais": "EUA",
-   "tipo": "VC",
-   "site": "https://haun.co"
-  },
-  "HOF Capital": {
-   "pais": "EUA",
-   "tipo": "VC",
-   "site": "https://hofvc.com"
-  },
-  "Gilgamesh": {
-   "pais": "EUA",
-   "tipo": "VC",
-   "site": "https://gilgamesh.vc"
-  },
-  "Flourish Ventures": {
-   "pais": "EUA",
-   "tipo": "VC",
-   "site": "https://flourishventures.com"
-  },
-  "Crescera Capital": {
-   "pais": "Brasil",
-   "tipo": "VC",
-   "site": "https://crescera.com"
-  },
-  "Cloud9 Capital": {
-   "pais": "Brasil",
-   "tipo": "VC",
-   "site": "https://cloud9capital.com.br"
-  },
-  "BluStone": {
-   "pais": "Brasil",
-   "tipo": "VC"
-  },
-  "Airborne Ventures": {
-   "pais": "Brasil",
-   "tipo": "VC"
-  },
-  "iFood": {
-   "pais": "Brasil",
-   "tipo": "Corporativo",
-   "site": "https://www.ifood.com.br"
-  },
-  "elea Foundation": {
-   "pais": "Suíça",
-   "tipo": "Impacto",
-   "site": "https://elea.org"
-  },
-  "Y Combinator": {
-   "pais": "EUA",
-   "tipo": "Aceleradora",
-   "site": "https://www.ycombinator.com"
-  },
-  "XP": {
-   "pais": "Brasil",
-   "tipo": "Corporativo",
-   "site": "https://www.xpi.com.br"
-  },
-  "Wintermute": {
-   "pais": "Reino Unido",
-   "tipo": "Corporativo",
-   "site": "https://www.wintermute.com"
-  },
-  "Visa": {
-   "pais": "EUA",
-   "tipo": "Corporativo",
-   "site": "https://www.visa.com"
-  },
-  "Vibra Ventures": {
-   "pais": "Brasil",
-   "tipo": "CVC"
-  },
-  "VanEck": {
-   "pais": "EUA",
-   "tipo": "Gestora",
-   "site": "https://www.vaneck.com"
-  },
-  "Valora Investimentos": {
-   "pais": "Brasil",
-   "tipo": "Gestora",
-   "site": "https://valorainvest.com.br"
-  },
-  "Valor Capital Group": {
-   "pais": "EUA",
-   "tipo": "VC",
-   "site": "https://valorcapitalgroup.com"
-  },
-  "VOX Capital": {
-   "pais": "Brasil",
-   "tipo": "VC",
-   "site": "https://voxcapital.com.br"
-  },
-  "Upload Ventures": {
-   "pais": "Brasil",
-   "tipo": "VC",
-   "site": "https://uploadventures.com"
-  },
-  "UK Sovereign AI Fund": {
-   "pais": "Reino Unido",
-   "tipo": "Governo"
-  },
-  "Tomorrow Capital": {
-   "pais": "Brasil",
-   "tipo": "VC"
-  },
-  "Tivit": {
-   "pais": "Brasil",
-   "tipo": "Corporativo",
-   "site": "https://tivit.com"
-  },
-  "The Yield Lab Latam": {
-   "pais": "América Latina",
-   "tipo": "VC",
-   "site": "https://theyieldlablatam.com"
-  },
-  "TAG Investimentos": {
-   "pais": "Brasil",
-   "tipo": "Gestora",
-   "site": "https://taginvest.com.br"
-  },
-  "T. Rowe Price": {
-   "pais": "EUA",
-   "tipo": "Gestora",
-   "site": "https://www.troweprice.com"
-  },
-  "Supera Capital": {
-   "pais": "Brasil",
-   "tipo": "VC",
-   "site": "https://superacapital.com.br"
-  },
-  "Sunna Ventures": {
-   "pais": "Brasil",
-   "tipo": "VC"
-  },
-  "Speedinvest": {
-   "pais": "Áustria",
-   "tipo": "VC",
-   "site": "https://www.speedinvest.com"
-  },
-  "Sororitê": {
-   "pais": "Brasil",
-   "tipo": "Anjo",
-   "site": "https://sororite.com.br"
-  },
-  "Smart Money Ventures": {
-   "pais": "Brasil",
-   "tipo": "VC",
-   "site": "https://smartmoneyventures.com.br"
-  },
-  "Sequoia Capital": {
-   "pais": "EUA",
-   "tipo": "VC",
-   "site": "https://www.sequoiacap.com"
-  },
-  "Seeders Ventures": {
-   "pais": "Brasil",
-   "tipo": "VC"
-  },
-  "Savia Ventures": {
-   "pais": "Brasil",
-   "tipo": "VC"
-  },
-  "STAMINA Ventures": {
-   "pais": "Brasil",
-   "tipo": "VC"
-  },
-  "SRM Ventures": {
-   "pais": "Brasil",
-   "tipo": "VC",
-   "site": "https://srmasset.com"
-  },
-  "SP Ventures": {
-   "pais": "Brasil",
-   "tipo": "VC",
-   "site": "https://spventures.com.br"
-  },
-  "Row Capital": {
-   "pais": "EUA",
-   "tipo": "VC"
-  },
-  "Ribbit Capital": {
-   "pais": "EUA",
-   "tipo": "VC",
-   "site": "https://ribbitcap.com"
-  },
-  "Rebel Fund": {
-   "pais": "EUA",
-   "tipo": "VC",
-   "site": "https://rebelfund.vc"
-  },
-  "Rabobank": {
-   "pais": "Holanda",
-   "tipo": "Banco",
-   "site": "https://www.rabobank.com"
-  },
-  "RBR": {
-   "pais": "Brasil",
-   "tipo": "Gestora",
-   "site": "https://rbrasset.com.br"
-  },
-  "Quona Capital": {
-   "pais": "EUA",
-   "tipo": "VC",
-   "site": "https://quona.com"
-  },
-  "Patria Investimentos": {
-   "pais": "Brasil",
-   "tipo": "Gestora",
-   "site": "https://www.patria.com"
-  },
-  "Primus Ventures": {
-   "pais": "Brasil",
-   "tipo": "VC",
-   "site": "https://primus.vc"
-  },
-  "Premji Invest": {
-   "pais": "Índia",
-   "tipo": "Gestora",
-   "site": "https://premjiinvest.com"
-  },
-  "Plug and Play": {
-   "pais": "EUA",
-   "tipo": "Aceleradora",
-   "site": "https://www.plugandplaytechcenter.com"
-  },
-  "Pantera Capital": {
-   "pais": "EUA",
-   "tipo": "VC",
-   "site": "https://panteracapital.com"
-  },
-  "Opus Investimentos": {
-   "pais": "Brasil",
-   "tipo": "Gestora",
-   "site": "https://opusinvestimentos.com.br"
-  },
-  "ORIX": {
-   "pais": "Japão",
-   "tipo": "Corporativo",
-   "site": "https://www.orix.co.jp"
-  },
-  "Northzone": {
-   "pais": "Reino Unido",
-   "tipo": "VC",
-   "site": "https://northzone.com"
-  },
-  "Nasdaq": {
-   "pais": "EUA",
-   "tipo": "Corporativo",
-   "site": "https://www.nasdaq.com"
-  },
-  "NVentures": {
-   "pais": "EUA",
-   "tipo": "CVC",
-   "site": "https://www.nvidia.com"
-  },
-  "NEA": {
-   "pais": "EUA",
-   "tipo": "VC",
-   "site": "https://www.nea.com"
-  },
-  "Morgan Stanley": {
-   "pais": "EUA",
-   "tipo": "Banco",
-   "site": "https://www.morganstanley.com"
-  },
-  "Matrix Partners": {
-   "pais": "EUA",
-   "tipo": "VC",
-   "site": "https://www.matrixpartners.com"
-  },
-  "March Capital": {
-   "pais": "EUA",
-   "tipo": "VC",
-   "site": "https://marchcp.com"
-  },
-  "Macquarie": {
-   "pais": "Austrália",
-   "tipo": "Banco",
-   "site": "https://www.macquarie.com"
-  },
-  "M&G Catalyst": {
-   "pais": "Reino Unido",
-   "tipo": "Gestora",
-   "site": "https://www.mandg.com"
-  },
-  "Lightspeed Faction": {
-   "pais": "EUA",
-   "tipo": "VC",
-   "site": "https://lsfaction.com"
-  },
-  "Grupo Leste": {
-   "pais": "Brasil",
-   "tipo": "Gestora",
-   "site": "https://leste.com"
-  },
-  "Lakestar": {
-   "pais": "Suíça",
-   "tipo": "VC",
-   "site": "https://www.lakestar.com"
-  },
-  "Koinz": {
-   "pais": "Brasil",
-   "tipo": "VC"
-  },
-  "Kfund": {
-   "pais": "Espanha",
-   "tipo": "VC",
-   "site": "https://www.kfund.vc"
-  },
-  "Jump Capital": {
-   "pais": "EUA",
-   "tipo": "VC",
-   "site": "https://jumpcap.com"
-  },
-  "Itaú Ventures": {
-   "pais": "Brasil",
-   "tipo": "CVC",
-   "site": "https://www.itau.com.br"
-  },
-  "Insi Ventures": {
-   "pais": "Brasil",
-   "tipo": "CVC"
-  },
-  "Indicator Capital": {
-   "pais": "Brasil",
-   "tipo": "VC",
-   "site": "https://indicator.capital"
-  },
-  "Ignia VC": {
-   "pais": "México",
-   "tipo": "VC",
-   "site": "https://ignia.mx"
-  },
-  "IVP": {
-   "pais": "EUA",
-   "tipo": "VC",
-   "site": "https://www.ivp.com"
-  },
-  "Gupy": {
-   "pais": "Brasil",
-   "tipo": "Corporativo",
-   "site": "https://www.gupy.io"
-  },
-  "Grão VC": {
-   "pais": "Brasil",
-   "tipo": "VC"
-  },
-  "Greyhound Capital": {
-   "pais": "Reino Unido",
-   "tipo": "VC",
-   "site": "https://greyhound.capital"
-  },
-  "Goldman Sachs": {
-   "pais": "EUA",
-   "tipo": "Banco",
-   "site": "https://www.goldmansachs.com"
-  },
-  "Globo Ventures": {
-   "pais": "Brasil",
-   "tipo": "CVC",
-   "site": "https://globo.com"
-  },
-  "Georgian": {
-   "pais": "Canadá",
-   "tipo": "VC",
-   "site": "https://georgian.io"
-  },
-  "GVAngels": {
-   "pais": "Brasil",
-   "tipo": "Anjo",
-   "site": "https://gvangels.com.br"
-  },
-  "GR8 Ventures": {
-   "pais": "Brasil",
-   "tipo": "VC"
-  },
-  "GIC": {
-   "pais": "Singapura",
-   "tipo": "Fundo soberano",
-   "site": "https://www.gic.com.sg"
-  },
-  "Funses": {
-   "pais": "Brasil",
-   "tipo": "VC"
-  },
-  "Fapesp": {
-   "pais": "Brasil",
-   "tipo": "Governo",
-   "site": "https://fapesp.br"
-  },
-  "EqSeed": {
-   "pais": "Brasil",
-   "tipo": "Anjo",
-   "site": "https://eqseed.com"
-  },
-  "Eclipse": {
-   "pais": "EUA",
-   "tipo": "VC",
-   "site": "https://eclipse.vc"
-  },
-  "EXT Capital": {
-   "pais": "Brasil",
-   "tipo": "Gestora",
-   "site": "https://extcapital.com.br"
-  },
-  "Dragonfly": {
-   "pais": "EUA",
-   "tipo": "VC",
-   "site": "https://www.dragonfly.xyz"
-  },
-  "Diffusion": {
-   "pais": "EUA",
-   "tipo": "VC"
-  },
-  "DST Global": {
-   "pais": "Rússia",
-   "tipo": "VC"
-  },
-  "DNA Capital": {
-   "pais": "Brasil",
-   "tipo": "Gestora",
-   "site": "https://dnacapital.com.br"
-  },
-  "DEG": {
-   "pais": "Alemanha",
-   "tipo": "Governo",
-   "site": "https://www.deginvest.de"
-  },
-  "DCG": {
-   "pais": "EUA",
-   "tipo": "VC",
-   "site": "https://dcg.co"
-  },
-  "Crivo Ventures": {
-   "pais": "Brasil",
-   "tipo": "VC"
-  },
-  "Copel Ventures": {
-   "pais": "Brasil",
-   "tipo": "CVC"
-  },
-  "Colorado Ventures": {
-   "pais": "Brasil",
-   "tipo": "VC"
-  },
-  "CoinFund": {
-   "pais": "EUA",
-   "tipo": "VC",
-   "site": "https://coinfund.io"
-  },
-  "Clearlake": {
-   "pais": "EUA",
-   "tipo": "PE",
-   "site": "https://clearlake.com"
-  },
-  "Cathay Latam": {
-   "pais": "América Latina",
-   "tipo": "VC"
-  },
-  "CapitalG": {
-   "pais": "EUA",
-   "tipo": "CVC",
-   "site": "https://capitalg.com"
-  },
-  "CNH": {
-   "pais": "Reino Unido",
-   "tipo": "Corporativo",
-   "site": "https://www.cnh.com"
-  },
-  "BridgeOne": {
-   "pais": "Brasil",
-   "tipo": "Gestora"
-  },
-  "Brazil Venture Capital": {
-   "pais": "Brasil",
-   "tipo": "VC"
-  },
-  "Bradesco Venture Capital": {
-   "pais": "Brasil",
-   "tipo": "CVC",
-   "site": "https://banco.bradesco"
-  },
-  "Bpifrance": {
-   "pais": "França",
-   "tipo": "Governo",
-   "site": "https://www.bpifrance.fr"
-  },
-  "Blockchain Capital": {
-   "pais": "EUA",
-   "tipo": "VC",
-   "site": "https://blockchain.capital"
-  },
-  "BVC Latam": {
-   "pais": "Brasil",
-   "tipo": "VC"
-  },
-  "BDev Ventures": {
-   "pais": "EUA",
-   "tipo": "VC"
-  },
-  "BB Impacto": {
-   "pais": "Brasil",
-   "tipo": "CVC"
-  },
-  "Axcell": {
-   "pais": "Brasil",
-   "tipo": "Aceleradora"
-  },
-  "Augme Capital": {
-   "pais": "Brasil",
-   "tipo": "Gestora",
-   "site": "https://augmecapital.com.br"
-  },
-  "Atvos": {
-   "pais": "Brasil",
-   "tipo": "Corporativo",
-   "site": "https://atvos.com"
-  },
-  "Atlântico": {
-   "pais": "Brasil",
-   "tipo": "VC",
-   "site": "https://atlantico.vc"
-  },
-  "Arx Investimentos": {
-   "pais": "Brasil",
-   "tipo": "Gestora",
-   "site": "https://arxinvestimentos.com.br"
-  },
-  "Amador Capital": {
-   "pais": "Brasil",
-   "tipo": "VC"
-  },
-  "Alter Global": {
-   "pais": "EUA",
-   "tipo": "VC",
-   "site": "https://alter.global"
-  },
-  "Agroven": {
-   "pais": "Brasil",
-   "tipo": "VC"
-  },
-  "Afya": {
-   "pais": "Brasil",
-   "tipo": "Corporativo",
-   "site": "https://afya.com.br"
-  },
-  "Acton Capital": {
-   "pais": "Alemanha",
-   "tipo": "VC",
-   "site": "https://www.actoncapital.com"
-  },
-  "Activant": {
-   "pais": "EUA",
-   "tipo": "VC",
-   "site": "https://activantcapital.com"
-  },
-  "Accion Ventures": {
-   "pais": "EUA",
-   "tipo": "VC",
-   "site": "https://www.accion.org"
-  },
-  "Abstract Ventures": {
-   "pais": "EUA",
-   "tipo": "VC",
-   "site": "https://abstractvc.com"
-  },
-  "AMD Ventures": {
-   "pais": "EUA",
-   "tipo": "CVC",
-   "site": "https://www.amd.com"
-  },
-  "ACE Founders": {
-   "pais": "Brasil",
-   "tipo": "Aceleradora",
-   "site": "https://acestartups.com.br"
-  },
-  "ABSeed Ventures": {
-   "pais": "Brasil",
-   "tipo": "VC",
-   "site": "https://abseed.vc"
-  },
-  "468 Capital": {
-   "pais": "Alemanha",
-   "tipo": "VC",
-   "site": "https://468cap.com"
-  },
-  "1confirmation": {
-   "pais": "EUA",
-   "tipo": "VC",
-   "site": "https://1confirmation.com"
-  },
-  "17Sigma": {
-   "pais": "Brasil",
-   "tipo": "VC"
-  },
-  "Honey Island by 4UM": {
-   "pais": "Brasil",
-   "tipo": "VC"
-  },
-  "Nascent": {
-   "pais": "EUA",
-   "tipo": "VC"
-  },
-  "Fiemg Anjos": {
-   "pais": "Brasil",
-   "tipo": "Anjo"
-  },
-  "HotelInvest": {
-   "pais": "Brasil",
-   "tipo": "Corporativo"
-  },
-  "Kiara Ventures": {
-   "pais": "Brasil",
-   "tipo": "VC"
-  },
-  "Hypersphere": {
-   "pais": "EUA",
-   "tipo": "VC"
-  },
-  "Kittyhawk": {
-   "pais": "EUA",
-   "tipo": "VC"
-  },
-  "Legend Capital": {
-   "pais": "China",
-   "tipo": "VC"
-  },
-  "Mercurial Atlantic Investments": {
-   "pais": "Brasil",
-   "tipo": "Gestora"
-  },
-  "Grupo OSPA": {
-   "pais": "Brasil",
-   "tipo": "Corporativo"
-  },
-  "Honeystone": {
-   "pais": "Brasil",
-   "tipo": "VC"
-  },
-  "Morro Ventures": {
-   "pais": "Brasil",
-   "tipo": "VC"
-  },
-  "Lince Capital": {
-   "pais": "Brasil",
-   "tipo": "VC"
-  },
-  "Criabiz Ventures": {
-   "pais": "Brasil",
-   "tipo": "VC"
-  },
-  "Cedrus Capital": {
-   "pais": "Brasil",
-   "tipo": "VC"
-  },
-  "JoinVC": {
-   "pais": "Brasil",
-   "tipo": "VC"
-  },
-  "IC Ventures": {
-   "pais": "Brasil",
-   "tipo": "VC"
-  },
-  "Kazea": {
-   "pais": "Brasil",
-   "tipo": "VC"
-  },
-  "Paxos": {
-   "pais": "EUA",
-   "tipo": "Corporativo",
-   "site": "https://paxos.com"
-  },
-  "Explorer Investments": {
-   "pais": "Portugal",
-   "tipo": "Gestora",
-   "site": "https://explorerinvestments.pt"
-  },
-  "Sthorm": {
-   "pais": "Brasil",
-   "tipo": "VC"
-  },
-  "Fundo GovTech": {
-   "pais": "Brasil",
-   "tipo": "VC"
-  },
-  "Spice Ventures": {
-   "pais": "Brasil",
-   "tipo": "VC"
-  },
-  "Smart Money": {
-   "pais": "Brasil",
-   "tipo": "VC"
-  },
-  "Floating Point": {
-   "pais": "EUA",
-   "tipo": "VC"
-  },
-  "Preface Ventures": {
-   "pais": "EUA",
-   "tipo": "VC"
-  },
-  "Palm Drive Capital": {
-   "pais": "EUA",
-   "tipo": "VC"
-  },
-  "Planet First Partners": {
-   "pais": "Reino Unido",
-   "tipo": "VC"
-  },
-  "Lazard Elaia Capital": {
-   "pais": "França",
-   "tipo": "VC"
-  },
-  "Maven 11": {
-   "pais": "Holanda",
-   "tipo": "VC"
-  },
-  "Mission Street Capital": {
-   "pais": "EUA",
-   "tipo": "VC"
-  },
-  "Jefferson River Capital": {
-   "pais": "EUA",
-   "tipo": "VC"
-  },
-  "Fulcrum Equity Partners": {
-   "pais": "EUA",
-   "tipo": "VC"
-  },
-  "Fluent Ventures": {
-   "pais": "EUA",
-   "tipo": "VC"
-  },
-  "First Check Ventures": {
-   "pais": "EUA",
-   "tipo": "VC"
-  },
-  "Dunnhumby Ventures": {
-   "pais": "Reino Unido",
-   "tipo": "CVC"
-  },
-  "DYDX Capital": {
-   "pais": "EUA",
-   "tipo": "VC"
-  },
-  "AcNext Capital": {
-   "pais": "Brasil",
-   "tipo": "VC"
-  },
-  "Prelude": {
-   "pais": "EUA",
-   "tipo": "VC"
-  },
-  "Rosey Ventures": {
-   "pais": "Brasil",
-   "tipo": "VC"
-  },
-  "Rethink": {
-   "pais": "Brasil",
-   "tipo": "VC"
-  },
-  "Nameless": {
-   "pais": "EUA",
-   "tipo": "VC"
-  },
-  "Neer Ventures": {
-   "pais": "Brasil",
-   "tipo": "VC"
-  },
-  "Lyrical Partners": {
-   "pais": "EUA",
-   "tipo": "VC"
-  },
-  "Taisu": {
-   "pais": "Brasil",
-   "tipo": "VC"
-  },
-  "Tanssi": {
-   "pais": "Espanha",
-   "tipo": "Corporativo"
-  },
-  "TVG": {
-   "pais": "Brasil",
-   "tipo": "VC"
-  },
-  "Coins": {
-   "pais": "Brasil",
-   "tipo": "Corporativo"
-  },
-  "Blast": {
-   "pais": "Brasil",
-   "tipo": "VC"
-  },
-  "BFF": {
-   "pais": "Brasil",
-   "tipo": "VC"
-  },
-  "Nestal": {
-   "pais": "Brasil",
-   "tipo": "VC"
-  },
-  "Battery Ventures": {
-   "pais": "EUA",
-   "tipo": "VC",
-   "site": "https://www.battery.com"
-  },
-  "Spectra Investimentos": {
-   "pais": "Brasil",
-   "tipo": "VC"
-  },
-  "GS1 Ventures": {
-   "pais": "Brasil",
-   "tipo": "CVC"
-  },
-  "Thomson Reuters Ventures": {
-   "pais": "EUA",
-   "tipo": "CVC"
-  },
-  "Raio Capital": {
-   "pais": "Brasil",
-   "tipo": "VC"
-  },
-  "Comunitá (Sicredi)": {
-   "pais": "Brasil",
-   "tipo": "CVC"
-  },
-  "ACATE Invest": {
-   "pais": "Brasil",
-   "tipo": "Anjo"
-  },
-  "Ventiur": {
-   "pais": "Brasil",
-   "tipo": "VC"
-  },
-  "SVN": {
-   "pais": "Brasil",
-   "tipo": "Corporativo"
-  },
-  "Entrypoint": {
-   "pais": "Brasil",
-   "tipo": "VC"
-  },
-  "WOW Aceleradora": {
-   "pais": "Brasil",
-   "tipo": "Aceleradora",
-   "site": "https://wow.ac"
-  },
-  "Loccus": {
-   "pais": "Brasil",
-   "tipo": "Corporativo"
-  },
-  "G4": {
-   "pais": "Brasil",
-   "tipo": "Corporativo",
-   "site": "https://g4educacao.com"
-  },
-  "Potencia Ventures": {
-   "pais": "Brasil",
-   "tipo": "VC"
-  },
-  "IFC": {
-   "pais": "EUA",
-   "tipo": "Multilateral",
-   "site": "https://www.ifc.org"
-  },
-  "Pear VC": {
-   "pais": "EUA",
-   "tipo": "VC",
-   "site": "https://pear.vc"
-  },
-  "Citrino Ventures": {
-   "tipo": "CVC",
-   "pais": "Brasil"
-  },
-  "Grupo Gaia": {
-   "tipo": "Corporativo",
-   "pais": "Brasil"
-  },
-  "Vellore Ventures": {
-   "tipo": "VC",
-   "pais": "Brasil"
-  },
-  "Asterismus Capital": {
-   "tipo": "VC",
-   "pais": "EUA"
-  },
-  "Simma Capital": {
-   "tipo": "VC",
-   "pais": "Brasil"
-  },
-  "4Equity Media Ventures": {
-   "tipo": "CVC",
-   "pais": "Brasil"
-  },
-  "ThornTree Capital Partners": {
-   "tipo": "VC",
-   "pais": "EUA"
-  },
-  "B Venture Capital": {
-   "tipo": "VC",
-   "pais": "Brasil"
-  },
-  "Lightrock": {
-   "tipo": "PE",
-   "pais": "Reino Unido"
-  },
-  "Munich Re Ventures": {
-   "tipo": "CVC",
-   "pais": "Alemanha"
-  },
-  "Scale-Up Ventures": {
-   "tipo": "VC",
-   "pais": "Brasil"
-  },
-  "Carpa": {
-   "tipo": "VC",
-   "pais": "Brasil"
-  },
-  "Allievo Capital": {
-   "tipo": "VC",
-   "pais": "Brasil"
-  },
-  "QED Investors": {
-   "tipo": "VC",
-   "pais": "EUA"
-  },
-  "iDEXO": {
-   "tipo": "VC",
-   "pais": "Brasil"
-  },
-  "Costanoa": {
-   "tipo": "VC",
-   "pais": "EUA"
-  },
-  "Gaingels": {
-   "tipo": "VC",
-   "pais": "EUA"
-  },
-  "The Legal Tech Fund": {
-   "tipo": "VC",
-   "pais": "EUA"
-  },
-  "CME Ventures": {
-   "tipo": "CVC",
-   "pais": "EUA"
-  },
-  "SLC Ventures": {
-   "tipo": "CVC",
-   "pais": "Brasil"
-  },
-  "Moriah Asset": {
-   "tipo": "Gestora",
-   "pais": "Brasil"
-  },
-  "Advent International": {
-   "tipo": "PE",
-   "pais": "EUA"
-  },
-  "Balderton Capital": {
-   "tipo": "VC",
-   "pais": "Reino Unido"
-  },
-  "Better Tomorrow Ventures": {
-   "tipo": "VC",
-   "pais": "EUA"
-  },
-  "Presight": {
-   "tipo": "VC",
-   "pais": "EUA"
-  },
-  "Magma Partners": {
-   "tipo": "VC",
-   "pais": "Chile"
-  },
-  "Rally Cap Ventures": {
-   "tipo": "VC",
-   "pais": "EUA"
-  },
-  "Graphene Ventures": {
-   "tipo": "VC",
-   "pais": "EUA"
-  },
-  "BNDES (Novo Fundo Clima)": {
-   "tipo": "Governo",
-   "pais": "Brasil"
-  },
-  "Tidemark": {
-   "tipo": "VC",
-   "pais": "EUA"
-  },
-  "General Atlantic": {
-   "tipo": "PE",
-   "pais": "EUA"
-  },
-  "OutField": {
-   "tipo": "VC",
-   "pais": "Brasil"
-  },
-  "Harvard Angels": {
-   "tipo": "Anjo",
-   "pais": "Brasil"
-  },
-  "Partners Group": {
-   "tipo": "PE",
-   "pais": "Suíça"
-  },
-  "Bewater": {
-   "tipo": "VC",
-   "pais": "Brasil"
-  },
-  "PayPal Ventures": {
-   "tipo": "CVC",
-   "pais": "EUA"
-  },
-  "NFX": {
-   "tipo": "VC",
-   "pais": "EUA"
-  },
-  "Constellation Software": {
-   "tipo": "Corporativo",
-   "pais": "Canadá"
-  },
-  "Databricks Ventures": {
-   "tipo": "CVC",
-   "pais": "EUA"
-  },
-  "Four Rivers": {
-   "tipo": "VC",
-   "pais": "EUA"
-  },
-  "Astella": {
-   "tipo": "VC",
-   "pais": "Brasil"
-  },
-  "Biotope": {
-   "tipo": "Aceleradora",
-   "pais": "Bélgica"
-  },
-  "F-Prime": {
-   "tipo": "VC",
-   "pais": "EUA"
-  },
-  "1Sharpe Ventures": {
-   "tipo": "VC",
-   "pais": "EUA"
-  },
-  "OIF Ventures": {
-   "tipo": "VC",
-   "pais": "Brasil"
-  },
-  "Sun Hung Kai & Co": {
-   "tipo": "Gestora",
-   "pais": "Hong Kong"
-  },
-  "Salesforce Ventures": {
-   "tipo": "CVC",
-   "pais": "EUA"
-  },
-  "BB Ventures": {
-   "tipo": "CVC",
-   "pais": "Brasil"
-  },
-  "Founder Collective": {
-   "tipo": "VC",
-   "pais": "EUA"
-  },
-  "Itaú Unibanco": {
-   "tipo": "Banco",
-   "pais": "Brasil"
-  },
-  "CMT Digital": {
-   "tipo": "VC",
-   "pais": "EUA"
-  },
-  "Escala Capital": {
-   "tipo": "VC",
-   "pais": "Brasil"
-  },
-  "Bitso": {
-   "tipo": "Corporativo",
-   "pais": "México"
-  },
-  "Nomad": {
-   "tipo": "Corporativo",
-   "pais": "Brasil"
-  },
-  "Framework Ventures": {
-   "tipo": "VC",
-   "pais": "EUA"
-  },
-  "Picus Capital": {
-   "tipo": "VC",
-   "pais": "Alemanha"
-  },
-  "Vintage Investimentos": {
-   "tipo": "Gestora",
-   "pais": "Brasil"
-  },
-  "IRB(Re)": {
-   "tipo": "CVC",
-   "pais": "Brasil"
-  },
-  "Ecosystem Integrity Fund": {
-   "tipo": "VC",
-   "pais": "EUA"
-  },
-  "Qualcomm Ventures": {
-   "tipo": "CVC",
-   "pais": "EUA"
-  },
-  "Construct Capital": {
-   "tipo": "VC",
-   "pais": "EUA"
-  },
-  "Maniv Mobility": {
-   "tipo": "VC",
-   "pais": "Israel"
-  },
-  "IDB Lab": {
-   "tipo": "Multilateral",
-   "pais": "EUA"
-  },
-  "TMT Investments": {
-   "tipo": "VC",
-   "pais": "Reino Unido"
-  },
-  "AngelsDeck": {
-   "tipo": "Anjo",
-   "pais": "Brasil"
-  },
-  "ParaFi Capital": {
-   "tipo": "VC",
-   "pais": "EUA"
-  },
-  "Polígono Capital": {
-   "tipo": "Gestora",
-   "pais": "Brasil"
-  },
-  "Arara Seed": {
-   "tipo": "VC",
-   "pais": "Brasil"
-  },
-  "Warburg Pincus": {
-   "tipo": "PE",
-   "pais": "EUA"
-  },
-  "Bicycle Capital": {
-   "tipo": "VC",
-   "pais": "Brasil"
-  },
-  "Andbank": {
-   "tipo": "Banco",
-   "pais": "Andorra"
-  },
-  "Zenda": {
-   "tipo": "VC",
-   "pais": "Brasil"
-  },
-  "Enseada": {
-   "tipo": "Family office",
-   "pais": "Brasil"
-  },
-  "Reserva Investments": {
-   "tipo": "VC",
-   "pais": "Brasil"
-  },
-  "Endeavor Brasil": {
-   "tipo": "Aceleradora",
-   "pais": "Brasil"
-  },
-  "Verve": {
-   "tipo": "VC",
-   "pais": "Brasil"
-  },
-  "Randon Ventures": {
-   "tipo": "CVC",
-   "pais": "Brasil"
-  },
-  "Polaris Investimentos": {
-   "tipo": "Gestora",
-   "pais": "Brasil"
-  },
-  "Urca Angels": {
-   "tipo": "Anjo",
-   "pais": "Brasil"
-  },
-  "Westwood Capital": {
-   "tipo": "VC",
-   "pais": "Brasil"
-  },
-  "Hiker Ventures": {
-   "tipo": "VC",
-   "pais": "Brasil"
-  },
-  "YvY Capital": {
-   "tipo": "Gestora",
-   "pais": "Brasil"
-  },
-  "Rise Ventures": {
-   "tipo": "VC",
-   "pais": "Brasil"
-  },
-  "Irongrey": {
-   "tipo": "VC",
-   "pais": "EUA"
-  },
-  "Wayra Brasil": {
-   "tipo": "CVC",
-   "pais": "Brasil"
-  },
-  "AXA IM Alts": {
-   "tipo": "Gestora",
-   "pais": "França"
-  },
-  "Crestone": {
-   "tipo": "VC",
-   "pais": "Brasil"
-  },
-  "ARC Capital": {
-   "tipo": "Gestora",
-   "pais": "Brasil"
-  },
-  "Altitude Ventures": {
-   "tipo": "VC",
-   "pais": "Brasil"
-  },
-  "Niu Ventures": {
-   "tipo": "VC",
-   "pais": "Brasil"
-  },
-  "Seedstars": {
-   "tipo": "VC",
-   "pais": "Suíça"
-  },
-  "Exit North Ventures": {
-   "tipo": "VC",
-   "pais": "Brasil"
-  },
-  "Village Global": {
-   "tipo": "VC",
-   "pais": "EUA"
-  },
-  "Worldbuild.vc": {
-   "tipo": "VC",
-   "pais": "EUA"
-  },
-  "Betaworks": {
-   "tipo": "VC",
-   "pais": "EUA"
-  },
-  "Terracotta Ventures": {
-   "tipo": "VC",
-   "pais": "Brasil"
-  },
-  "Potato Valley Ventures": {
-   "tipo": "VC",
-   "pais": "Brasil"
-  },
-  "FEBA Capital": {
-   "tipo": "VC",
-   "pais": "Brasil"
-  },
-  "Aggir Ventures": {
-   "tipo": "VC",
-   "pais": "Brasil"
-  },
-  "Bessemer Venture Partners": {
-   "tipo": "VC",
-   "pais": "EUA"
-  },
-  "QuantumLight": {
-   "tipo": "VC",
-   "pais": "Reino Unido"
-  },
-  "Newtopia": {
-   "tipo": "VC",
-   "pais": "Brasil"
+  "_pesquisado_em": "2026-12-21",
+  "aliases": {
+    "Khosla": "Khosla Ventures",
+    "Thrive": "Thrive Capital",
+    "NVIDIA": "Nvidia",
+    "Valuatia": "Valutia",
+    "Google AI Future Fund": "Google AI Futures Fund",
+    "Redpoint Ventures": "Redpoint",
+    "MAYA Capital": "Maya Capital",
+    "Bossanova": "Bossa Invest",
+    "DST Global": "DST Global",
+    "ClockTower": "Clocktower Ventures",
+    "Domo.VC": "DOMO.VC",
+    "Sororité Ventures": "Sororitê",
+    "Crescera": "Crescera Capital",
+    "Valor Capital": "Valor Capital Group",
+    "Koinz Capital": "Koinz",
+    "Funses I": "Funses",
+    "Blustone": "BluStone",
+    "Pátria High Growth": "Patria Investimentos",
+    "Prosus": "Prosus Ventures",
+    "Leste Group": "Grupo Leste",
+    "Fiemg": "Fiemg Anjos",
+    "Scale Up by Endeavor": "Scale-Up Ventures",
+    "Headline XP": "Headline",
+    "Banco XP": "XP",
+    "Itaú BBA": "Itaú Unibanco",
+    "Bradesco BBI": "Bradesco Venture Capital",
+    "Plug & Pay": "Plug and Play",
+    "Spectra Investments": "Spectra Investimentos",
+    "ONEVC": "OneVC",
+    "Kaszek Ventures": "Kaszek",
+    "Endeavor Scale-Up Ventures": "Scale-Up Ventures",
+    "Atlantico": "Atlântico",
+    "a16z": "Andreessen Horowitz",
+    "Triaxis": "Triaxis Capital",
+    "Bossa Investdo Brasil": "Bossa Invest",
+    "Honey Island": "Honey Island by 4UM"
+  },
+  "excluir": [
+    "Family offices",
+    "Mercado de capitais",
+    "executivos",
+    "pessoas físicas",
+    "anjos",
+    "outros",
+    "Leonardo Midea",
+    "Kevin Efrusy",
+    "Anton Osika",
+    "Family office"
+  ],
+  "perfis": {
+    "Monashees": {
+      "tipo": "VC",
+      "pais": "Brasil",
+      "estagios": "Pré-seed a growth",
+      "setores": "IA, fintech, saúde, SaaS B2B",
+      "tese": "A maior gestora de venture capital do Brasil, fundada em 2005. Investe em fundadores de tecnologia da América Latina do pré-seed às rodadas de crescimento e mantém, com o Google, o Gama Fund para startups nativas em IA.",
+      "site": "https://www.monashees.com/",
+      "contato": "https://www.monashees.com/contact"
+    },
+    "14B": {
+      "tipo": "VC",
+      "pais": "Brasil",
+      "estagios": "Pré-seed a Série A",
+      "setores": "Fintech, saúde, SaaS B2B, IA",
+      "tese": "Fundo de estágio inicial criado por Rodrigo Baer, ex-Redpoint e ex-SoftBank, e Allan Panossian. Faz poucos investimentos, com alta convicção, em startups do Brasil e da América Latina com potencial de competir globalmente.",
+      "site": "https://www.14b.vc/",
+      "linkedin": "https://www.linkedin.com/company/14b-venture-capital"
+    },
+    "SaaSholic": {
+      "tipo": "VC",
+      "pais": "Brasil",
+      "estagios": "Seed",
+      "setores": "SaaS, IA B2B, fintech",
+      "tese": "Gestora especializada em software e SaaS na América Latina, hoje no terceiro fundo. Além do cheque, apoia os fundadores em vendas B2B, marketing, preço e contratação.",
+      "site": "https://www.saasholic.com/",
+      "pitch": "https://www.saasholic.com/founders"
+    },
+    "Canary": {
+      "tipo": "VC",
+      "pais": "Brasil",
+      "estagios": "Pré-seed e seed",
+      "tese": "Se apresenta como o primeiro sócio dos fundadores, entrando desde o início e apoiado por uma comunidade de empreendedores.",
+      "site": "https://www.canary.com.br/",
+      "pitch": "https://www.canary.com.br/founders/"
+    },
+    "Big Bets": {
+      "tipo": "VC",
+      "pais": "Brasil",
+      "estagios": "Estágio inicial",
+      "tese": "Investe desde o primeiro dia em startups intensivas em software e trabalha ao lado dos fundadores nas decisões iniciais do negócio.",
+      "site": "https://bigbets.tech/"
+    },
+    "Caravela Capital": {
+      "tipo": "VC",
+      "pais": "Brasil",
+      "estagios": "Estágio inicial",
+      "site": "https://caravela.capital/",
+      "email": "contato@caravela.capital",
+      "linkedin": "https://br.linkedin.com/company/caravelacapital"
+    },
+    "Norte Ventures": {
+      "tipo": "VC",
+      "pais": "Brasil",
+      "estagios": "Estágio inicial",
+      "tese": "Gestora latino-americana fundada em 2020, em São Paulo, que investe em startups de estágio inicial.",
+      "site": "https://www.norte.ventures/"
+    },
+    "Vivo Ventures": {
+      "tipo": "CVC",
+      "pais": "Brasil",
+      "estagios": "Série A em diante",
+      "setores": "Saúde, educação, casa conectada, entretenimento",
+      "tese": "Fundo de corporate venture capital da Vivo, criado em 2022, com até R$ 470 milhões para startups em estágio mais avançado em áreas estratégicas para a operadora.",
+      "site": "https://wayra.com/vivo-ventures",
+      "contato": "https://wayra.com/contact",
+      "dominio": "vivo.com.br"
+    },
+    "Alexia Ventures": {
+      "tipo": "VC",
+      "pais": "Brasil",
+      "estagios": "Estágio inicial",
+      "setores": "Software e IA",
+      "tese": "Investe em fundadores brasileiros e latino-americanos de software e IA no estágio inicial.",
+      "site": "https://www.alexia.vc/",
+      "linkedin": "https://www.linkedin.com/company/alexia-vc"
+    },
+    "BR Angels": {
+      "tipo": "Anjos",
+      "pais": "Brasil",
+      "estagios": "Pré-seed e seed",
+      "tese": "Grupo de investidores-anjo formado por executivos.",
+      "site": "https://brangels.global/"
+    },
+    "Bossa Invest": {
+      "tipo": "VC",
+      "pais": "Brasil",
+      "estagios": "Anjo, pré-seed e seed",
+      "site": "https://bossainvest.com/",
+      "linkedin": "https://www.linkedin.com/company/bossa-invest",
+      "setores": "Startups digitais B2B e B2B2C, com preferência por SaaS",
+      "ticket": "Cheques pequenos e muitos: perto de R$ 150 mil no programa de investimento-anjo",
+      "tese": "Criada em 2015 por João Kepler e Pierre Schurmann, que juntaram suas carteiras de investimento-anjo. É uma das gestoras mais ativas da América Latina em número de cheques, quase sempre o primeiro dinheiro institucional da startup. Em 2026 foi escolhida pelo BNDES para gerir um fundo de startups."
+    },
+    "L4 Venture Builder": {
+      "tipo": "VC",
+      "pais": "Brasil",
+      "estagios": "Estágio inicial",
+      "tese": "Fundo independente criado em 2023 com capital da B3, que investe e ajuda a construir startups.",
+      "site": "https://www.l4vb.com/"
+    },
+    "Maya Capital": {
+      "tipo": "VC",
+      "pais": "Brasil",
+      "estagios": "Estágio inicial",
+      "tese": "Gestora de estágio inicial focada na América Latina, cofundada por Lara Lemann.",
+      "site": "https://www.maya.capital/"
+    },
+    "Valutia": {
+      "tipo": "VC",
+      "pais": "Brasil",
+      "estagios": "Estágio inicial",
+      "tese": "Fundo de estágio inicial que investe em empresas de fundadores brasileiros com teses globais, estejam elas no Brasil, nos EUA ou na Europa.",
+      "site": "https://valutia.com/"
+    },
+    "Volpe Capital": {
+      "tipo": "VC",
+      "pais": "Brasil",
+      "estagios": "Crescimento",
+      "tese": "Investe em empresas de tecnologia e com tecnologia de alto crescimento na América Latina.",
+      "site": "https://volpecapital.com/"
+    },
+    "NXTP": {
+      "tipo": "VC",
+      "pais": "Argentina",
+      "estagios": "Estágio inicial",
+      "setores": "B2B",
+      "tese": "Fundo de estágio inicial que investe em fundadores de tecnologia B2B da América Latina, com cheques de US$ 500 mil a US$ 3 milhões.",
+      "site": "https://nxtp.vc/"
+    },
+    "Citius": {
+      "tipo": "VC",
+      "pais": "EUA",
+      "site": "https://citius.vc/"
+    },
+    "ACE Ventures": {
+      "tipo": "VC",
+      "pais": "Brasil",
+      "estagios": "Estágio inicial",
+      "site": "https://aceventures.com.br/"
+    },
+    "Redpoint": {
+      "tipo": "VC",
+      "pais": "EUA",
+      "dominio": "redpoint.com"
+    },
+    "BNDES": {
+      "tipo": "Fomento",
+      "pais": "Brasil",
+      "site": "https://www.bndes.gov.br/"
+    },
+    "Finep": {
+      "tipo": "Fomento",
+      "pais": "Brasil",
+      "site": "http://www.finep.gov.br/"
+    },
+    "Desenvolve SP": {
+      "tipo": "Fomento",
+      "pais": "Brasil",
+      "site": "https://www.desenvolvesp.com.br/"
+    },
+    "Sebrae SC": {
+      "tipo": "Fomento",
+      "pais": "Brasil",
+      "site": "https://www.sebrae.com.br/sites/PortalSebrae/ufs/sc"
+    },
+    "BID Lab": {
+      "tipo": "Fomento",
+      "pais": "Internacional",
+      "site": "https://bidlab.org/"
+    },
+    "Fundo Vale": {
+      "tipo": "Filantropia",
+      "pais": "Brasil",
+      "site": "https://www.fundovale.org/"
+    },
+    "Endeavor": {
+      "tipo": "Rede de empreendedores",
+      "pais": "Brasil",
+      "site": "https://endeavor.org.br/"
+    },
+    "Bradesco": {
+      "tipo": "Corporativo",
+      "pais": "Brasil",
+      "dominio": "bradesco.com.br"
+    },
+    "BV": {
+      "tipo": "Corporativo",
+      "pais": "Brasil",
+      "dominio": "bv.com.br"
+    },
+    "Itaú Asset": {
+      "tipo": "Gestora",
+      "pais": "Brasil",
+      "dominio": "itau.com.br"
+    },
+    "Neoenergia": {
+      "tipo": "Corporativo",
+      "pais": "Brasil",
+      "dominio": "neoenergia.com"
+    },
+    "LiveMode": {
+      "tipo": "Corporativo",
+      "pais": "Brasil",
+      "dominio": "livemode.com.br"
+    },
+    "Valetec": {
+      "tipo": "CVC",
+      "pais": "Brasil"
+    },
+    "Antler": {
+      "tipo": "Aceleradora",
+      "pais": "Internacional",
+      "site": "https://www.antler.co/"
+    },
+    "Sequoia": {
+      "tipo": "VC",
+      "pais": "EUA",
+      "site": "https://www.sequoiacap.com/"
+    },
+    "Lightspeed": {
+      "tipo": "VC",
+      "pais": "EUA",
+      "site": "https://lsvp.com/"
+    },
+    "General Catalyst": {
+      "tipo": "VC",
+      "pais": "EUA",
+      "site": "https://www.generalcatalyst.com/"
+    },
+    "Headline": {
+      "tipo": "VC",
+      "pais": "EUA",
+      "site": "https://headline.com/"
+    },
+    "Greenoaks": {
+      "tipo": "VC",
+      "pais": "EUA",
+      "site": "https://greenoaks.com/"
+    },
+    "Coatue": {
+      "tipo": "VC",
+      "pais": "EUA",
+      "site": "https://www.coatue.com/"
+    },
+    "Andreessen Horowitz": {
+      "tipo": "VC",
+      "pais": "EUA",
+      "site": "https://a16z.com/"
+    },
+    "GV": {
+      "tipo": "CVC",
+      "pais": "EUA",
+      "site": "https://www.gv.com/"
+    },
+    "Khosla Ventures": {
+      "tipo": "VC",
+      "pais": "EUA",
+      "site": "https://www.khoslaventures.com/"
+    },
+    "Kleiner Perkins": {
+      "tipo": "VC",
+      "pais": "EUA",
+      "site": "https://www.kleinerperkins.com/"
+    },
+    "Sapphire Ventures": {
+      "tipo": "VC",
+      "pais": "EUA",
+      "site": "https://sapphireventures.com/"
+    },
+    "Nvidia": {
+      "tipo": "CVC",
+      "pais": "EUA",
+      "dominio": "nvidia.com"
+    },
+    "Alphabet": {
+      "tipo": "Corporativo",
+      "pais": "EUA",
+      "dominio": "abc.xyz"
+    },
+    "Google": {
+      "tipo": "Corporativo",
+      "pais": "EUA",
+      "dominio": "google.com"
+    },
+    "Google AI Futures Fund": {
+      "tipo": "CVC",
+      "pais": "EUA",
+      "dominio": "google.com"
+    },
+    "Microsoft": {
+      "tipo": "Corporativo",
+      "pais": "EUA",
+      "dominio": "microsoft.com"
+    },
+    "M12": {
+      "tipo": "CVC",
+      "pais": "EUA",
+      "estagios": "Seed a Série B",
+      "setores": "IA",
+      "tese": "Fundo de venture capital da Microsoft, que investe em empresas de IA do seed à Série B.",
+      "site": "https://m12.vc/"
+    },
+    "Tether": {
+      "tipo": "Corporativo",
+      "pais": "Internacional",
+      "dominio": "tether.io"
+    },
+    "Radical Ventures": {
+      "tipo": "VC",
+      "pais": "Canadá",
+      "site": "https://radical.vc/"
+    },
+    "Altimeter": {
+      "tipo": "VC",
+      "pais": "EUA",
+      "site": "https://www.altimeter.com/"
+    },
+    "Sands Capital": {
+      "tipo": "VC",
+      "pais": "EUA",
+      "site": "https://www.sandscapital.com/"
+    },
+    "PSG": {
+      "tipo": "PE",
+      "pais": "EUA",
+      "site": "https://www.psgequity.com/"
+    },
+    "ADIA": {
+      "tipo": "Fundo soberano",
+      "pais": "Emirados Árabes",
+      "dominio": "adia.ae"
+    },
+    "FJ Labs": {
+      "tipo": "VC",
+      "pais": "EUA",
+      "site": "https://www.fjlabs.com/"
+    },
+    "Daphni": {
+      "tipo": "VC",
+      "pais": "França",
+      "site": "https://www.daphni.com/"
+    },
+    "Accel": {
+      "tipo": "VC",
+      "pais": "EUA",
+      "site": "https://www.accel.com/"
+    },
+    "Index Ventures": {
+      "tipo": "VC",
+      "pais": "Reino Unido",
+      "site": "https://www.indexventures.com/"
+    },
+    "Founders Fund": {
+      "tipo": "VC",
+      "pais": "EUA",
+      "site": "https://foundersfund.com/"
+    },
+    "Thrive Capital": {
+      "tipo": "VC",
+      "pais": "EUA",
+      "site": "https://thrivecap.com/"
+    },
+    "Canaan": {
+      "tipo": "VC",
+      "pais": "EUA",
+      "site": "https://www.canaan.com/"
+    },
+    "Quona": {
+      "tipo": "VC",
+      "pais": "EUA",
+      "site": "https://quona.com/"
+    },
+    "SoftBank": {
+      "tipo": "VC",
+      "pais": "Japão",
+      "dominio": "softbank.jp"
+    },
+    "Kaszek": {
+      "tipo": "VC",
+      "pais": "Brasil",
+      "site": "https://www.kaszek.com/",
+      "estagios": "Seed a série B, com fundos Opportunity para rodadas maiores",
+      "setores": "Agnóstica; hoje mira IA aplicada e infraestrutura para IA",
+      "ticket": "Fundo VII de US$ 650 milhões para 20 a 30 empresas",
+      "tese": "Criada em 2011 por Hernan Kazah e Nicolas Szekasy, ex-executivos do Mercado Livre. É a maior gestora de venture capital da América Latina e busca fundadores que usam tecnologia para atacar mercados grandes da região, sobretudo Brasil e México. Fechou em 2026 o fundo VII, de US$ 650 milhões, o maior fundo early stage já captado para a região."
+    },
+    "DOMO.VC": {
+      "pais": "Brasil",
+      "tipo": "VC",
+      "site": "https://domo.vc"
+    },
+    "DGF": {
+      "pais": "Brasil",
+      "tipo": "VC",
+      "site": "https://dgfinvestimentos.com"
+    },
+    "Triaxis Capital": {
+      "pais": "Brasil",
+      "tipo": "VC",
+      "site": "https://triaxiscapital.com"
+    },
+    "Parceiro Ventures": {
+      "pais": "EUA",
+      "tipo": "VC",
+      "site": "https://parceiro.vc"
+    },
+    "Endeavor Catalyst": {
+      "pais": "EUA",
+      "tipo": "VC",
+      "site": "https://endeavor.org/catalyst"
+    },
+    "Credit Saison": {
+      "pais": "Japão",
+      "tipo": "Corporativo",
+      "site": "https://www.saisoncard.co.jp"
+    },
+    "Coinbase Ventures": {
+      "pais": "EUA",
+      "tipo": "CVC",
+      "site": "https://www.coinbase.com/ventures"
+    },
+    "Clocktower Ventures": {
+      "pais": "EUA",
+      "tipo": "VC",
+      "site": "https://clocktower.vc"
+    },
+    "Caravela": {
+      "pais": "Brasil",
+      "tipo": "VC",
+      "site": "https://caravela.capital"
+    },
+    "Benchmark": {
+      "pais": "EUA",
+      "tipo": "VC",
+      "site": "https://www.benchmark.com"
+    },
+    "Actyus": {
+      "pais": "Brasil",
+      "tipo": "VC"
+    },
+    "Quartzo Capital": {
+      "pais": "Brasil",
+      "tipo": "VC"
+    },
+    "Prosus Ventures": {
+      "pais": "Holanda",
+      "tipo": "CVC",
+      "site": "https://www.prosus.com/ventures"
+    },
+    "Propel": {
+      "pais": "EUA",
+      "tipo": "VC",
+      "site": "https://propel.vc"
+    },
+    "Positive Ventures": {
+      "pais": "Brasil",
+      "tipo": "VC",
+      "site": "https://positiveventures.com.br"
+    },
+    "OneVC": {
+      "pais": "Brasil",
+      "tipo": "VC",
+      "site": "https://onevc.vc",
+      "estagios": "Pré-seed e seed, com follow-on seletivo na série A",
+      "setores": "Agnóstica; nos últimos investimentos, IA",
+      "ticket": "Portfólio concentrado; o fundo III tem US$ 50 milhões",
+      "tese": "Fundada em 2017 por brasileiros com experiência no Vale do Silício, foi um dos primeiros cheques de empresas como Enter e Tako. Se apresenta como um fundo de ex-operadores e dá suporte próximo ao fundador depois do aporte. Cerca de 80% do capital vai para o Brasil."
+    },
+    "MSW Capital": {
+      "pais": "Brasil",
+      "tipo": "VC",
+      "site": "https://mswcapital.com.br"
+    },
+    "Lux Capital": {
+      "pais": "EUA",
+      "tipo": "VC",
+      "site": "https://www.luxcapital.com"
+    },
+    "Latitud": {
+      "pais": "América Latina",
+      "tipo": "VC",
+      "site": "https://www.latitud.com"
+    },
+    "Investidores.vc": {
+      "pais": "Brasil",
+      "tipo": "Anjo",
+      "site": "https://investidores.vc"
+    },
+    "Hi Ventures": {
+      "pais": "México",
+      "tipo": "VC",
+      "site": "https://hiventures.com"
+    },
+    "Haun Ventures": {
+      "pais": "EUA",
+      "tipo": "VC",
+      "site": "https://haun.co"
+    },
+    "HOF Capital": {
+      "pais": "EUA",
+      "tipo": "VC",
+      "site": "https://hofvc.com"
+    },
+    "Gilgamesh": {
+      "pais": "EUA",
+      "tipo": "VC",
+      "site": "https://gilgamesh.vc"
+    },
+    "Flourish Ventures": {
+      "pais": "EUA",
+      "tipo": "VC",
+      "site": "https://flourishventures.com"
+    },
+    "Crescera Capital": {
+      "pais": "Brasil",
+      "tipo": "VC",
+      "site": "https://crescera.com",
+      "estagios": "Seed e série A no venture; séries B e C nos fundos de growth",
+      "setores": "Educação, saúde, serviços financeiros e tecnologia, com tese ASG no Criatec 4",
+      "ticket": "Seed e série A no Criatec 4; R$ 20 a 70 milhões nos fundos de estágio avançado",
+      "tese": "Gestora do Rio de Janeiro, antes chamada Bozano Investimentos, que atua em private equity e venture capital. No venture, aplica uma lógica de private equity: participação minoritária com assento no conselho. Faz a gestão do Criatec 4 ASG, ancorado pelo BNDES, ao lado da Triaxis."
+    },
+    "Cloud9 Capital": {
+      "pais": "Brasil",
+      "tipo": "VC",
+      "site": "https://cloud9capital.com.br"
+    },
+    "BluStone": {
+      "pais": "Brasil",
+      "tipo": "VC"
+    },
+    "Airborne Ventures": {
+      "pais": "Brasil",
+      "tipo": "VC"
+    },
+    "iFood": {
+      "pais": "Brasil",
+      "tipo": "Corporativo",
+      "site": "https://www.ifood.com.br"
+    },
+    "elea Foundation": {
+      "pais": "Suíça",
+      "tipo": "Impacto",
+      "site": "https://elea.org"
+    },
+    "Y Combinator": {
+      "pais": "EUA",
+      "tipo": "Aceleradora",
+      "site": "https://www.ycombinator.com"
+    },
+    "XP": {
+      "pais": "Brasil",
+      "tipo": "Corporativo",
+      "site": "https://www.xpi.com.br"
+    },
+    "Wintermute": {
+      "pais": "Reino Unido",
+      "tipo": "Corporativo",
+      "site": "https://www.wintermute.com"
+    },
+    "Visa": {
+      "pais": "EUA",
+      "tipo": "Corporativo",
+      "site": "https://www.visa.com"
+    },
+    "Vibra Ventures": {
+      "pais": "Brasil",
+      "tipo": "CVC"
+    },
+    "VanEck": {
+      "pais": "EUA",
+      "tipo": "Gestora",
+      "site": "https://www.vaneck.com"
+    },
+    "Valora Investimentos": {
+      "pais": "Brasil",
+      "tipo": "Gestora",
+      "site": "https://valorainvest.com.br"
+    },
+    "Valor Capital Group": {
+      "pais": "EUA",
+      "tipo": "VC",
+      "site": "https://valorcapitalgroup.com",
+      "estagios": "Série A como foco, com seed e série B; fundo Opportunity para growth",
+      "setores": "Fintech, software para empresas, cripto e IA",
+      "ticket": "US$ 500 mil a US$ 10 milhões no fundo de venture; US$ 5 a 10 milhões no Opportunity",
+      "tese": "Gestora fundada em 2011 por Clifford e Scott Sobel para ligar investidores americanos a startups brasileiras e latino-americanas. Tem cerca de US$ 1,5 bilhão sob gestão. Em 2026 passou a gerir, com a DFC, um veículo de até US$ 400 milhões para empresas de tecnologia em expansão na região."
+    },
+    "VOX Capital": {
+      "pais": "Brasil",
+      "tipo": "VC",
+      "site": "https://voxcapital.com.br"
+    },
+    "Upload Ventures": {
+      "pais": "Brasil",
+      "tipo": "VC",
+      "site": "https://uploadventures.com",
+      "estagios": "Seed e série A (early stage, hoje na 14b); séries A a C no fundo de growth (UVP)",
+      "setores": "Software B2B com potencial global",
+      "ticket": "Faixa de US$ 1 milhão a US$ 10 milhões",
+      "tese": "Nasceu em 2022 como spin-off do fundo early stage do SoftBank na América Latina. Investe em empresas B2B locais capazes de competir fora do Brasil. Em 2025 os sócios dividiram a casa em três gestoras: a 14b ficou com o early stage, a UVP com o fundo de growth ancorado pela TIM e a Upstream com uma nova estratégia."
+    },
+    "UK Sovereign AI Fund": {
+      "pais": "Reino Unido",
+      "tipo": "Governo"
+    },
+    "Tomorrow Capital": {
+      "pais": "Brasil",
+      "tipo": "VC"
+    },
+    "Tivit": {
+      "pais": "Brasil",
+      "tipo": "Corporativo",
+      "site": "https://tivit.com"
+    },
+    "The Yield Lab Latam": {
+      "pais": "América Latina",
+      "tipo": "VC",
+      "site": "https://theyieldlablatam.com"
+    },
+    "TAG Investimentos": {
+      "pais": "Brasil",
+      "tipo": "Gestora",
+      "site": "https://taginvest.com.br"
+    },
+    "T. Rowe Price": {
+      "pais": "EUA",
+      "tipo": "Gestora",
+      "site": "https://www.troweprice.com"
+    },
+    "Supera Capital": {
+      "pais": "Brasil",
+      "tipo": "VC",
+      "site": "https://superacapital.com.br"
+    },
+    "Sunna Ventures": {
+      "pais": "Brasil",
+      "tipo": "VC"
+    },
+    "Speedinvest": {
+      "pais": "Áustria",
+      "tipo": "VC",
+      "site": "https://www.speedinvest.com"
+    },
+    "Sororitê": {
+      "pais": "Brasil",
+      "tipo": "Anjo",
+      "site": "https://sororite.com.br"
+    },
+    "Smart Money Ventures": {
+      "pais": "Brasil",
+      "tipo": "VC",
+      "site": "https://smartmoneyventures.com.br"
+    },
+    "Sequoia Capital": {
+      "pais": "EUA",
+      "tipo": "VC",
+      "site": "https://www.sequoiacap.com"
+    },
+    "Seeders Ventures": {
+      "pais": "Brasil",
+      "tipo": "VC"
+    },
+    "Savia Ventures": {
+      "pais": "Brasil",
+      "tipo": "VC"
+    },
+    "STAMINA Ventures": {
+      "pais": "Brasil",
+      "tipo": "VC"
+    },
+    "SRM Ventures": {
+      "pais": "Brasil",
+      "tipo": "VC",
+      "site": "https://srmasset.com"
+    },
+    "SP Ventures": {
+      "pais": "Brasil",
+      "tipo": "VC",
+      "site": "https://spventures.com.br"
+    },
+    "Row Capital": {
+      "pais": "EUA",
+      "tipo": "VC"
+    },
+    "Ribbit Capital": {
+      "pais": "EUA",
+      "tipo": "VC",
+      "site": "https://ribbitcap.com"
+    },
+    "Rebel Fund": {
+      "pais": "EUA",
+      "tipo": "VC",
+      "site": "https://rebelfund.vc"
+    },
+    "Rabobank": {
+      "pais": "Holanda",
+      "tipo": "Banco",
+      "site": "https://www.rabobank.com"
+    },
+    "RBR": {
+      "pais": "Brasil",
+      "tipo": "Gestora",
+      "site": "https://rbrasset.com.br"
+    },
+    "Quona Capital": {
+      "pais": "EUA",
+      "tipo": "VC",
+      "site": "https://quona.com"
+    },
+    "Patria Investimentos": {
+      "pais": "Brasil",
+      "tipo": "Gestora",
+      "site": "https://www.patria.com"
+    },
+    "Primus Ventures": {
+      "pais": "Brasil",
+      "tipo": "VC",
+      "site": "https://primus.vc"
+    },
+    "Premji Invest": {
+      "pais": "Índia",
+      "tipo": "Gestora",
+      "site": "https://premjiinvest.com"
+    },
+    "Plug and Play": {
+      "pais": "EUA",
+      "tipo": "Aceleradora",
+      "site": "https://www.plugandplaytechcenter.com"
+    },
+    "Pantera Capital": {
+      "pais": "EUA",
+      "tipo": "VC",
+      "site": "https://panteracapital.com"
+    },
+    "Opus Investimentos": {
+      "pais": "Brasil",
+      "tipo": "Gestora",
+      "site": "https://opusinvestimentos.com.br"
+    },
+    "ORIX": {
+      "pais": "Japão",
+      "tipo": "Corporativo",
+      "site": "https://www.orix.co.jp"
+    },
+    "Northzone": {
+      "pais": "Reino Unido",
+      "tipo": "VC",
+      "site": "https://northzone.com"
+    },
+    "Nasdaq": {
+      "pais": "EUA",
+      "tipo": "Corporativo",
+      "site": "https://www.nasdaq.com"
+    },
+    "NVentures": {
+      "pais": "EUA",
+      "tipo": "CVC",
+      "site": "https://www.nvidia.com"
+    },
+    "NEA": {
+      "pais": "EUA",
+      "tipo": "VC",
+      "site": "https://www.nea.com"
+    },
+    "Morgan Stanley": {
+      "pais": "EUA",
+      "tipo": "Banco",
+      "site": "https://www.morganstanley.com"
+    },
+    "Matrix Partners": {
+      "pais": "EUA",
+      "tipo": "VC",
+      "site": "https://www.matrixpartners.com"
+    },
+    "March Capital": {
+      "pais": "EUA",
+      "tipo": "VC",
+      "site": "https://marchcp.com"
+    },
+    "Macquarie": {
+      "pais": "Austrália",
+      "tipo": "Banco",
+      "site": "https://www.macquarie.com"
+    },
+    "M&G Catalyst": {
+      "pais": "Reino Unido",
+      "tipo": "Gestora",
+      "site": "https://www.mandg.com"
+    },
+    "Lightspeed Faction": {
+      "pais": "EUA",
+      "tipo": "VC",
+      "site": "https://lsfaction.com"
+    },
+    "Grupo Leste": {
+      "pais": "Brasil",
+      "tipo": "Gestora",
+      "site": "https://leste.com"
+    },
+    "Lakestar": {
+      "pais": "Suíça",
+      "tipo": "VC",
+      "site": "https://www.lakestar.com"
+    },
+    "Koinz": {
+      "pais": "Brasil",
+      "tipo": "VC"
+    },
+    "Kfund": {
+      "pais": "Espanha",
+      "tipo": "VC",
+      "site": "https://www.kfund.vc"
+    },
+    "Jump Capital": {
+      "pais": "EUA",
+      "tipo": "VC",
+      "site": "https://jumpcap.com"
+    },
+    "Itaú Ventures": {
+      "pais": "Brasil",
+      "tipo": "CVC",
+      "site": "https://www.itau.com.br"
+    },
+    "Insi Ventures": {
+      "pais": "Brasil",
+      "tipo": "CVC"
+    },
+    "Indicator Capital": {
+      "pais": "Brasil",
+      "tipo": "VC",
+      "site": "https://indicator.capital",
+      "estagios": "Early stage, principalmente série A",
+      "setores": "Internet das Coisas (IoT) e conectividade: agro, saúde, indústria 4.0 e cidades inteligentes",
+      "ticket": "R$ 10 a 15 milhões por empresa, com reserva para follow-on",
+      "tese": "Fundada em 2014, é a maior gestora latino-americana especializada em IoT. O segundo fundo, de R$ 333 milhões, tem como âncoras o BNDES e a Qualcomm Ventures e faz parte do Plano Nacional de Internet das Coisas. Procura startups com tese validada e perto de faturar R$ 200 mil por mês."
+    },
+    "Ignia VC": {
+      "pais": "México",
+      "tipo": "VC",
+      "site": "https://ignia.mx"
+    },
+    "IVP": {
+      "pais": "EUA",
+      "tipo": "VC",
+      "site": "https://www.ivp.com"
+    },
+    "Gupy": {
+      "pais": "Brasil",
+      "tipo": "Corporativo",
+      "site": "https://www.gupy.io"
+    },
+    "Grão VC": {
+      "pais": "Brasil",
+      "tipo": "VC"
+    },
+    "Greyhound Capital": {
+      "pais": "Reino Unido",
+      "tipo": "VC",
+      "site": "https://greyhound.capital"
+    },
+    "Goldman Sachs": {
+      "pais": "EUA",
+      "tipo": "Banco",
+      "site": "https://www.goldmansachs.com"
+    },
+    "Globo Ventures": {
+      "pais": "Brasil",
+      "tipo": "CVC",
+      "site": "https://globo.com"
+    },
+    "Georgian": {
+      "pais": "Canadá",
+      "tipo": "VC",
+      "site": "https://georgian.io"
+    },
+    "GVAngels": {
+      "pais": "Brasil",
+      "tipo": "Anjo",
+      "site": "https://gvangels.com.br"
+    },
+    "GR8 Ventures": {
+      "pais": "Brasil",
+      "tipo": "VC"
+    },
+    "GIC": {
+      "pais": "Singapura",
+      "tipo": "Fundo soberano",
+      "site": "https://www.gic.com.sg"
+    },
+    "Funses": {
+      "pais": "Brasil",
+      "tipo": "VC"
+    },
+    "Fapesp": {
+      "pais": "Brasil",
+      "tipo": "Governo",
+      "site": "https://fapesp.br"
+    },
+    "EqSeed": {
+      "pais": "Brasil",
+      "tipo": "Anjo",
+      "site": "https://eqseed.com"
+    },
+    "Eclipse": {
+      "pais": "EUA",
+      "tipo": "VC",
+      "site": "https://eclipse.vc"
+    },
+    "EXT Capital": {
+      "pais": "Brasil",
+      "tipo": "Gestora",
+      "site": "https://extcapital.com.br"
+    },
+    "Dragonfly": {
+      "pais": "EUA",
+      "tipo": "VC",
+      "site": "https://www.dragonfly.xyz"
+    },
+    "Diffusion": {
+      "pais": "EUA",
+      "tipo": "VC"
+    },
+    "DST Global": {
+      "pais": "Rússia",
+      "tipo": "VC"
+    },
+    "DNA Capital": {
+      "pais": "Brasil",
+      "tipo": "Gestora",
+      "site": "https://dnacapital.com.br"
+    },
+    "DEG": {
+      "pais": "Alemanha",
+      "tipo": "Governo",
+      "site": "https://www.deginvest.de"
+    },
+    "DCG": {
+      "pais": "EUA",
+      "tipo": "VC",
+      "site": "https://dcg.co"
+    },
+    "Crivo Ventures": {
+      "pais": "Brasil",
+      "tipo": "VC"
+    },
+    "Copel Ventures": {
+      "pais": "Brasil",
+      "tipo": "CVC"
+    },
+    "Colorado Ventures": {
+      "pais": "Brasil",
+      "tipo": "VC"
+    },
+    "CoinFund": {
+      "pais": "EUA",
+      "tipo": "VC",
+      "site": "https://coinfund.io"
+    },
+    "Clearlake": {
+      "pais": "EUA",
+      "tipo": "PE",
+      "site": "https://clearlake.com"
+    },
+    "Cathay Latam": {
+      "pais": "América Latina",
+      "tipo": "VC"
+    },
+    "CapitalG": {
+      "pais": "EUA",
+      "tipo": "CVC",
+      "site": "https://capitalg.com"
+    },
+    "CNH": {
+      "pais": "Reino Unido",
+      "tipo": "Corporativo",
+      "site": "https://www.cnh.com"
+    },
+    "BridgeOne": {
+      "pais": "Brasil",
+      "tipo": "Gestora"
+    },
+    "Brazil Venture Capital": {
+      "pais": "Brasil",
+      "tipo": "VC"
+    },
+    "Bradesco Venture Capital": {
+      "pais": "Brasil",
+      "tipo": "CVC",
+      "site": "https://banco.bradesco"
+    },
+    "Bpifrance": {
+      "pais": "França",
+      "tipo": "Governo",
+      "site": "https://www.bpifrance.fr"
+    },
+    "Blockchain Capital": {
+      "pais": "EUA",
+      "tipo": "VC",
+      "site": "https://blockchain.capital"
+    },
+    "BVC Latam": {
+      "pais": "Brasil",
+      "tipo": "VC"
+    },
+    "BDev Ventures": {
+      "pais": "EUA",
+      "tipo": "VC"
+    },
+    "BB Impacto": {
+      "pais": "Brasil",
+      "tipo": "CVC"
+    },
+    "Axcell": {
+      "pais": "Brasil",
+      "tipo": "Aceleradora"
+    },
+    "Augme Capital": {
+      "pais": "Brasil",
+      "tipo": "Gestora",
+      "site": "https://augmecapital.com.br"
+    },
+    "Atvos": {
+      "pais": "Brasil",
+      "tipo": "Corporativo",
+      "site": "https://atvos.com"
+    },
+    "Atlântico": {
+      "pais": "Brasil",
+      "tipo": "VC",
+      "site": "https://atlantico.vc"
+    },
+    "Arx Investimentos": {
+      "pais": "Brasil",
+      "tipo": "Gestora",
+      "site": "https://arxinvestimentos.com.br"
+    },
+    "Amador Capital": {
+      "pais": "Brasil",
+      "tipo": "VC"
+    },
+    "Alter Global": {
+      "pais": "EUA",
+      "tipo": "VC",
+      "site": "https://alter.global"
+    },
+    "Agroven": {
+      "pais": "Brasil",
+      "tipo": "VC"
+    },
+    "Afya": {
+      "pais": "Brasil",
+      "tipo": "Corporativo",
+      "site": "https://afya.com.br"
+    },
+    "Acton Capital": {
+      "pais": "Alemanha",
+      "tipo": "VC",
+      "site": "https://www.actoncapital.com"
+    },
+    "Activant": {
+      "pais": "EUA",
+      "tipo": "VC",
+      "site": "https://activantcapital.com"
+    },
+    "Accion Ventures": {
+      "pais": "EUA",
+      "tipo": "VC",
+      "site": "https://www.accion.org"
+    },
+    "Abstract Ventures": {
+      "pais": "EUA",
+      "tipo": "VC",
+      "site": "https://abstractvc.com"
+    },
+    "AMD Ventures": {
+      "pais": "EUA",
+      "tipo": "CVC",
+      "site": "https://www.amd.com"
+    },
+    "ACE Founders": {
+      "pais": "Brasil",
+      "tipo": "Aceleradora",
+      "site": "https://acestartups.com.br"
+    },
+    "ABSeed Ventures": {
+      "pais": "Brasil",
+      "tipo": "VC",
+      "site": "https://abseed.vc"
+    },
+    "468 Capital": {
+      "pais": "Alemanha",
+      "tipo": "VC",
+      "site": "https://468cap.com"
+    },
+    "1confirmation": {
+      "pais": "EUA",
+      "tipo": "VC",
+      "site": "https://1confirmation.com"
+    },
+    "17Sigma": {
+      "pais": "Brasil",
+      "tipo": "VC"
+    },
+    "Honey Island by 4UM": {
+      "pais": "Brasil",
+      "tipo": "VC"
+    },
+    "Nascent": {
+      "pais": "EUA",
+      "tipo": "VC"
+    },
+    "Fiemg Anjos": {
+      "pais": "Brasil",
+      "tipo": "Anjo"
+    },
+    "HotelInvest": {
+      "pais": "Brasil",
+      "tipo": "Corporativo"
+    },
+    "Kiara Ventures": {
+      "pais": "Brasil",
+      "tipo": "VC"
+    },
+    "Hypersphere": {
+      "pais": "EUA",
+      "tipo": "VC"
+    },
+    "Kittyhawk": {
+      "pais": "EUA",
+      "tipo": "VC"
+    },
+    "Legend Capital": {
+      "pais": "China",
+      "tipo": "VC"
+    },
+    "Mercurial Atlantic Investments": {
+      "pais": "Brasil",
+      "tipo": "Gestora"
+    },
+    "Grupo OSPA": {
+      "pais": "Brasil",
+      "tipo": "Corporativo"
+    },
+    "Honeystone": {
+      "pais": "Brasil",
+      "tipo": "VC"
+    },
+    "Morro Ventures": {
+      "pais": "Brasil",
+      "tipo": "VC"
+    },
+    "Lince Capital": {
+      "pais": "Brasil",
+      "tipo": "VC"
+    },
+    "Criabiz Ventures": {
+      "pais": "Brasil",
+      "tipo": "VC"
+    },
+    "Cedrus Capital": {
+      "pais": "Brasil",
+      "tipo": "VC"
+    },
+    "JoinVC": {
+      "pais": "Brasil",
+      "tipo": "VC"
+    },
+    "IC Ventures": {
+      "pais": "Brasil",
+      "tipo": "VC"
+    },
+    "Kazea": {
+      "pais": "Brasil",
+      "tipo": "VC"
+    },
+    "Paxos": {
+      "pais": "EUA",
+      "tipo": "Corporativo",
+      "site": "https://paxos.com"
+    },
+    "Explorer Investments": {
+      "pais": "Portugal",
+      "tipo": "Gestora",
+      "site": "https://explorerinvestments.pt"
+    },
+    "Sthorm": {
+      "pais": "Brasil",
+      "tipo": "VC"
+    },
+    "Fundo GovTech": {
+      "pais": "Brasil",
+      "tipo": "VC"
+    },
+    "Spice Ventures": {
+      "pais": "Brasil",
+      "tipo": "VC"
+    },
+    "Smart Money": {
+      "pais": "Brasil",
+      "tipo": "VC"
+    },
+    "Floating Point": {
+      "pais": "EUA",
+      "tipo": "VC"
+    },
+    "Preface Ventures": {
+      "pais": "EUA",
+      "tipo": "VC"
+    },
+    "Palm Drive Capital": {
+      "pais": "EUA",
+      "tipo": "VC"
+    },
+    "Planet First Partners": {
+      "pais": "Reino Unido",
+      "tipo": "VC"
+    },
+    "Lazard Elaia Capital": {
+      "pais": "França",
+      "tipo": "VC"
+    },
+    "Maven 11": {
+      "pais": "Holanda",
+      "tipo": "VC"
+    },
+    "Mission Street Capital": {
+      "pais": "EUA",
+      "tipo": "VC"
+    },
+    "Jefferson River Capital": {
+      "pais": "EUA",
+      "tipo": "VC"
+    },
+    "Fulcrum Equity Partners": {
+      "pais": "EUA",
+      "tipo": "VC"
+    },
+    "Fluent Ventures": {
+      "pais": "EUA",
+      "tipo": "VC"
+    },
+    "First Check Ventures": {
+      "pais": "EUA",
+      "tipo": "VC"
+    },
+    "Dunnhumby Ventures": {
+      "pais": "Reino Unido",
+      "tipo": "CVC"
+    },
+    "DYDX Capital": {
+      "pais": "EUA",
+      "tipo": "VC"
+    },
+    "AcNext Capital": {
+      "pais": "Brasil",
+      "tipo": "VC"
+    },
+    "Prelude": {
+      "pais": "EUA",
+      "tipo": "VC"
+    },
+    "Rosey Ventures": {
+      "pais": "Brasil",
+      "tipo": "VC"
+    },
+    "Rethink": {
+      "pais": "Brasil",
+      "tipo": "VC"
+    },
+    "Nameless": {
+      "pais": "EUA",
+      "tipo": "VC"
+    },
+    "Neer Ventures": {
+      "pais": "Brasil",
+      "tipo": "VC"
+    },
+    "Lyrical Partners": {
+      "pais": "EUA",
+      "tipo": "VC"
+    },
+    "Taisu": {
+      "pais": "Brasil",
+      "tipo": "VC"
+    },
+    "Tanssi": {
+      "pais": "Espanha",
+      "tipo": "Corporativo"
+    },
+    "TVG": {
+      "pais": "Brasil",
+      "tipo": "VC"
+    },
+    "Coins": {
+      "pais": "Brasil",
+      "tipo": "Corporativo"
+    },
+    "Blast": {
+      "pais": "Brasil",
+      "tipo": "VC"
+    },
+    "BFF": {
+      "pais": "Brasil",
+      "tipo": "VC"
+    },
+    "Nestal": {
+      "pais": "Brasil",
+      "tipo": "VC"
+    },
+    "Battery Ventures": {
+      "pais": "EUA",
+      "tipo": "VC",
+      "site": "https://www.battery.com"
+    },
+    "Spectra Investimentos": {
+      "pais": "Brasil",
+      "tipo": "VC"
+    },
+    "GS1 Ventures": {
+      "pais": "Brasil",
+      "tipo": "CVC"
+    },
+    "Thomson Reuters Ventures": {
+      "pais": "EUA",
+      "tipo": "CVC"
+    },
+    "Raio Capital": {
+      "pais": "Brasil",
+      "tipo": "VC"
+    },
+    "Comunitá (Sicredi)": {
+      "pais": "Brasil",
+      "tipo": "CVC"
+    },
+    "ACATE Invest": {
+      "pais": "Brasil",
+      "tipo": "Anjo"
+    },
+    "Ventiur": {
+      "pais": "Brasil",
+      "tipo": "VC"
+    },
+    "SVN": {
+      "pais": "Brasil",
+      "tipo": "Corporativo"
+    },
+    "Entrypoint": {
+      "pais": "Brasil",
+      "tipo": "VC"
+    },
+    "WOW Aceleradora": {
+      "pais": "Brasil",
+      "tipo": "Aceleradora",
+      "site": "https://wow.ac"
+    },
+    "Loccus": {
+      "pais": "Brasil",
+      "tipo": "Corporativo"
+    },
+    "G4": {
+      "pais": "Brasil",
+      "tipo": "Corporativo",
+      "site": "https://g4educacao.com"
+    },
+    "Potencia Ventures": {
+      "pais": "Brasil",
+      "tipo": "VC"
+    },
+    "IFC": {
+      "pais": "EUA",
+      "tipo": "Multilateral",
+      "site": "https://www.ifc.org"
+    },
+    "Pear VC": {
+      "pais": "EUA",
+      "tipo": "VC",
+      "site": "https://pear.vc"
+    },
+    "Citrino Ventures": {
+      "tipo": "CVC",
+      "pais": "Brasil"
+    },
+    "Grupo Gaia": {
+      "tipo": "Corporativo",
+      "pais": "Brasil"
+    },
+    "Vellore Ventures": {
+      "tipo": "VC",
+      "pais": "Brasil"
+    },
+    "Asterismus Capital": {
+      "tipo": "VC",
+      "pais": "EUA"
+    },
+    "Simma Capital": {
+      "tipo": "VC",
+      "pais": "Brasil"
+    },
+    "4Equity Media Ventures": {
+      "tipo": "CVC",
+      "pais": "Brasil"
+    },
+    "ThornTree Capital Partners": {
+      "tipo": "VC",
+      "pais": "EUA"
+    },
+    "B Venture Capital": {
+      "tipo": "VC",
+      "pais": "Brasil"
+    },
+    "Lightrock": {
+      "tipo": "PE",
+      "pais": "Reino Unido"
+    },
+    "Munich Re Ventures": {
+      "tipo": "CVC",
+      "pais": "Alemanha"
+    },
+    "Scale-Up Ventures": {
+      "tipo": "VC",
+      "pais": "Brasil"
+    },
+    "Carpa": {
+      "tipo": "VC",
+      "pais": "Brasil"
+    },
+    "Allievo Capital": {
+      "tipo": "VC",
+      "pais": "Brasil"
+    },
+    "QED Investors": {
+      "tipo": "VC",
+      "pais": "EUA"
+    },
+    "iDEXO": {
+      "tipo": "VC",
+      "pais": "Brasil"
+    },
+    "Costanoa": {
+      "tipo": "VC",
+      "pais": "EUA"
+    },
+    "Gaingels": {
+      "tipo": "VC",
+      "pais": "EUA"
+    },
+    "The Legal Tech Fund": {
+      "tipo": "VC",
+      "pais": "EUA"
+    },
+    "CME Ventures": {
+      "tipo": "CVC",
+      "pais": "EUA"
+    },
+    "SLC Ventures": {
+      "tipo": "CVC",
+      "pais": "Brasil"
+    },
+    "Moriah Asset": {
+      "tipo": "Gestora",
+      "pais": "Brasil"
+    },
+    "Advent International": {
+      "tipo": "PE",
+      "pais": "EUA"
+    },
+    "Balderton Capital": {
+      "tipo": "VC",
+      "pais": "Reino Unido"
+    },
+    "Better Tomorrow Ventures": {
+      "tipo": "VC",
+      "pais": "EUA"
+    },
+    "Presight": {
+      "tipo": "VC",
+      "pais": "EUA"
+    },
+    "Magma Partners": {
+      "tipo": "VC",
+      "pais": "Chile"
+    },
+    "Rally Cap Ventures": {
+      "tipo": "VC",
+      "pais": "EUA"
+    },
+    "Graphene Ventures": {
+      "tipo": "VC",
+      "pais": "EUA"
+    },
+    "BNDES (Novo Fundo Clima)": {
+      "tipo": "Governo",
+      "pais": "Brasil"
+    },
+    "Tidemark": {
+      "tipo": "VC",
+      "pais": "EUA"
+    },
+    "General Atlantic": {
+      "tipo": "PE",
+      "pais": "EUA"
+    },
+    "OutField": {
+      "tipo": "VC",
+      "pais": "Brasil"
+    },
+    "Harvard Angels": {
+      "tipo": "Anjo",
+      "pais": "Brasil"
+    },
+    "Partners Group": {
+      "tipo": "PE",
+      "pais": "Suíça"
+    },
+    "Bewater": {
+      "tipo": "VC",
+      "pais": "Brasil"
+    },
+    "PayPal Ventures": {
+      "tipo": "CVC",
+      "pais": "EUA"
+    },
+    "NFX": {
+      "tipo": "VC",
+      "pais": "EUA"
+    },
+    "Constellation Software": {
+      "tipo": "Corporativo",
+      "pais": "Canadá"
+    },
+    "Databricks Ventures": {
+      "tipo": "CVC",
+      "pais": "EUA"
+    },
+    "Four Rivers": {
+      "tipo": "VC",
+      "pais": "EUA"
+    },
+    "Astella": {
+      "tipo": "VC",
+      "pais": "Brasil",
+      "estagios": "Pré-seed a série A",
+      "setores": "Software B2B (SaaS), marketplaces e IA",
+      "ticket": "US$ 3 a 4 milhões no seed e US$ 5 a 7 milhões na série A (sexto fundo)",
+      "site": "https://www.astella.com.br/",
+      "tese": "Uma das gestoras mais antigas do país, fundada em 2008. Investe em tecnologia em estágio inicial, com foco principal em SaaS, e tem no portfólio casos como RD Station e Omie. Prepara o sexto fundo com a mesma tese e mais peso para empresas que usam IA."
+    },
+    "Biotope": {
+      "tipo": "Aceleradora",
+      "pais": "Bélgica"
+    },
+    "F-Prime": {
+      "tipo": "VC",
+      "pais": "EUA"
+    },
+    "1Sharpe Ventures": {
+      "tipo": "VC",
+      "pais": "EUA"
+    },
+    "OIF Ventures": {
+      "tipo": "VC",
+      "pais": "Brasil"
+    },
+    "Sun Hung Kai & Co": {
+      "tipo": "Gestora",
+      "pais": "Hong Kong"
+    },
+    "Salesforce Ventures": {
+      "tipo": "CVC",
+      "pais": "EUA"
+    },
+    "BB Ventures": {
+      "tipo": "CVC",
+      "pais": "Brasil"
+    },
+    "Founder Collective": {
+      "tipo": "VC",
+      "pais": "EUA"
+    },
+    "Itaú Unibanco": {
+      "tipo": "Banco",
+      "pais": "Brasil"
+    },
+    "CMT Digital": {
+      "tipo": "VC",
+      "pais": "EUA"
+    },
+    "Escala Capital": {
+      "tipo": "VC",
+      "pais": "Brasil"
+    },
+    "Bitso": {
+      "tipo": "Corporativo",
+      "pais": "México"
+    },
+    "Nomad": {
+      "tipo": "Corporativo",
+      "pais": "Brasil"
+    },
+    "Framework Ventures": {
+      "tipo": "VC",
+      "pais": "EUA"
+    },
+    "Picus Capital": {
+      "tipo": "VC",
+      "pais": "Alemanha"
+    },
+    "Vintage Investimentos": {
+      "tipo": "Gestora",
+      "pais": "Brasil"
+    },
+    "IRB(Re)": {
+      "tipo": "CVC",
+      "pais": "Brasil"
+    },
+    "Ecosystem Integrity Fund": {
+      "tipo": "VC",
+      "pais": "EUA"
+    },
+    "Qualcomm Ventures": {
+      "tipo": "CVC",
+      "pais": "EUA"
+    },
+    "Construct Capital": {
+      "tipo": "VC",
+      "pais": "EUA"
+    },
+    "Maniv Mobility": {
+      "tipo": "VC",
+      "pais": "Israel"
+    },
+    "IDB Lab": {
+      "tipo": "Multilateral",
+      "pais": "EUA"
+    },
+    "TMT Investments": {
+      "tipo": "VC",
+      "pais": "Reino Unido"
+    },
+    "AngelsDeck": {
+      "tipo": "Anjo",
+      "pais": "Brasil"
+    },
+    "ParaFi Capital": {
+      "tipo": "VC",
+      "pais": "EUA"
+    },
+    "Polígono Capital": {
+      "tipo": "Gestora",
+      "pais": "Brasil"
+    },
+    "Arara Seed": {
+      "tipo": "VC",
+      "pais": "Brasil"
+    },
+    "Warburg Pincus": {
+      "tipo": "PE",
+      "pais": "EUA"
+    },
+    "Bicycle Capital": {
+      "tipo": "VC",
+      "pais": "Brasil"
+    },
+    "Andbank": {
+      "tipo": "Banco",
+      "pais": "Andorra"
+    },
+    "Zenda": {
+      "tipo": "VC",
+      "pais": "Brasil"
+    },
+    "Enseada": {
+      "tipo": "Family office",
+      "pais": "Brasil"
+    },
+    "Reserva Investments": {
+      "tipo": "VC",
+      "pais": "Brasil"
+    },
+    "Endeavor Brasil": {
+      "tipo": "Aceleradora",
+      "pais": "Brasil"
+    },
+    "Verve": {
+      "tipo": "VC",
+      "pais": "Brasil"
+    },
+    "Randon Ventures": {
+      "tipo": "CVC",
+      "pais": "Brasil"
+    },
+    "Polaris Investimentos": {
+      "tipo": "Gestora",
+      "pais": "Brasil"
+    },
+    "Urca Angels": {
+      "tipo": "Anjo",
+      "pais": "Brasil"
+    },
+    "Westwood Capital": {
+      "tipo": "VC",
+      "pais": "Brasil"
+    },
+    "Hiker Ventures": {
+      "tipo": "VC",
+      "pais": "Brasil"
+    },
+    "YvY Capital": {
+      "tipo": "Gestora",
+      "pais": "Brasil"
+    },
+    "Rise Ventures": {
+      "tipo": "VC",
+      "pais": "Brasil"
+    },
+    "Irongrey": {
+      "tipo": "VC",
+      "pais": "EUA"
+    },
+    "Wayra Brasil": {
+      "tipo": "CVC",
+      "pais": "Brasil"
+    },
+    "AXA IM Alts": {
+      "tipo": "Gestora",
+      "pais": "França"
+    },
+    "Crestone": {
+      "tipo": "VC",
+      "pais": "Brasil"
+    },
+    "ARC Capital": {
+      "tipo": "Gestora",
+      "pais": "Brasil"
+    },
+    "Altitude Ventures": {
+      "tipo": "VC",
+      "pais": "Brasil"
+    },
+    "Niu Ventures": {
+      "tipo": "VC",
+      "pais": "Brasil"
+    },
+    "Seedstars": {
+      "tipo": "VC",
+      "pais": "Suíça"
+    },
+    "Exit North Ventures": {
+      "tipo": "VC",
+      "pais": "Brasil"
+    },
+    "Village Global": {
+      "tipo": "VC",
+      "pais": "EUA"
+    },
+    "Worldbuild.vc": {
+      "tipo": "VC",
+      "pais": "EUA"
+    },
+    "Betaworks": {
+      "tipo": "VC",
+      "pais": "EUA"
+    },
+    "Terracotta Ventures": {
+      "tipo": "VC",
+      "pais": "Brasil"
+    },
+    "Potato Valley Ventures": {
+      "tipo": "VC",
+      "pais": "Brasil"
+    },
+    "FEBA Capital": {
+      "tipo": "VC",
+      "pais": "Brasil"
+    },
+    "Aggir Ventures": {
+      "tipo": "VC",
+      "pais": "Brasil"
+    },
+    "Bessemer Venture Partners": {
+      "tipo": "VC",
+      "pais": "EUA"
+    },
+    "QuantumLight": {
+      "tipo": "VC",
+      "pais": "Reino Unido"
+    },
+    "Newtopia": {
+      "tipo": "VC",
+      "pais": "Brasil"
+    }
   }
- }
 }
