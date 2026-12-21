@@ -15,7 +15,7 @@ na_pratica: "A Zeno saiu por cerca de 10 vezes a receita recorrente, com um ter�
 imagem: /static/img/drops/2026-12-21-zeno-wolters.jpg
 credito_imagem: "Foto: Divulgação/Zeno"
 ---
-A Wolters Kluwer, grupo holandês de informação e software para profissionais, comprou a Zeno, startup de inteligência artificial jurídica de Roterdã, por até € 30 milhões, segundo [comunicado da empresa](https://www.wolterskluwer.com/en/news/wolters-kluwer-acquires-dutch-legal-ai-provider-zeno). O negócio foi assinado e concluído na sexta-feira (18). Do total, € 20 milhões foram pagos à vista e o restante depende do cumprimento de metas.
+A [Wolters Kluwer](https://www.wolterskluwer.com), grupo holandês de informação e software para profissionais, comprou a [Zeno](https://zeno.law), startup de inteligência artificial jurídica de Roterdã, por até € 30 milhões, segundo [comunicado da empresa](https://www.wolterskluwer.com/en/news/wolters-kluwer-acquires-dutch-legal-ai-provider-zeno). O negócio foi assinado e concluído na sexta-feira (18). Do total, € 20 milhões foram pagos à vista e o restante depende do cumprimento de metas.
 
 A Zeno atende mais de 200 escritórios de advocacia na Holanda e deve fechar 2026 com mais de € 3 milhões de receita recorrente anual. Os 34 funcionários vão formar uma nova unidade, chamada Labs, que trabalhará com o Libra, o espaço de trabalho jurídico com IA da Wolters Kluwer.
 

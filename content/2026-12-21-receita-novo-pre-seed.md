@@ -13,11 +13,11 @@ imagem: /static/img/drops/2026-12-21-receita-novo-pre-seed.jpg
 credito_imagem: "Imagem: StartupDrops (gerada por IA)"
 posicao: lateral-2
 ---
-Todo fim de ano, a Andreessen Horowitz, uma das maiores gestoras de venture capital do mundo, publica as "grandes ideias" dos seus sócios para o ano seguinte. Na segunda parte da edição de 2027, publicada no dia 16, um dos capítulos é dedicado ao que a gestora chama de nova classe de fundadores, e uma frase resume a tese: receita é o novo pré-seed. Vale lembrar que a a16z investe nesses estágios e é, portanto, parte interessada no que prevê.
+Todo fim de ano, a [Andreessen Horowitz](https://a16z.com), uma das maiores gestoras de venture capital do mundo, publica as "grandes ideias" dos seus sócios para o ano seguinte. Na segunda parte da edição de 2027, publicada no dia 16, um dos capítulos é dedicado ao que a gestora chama de nova classe de fundadores, e uma frase resume a tese: receita é o novo pré-seed. Vale lembrar que a a16z investe nesses estágios e é, portanto, parte interessada no que prevê.
 
 ## O que a a16z diz
 
-Segundo Jacqueline Young, da equipe do Speedrun, o programa de aceleração da gestora, a rodada seed sem receita está desaparecendo, e 2027 deve ser o ano da virada. Mesmo as empresas de IA de nível médio que a a16z encontra já chegam à captação com clientes pagantes.
+Segundo Jacqueline Young, da equipe do [Speedrun](https://speedrun.a16z.com), o programa de aceleração da gestora, a rodada seed sem receita está desaparecendo, e 2027 deve ser o ano da virada. Mesmo as empresas de IA de nível médio que a a16z encontra já chegam à captação com clientes pagantes.
 
 Na leitura da gestora, isso mudou a natureza da rodada. O seed virou um estágio em que a empresa é avaliada pela receita, e não mais pelo time e pela ideia. O dinheiro antes da receita ficou com investidores-anjo, aceleradoras como o próprio Speedrun e créditos de computação oferecidos pelas grandes empresas de nuvem e de IA.
 

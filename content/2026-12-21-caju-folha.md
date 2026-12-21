@@ -15,7 +15,7 @@ imagem: /static/img/drops/2026-12-21-caju-folha.jpg
 credito_imagem: "Foto: Divulgação/Caju"
 posicao: manchete
 ---
-A Caju, vendida ao iFood Benefícios em outubro, está testando com alguns clientes um software próprio de folha de pagamento e estuda oferecer crédito consignado privado, segundo entrevista do CEO Eduardo Del Giglio à [Exame](https://exame.com/negocios/empresa-de-vale-refeicao-vendida-ao-ifood-movimenta-r-20-bilhoes-por-ano-e-agora-mira-seu-salario/).
+A [Caju](https://www.caju.com.br), vendida ao [iFood Benefícios](https://www.ifood.com.br) em outubro, está testando com alguns clientes um software próprio de folha de pagamento e estuda oferecer crédito consignado privado, segundo entrevista do CEO Eduardo Del Giglio à [Exame](https://exame.com/negocios/empresa-de-vale-refeicao-vendida-ao-ifood-movimenta-r-20-bilhoes-por-ano-e-agora-mira-seu-salario/).
 
 A ideia é que, numa etapa seguinte, as empresas possam pagar salários pela plataforma, mas o executivo diz que isso ainda vai levar tempo. A Caju já oferece uma conta para o trabalhador receber reembolsos e bônus, que poderia ser ligada à folha. No consignado, o plano é usar dados de RH, como salário, tempo de casa e demissões, para precificar o risco melhor do que um banco.
 

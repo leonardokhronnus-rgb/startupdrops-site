@@ -16,7 +16,7 @@ credito_imagem: "Imagem: StartupDrops (gerada por IA)"
 ---
 Dados da carteira de fundos da Universidade da Califórnia, com posição em 30 de junho, mostram que poucos gestores de venture capital estão batendo a bolsa americana, segundo reportagem do TechCrunch resumida pela [GazeWire](https://gazewire.com/economy/capital-markets/sequoia-s-returns-hold-up-in-uc-data-most-peer-funds-lag-the-index).
 
-Os fundos de estágio inicial da Sequoia são a exceção. Cada dólar que a universidade colocou no US Venture XVI, de 2018, vale hoje US$ 5,70, e o US Venture XVII, de 2020, vale US$ 3,84, um retorno de 38,3% ao ano já descontadas as taxas. Os fundos de growth da gestora foram pior: o de 2018 está em 1,81 vez o capital, e o de 2020, em 1,38 vez.
+Os fundos de estágio inicial da [Sequoia](https://www.sequoiacap.com) são a exceção. Cada dólar que a universidade colocou no US Venture XVI, de 2018, vale hoje US$ 5,70, e o US Venture XVII, de 2020, vale US$ 3,84, um retorno de 38,3% ao ano já descontadas as taxas. Os fundos de growth da gestora foram pior: o de 2018 está em 1,81 vez o capital, e o de 2020, em 1,38 vez.
 
 O fundo mediano das safras de 2019, 2020 e 2021 da carteira, somando venture, growth e buyout, rende de 6,3% a 9,8% ao ano até agora. No mesmo período, o S&P 500, com dividendos reinvestidos, rendeu cerca de 14% a 15% ao ano. As diferenças entre fundos de uma mesma gestora também são grandes: o quinto fundo da GGV, de 2014, devolveu US$ 6,19 por dólar, enquanto o de 2019 está em US$ 1,02.
 

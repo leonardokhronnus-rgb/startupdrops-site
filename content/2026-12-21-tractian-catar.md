@@ -19,9 +19,9 @@ na_pratica: "Fundo soberano não entra só pelo retorno: entra pela porta que ab
 imagem: /static/img/drops/2026-12-21-tractian-catar.jpg
 credito_imagem: "Foto: Divulgação/Tractian"
 ---
-A Tractian, startup brasileira de sensores e inteligência artificial para manutenção industrial, recebeu mais US$ 40 milhões do Qatar Investment Authority (QIA), o fundo soberano do Catar, segundo o Pipeline, do Valor Econômico, reproduzido pelo [Negócios Agora](https://negociosagora.com.br/2026/12/21/tractian-capta-us-40-milhoes-com-fundo-soberano-do-catar/). As duas partes confirmam a transação, mas não validam o valor.
+A [Tractian](https://tractian.com), startup brasileira de sensores e inteligência artificial para manutenção industrial, recebeu mais US$ 40 milhões do [Qatar Investment Authority](https://www.qia.qa) (QIA), o fundo soberano do Catar, segundo o Pipeline, do Valor Econômico, reproduzido pelo [Negócios Agora](https://negociosagora.com.br/2026/12/21/tractian-capta-us-40-milhoes-com-fundo-soberano-do-catar/). As duas partes confirmam a transação, mas não validam o valor.
 
-O dinheiro estende a Série D anunciada em outubro, de US$ 130 milhões, liderada pela Sapphire Ventures e pela Catalyst, braço de growth da britânica M&G. Com o reforço, a rodada passa a US$ 145 milhões e o valuation fica mantido em US$ 1,4 bilhão. Para limitar a diluição e abrir espaço para o QIA, a Tractian recomprou cerca de US$ 25 milhões em participações de investidores-anjo e pequenos institucionais.
+O dinheiro estende a Série D anunciada em outubro, de US$ 130 milhões, liderada pela [Sapphire Ventures](https://sapphireventures.com) e pela Catalyst, braço de growth da britânica M&G. Com o reforço, a rodada passa a US$ 145 milhões e o valuation fica mantido em US$ 1,4 bilhão. Para limitar a diluição e abrir espaço para o QIA, a Tractian recomprou cerca de US$ 25 milhões em participações de investidores-anjo e pequenos institucionais.
 
 Segundo a reportagem, as conversas começaram em 22 de outubro, dia do anúncio da Série D, e o acordo foi assinado oito semanas depois. É o primeiro investimento conhecido de um fundo soberano do Golfo numa empresa brasileira de tecnologia. O QIA tem participações na Anthropic e na xAI.
 

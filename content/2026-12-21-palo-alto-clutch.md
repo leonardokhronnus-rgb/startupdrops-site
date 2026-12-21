@@ -15,7 +15,7 @@ na_pratica: "Cada agente de IA que entra na empresa usa chaves, senhas de sistem
 imagem: /static/img/drops/2026-12-21-palo-alto-clutch.jpg
 credito_imagem: "Imagem: Divulgação/Palo Alto Networks"
 ---
-A Palo Alto Networks anunciou na quinta-feira (17) a compra da Clutch Security, startup que ajuda empresas a encontrar os agentes de IA em uso e a proteger as credenciais que eles usam, segundo a [SecurityWeek](https://securityweek.com/palo-alto-networks-confirms-clutch-security-deal-following-reported-500m-talks). As empresas não divulgaram o valor, mas o site israelense Calcalist, que antecipou a negociação em novembro, fala em cerca de US$ 500 milhões.
+A [Palo Alto Networks](https://www.paloaltonetworks.com) anunciou na quinta-feira (17) a compra da [Clutch Security](https://www.clutch.security), startup que ajuda empresas a encontrar os agentes de IA em uso e a proteger as credenciais que eles usam, segundo a [SecurityWeek](https://securityweek.com/palo-alto-networks-confirms-clutch-security-deal-following-reported-500m-talks). As empresas não divulgaram o valor, mas o site israelense Calcalist, que antecipou a negociação em novembro, fala em cerca de US$ 500 milhões.
 
 Fundada no fim de 2023 por Ofir Har-Chen, Sagi Haas e Tal Kimhi, a Clutch rastreia de onde vêm as credenciais dos agentes, quem são os usuários ligados a elas e o que elas permitem acessar. A tecnologia será integrada ao Prisma AIRS, plataforma de segurança para IA da Palo Alto, e ao Idira, de segurança de identidade. O fechamento está previsto para o terceiro trimestre fiscal de 2027 da compradora.
 

@@ -15,7 +15,7 @@ na_pratica: "Em mercado regulado, a venda não termina na assinatura. Entre o an
 imagem: /static/img/drops/2026-12-21-nuclea-data-rudder.jpg
 credito_imagem: "Foto: Divulgação/Data Rudder"
 ---
-A Núclea, empresa de infraestrutura tecnológica para o sistema financeiro, concluiu a compra de 100% da Data Rudder depois de receber a aprovação do Banco Central, segundo o [Brasil Inovador](https://brasilinovador.com.br/nuclea-conclui-compra-da-data-rudder-apos-aval-do-banco-central-para-reforco-antifraude/). O acordo tinha sido anunciado em julho, e o valor não foi divulgado.
+A [Núclea](https://www.nuclea.com.br), empresa de infraestrutura tecnológica para o sistema financeiro, concluiu a compra de 100% da Data Rudder depois de receber a aprovação do Banco Central, segundo o [Brasil Inovador](https://brasilinovador.com.br/nuclea-conclui-compra-da-data-rudder-apos-aval-do-banco-central-para-reforco-antifraude/). O acordo tinha sido anunciado em julho, e o valor não foi divulgado.
 
 Fundada em 2020 em Florianópolis por Rafaela Helbling e Thais Nolasco, que seguem no comando, a Data Rudder monitora cerca de R$ 40 bilhões em transações por mês. De janeiro a novembro, bloqueou R$ 76,4 bilhões em tentativas de fraude, alta de 95,7% sobre 2025. Entre os clientes estão Mercedes-Benz Bank, PagBank, Citibank e Crefisa.
 
