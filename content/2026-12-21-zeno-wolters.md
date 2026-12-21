@@ -13,7 +13,7 @@ link_fonte: https://www.wolterskluwer.com/en/news/wolters-kluwer-acquires-dutch-
 empresas: [Wolters Kluwer, Zeno]
 na_pratica: "A Zeno saiu por cerca de 10 vezes a receita recorrente, com um terço do preço condicionado a metas. É uma referência útil para software vertical com IA: o comprador paga bem, mas divide o risco com o vendedor. Se você negocia uma venda, espere earn-out na mesa e entenda bem quais metas você controla de fato."
 imagem: /static/img/drops/2026-12-21-zeno-wolters.jpg
-credito_imagem: "Foto: Divulgação/Wolters Kluwer"
+credito_imagem: "Foto: Divulgação/Zeno"
 ---
 A Wolters Kluwer, grupo holandês de informação e software para profissionais, comprou a Zeno, startup de inteligência artificial jurídica de Roterdã, por até € 30 milhões, segundo [comunicado da empresa](https://www.wolterskluwer.com/en/news/wolters-kluwer-acquires-dutch-legal-ai-provider-zeno). O negócio foi assinado e concluído na sexta-feira (18). Do total, € 20 milhões foram pagos à vista e o restante depende do cumprimento de metas.
 
