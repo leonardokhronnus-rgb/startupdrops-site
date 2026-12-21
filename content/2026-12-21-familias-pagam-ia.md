@@ -10,7 +10,8 @@ fonte: a16z (Charts of the Break, dados do PNC)
 link_fonte: https://www.a16z.news/p/charts-of-the-break-peering-into
 empresas: [PNC, Andreessen Horowitz, OpenAI, Anthropic]
 na_pratica: "Se você vende IA para pessoa física, o mercado pagante ainda é pequeno, mas está dobrando por ano, e quem paga gasta cerca de US$ 30 por mês: o preço de referência já está dado. O caminho para crescer é trazer gente nova para a assinatura, não cobrar mais de quem já paga. E como quase ninguém assina dois serviços, cada cliente que você não conquista tende a ficar com o concorrente."
-rascunho: true
+imagem: /static/img/drops/2026-12-21-familias-pagam-ia.jpg
+credito_imagem: "Imagem: StartupDrops (gerada por IA)"
 ---
 Só 6,1% das famílias americanas pagavam uma assinatura de inteligência artificial no fim de novembro, segundo dados do banco [PNC](https://www.pnc.com) publicados na newsletter da [Andreessen Horowitz](https://a16z.com) no dia 18. É pouco, mas a fatia mais que dobrou desde o início do ano, quando estava em 2,7%.
 
