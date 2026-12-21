@@ -11,7 +11,7 @@ fonte: Banco Central (Boletim Focus), via Exame
 link_fonte: https://exame.com/economia/focus-dolar-568-dezembro-2026/
 na_pratica: "O quadro de 2027 ficou mais claro: economia praticamente parada, inflação acima de 5% e juro só um pouco menor no fim do ano. Planeje o primeiro semestre sem contar com alívio no custo do dinheiro. E fique de olho no dólar: com a moeda subindo, quem paga software, nuvem ou fornecedores lá fora deve revisar os custos agora."
 imagem: /static/img/drops/2026-12-21-focus-pib-2027-decima-queda.jpg
-rascunho: true
+credito_imagem: "Imagem: Reprodução"
 ---
 O mercado financeiro cortou pela décima semana seguida a previsão de crescimento da economia brasileira em 2027. Segundo o Boletim Focus divulgado pelo Banco Central nesta segunda-feira (21), a estimativa para o PIB do ano que vem caiu de 0,70% para 0,60%, de acordo com a [Exame](https://exame.com/economia/focus-dolar-568-dezembro-2026/). É o maior corte semanal da sequência. Para 2026, a previsão recuou de 1,70% para 1,69%.
 
