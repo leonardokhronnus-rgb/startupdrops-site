@@ -2,6 +2,9 @@
 titulo: "Catar põe US$ 40 mi na Tractian"
 titulo_seo: "Tractian recebe US$ 40 milhões do fundo soberano do Catar e estende Série D para US$ 145 milhões"
 linha_fina: "O Qatar Investment Authority entrou na startup brasileira de IA industrial numa extensão da Série D, no primeiro investimento conhecido de um fundo soberano do Golfo em tech brasileira. O valuation segue em US$ 1,4 bilhão."
+deal_atual: true
+deal_da_semana: true
+leitura_valuation: "Pela nossa conta, o valuation de US$ 1,4 bilhão sobre uma receita perto de US$ 100 milhões dá cerca de 14 vezes a receita, quase o dobro das 7,3 vezes que a Samsung pagou pela Modexus na semana passada. O detalhe mais revelador é que o fundo do Catar entrou pelo mesmo preço da Série D de outubro: não houve alta de valuation em dois meses. O investidor estratégico pagou pelo acesso a uma empresa de IA industrial com metade da receita nos Estados Unidos, e a Tractian aceitou o preço em troca de um sócio com mais de US$ 500 bilhões sob gestão e interesse direto em indústria e energia. A recompra de US$ 25 milhões de anjos mostra o outro lado: em rodadas tardias, a entrada de um investidor grande costuma virar a primeira liquidez para quem apostou cedo."
 editoria: rodadas
 data: 2026-12-21 08:00
 setor: IA industrial

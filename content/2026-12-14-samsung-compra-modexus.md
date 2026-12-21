@@ -2,8 +2,6 @@
 titulo: "Samsung paga US$ 14,5 bi para resfriar a IA"
 linha_fina: "A compra da Modexus, que faz sistemas de refrigeração para data centers, é a maior da história da Samsung e a maior aquisição já feita no exterior por uma empresa coreana."
 editoria: rodadas
-deal_atual: true
-deal_da_semana: true
 leitura_valuation: "Pela nossa conta, somando os US$ 14,5 bilhões em ações aos US$ 867 milhões de dívida, a Samsung paga cerca de US$ 15,4 bilhões pela empresa inteira, perto de 7,3 vezes a receita anual de US$ 2,1 bilhões. Antes dos rumores, com a ação valendo pouco mais da metade do preço oferecido, o mercado pagava cerca de 3,7 vezes a receita. A diferença é o prêmio estratégico: a Samsung paga pelo crescimento de 60% a 80% ao ano que a Modexus promete em data centers e pelo tempo que economiza para entrar nesse mercado nos Estados Unidos. É o tipo de prêmio que só aparece quando o comprador enxerga no ativo algo que o próprio mercado ainda não precifica."
 data: 2026-12-14 08:00
 setor: Infraestrutura de IA
