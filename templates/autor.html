@@ -1,0 +1,15 @@
+{% extends "base.html" %}
+{% block desc %}Leonardo Brasil, editor do StartupDrops e CEO da StartupHero: bio, contato e todas as matérias e artigos assinados.{% endblock %}
+{% block schema %}<script type="application/ld+json">{{ {"@context":"https://schema.org","@type":"ProfilePage","mainEntity":{"@type":"Person","@id":site.url ~ "/autor/leonardo-brasil/#person","name":"Leonardo Brasil","jobTitle":"Editor do StartupDrops e CEO da StartupHero","image":site.url ~ "/static/img/autores/leonardo-brasil.jpg","url":site.url ~ "/autor/leonardo-brasil/","worksFor":{"@type":"Organization","name":"StartupHero","url":"https://startuphero.com.br/"},"sameAs":["https://leonardobrasil.elevu.com.br/","https://startuphero.com.br/"]}} | tojson }}</script>{% endblock %}
+{% block intro %}<section class="intro compact"><div class="wrap"><div><div class="eyebrow">AUTOR</div><h1>Leonardo <em>Brasil.</em></h1></div></div></section>{% endblock %}
+{% block main %}
+<div class="news-layout"><div>
+<article class="article prose">
+  <div class="autor-head"><img src="/static/img/autores/leonardo-brasil.jpg" alt="Leonardo Brasil" width="120" height="120"><div><p class="autor-cargo">Editor do StartupDrops · CEO da StartupHero</p>
+  <p class="autor-links"><a href="https://leonardobrasil.elevu.com.br/" rel="noopener" target="_blank">Site pessoal</a> · <a href="https://startuphero.com.br/" rel="noopener" target="_blank">StartupHero</a> · <a href="mailto:{{ site.redacao_email }}">{{ site.redacao_email }}</a></p></div></div>
+  <p>Fundador e CEO da StartupHero, empresa de valuation e assessoria em M&A, com mais de dez anos de experiência no mercado de startups e na avaliação de empresas. A StartupHero já fez mais de 2.500 valuations, que somam mais de R$ 7 bilhões em empresas avaliadas, e ajudou seus clientes a captar mais de R$ 300 milhões. Ao longo da carreira, Leonardo já analisou mais de 6 mil empresas.</p>
+  <p>No StartupDrops, assina as notícias e os artigos sobre rodadas, aquisições, economia e gestão, sempre com a leitura do que cada fato muda para quem empreende.</p>
+  <h2>Matérias e artigos ({{ lista|length }})</h2>
+  <ul class="autor-lista">{% for x in lista %}<li><span>{{ x.data_curta }} · {{ x.ed_nome }}</span><a href="{{ x.href }}">{{ x.titulo }}</a></li>{% endfor %}</ul>
+</article></div>{% include "_sidebar.html" %}</div>
+{% endblock %}

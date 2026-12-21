@@ -489,7 +489,18 @@ def main():
             if comum:
                 cand.append((len(comum), x["dt"], x))
         cand.sort(key=lambda t: (t[0], t[1]), reverse=True)
-        d["leia_tambem"] = [x for _, _, x in cand[:3]]
+        lt = [x for _, _, x in cand[:3]]
+        if len(lt) < 3 and d.get("setor"):
+            st = str(d["setor"]).strip().lower()
+            mesmos = [x for x in drops if x is not d and x not in lt and str(x.get("setor") or "").strip().lower() == st]
+            mesmos.sort(key=lambda x: abs((x["dt"] - d["dt"]).total_seconds()))
+            lt += mesmos[:3 - len(lt)]
+        if len(lt) < 3:
+            # matérias da mesma editoria publicadas perto desta (espalha links também para as mais antigas)
+            viz = [x for x in por_ed[d["editoria"]] if x is not d and x not in lt and x not in rel]
+            viz.sort(key=lambda x: abs((x["dt"] - d["dt"]).total_seconds()))
+            lt += viz[:3 - len(lt)]
+        d["leia_tambem"] = lt
         artigos_side = [x for x in por_ed["artigos"] if x is not d][:3]
         d["eh_deal"] = d["href"] in DEAL_LINKS
         write(d["href"], render("drop.html", active=d["editoria"], title=d["titulo"], seo_title=titulo_seo(d), d=d, rel=rel, artigos_side=artigos_side))
@@ -528,6 +539,7 @@ def main():
     write("/privacidade/", render("privacidade.html", active=None, title="Política de privacidade"))
     write("/sobre/", render("sobre.html", active="sobre", title="Sobre"))
     write("/expediente/", render("expediente.html", active="sobre", title="Expediente"))
+    write("/autor/leonardo-brasil/", render("autor.html", active="sobre", title="Leonardo Brasil, editor", lista=[x for x in drops if x["autor"] == "Leonardo Brasil"]))
     # Colunas: a página só existe quando a coluna já tem texto publicado
     for cslug, c in COLUNAS["colunas"].items():
         textos = [d for d in drops if d.get("coluna") and d["coluna"]["slug"] == cslug]
@@ -590,7 +602,7 @@ def main():
     write("/feed.xml", f'<?xml version="1.0" encoding="UTF-8"?><rss version="2.0"><channel><title>{config.SITE["name"]}</title>'
           f"<link>{base}/</link><description>{escape(config.SITE['tagline'])}</description><language>pt-br</language>{items}</channel></rss>")
     hoje_iso = now.strftime("%Y-%m-%d")
-    urls_estaticas = ["/", "/noticias/", "/deal-da-semana/", "/educacao/", "/relatorios/", "/relatorios/base-de-deals/", "/sobre/", "/expediente/", "/metodologia/", "/anuncie/", "/privacidade/", "/contato/", "/termos/", "/cookies/"] + [f"/{k}/" for k in config.EDITORIAS] + inv_urls
+    urls_estaticas = ["/", "/noticias/", "/deal-da-semana/", "/educacao/", "/relatorios/", "/relatorios/base-de-deals/", "/sobre/", "/expediente/", "/autor/leonardo-brasil/", "/metodologia/", "/anuncie/", "/privacidade/", "/contato/", "/termos/", "/cookies/"] + [f"/{k}/" for k in config.EDITORIAS] + inv_urls
     sitemap_itens = [(u, hoje_iso) for u in urls_estaticas] + [(d["href"], d["dt"].strftime("%Y-%m-%d")) for d in todos]
     write("/sitemap.xml", '<?xml version="1.0" encoding="UTF-8"?><urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">'
           + "".join(f"<url><loc>{base}{u}</loc><lastmod>{lm}</lastmod></url>" for u, lm in sitemap_itens) + "</urlset>")
