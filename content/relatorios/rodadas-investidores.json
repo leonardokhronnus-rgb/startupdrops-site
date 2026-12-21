@@ -70,6 +70,20 @@
   "fonte": ""
  },
  {
+  "data": "2026-12-21",
+  "empresa": "Galaxies",
+  "tipo": "Rodada",
+  "estagio": "Seed",
+  "setor": "Inteligência artificial",
+  "pais": "Brasil",
+  "valor": "R$ 23 mi",
+  "usd": 4.0,
+  "investidores": "Google AI Futures Fund, Monashees (Gama Fund), DGF, Mexagono, Paros Ventures, Mago Capital, Hiker, Canastra Ventures",
+  "link": "/rodadas/galaxies-capta-23-mi/",
+  "ext": false,
+  "fonte": ""
+ },
+ {
   "data": "2026-12-18",
   "empresa": "Pragma",
   "tipo": "Rodada",

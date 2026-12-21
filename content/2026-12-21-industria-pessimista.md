@@ -12,7 +12,7 @@ link_fonte: https://www.linkedin.com/pulse/dados-da-economia-brasileira-e-intern
 empresas: [Fiesp, CNI, FGV]
 na_pratica: "Se você vende para a indústria, espere ciclos de venda mais longos e mais gente aprovando cada compra no começo de 2027. Ajuste o discurso para o que o cliente quer agora: cortar custo, evitar parada de máquina e ganhar eficiência. Projetos de expansão tendem a ficar para depois."
 imagem: /static/img/drops/2026-12-21-industria-pessimista.jpg
-rascunho: true
+credito_imagem: "Imagem: StartupDrops (gerada por IA)"
 ---
 A indústria brasileira termina 2026 em clima de retração. O Sensor, pesquisa da Fiesp com empresários industriais, caiu 1,5 ponto em dezembro, para 44,3 pontos, e ficou 3,8 pontos abaixo de dezembro de 2025, segundo o boletim [Macro Visão](https://www.linkedin.com/pulse/dados-da-economia-brasileira-e-internacional-na-semana-de-1412-1812-tf1mf/), da Fiesp e do Ciesp. Leituras abaixo de 50 indicam contração, e todos os componentes da pesquisa estão nesse campo.
 
