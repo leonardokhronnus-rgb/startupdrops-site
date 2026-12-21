@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-18",
+ "atualizado": "2026-12-21",
  "itens": [
   {
    "link": "https://www.hubgoias.org",
@@ -18,24 +18,6 @@
    "valor": "R$ 100 mil + mentoria + semana em São Francisco",
    "prazo": "",
    "link": "https://iabrasil.com/bolsa"
-  },
-  {
-   "tipo": "Edital",
-   "nome": "Dr. Empreendedor Capixaba (2ª chamada)",
-   "org": "Fapes",
-   "local": "ES",
-   "valor": "R$ 355 mil no total",
-   "prazo": "2026-12-15",
-   "link": "https://fapes.es.gov.br/Media/fapes/Editais/EDITAL_10-2026_-_DR._EMPREENDEDOR_CAPIXABA.pdf"
-  },
-  {
-   "tipo": "Edital",
-   "nome": "Amabio 002/2026: projetos de bioeconomia",
-   "org": "Banco da Amazônia",
-   "local": "Amazônia",
-   "valor": "R$ 300 mil no total",
-   "prazo": "2026-12-18",
-   "link": "https://www.bancoamazonia.com.br/programa-amabio"
   },
   {
    "tipo": "Pré-incubação",
@@ -81,6 +63,15 @@
    "valor": "R$ 20 mi no total",
    "prazo": "2027-04-30",
    "link": "http://www.finep.gov.br/chamadas-publicas"
+  },
+  {
+   "tipo": "Edital",
+   "nome": "Acelera Oeste: inovação aberta (Itaipu Parquetec + Sismetro)",
+   "org": "",
+   "local": "",
+   "valor": "até R$ 75 mil por startup",
+   "prazo": "2027-01-10",
+   "link": "https://ceimarechal.org/cei-mcr-editais/"
   }
  ],
  "eventos": [

@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-14",
+ "atualizado": "2026-12-21",
  "fonte": "Banco Central, Boletim Focus",
  "link_fonte": "https://www.bcb.gov.br/publicacoes/focus",
  "selic_atual": 13.75,
@@ -11,7 +11,8 @@
   "23/11",
   "30/11",
   "07/12",
-  "14/12"
+  "14/12",
+  "21/12"
  ],
  "series": {
   "ipca26": [
@@ -20,6 +21,7 @@
    5.15,
    5.17,
    5.18,
+   5.2,
    5.2
   ],
   "ipca27": [
@@ -28,7 +30,8 @@
    5.12,
    5.19,
    5.32,
-   5.32
+   5.32,
+   5.38
   ],
   "pib26": [
    1.75,
@@ -36,7 +39,8 @@
    1.7,
    1.7,
    1.7,
-   1.7
+   1.7,
+   1.69
   ],
   "pib27": [
    1.15,
@@ -44,9 +48,11 @@
    1.0,
    0.9,
    0.71,
-   0.7
+   0.7,
+   0.6
   ],
   "selic26": [
+   13.75,
    13.75,
    13.75,
    13.75,
@@ -60,36 +66,37 @@
    13.0,
    13.0,
    13.0,
-   13.0
+   13.0,
+   12.75
   ]
  },
  "tabela": [
   [
    "IPCA",
    "5,20%",
-   "5,32%",
-   "4,02%"
+   "5,38%",
+   "4,07%"
   ],
   [
    "PIB",
-   "1,70%",
-   "0,70%",
-   "—"
+   "1,69%",
+   "0,60%",
+   "1,60%"
   ],
   [
    "Selic (fim do ano)",
    "13,75%",
-   "13,00%",
-   "—"
+   "12,75%",
+   "11,00%"
   ],
   [
    "Dólar (fim do ano)",
-   "R$ 5,60",
-   "—",
-   "—"
+   "R$ 5,68",
+   "R$ 5,55",
+   "R$ 5,60"
   ]
  ],
- "leitura": "O PIB de 2027 caiu pela nona semana seguida, para 0,70%, e a inflação de 2026 subiu pela quarta, para 5,20%. A previsão de inflação do ano que vem parou de subir, em 5,32%, mas segue bem acima do teto da meta. Com esse quadro, a Selic esperada para o fim de 2027 continua em 13%, e o espaço para cortes no começo do ano é pequeno.",
+ "leitura": "O PIB de 2027 caiu pela décima semana seguida, agora para 0,60%, e a inflação do ano que vem voltou a subir, para 5,38%. Mesmo assim, o mercado passou a esperar a Selic em 12,75% no fim de 2027, um corte a mais do que na semana passada. O dólar previsto para o fim deste ano subiu para R$ 5,68.",
  "materia": "/economia/pib-2027-cai-nona-semana-seguida/",
  "selic_nota": "Copom manteve em 13,75% em 9/12; próxima reunião em janeiro"
 }
