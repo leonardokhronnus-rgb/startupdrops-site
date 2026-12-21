@@ -4,6 +4,11 @@ on:
   push:
     branches: [main]
   workflow_dispatch:
+    inputs:
+      todas:
+        description: "Avisar o IndexNow de todas as páginas do sitemap"
+        type: boolean
+        default: false
   schedule:
     - cron: "7 9 * * *"  # remonta todo dia às 6h07 de Brasília
 
@@ -49,7 +54,7 @@ jobs:
 
   avisar-buscadores:
     needs: publicar
-    if: github.event_name == 'push'
+    if: github.event_name == 'push' || github.event_name == 'workflow_dispatch'
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
@@ -60,4 +65,6 @@ jobs:
       - run: python build.py
       - name: Avisar o IndexNow
         continue-on-error: true
+        env:
+          TODAS: ${{ inputs.todas && '1' || '0' }}
         run: python scripts/indexnow.py
