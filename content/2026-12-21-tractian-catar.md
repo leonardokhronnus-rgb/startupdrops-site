@@ -10,7 +10,7 @@ data: 2026-12-21 08:00
 setor: IA industrial
 pais: Brasil
 simbolo: "US$ 40 mi"
-valor: "US$ 40 milhões (extensão da Série D, que vai a US$ 145 milhões)"
+valor: "US$ 40 milhões"
 valuation: "US$ 1,4 bilhão"
 fonte: Pipeline, via Negócios Agora
 link_fonte: https://negociosagora.com.br/2026/12/21/tractian-capta-us-40-milhoes-com-fundo-soberano-do-catar/
