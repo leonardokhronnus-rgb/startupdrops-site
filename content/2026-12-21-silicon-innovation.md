@@ -12,7 +12,8 @@ fonte: Dealroom
 link_fonte: https://dealroom.co/news/183663-china-s-silicon-innovation-raises-300m-pre-ipo-for-interconnect-chips/
 empresas: [Silicon Innovation, Taihecap, CICC]
 na_pratica: "Quem vende para data centers no Brasil, de energia a refrigeração e integração de servidores, pode olhar para a cadeia de componentes da IA como mercado, e não só para os modelos. É ali que a demanda está mais garantida hoje. E rodada pré-IPO é sinal de que o investidor quer sair pela bolsa em pouco tempo, o que costuma vir com metas de receita apertadas."
-rascunho: true
+imagem: /static/img/drops/2026-12-21-silicon-innovation.jpg
+credito_imagem: "Imagem: StartupDrops (gerada por IA)"
 ---
 A chinesa Silicon Innovation (nome comercial da Chengdu Dianke Xingtuo Technology) captou quase 2 bilhões de yuans, cerca de US$ 300 milhões, numa rodada de estágio avançado que antecede o IPO, segundo a [Dealroom](https://dealroom.co/news/183663-china-s-silicon-innovation-raises-300m-pre-ipo-for-interconnect-chips/). O anúncio foi feito nesta segunda-feira (21) pela Taihecap, assessora financeira da empresa. Os investidores desta rodada não foram divulgados.
 
