@@ -85,3 +85,5 @@ As matérias saem assinadas por Leonardo Brasil (padrão em `config.AUTOR_PADRAO
 Total captado = equity + dívida. Aquisições, IPOs e fundos de gestoras ficam à parte (metodologia.py).
 Campos opcionais por operação: `natureza` (equity, divida, misto, ma, ipo, fundo; sem o campo é deduzida do tipo),
 `status: estimado`, `recompra_usd`, `linha: true` (limite de crédito), `gestora` (para fundos), `rodada_id` (liga a extensão à rodada original), `nota`.
+- `vinculo: StartupHero` (ou `Elevu`): obrigatório quando a empresa principal da matéria é cliente da StartupHero ou da Elevu. Mostra o aviso de transparência no fim do texto.
+- Ilustrações com crédito "Ilustração StartupDrops" ou "gerada por IA" mostram automaticamente "Imagem ilustrativa gerada por inteligência artificial."

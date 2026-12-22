@@ -116,7 +116,7 @@ COLUNAS = json.loads(COLUNAS_ARQ.read_text(encoding="utf-8")) if COLUNAS_ARQ.exi
 
 CAMPOS = {"titulo", "titulo_seo", "linha_fina", "editoria", "formato", "data", "autor", "setor", "pais", "imagem",
           "credito_imagem", "fonte", "link_fonte", "resumo", "valor", "valuation", "deal_da_semana", "deal_atual", "leitura_valuation",
-          "empresas", "destaque", "na_pratica", "rascunho", "slug", "simbolo", "atualizado", "imagem_ia", "alt_imagem", "titulo_social", "descricao", "imagem_social",
+          "empresas", "destaque", "na_pratica", "rascunho", "slug", "simbolo", "atualizado", "imagem_ia", "alt_imagem", "titulo_social", "descricao", "imagem_social", "vinculo",
           "patrocinado", "patrocinador", "aviso", "link_cta", "texto_cta", "site", "logo", "posicao", "coluna", "hrefs_antigos"}
 
 
@@ -267,7 +267,11 @@ def load_drops():
             "titulo_social": str(meta.get("titulo_social") or "").strip(),
             "descricao": str(meta.get("descricao") or "").strip(),
             "imagem_social": str(meta.get("imagem_social") or "").strip(),
-            "imagem_ia": bool(meta.get("imagem_ia")),
+            # ilustrações da casa são geradas por IA (confirmado pelo editor em 22/12/2026)
+            "imagem_ia": bool(meta.get("imagem_ia")) or (bool(meta.get("imagem")) and (
+                str(meta.get("credito_imagem") or "Ilustração StartupDrops").strip() == "Ilustração StartupDrops"
+                or "gerada por ia" in str(meta.get("credito_imagem") or "").lower())),
+            "vinculo": str(meta.get("vinculo") or "").strip(),
             "credito_imagem": meta.get("credito_imagem") or ("Ilustração StartupDrops" if meta.get("imagem") else ""),
             "fonte": meta.get("fonte"),
             "link_fonte": meta.get("link_fonte"),
@@ -632,8 +636,22 @@ def main():
         write("/relatorios/base-de-deals/", render("base_deals.html", active="relatorios", title="Base de Deals", base=base_deals))
         ir = lambda dest: f'<!doctype html><meta charset="utf-8"><meta name="robots" content="noindex"><link rel="canonical" href="{dest}"><meta http-equiv="refresh" content="0;url={dest}"><a href="{dest}">Relatórios</a>'
         write("/relatorios/radar-de-deals/", ir("/relatorios/"))
+        # Cada edição tem página própria em HTML (resumo, números, tabelas, metodologia, como citar);
+        # o PDF completo continua pedindo e-mail
+        import calendar as _cal
+        _MES = {"janeiro": 1, "fevereiro": 2, "março": 3, "abril": 4, "maio": 5, "junho": 6, "julho": 7, "agosto": 8,
+                "setembro": 9, "outubro": 10, "novembro": 11, "dezembro": 12}
         for e in edicoes:
-            write(e["href"], ir(f"/relatorios/?abrir={e['slug']}"))
+            _m, _a = e["slug"].rsplit("-", 1)
+            _mn = _MES.get(_m.replace("marco", "março"))
+            if _mn:
+                _ult = _cal.monthrange(int(_a), _mn)[1]
+                e["periodo_txt"] = f"1º a {_ult} de {_m.replace('marco', 'março')} de {_a}"
+                e["periodo_iso"] = f"{_a}-{_mn:02d}-01/{_a}-{_mn:02d}-{_ult:02d}"
+            e["publicado_br"] = f"{e['publicado'][8:10]}/{e['publicado'][5:7]}/{e['publicado'][:4]}"
+            write(e["href"], render("radar_edicao.html", active="relatorios", title=f"{e['serie_nome']} {e['mes']}",
+                                    seo_title=f"{e['serie_nome']} {e['mes']}: {e['titulo']}", e=e,
+                                    outras=[o for o in edicoes if o is not e]))
     inv_urls = perfis.gerar(INV, inv_data, drops, render, write)
     inv_urls += entidades.gerar(EMP, SETORES, INV, drops, render, write)
     # Fundos de gestoras deixaram de ter página de empresa: o endereço antigo leva ao perfil da gestora
