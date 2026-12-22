@@ -5,7 +5,7 @@ linha_fina: "Vinod Khosla, o primeiro a apostar na OpenAI, lidera o ranking dos 
 slug: maiores-investidores-startups-mundo
 editoria: artigos
 formato: leitura
-data: 2026-12-22 15:00
+data: 2026-12-22 13:30
 setor: 4 min de leitura
 simbolo: "100"
 fonte: Forbes
@@ -17,7 +17,9 @@ resumo:
   - "OpenAI, SpaceX e Anthropic dominaram a edição, que teve 25 estreantes, um recorde."
 na_pratica: "Use a Midas List como mapa, não como lista de contatos. Quem está nela costuma investir em rodadas grandes e em poucos setores. Para quem está captando no Brasil, o mais útil é ver quais gestoras locais aparecem e quais fundos estrangeiros investem por aqui, e ir atrás deles com tração e um número que justifique o cheque."
 autor: Leonardo Brasil
-rascunho: true
+imagem: /static/img/drops/2026-12-22-maiores-investidores-startups-mundo.jpg
+credito_imagem: "Imagem: Forbes"
+posicao: lateral-1
 ---
 O ranking mais conhecido dos maiores investidores de startups do mundo é a Midas List, da Forbes, com os 100 investidores de venture capital de melhor desempenho do mundo. É feita em parceria com a TrueBridge Capital Partners e chegou à 25ª edição em 2026, publicada em maio. O nome vem do rei Midas, o que transformava em ouro tudo o que tocava.
 
