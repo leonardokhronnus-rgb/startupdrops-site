@@ -37,6 +37,8 @@ jobs:
         run: python scripts/mais_lidas.py
       - name: Montar o site
         run: python build.py
+      - name: Auditar o site gerado (erro crítico impede a publicação)
+        run: python scripts/auditoria.py --checar --json _auditoria.json
       - uses: actions/configure-pages@v5
       - uses: actions/upload-pages-artifact@v4
         with:
