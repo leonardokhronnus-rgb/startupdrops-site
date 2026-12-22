@@ -3,7 +3,7 @@ titulo: "Limber compra a Cybersul"
 titulo_seo: "Grupo Limber compra a gaúcha Cybersul, de ERP, em sua oitava aquisição"
 linha_fina: "A holding de software de Pato Branco leva o sistema de gestão gaúcho com 24 anos de mercado e chega a 12,8 mil clientes. O valor não foi divulgado."
 editoria: rodadas
-data: 2026-12-22 13:00
+data: 2026-12-22 10:30
 setor: Software de gestão
 pais: Brasil
 simbolo: M&A
@@ -12,7 +12,8 @@ fonte: Baguete e Jornal do Comércio
 link_fonte: https://www.baguete.com.br/noticias/grupo-limber-compra-cybersul
 empresas: [Grupo Limber, Cybersul]
 na_pratica: "Se você tem um software regional com clientes fiéis, liste os grupos que compram empresas do seu segmento e comece a conversa antes de precisar vender. O que eles olham é carteira ativa, cancelamento baixo e produto que funciona sem o fundador. Organize esses três números primeiro."
-rascunho: true
+imagem: /static/img/drops/2026-12-22-limber-cybersul.jpg
+credito_imagem: "Foto: Divulgação/Grupo Limber"
 ---
 O [Grupo Limber](https://limbersoftware.com.br), holding de software de Pato Branco (PR), comprou a Cybersul, empresa de Porto Alegre que desenvolve sistemas de gestão empresarial, segundo o [Baguete](https://www.baguete.com.br/noticias/grupo-limber-compra-cybersul). É a oitava aquisição do grupo. O valor não foi divulgado por causa de um acordo de confidencialidade, de acordo com o [Jornal do Comércio](https://www.jornaldocomercio.com/economia/2026/12/1274763-grupo-do-parana-adquire-empresa-gaucha-de-tecnologia-cybersul.html).
 

@@ -3,7 +3,7 @@ titulo: "Reforma tributária fica para março"
 titulo_seo: "Reforma tributária adiada: STF homologa acordo e cobrança de CBS e IBS começa em 1º de março de 2027"
 linha_fina: "O ministro Dias Toffoli aceitou o acordo entre governo e empresas e deu mais dois meses para a adaptação. Os impostos atuais continuam valendo em janeiro e fevereiro."
 editoria: economia
-data: 2026-12-22 09:30
+data: 2026-12-22 11:20
 setor: Tributário
 pais: Brasil
 simbolo: "1º/3"
@@ -11,7 +11,8 @@ fonte: InfoMoney e CQCS
 link_fonte: https://www.infomoney.com.br/politica/toffoli-valida-acordo-e-adia-cobranca-cbs-e-ibs-da-reforma-tributaria-para-marco/
 empresas: [STF, AGU, Receita Federal, CNC]
 na_pratica: "Refaça o fluxo de caixa de janeiro e fevereiro com os impostos atuais e deixe o novo sistema para março. Não pare a adaptação: o acordo não adiou expressamente a nota fiscal com os campos dos novos tributos, então confirme com seu contador o que precisa sair em janeiro. Se a sua empresa optou pelo Simples híbrido, pergunte também como ficam os dois primeiros meses, porque essa orientação ainda não saiu."
-rascunho: true
+imagem: /static/img/drops/2026-12-22-reforma-tributaria-marco.jpg
+credito_imagem: "Imagem: StartupDrops (gerada por IA)"
 ---
 A cobrança dos novos impostos da reforma tributária vai começar em 1º de março de 2027, e não mais em 1º de janeiro. O ministro Dias Toffoli, do Supremo Tribunal Federal (STF), homologou nesta segunda-feira (21) o acordo entre o governo federal e entidades empresariais que adia o início da CBS, das novas alíquotas do IBS e do Imposto Seletivo, segundo o [InfoMoney](https://www.infomoney.com.br/politica/toffoli-valida-acordo-e-adia-cobranca-cbs-e-ibs-da-reforma-tributaria-para-marco/).
 

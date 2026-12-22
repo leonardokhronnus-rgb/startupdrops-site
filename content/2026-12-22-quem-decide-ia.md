@@ -5,11 +5,12 @@ linha_fina: "A IA deixou a análise barata. O que continua caro é decidir. O qu
 editoria: artigos
 formato: leitura
 autor: Leonardo Brasil
-data: 2026-12-22 17:00
+data: 2026-12-22 11:00
 fonte: Harvard Business Review, McKinsey e Bayer
 link_fonte: https://hbr.org/2026/12/companies-cant-just-adopt-ai-they-need-to-rethink-how-theyre-organized
 empresas: [Apple, Haier, Bayer, McKinsey]
-rascunho: true
+imagem: /static/img/drops/2026-12-22-quem-decide-ia.jpg
+credito_imagem: "Imagem: StartupDrops (gerada por IA)"
 ---
 Imagine que a sua IA avisa, na terça de manhã, que um cliente grande está prestes a cancelar. Ela mostra os sinais, calcula o risco e sugere um desconto. E aí? Quem pode dar esse desconto? Se a resposta for "preciso falar com o fundador", a análise levou segundos e a decisão vai levar dias.
 

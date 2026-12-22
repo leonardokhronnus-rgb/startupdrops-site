@@ -3,7 +3,7 @@ titulo: "Lovable fecha com o Asaas"
 titulo_seo: "Lovable fecha parceria com o Asaas e apps criados com IA passam a cobrar por Pix, boleto e cartão"
 linha_fina: "Quem cria aplicativos conversando com a IA da Lovable agora conecta a conta do Asaas e cobra clientes brasileiros em reais, com assinatura recorrente."
 editoria: modelos
-data: 2026-12-22 11:30
+data: 2026-12-22 10:45
 setor: IA / Pagamentos
 pais: Brasil
 simbolo: "Pix"
@@ -11,7 +11,8 @@ fonte: Radar Startups e documentação da Lovable
 link_fonte: https://radarstartups.com.br/materia/lovable-fecha-parceria-com-asaas-para-pagamentos-nativos-no/
 empresas: [Lovable, Asaas]
 na_pratica: "Dá para testar uma ideia cobrando de verdade em poucos dias: crie o app, conecte a conta do Asaas e coloque um preço. Comece no ambiente de testes do Asaas, cole a chave de acesso só no formulário de conexão, nunca no chat do projeto, e confira as tarifas por transação antes de definir o preço."
-rascunho: true
+imagem: /static/img/drops/2026-12-22-lovable-asaas.jpg
+credito_imagem: "Imagem: StartupDrops (gerada por IA)"
 ---
 A sueca [Lovable](https://lovable.dev), plataforma que cria aplicativos a partir de conversas com IA, fechou parceria com o [Asaas](https://www.asaas.com), fintech de Joinville, para oferecer meios de pagamento brasileiros aos seus usuários, segundo o [Radar Startups](https://radarstartups.com.br/materia/lovable-fecha-parceria-com-asaas-para-pagamentos-nativos-no/).
 

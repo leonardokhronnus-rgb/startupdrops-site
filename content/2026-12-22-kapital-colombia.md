@@ -3,7 +3,7 @@ titulo: "Kapital capta US$ 80 mi para PMEs"
 titulo_seo: "Kapital capta US$ 80 milhões em dívida com a Fasanara para emprestar a pequenas empresas na Colômbia"
 linha_fina: "A fintech mexicana levantou dívida lastreada em empréstimos e recebíveis para ampliar o crédito a pequenas empresas colombianas. O modelo é parente do nosso FIDC."
 editoria: rodadas
-data: 2026-12-22 14:30
+data: 2026-12-22 10:15
 setor: Fintech / Crédito
 pais: Colômbia
 simbolo: "US$ 80 mi"
@@ -12,7 +12,8 @@ fonte: Latam Fintech Hub
 link_fonte: https://www.latamfintech.co/articles/kapital-obtiene-financiacion-de-us-80-millones-de-fasanara-capital-para-ampliar-los-creditos-a-pymes-en-colombia
 empresas: [Kapital, Fasanara Capital]
 na_pratica: "Se você empresta, separe a carteira por tipo de crédito e acompanhe o atraso de cada uma desde o primeiro mês. É esse histórico que um fundo pede para financiar a operação com dívida. Sem ele, o crescimento do crédito depende só do dinheiro dos sócios."
-rascunho: true
+imagem: /static/img/drops/2026-12-22-kapital-colombia.jpg
+credito_imagem: "Foto: Divulgação/Kapital"
 ---
 A Kapital, fintech com sede na Cidade do México, levantou US$ 80 milhões em dívida com a gestora britânica [Fasanara Capital](https://www.fasanara.com) para ampliar o crédito a pequenas e médias empresas na Colômbia, segundo o [Latam Fintech Hub](https://www.latamfintech.co/articles/kapital-obtiene-financiacion-de-us-80-millones-de-fasanara-capital-para-ampliar-los-creditos-a-pymes-en-colombia).
 

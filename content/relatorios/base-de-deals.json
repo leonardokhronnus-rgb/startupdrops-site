@@ -1,6 +1,87 @@
 {
- "atualizado": "2026-12-21",
+ "atualizado": "2026-12-22",
  "deals": [
+  {
+   "data": "2026-12-22",
+   "empresa": "Clad",
+   "tipo": "Dívida e FIDC",
+   "regiao": "Exterior",
+   "setor": "Fintech",
+   "valor": "até US$ 100 mi (dívida)",
+   "link": "/rodadas/clad-capta-100-mi-divida/"
+  },
+  {
+   "data": "2026-12-22",
+   "empresa": "Norma",
+   "tipo": "Rodada",
+   "regiao": "Brasil",
+   "setor": "Inteligência artificial",
+   "valor": "US$ 2 mi",
+   "link": "/rodadas/norma-capta-2-mi-a-reforma-tributaria/"
+  },
+  {
+   "data": "2026-12-22",
+   "empresa": "Cybersul",
+   "tipo": "M&A",
+   "regiao": "Brasil",
+   "setor": "Software B2B",
+   "valor": "Não divulgado",
+   "link": "/rodadas/limber-compra-a-cybersul/"
+  },
+  {
+   "data": "2026-12-22",
+   "empresa": "Nova Futura",
+   "tipo": "M&A",
+   "regiao": "Brasil",
+   "setor": "Fintech",
+   "valor": "Não divulgado",
+   "link": "/rodadas/marex-compra-a-nova-futura/"
+  },
+  {
+   "data": "2026-12-22",
+   "empresa": "Motai",
+   "tipo": "Rodada",
+   "regiao": "Exterior",
+   "setor": "Fintech",
+   "valor": "US$ 110 mi (equity e dívida)",
+   "link": "/rodadas/motai-capta-110-mi-motos/"
+  },
+  {
+   "data": "2026-12-22",
+   "empresa": "Kapital",
+   "tipo": "Dívida e FIDC",
+   "regiao": "Exterior",
+   "setor": "Fintech",
+   "valor": "US$ 80 mi (dívida)",
+   "link": "/rodadas/kapital-capta-80-mi-pmes/"
+  },
+  {
+   "data": "2026-12-22",
+   "empresa": "Cars.com",
+   "tipo": "M&A",
+   "regiao": "Exterior",
+   "setor": "Varejo e e-commerce",
+   "valor": "US$ 993 mi",
+   "link": "/rodadas/capital-one-compra-a-cars/"
+  },
+  {
+   "data": "2026-12-22",
+   "empresa": "Desert Ant Labs",
+   "tipo": "Rodada",
+   "regiao": "Exterior",
+   "setor": "Inteligência artificial",
+   "valor": "€ 21 mi",
+   "link": "/rodadas/desert-ant-capta-21-mi/"
+  },
+  {
+   "data": "2026-12-22",
+   "empresa": "OpenHands",
+   "tipo": "M&A",
+   "regiao": "Exterior",
+   "setor": "Inteligência artificial",
+   "valor": "mais de US$ 100 mi",
+   "link": "/rodadas/micro1-compra-a-openhands/"
+  },
   {
    "data": "2026-12-21",
    "empresa": "Tractian",

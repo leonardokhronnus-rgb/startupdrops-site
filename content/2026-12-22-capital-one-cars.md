@@ -3,7 +3,7 @@ titulo: "Capital One compra a Cars.com"
 titulo_seo: "Capital One compra o marketplace Cars.com por US$ 993 milhões para vender mais financiamento de carros"
 linha_fina: "O banco americano paga US$ 993 milhões por um site de anúncios de carros. Quer chegar ao cliente antes da hora de pedir o financiamento."
 editoria: rodadas
-data: 2026-12-22 16:30
+data: 2026-12-22 10:10
 setor: Marketplace / Bancos
 pais: EUA
 simbolo: "US$ 993 mi"
@@ -12,7 +12,8 @@ fonte: Capital One (comunicado)
 link_fonte: https://www.capitalone.com/about/newsroom/capital-one-to-acquire-carscom/
 empresas: [Capital One, Cars.com]
 na_pratica: "Se você tem um marketplace, descubra qual produto financeiro o seu cliente contrata logo depois de usar o site e quem lucra com ele. Pode ser financiamento, seguro ou antecipação. Comece com um parceiro e meça quantas vendas saem dali: esse número é o que faz um banco ou uma seguradora se interessar pela empresa inteira."
-rascunho: true
+imagem: /static/img/drops/2026-12-22-capital-one-cars.jpg
+credito_imagem: "Imagem: Divulgação/Capital One e Cars.com"
 ---
 O [Capital One](https://www.capitalone.com), um dos maiores bancos dos Estados Unidos, vai comprar o [Cars.com](https://www.cars.com), site de anúncios de veículos, por cerca de US$ 993 milhões em dinheiro, segundo [comunicado](https://www.capitalone.com/about/newsroom/capital-one-to-acquire-carscom/) desta segunda-feira (21).
 

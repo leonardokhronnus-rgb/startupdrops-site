@@ -13,7 +13,6 @@ empresas: [Sequoia Capital, GGV Capital, Universidade da Califórnia]
 na_pratica: "Quando o fundo mediano rende menos que um índice de bolsa, o investidor do fundo cobra resultado, e o gestor repassa a pressão para as startups. Por isso os cheques estão menores e mais exigentes. Ao captar, mostre como a sua empresa pode virar um dos poucos retornos grandes do fundo, porque é disso que ele precisa."
 imagem: /static/img/drops/2026-12-21-vc-retornos.jpg
 credito_imagem: "Imagem: StartupDrops (gerada por IA)"
-posicao: lateral-1
 ---
 Dados da carteira de fundos da Universidade da Califórnia, com posição em 30 de junho, mostram que poucos gestores de venture capital estão batendo a bolsa americana, segundo reportagem do TechCrunch resumida pela [GazeWire](https://gazewire.com/economy/capital-markets/sequoia-s-returns-hold-up-in-uc-data-most-peer-funds-lag-the-index).
 

@@ -3,7 +3,7 @@ titulo: "Teto do Simples segue em R$ 4,8 mi"
 titulo_seo: "Teto do Simples Nacional: votação do PLP 108/2021 fica para 2027 e limite segue em R$ 4,8 milhões"
 linha_fina: "Sem acordo com o governo, a Câmara deixou para 2027 o projeto que levaria o limite a R$ 7 milhões. Quem está perto do teto precisa planejar a saída."
 editoria: economia
-data: 2026-12-22 12:00
+data: 2026-12-22 10:55
 setor: Tributário
 pais: Brasil
 simbolo: "R$ 4,8 mi"
@@ -11,7 +11,8 @@ fonte: JOTA e SpaceMoney
 link_fonte: https://www.jota.info/legislativo/governo-alega-bomba-fiscal-e-consegue-barrar-reajuste-do-simples
 empresas: [Câmara dos Deputados, Ministério da Fazenda]
 na_pratica: "Some o faturamento dos últimos 12 meses e projete 2027 sem contar com teto maior. Se a conta passa de R$ 4,8 milhões, simule agora com o contador quanto você pagaria no Lucro Presumido e no Lucro Real, e já coloque a diferença no preço. Descobrir o desenquadramento no meio do ano custa margem."
-rascunho: true
+imagem: /static/img/drops/2026-12-22-teto-simples.jpg
+credito_imagem: "Imagem: StartupDrops (gerada por IA)"
 ---
 O limite de faturamento do Simples Nacional vai continuar em R$ 4,8 milhões por ano. O presidente da Câmara, Hugo Motta (Republicanos-PB), deixou para 2027 a votação do PLP 108/2021, que atualiza os valores do regime, por falta de acordo com o governo, segundo o [JOTA](https://www.jota.info/legislativo/governo-alega-bomba-fiscal-e-consegue-barrar-reajuste-do-simples).
 

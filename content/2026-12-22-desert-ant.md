@@ -3,7 +3,7 @@ titulo: "Desert Ant capta € 21 mi"
 titulo_seo: "Desert Ant Labs capta € 21 milhões para rodar IA direto no celular, sem depender da nuvem"
 linha_fina: "A startup europeia cria modelos pequenos que funcionam no celular e no notebook. A promessa é tirar da nuvem as tarefas simples e cortar o custo da IA."
 editoria: rodadas
-data: 2026-12-22 15:30
+data: 2026-12-22 10:05
 setor: IA
 pais: Holanda
 simbolo: "€ 21 mi"
@@ -12,7 +12,8 @@ fonte: Tech.eu
 link_fonte: https://tech.eu/2026/12/21/backed-by-plural-and-relentless-desert-ant-labs-raises-eur21m-to-rethink-the-economics-of-ai
 empresas: [Desert Ant Labs, Plural, Relentless]
 na_pratica: "Abra a fatura de IA do seu produto e separe as chamadas por tarefa. Transcrição, classificação e extração de dados simples são candidatas a rodar num modelo pequeno, no aparelho do cliente ou num servidor barato. Teste uma delas e compare qualidade e custo antes de mexer no resto."
-rascunho: true
+imagem: /static/img/drops/2026-12-22-desert-ant.jpg
+credito_imagem: "Imagem: Divulgação/Desert Ant Labs"
 ---
 A [Desert Ant Labs](https://desertant.com), startup de Amsterdã, captou € 21 milhões numa rodada seed liderada pelas gestoras Plural e Relentless, segundo a [Tech.eu](https://tech.eu/2026/12/21/backed-by-plural-and-relentless-desert-ant-labs-raises-eur21m-to-rethink-the-economics-of-ai). A empresa desenvolve modelos de IA pequenos, que rodam direto no celular ou no notebook, sem passar pela nuvem.
 

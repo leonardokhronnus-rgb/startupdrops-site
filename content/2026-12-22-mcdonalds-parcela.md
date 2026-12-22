@@ -3,7 +3,7 @@ titulo: "McDonald's testa lanche em 3 vezes"
 titulo_seo: "McDonald's testa parcelamento de lanches em até 3 vezes sem juros no Brasil para pedidos a partir de R$ 85"
 linha_fina: "A rede testa o parcelamento sem juros em algumas lojas do país. Para quem vende comida, a pergunta é se vale a pena receber em três meses por um pedido maior hoje."
 editoria: modelos
-data: 2026-12-22 11:30
+data: 2026-12-22 11:12
 setor: Varejo / Alimentação
 pais: Brasil
 simbolo: "3x"
@@ -11,7 +11,9 @@ fonte: Portal Tempo Novo e CNN Brasil
 link_fonte: https://www.portaltemponovo.com.br/mcdonalds-comeca-a-parcelar-lanches-em-ate-3-vezes-no-brasil/
 empresas: [McDonald's, iFood]
 na_pratica: "Antes de copiar, faça a conta com a sua maquininha: some a taxa do parcelado e a da antecipação e veja quanto sobra em um pedido médio. Se ainda fizer sentido, coloque um valor mínimo acima do seu tíquete atual, para o cliente gastar mais, e não só pagar mais devagar. Teste em uma loja por um mês e compare o tíquete e a margem com as outras."
-rascunho: true
+imagem: /static/img/drops/2026-12-22-mcdonalds-parcela.jpg
+posicao: manchete
+credito_imagem: "Foto: Reprodução"
 ---
 O [McDonald's](https://www.mcdonalds.com.br) começou a testar no Brasil o parcelamento de pedidos em até três vezes sem juros no cartão de crédito, segundo o [Portal Tempo Novo](https://www.portaltemponovo.com.br/mcdonalds-comeca-a-parcelar-lanches-em-ate-3-vezes-no-brasil/). A opção aparece em restaurantes selecionados. Em uma das unidades, vale para compras a partir de R$ 85, inclusive no drive-thru.
 

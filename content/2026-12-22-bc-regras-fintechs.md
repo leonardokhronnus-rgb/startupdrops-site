@@ -3,7 +3,7 @@ titulo: "BC aperta regras para fintechs"
 titulo_seo: "Banco Central endurece regras para fintechs e corretoras de cripto: sede própria, capital à vista e prazo de 12 meses para operar"
 linha_fina: "Sete resoluções mudam a autorização de instituições de pagamento, bancos, consórcios e corretoras de cripto. Coworking não serve mais como sede, e licença parada pode ser perdida."
 editoria: economia
-data: 2026-12-22 10:00
+data: 2026-12-22 10:50
 setor: Fintech
 pais: Brasil
 simbolo: "7 normas"
@@ -11,7 +11,8 @@ fonte: Startups
 link_fonte: https://startups.com.br/negocios/fintech/bc-endurece-regras-para-fintechs-e-exchanges-de-cripto/
 empresas: [Banco Central, Conselho Monetário Nacional]
 na_pratica: "Se você pretende pedir licença, coloque no orçamento uma sede de uso exclusivo e o capital inteiro em dinheiro desde o início. E só peça a autorização quando o produto estiver perto de rodar, porque o relógio de 12 meses começa na publicação. Se ainda está validando a ideia, operar com a licença de um parceiro pode sair bem mais barato."
-rascunho: true
+imagem: /static/img/drops/2026-12-22-bc-regras-fintechs.jpg
+credito_imagem: "Imagem: StartupDrops (gerada por IA)"
 ---
 Abrir e manter uma fintech regulada vai ficar mais caro. O Conselho Monetário Nacional (CMN) e o Banco Central publicaram no Diário Oficial desta segunda-feira (21) sete resoluções que mudam as regras de autorização de bancos, instituições de pagamento, administradoras de consórcio e corretoras de cripto, segundo o [Startups](https://startups.com.br/negocios/fintech/bc-endurece-regras-para-fintechs-e-exchanges-de-cripto/). Todas passam a valer em 15 de fevereiro de 2027.
 

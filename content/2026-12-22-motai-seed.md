@@ -3,7 +3,7 @@ titulo: "Motai capta US$ 110 mi em motos"
 titulo_seo: "Colombiana Motai capta US$ 110 milhões em seed com equity e dívida para financiar motos de trabalho"
 linha_fina: "A startup colombiana financia motos para quem trabalha com elas e diz ter feito a maior rodada seed da América Latina. Boa parte do pacote, porém, é dívida."
 editoria: rodadas
-data: 2026-12-22 15:00
+data: 2026-12-22 10:20
 setor: Fintech / Mobilidade
 pais: Colômbia
 simbolo: "US$ 110 mi"
@@ -12,7 +12,8 @@ fonte: FinTech Futures
 link_fonte: https://www.fintechfutures.com/venture-capital-funding/colombian-lendtech-motai-raises-110m-in-seed-funding
 empresas: [Motai, IRIS, Driven VC, Innogen Capital, Banco Covalto]
 na_pratica: "Ao comparar a sua rodada com a de outra empresa, separe sempre quanto é participação e quanto é dívida. Um anúncio de US$ 110 milhões que mistura os dois não diz quanto o fundador vendeu nem quanto a empresa vale. Use só a parte de equity como referência de valuation."
-rascunho: true
+imagem: /static/img/drops/2026-12-22-motai-seed.jpg
+credito_imagem: "Foto: Divulgação/Motai"
 ---
 A colombiana Motai anunciou uma rodada seed de US$ 110 milhões para financiar motos, segundo a [FinTech Futures](https://www.fintechfutures.com/venture-capital-funding/colombian-lendtech-motai-raises-110m-in-seed-funding). A empresa afirma que é a maior seed já feita por uma startup da América Latina.
 

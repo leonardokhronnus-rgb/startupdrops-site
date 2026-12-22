@@ -3,7 +3,7 @@ titulo: "Marex compra a Nova Futura"
 titulo_seo: "Marex compra a corretora brasileira Nova Futura e ganha acesso direto à B3"
 linha_fina: "O grupo financeiro listado na Nasdaq leva uma das maiores corretoras independentes do país para operar e liquidar direto na B3. O valor não foi divulgado."
 editoria: rodadas
-data: 2026-12-22 13:30
+data: 2026-12-22 10:40
 setor: Mercado financeiro
 pais: Brasil
 simbolo: M&A
@@ -12,7 +12,8 @@ fonte: Marex (comunicado)
 link_fonte: https://www.globenewswire.com/news-release/2026/12/21/3425032/0/en/marex-to-acquire-brazilian-execution-and-clearing-provider-nova-futura-expanding-south-america-presence.html
 empresas: [Marex, Nova Futura, B3]
 na_pratica: "Se a sua empresa tem uma licença difícil de conseguir, trate isso como um ativo na hora de vender. Documente a autorização, o histórico com o regulador e quanto tempo um concorrente levaria para obter a mesma. Para um comprador estrangeiro, esse tempo economizado pode valer mais do que o lucro do ano."
-rascunho: true
+imagem: /static/img/drops/2026-12-22-marex-nova-futura.jpg
+credito_imagem: "Foto: Divulgação/Marex"
 ---
 A [Marex](https://www.marex.com), plataforma de serviços financeiros listada na Nasdaq, fechou acordo para comprar a [Nova Futura](https://www.novafutura.com.br), corretora de São Paulo, segundo [comunicado](https://www.globenewswire.com/news-release/2026/12/21/3425032/0/en/marex-to-acquire-brazilian-execution-and-clearing-provider-nova-futura-expanding-south-america-presence.html) divulgado nesta segunda-feira (21). O valor não foi informado, e a conclusão depende de aprovação dos reguladores.
 

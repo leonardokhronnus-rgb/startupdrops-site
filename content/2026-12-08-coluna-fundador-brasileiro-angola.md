@@ -7,6 +7,7 @@ coluna: conexao-brasil-angola
 data: 2026-12-08 12:00
 simbolo: "Angola"
 imagem: /static/img/drops/2026-12-08-coluna-fundador-brasileiro-angola.jpg
+posicao: lateral-2
 credito_imagem: "Imagem: Angola Startup Hub"
 ---
 Enquanto muitos fundadores brasileiros procuram oportunidades de expansão em mercados já conhecidos, existe um mercado lusófono em África que merece entrar no radar: Angola.
