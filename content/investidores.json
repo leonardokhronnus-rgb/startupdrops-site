@@ -17,7 +17,7 @@
     "Valor Capital": "Valor Capital Group",
     "Koinz Capital": "Koinz",
     "Funses I": "Funses",
-    "Blustone": "BluStone",
+    "Blustone": "BluStone Capital",
     "Pátria High Growth": "Patria Investimentos",
     "Prosus": "Prosus Ventures",
     "Leste Group": "Grupo Leste",
@@ -36,7 +36,17 @@
     "a16z": "Andreessen Horowitz",
     "Triaxis": "Triaxis Capital",
     "Bossa Investdo Brasil": "Bossa Invest",
-    "Honey Island": "Honey Island by 4UM"
+    "Honey Island": "Honey Island by 4UM",
+    "Sequoia": "Sequoia Capital",
+    "Caravela": "Caravela Capital",
+    "Norte": "Norte Ventures",
+    "Quona": "Quona Capital",
+    "ACNext": "AcNext Capital",
+    "Verve": "Verve Capital",
+    "Hiker": "Hiker Ventures",
+    "ABSeed": "ABSeed Ventures",
+    "Citrino": "Citrino Ventures",
+    "BluStone": "BluStone Capital"
   },
   "excluir": [
     "Family offices",
@@ -279,11 +289,6 @@
       "pais": "Internacional",
       "site": "https://www.antler.co/"
     },
-    "Sequoia": {
-      "tipo": "VC",
-      "pais": "EUA",
-      "site": "https://www.sequoiacap.com/"
-    },
     "Lightspeed": {
       "tipo": "VC",
       "pais": "EUA",
@@ -433,11 +438,6 @@
       "pais": "EUA",
       "site": "https://www.canaan.com/"
     },
-    "Quona": {
-      "tipo": "VC",
-      "pais": "EUA",
-      "site": "https://quona.com/"
-    },
     "SoftBank": {
       "tipo": "VC",
       "pais": "Japão",
@@ -497,11 +497,6 @@
       "pais": "EUA",
       "tipo": "VC",
       "site": "https://clocktower.vc"
-    },
-    "Caravela": {
-      "pais": "Brasil",
-      "tipo": "VC",
-      "site": "https://caravela.capital"
     },
     "Benchmark": {
       "pais": "EUA",
@@ -603,10 +598,6 @@
       "pais": "Brasil",
       "tipo": "VC",
       "site": "https://cloud9capital.com.br"
-    },
-    "BluStone": {
-      "pais": "Brasil",
-      "tipo": "VC"
     },
     "Airborne Ventures": {
       "pais": "Brasil",
@@ -1761,10 +1752,6 @@
       "tipo": "Aceleradora",
       "pais": "Brasil"
     },
-    "Verve": {
-      "tipo": "VC",
-      "pais": "Brasil"
-    },
     "Randon Ventures": {
       "tipo": "CVC",
       "pais": "Brasil"
@@ -1868,6 +1855,14 @@
     "Newtopia": {
       "tipo": "VC",
       "pais": "Brasil"
+    },
+    "Verve Capital": {
+      "tipo": "VC",
+      "pais": "Brasil"
+    },
+    "BluStone Capital": {
+      "pais": "Brasil",
+      "tipo": "VC"
     }
   }
 }
