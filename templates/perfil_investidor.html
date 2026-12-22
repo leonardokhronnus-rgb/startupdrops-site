@@ -11,13 +11,16 @@
 {% block main %}
 <div class="pf-stats">
   <div class="pf-stat lime"><b>{{ p.n }}</b><span>{{ "Rodada" if p.n == 1 else "Rodadas" }} no StartupDrops</span></div>
-  <div class="pf-stat"><b>{{ p.total }}</b><span>Volume das rodadas</span></div>
+  <div class="pf-stat"><b>{{ p.total }}</b><span>Volume das rodadas de que participou</span></div>
   <div class="pf-stat"><b>{{ p.estagio_comum or (p.setores_base[0][0] if p.setores_base else "—") }}</b><span>{{ "Estágio mais comum" if p.estagio_comum else "Setor principal" }}</span></div>
 </div>
 {% if p.tese or p.setores or p.ticket %}<section class="pf-sec"><h2>Tese</h2>{% if p.tese %}<p class="pf-p">{{ p.tese }}</p>{% endif %}
 {% if p.estagios and p.estagios|length > 30 %}<p class="pf-p"><b>Estágios:</b> {{ p.estagios }}</p>{% endif %}
 {% if p.setores %}<p class="pf-p"><b>Setores:</b> {{ p.setores }}</p>{% endif %}
-{% if p.ticket %}<p class="pf-p"><b>Cheque:</b> {{ p.ticket }}</p>{% endif %}</section>{% endif %}
+{% if p.ticket %}<p class="pf-p"><b>Faixa de cheque:</b> {{ p.ticket }}</p>{% endif %}
+{% if p.tamanho_fundo %}<p class="pf-p"><b>Tamanho do fundo:</b> {{ p.tamanho_fundo }}</p>{% endif %}
+{% if p.capital_gestao %}<p class="pf-p"><b>Capital sob gestão:</b> {{ p.capital_gestao }}</p>{% endif %}
+{% if p.fontes %}<p class="pf-p pf-fontes"><b>Fontes:</b> {% for f in p.fontes %}<a href="{{ f }}" target="_blank" rel="noopener">{{ f.split('/')[2] | replace('www.', '') }}</a>{% if not loop.last %}, {% endif %}{% endfor %}</p>{% endif %}</section>{% endif %}
 {% if p.site or p.pitch or p.email or p.linkedin or p.contato %}<section class="pf-sec"><h2>Como falar com o fundo</h2><div class="pf-contact">
 {% if p.pitch %}<a class="main" href="{{ p.pitch }}" target="_blank" rel="noopener" data-umami-event="investidor-pitch">Enviar pitch →</a>{% endif %}
 {% if p.email %}<a href="mailto:{{ p.email }}" data-umami-event="investidor-email">{{ p.email }}</a>{% endif %}

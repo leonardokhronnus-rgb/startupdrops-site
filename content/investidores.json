@@ -58,7 +58,8 @@
       "setores": "IA, fintech, saúde, SaaS B2B",
       "tese": "A maior gestora de venture capital do Brasil, fundada em 2005. Investe em fundadores de tecnologia da América Latina do pré-seed às rodadas de crescimento e mantém, com o Google, o Gama Fund para startups nativas em IA.",
       "site": "https://www.monashees.com/",
-      "contato": "https://www.monashees.com/contact"
+      "contato": "https://www.monashees.com/contact",
+      "ticket": "Não divulgado"
     },
     "14B": {
       "tipo": "VC",
@@ -67,7 +68,8 @@
       "setores": "Fintech, saúde, SaaS B2B, IA",
       "tese": "Fundo de estágio inicial criado por Rodrigo Baer, ex-Redpoint e ex-SoftBank, e Allan Panossian. Faz poucos investimentos, com alta convicção, em startups do Brasil e da América Latina com potencial de competir globalmente.",
       "site": "https://www.14b.vc/",
-      "linkedin": "https://www.linkedin.com/company/14b-venture-capital"
+      "linkedin": "https://www.linkedin.com/company/14b-venture-capital",
+      "ticket": "Não divulgado"
     },
     "SaaSholic": {
       "tipo": "VC",
@@ -76,7 +78,8 @@
       "setores": "SaaS, IA B2B, fintech",
       "tese": "Gestora especializada em software e SaaS na América Latina, hoje no terceiro fundo. Além do cheque, apoia os fundadores em vendas B2B, marketing, preço e contratação.",
       "site": "https://www.saasholic.com/",
-      "pitch": "https://www.saasholic.com/founders"
+      "pitch": "https://www.saasholic.com/founders",
+      "ticket": "Não divulgado"
     },
     "Canary": {
       "tipo": "VC",
@@ -84,14 +87,16 @@
       "estagios": "Pré-seed e seed",
       "tese": "Se apresenta como o primeiro sócio dos fundadores, entrando desde o início e apoiado por uma comunidade de empreendedores.",
       "site": "https://www.canary.com.br/",
-      "pitch": "https://www.canary.com.br/founders/"
+      "pitch": "https://www.canary.com.br/founders/",
+      "ticket": "Não divulgado"
     },
     "Big Bets": {
       "tipo": "VC",
       "pais": "Brasil",
       "estagios": "Estágio inicial",
       "tese": "Investe desde o primeiro dia em startups intensivas em software e trabalha ao lado dos fundadores nas decisões iniciais do negócio.",
-      "site": "https://bigbets.tech/"
+      "site": "https://bigbets.tech/",
+      "ticket": "Não divulgado"
     },
     "Caravela Capital": {
       "tipo": "VC",
@@ -106,7 +111,8 @@
       "pais": "Brasil",
       "estagios": "Estágio inicial",
       "tese": "Gestora latino-americana fundada em 2020, em São Paulo, que investe em startups de estágio inicial.",
-      "site": "https://www.norte.ventures/"
+      "site": "https://www.norte.ventures/",
+      "ticket": "Não divulgado"
     },
     "Vivo Ventures": {
       "tipo": "CVC",
@@ -116,7 +122,8 @@
       "tese": "Fundo de corporate venture capital da Vivo, criado em 2022, com até R$ 470 milhões para startups em estágio mais avançado em áreas estratégicas para a operadora.",
       "site": "https://wayra.com/vivo-ventures",
       "contato": "https://wayra.com/contact",
-      "dominio": "vivo.com.br"
+      "dominio": "vivo.com.br",
+      "ticket": "Não divulgado"
     },
     "Alexia Ventures": {
       "tipo": "VC",
@@ -125,14 +132,16 @@
       "setores": "Software e IA",
       "tese": "Investe em fundadores brasileiros e latino-americanos de software e IA no estágio inicial.",
       "site": "https://www.alexia.vc/",
-      "linkedin": "https://www.linkedin.com/company/alexia-vc"
+      "linkedin": "https://www.linkedin.com/company/alexia-vc",
+      "ticket": "Não divulgado"
     },
     "BR Angels": {
       "tipo": "Anjos",
       "pais": "Brasil",
       "estagios": "Pré-seed e seed",
       "tese": "Grupo de investidores-anjo formado por executivos.",
-      "site": "https://brangels.global/"
+      "site": "https://brangels.global/",
+      "ticket": "Não divulgado"
     },
     "Bossa Invest": {
       "tipo": "VC",
@@ -141,7 +150,7 @@
       "site": "https://bossainvest.com/",
       "linkedin": "https://www.linkedin.com/company/bossa-invest",
       "setores": "Startups digitais B2B e B2B2C, com preferência por SaaS",
-      "ticket": "Cheques pequenos e muitos: perto de R$ 150 mil no programa de investimento-anjo",
+      "ticket": "Perto de R$ 150 mil no programa de investimento-anjo",
       "tese": "Criada em 2015 por João Kepler e Pierre Schurmann, que juntaram suas carteiras de investimento-anjo. É uma das gestoras mais ativas da América Latina em número de cheques, quase sempre o primeiro dinheiro institucional da startup. Em 2026 foi escolhida pelo BNDES para gerir um fundo de startups."
     },
     "L4 Venture Builder": {
@@ -149,28 +158,32 @@
       "pais": "Brasil",
       "estagios": "Estágio inicial",
       "tese": "Fundo independente criado em 2023 com capital da B3, que investe e ajuda a construir startups.",
-      "site": "https://www.l4vb.com/"
+      "site": "https://www.l4vb.com/",
+      "ticket": "Não divulgado"
     },
     "Maya Capital": {
       "tipo": "VC",
       "pais": "Brasil",
       "estagios": "Estágio inicial",
       "tese": "Gestora de estágio inicial focada na América Latina, cofundada por Lara Lemann.",
-      "site": "https://www.maya.capital/"
+      "site": "https://www.maya.capital/",
+      "ticket": "Não divulgado"
     },
     "Valutia": {
       "tipo": "VC",
       "pais": "Brasil",
       "estagios": "Estágio inicial",
       "tese": "Fundo de estágio inicial que investe em empresas de fundadores brasileiros com teses globais, estejam elas no Brasil, nos EUA ou na Europa.",
-      "site": "https://valutia.com/"
+      "site": "https://valutia.com/",
+      "ticket": "Não divulgado"
     },
     "Volpe Capital": {
       "tipo": "VC",
       "pais": "Brasil",
       "estagios": "Crescimento",
       "tese": "Investe em empresas de tecnologia e com tecnologia de alto crescimento na América Latina.",
-      "site": "https://volpecapital.com/"
+      "site": "https://volpecapital.com/",
+      "ticket": "Não divulgado"
     },
     "NXTP": {
       "tipo": "VC",
@@ -178,7 +191,8 @@
       "estagios": "Estágio inicial",
       "setores": "B2B",
       "tese": "Fundo de estágio inicial que investe em fundadores de tecnologia B2B da América Latina, com cheques de US$ 500 mil a US$ 3 milhões.",
-      "site": "https://nxtp.vc/"
+      "site": "https://nxtp.vc/",
+      "ticket": "Não divulgado"
     },
     "Citius": {
       "tipo": "VC",
@@ -351,7 +365,8 @@
       "estagios": "Seed a Série B",
       "setores": "IA",
       "tese": "Fundo de venture capital da Microsoft, que investe em empresas de IA do seed à Série B.",
-      "site": "https://m12.vc/"
+      "site": "https://m12.vc/",
+      "ticket": "Não divulgado"
     },
     "Tether": {
       "tipo": "Corporativo",
@@ -434,8 +449,14 @@
       "site": "https://www.kaszek.com/",
       "estagios": "Seed a série B, com fundos Opportunity para rodadas maiores",
       "setores": "Agnóstica; hoje mira IA aplicada e infraestrutura para IA",
-      "ticket": "Fundo VII de US$ 650 milhões para 20 a 30 empresas",
-      "tese": "Criada em 2011 por Hernan Kazah e Nicolas Szekasy, ex-executivos do Mercado Livre. É a maior gestora de venture capital da América Latina e busca fundadores que usam tecnologia para atacar mercados grandes da região, sobretudo Brasil e México. Fechou em 2026 o fundo VII, de US$ 650 milhões, o maior fundo early stage já captado para a região."
+      "ticket": "Cheques iniciais de US$ 1 milhão a US$ 20 milhões no fundo VII, com metade do fundo reservada para follow-ons",
+      "tese": "Criada em 2011 por Hernan Kazah e Nicolas Szekasy, ex-executivos do Mercado Livre. É a maior gestora de venture capital da América Latina e busca fundadores que usam tecnologia para atacar mercados grandes da região, sobretudo Brasil e México. Fechou em 2026 o fundo VII, de US$ 650 milhões, o maior fundo early stage já captado para a região.",
+      "tamanho_fundo": "Fundo VII (Kaszek Ventures VII): US$ 650 milhões, para 20 a 30 empresas (2026)",
+      "capital_gestao": "Quase US$ 4 bilhões em compromissos de capital desde 2011",
+      "fontes": [
+        "https://braziljournal.com/kaszek-levanta-us-650-milhoes-em-fundo-early-stage-o-maior-da-america-latina",
+        "https://startups.com.br/negocios/venture-capital/kaszek-capta-us-650-milhoes-para-novo-fundo-early-stage/"
+      ]
     },
     "DOMO.VC": {
       "pais": "Brasil",
@@ -516,8 +537,13 @@
       "site": "https://onevc.vc",
       "estagios": "Pré-seed e seed, com follow-on seletivo na série A",
       "setores": "Agnóstica; nos últimos investimentos, IA",
-      "ticket": "Portfólio concentrado; o fundo III tem US$ 50 milhões",
-      "tese": "Fundada em 2017 por brasileiros com experiência no Vale do Silício, foi um dos primeiros cheques de empresas como Enter e Tako. Se apresenta como um fundo de ex-operadores e dá suporte próximo ao fundador depois do aporte. Cerca de 80% do capital vai para o Brasil."
+      "ticket": "US$ 1,5 milhão a US$ 2 milhões por empresa, em portfólio concentrado",
+      "tese": "Fundada em 2017 por brasileiros com experiência no Vale do Silício, foi um dos primeiros cheques de empresas como Enter e Tako. Se apresenta como um fundo de ex-operadores e dá suporte próximo ao fundador depois do aporte. Cerca de 80% do capital vai para o Brasil.",
+      "tamanho_fundo": "Fundo III: US$ 50 milhões (2026); fundo I teve US$ 30 milhões e fundo II, US$ 35 milhões",
+      "fontes": [
+        "https://braziljournal.com/onevc-capta-us-50-milhoes-em-seu-terceiro-fundo-ai-e-tese-inevitavel/",
+        "https://startups.com.br/dealflow/onevc-chega-ao-terceiro-fundo-com-lps-institucionais/"
+      ]
     },
     "MSW Capital": {
       "pais": "Brasil",
@@ -570,7 +596,7 @@
       "site": "https://crescera.com",
       "estagios": "Seed e série A no venture; séries B e C nos fundos de growth",
       "setores": "Educação, saúde, serviços financeiros e tecnologia, com tese ASG no Criatec 4",
-      "ticket": "Seed e série A no Criatec 4; R$ 20 a 70 milhões nos fundos de estágio avançado",
+      "ticket": "R$ 20 milhões a R$ 70 milhões nos fundos de estágio avançado; não divulgado no Criatec 4 (seed e série A)",
       "tese": "Gestora do Rio de Janeiro, antes chamada Bozano Investimentos, que atua em private equity e venture capital. No venture, aplica uma lógica de private equity: participação minoritária com assento no conselho. Faz a gestão do Criatec 4 ASG, ancorado pelo BNDES, ao lado da Triaxis."
     },
     "Cloud9 Capital": {
