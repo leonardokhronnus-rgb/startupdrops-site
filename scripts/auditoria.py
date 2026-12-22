@@ -201,13 +201,50 @@ def checar(paginas, sm, r):
                 crit.append(f"news-sitemap sem título: {loc}")
     except Exception as e:  # noqa: BLE001
         crit.append(f"news-sitemap ilegível: {e}")
+    agora = datetime.now(timezone.utc) + timedelta(minutes=5)
+    r_ld = re.compile(r'<script type="application/ld\+json">(.*?)</script>', re.S)
     for p in paginas.values():
+        if p["redireciona_para"]:
+            continue
+        h = (SITE / p["url"].lstrip("/") / "index.html").read_text(encoding="utf-8", errors="ignore") if p["url"].endswith("/") else ""
+        for bloco in r_ld.findall(h):
+            try:
+                json.loads(bloco)
+            except ValueError as e:
+                crit.append(f"JSON-LD inválido em {p['url']}: {e}")
         if p["tipo"] == "matéria" and p["indexavel"]:
-            h = (SITE / p["url"].lstrip("/") / "index.html").read_text(encoding="utf-8", errors="ignore")
             if '"datePublished"' not in h:
                 alert.append(f"matéria sem datePublished: {p['url']}")
             if "og:image" not in h:
                 alert.append(f"matéria sem imagem de compartilhamento: {p['url']}")
+            hero = re.search(r'<img [^>]*fetchpriority="high"[^>]*>', h)
+            if hero and re.search(r'alt=""', hero.group(0)):
+                alert.append(f"foto principal sem texto alternativo: {p['url']}")
+            dp = re.search(r'"datePublished":"([^"]+)"', h)
+            if dp and datetime.fromisoformat(dp.group(1)) > agora:
+                alert.append(f"matéria com data de publicação futura: {p['url']}")
+            if p["url"].split("/")[1] in ("rodadas", "modelos", "economia") and 'class="source"' not in h:
+                alert.append(f"matéria de Deals, Tendências ou Economia sem fonte visível: {p['url']}")
+    # perfis de investidor duplicados (mesmo nome com e sem Capital/Ventures/...)
+    slugs = {u.split("/")[2] for u in paginas if u.startswith("/investidores/") and u.count("/") == 3 and not paginas[u]["redireciona_para"]}
+    for s in sorted(slugs):
+        for suf in ("-capital", "-ventures", "-vc", "-partners", "-investimentos", "-invest", "-fund"):
+            if s + suf in slugs:
+                alert.append(f"perfis de investidor possivelmente duplicados: /investidores/{s}/ e /investidores/{s}{suf}/")
+    # operações financeiras duplicadas: mesma empresa e mesmo valor em até 7 dias
+    try:
+        rods = json.loads((ROOT / "content" / "relatorios" / "rodadas-investidores.json").read_text(encoding="utf-8"))
+        vistos = {}
+        for x in sorted(rods, key=lambda x: x["data"]):
+            k = (x["empresa"].strip().lower(), x.get("usd"))
+            if x.get("usd") and k in vistos and (datetime.fromisoformat(x["data"]) - datetime.fromisoformat(vistos[k])).days <= 7:
+                alert.append(f"possível operação duplicada: {x['empresa']} {x.get('valor')} em {vistos[k]} e {x['data']}")
+            vistos[k] = x["data"]
+    except (OSError, ValueError, KeyError) as e:
+        alert.append(f"base de rodadas ilegível: {e}")
+    sem_ld = [p["url"] for p in paginas.values() if p["indexavel"] and not p["json_ld"]]
+    if sem_ld:
+        info.append(f"{len(sem_ld)} página(s) indexável(is) sem JSON-LD: {sem_ld[:5]}")
     return crit, alert, info
 
 
