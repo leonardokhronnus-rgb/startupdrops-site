@@ -48,6 +48,14 @@ O site não publica uma matéria dessas editorias se faltar qualquer uma das qua
 
 Artigos (colunas, leituras, playbooks) têm estrutura livre.
 
+## Em resumo (opcional, recomendado)
+
+Campo `resumo` no frontmatter: lista de 2 a 4 frases curtas com os fatos principais (valor, quem, o que muda). Aparece num quadro "EM RESUMO" antes do texto.
+
+## Fonte
+
+Quando houver, cite a fonte primária (comunicado da empresa, release, blog oficial, documento público) em `fonte`/`link_fonte`, em vez de outro veículo. Fale com a empresa ou use falas oficiais para ter citação direta.
+
 ## Links no texto
 
 - Só a empresa principal da matéria (a primeira da lista `empresas`) leva link, para o site dela.

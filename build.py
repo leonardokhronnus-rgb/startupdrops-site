@@ -114,7 +114,7 @@ COLUNAS_ARQ = Path(__file__).parent / "content" / "colunas.json"
 COLUNAS = json.loads(COLUNAS_ARQ.read_text(encoding="utf-8")) if COLUNAS_ARQ.exists() else {"colunistas": {}, "colunas": {}}
 
 CAMPOS = {"titulo", "titulo_seo", "linha_fina", "editoria", "formato", "data", "autor", "setor", "pais", "imagem",
-          "credito_imagem", "fonte", "link_fonte", "valor", "valuation", "deal_da_semana", "deal_atual", "leitura_valuation",
+          "credito_imagem", "fonte", "link_fonte", "resumo", "valor", "valuation", "deal_da_semana", "deal_atual", "leitura_valuation",
           "empresas", "destaque", "na_pratica", "rascunho", "slug", "simbolo",
           "patrocinado", "patrocinador", "aviso", "link_cta", "texto_cta", "site", "logo", "posicao", "coluna", "hrefs_antigos"}
 
@@ -251,6 +251,8 @@ def load_drops():
             "credito_imagem": meta.get("credito_imagem") or ("Ilustração StartupDrops" if meta.get("imagem") else ""),
             "fonte": meta.get("fonte"),
             "link_fonte": meta.get("link_fonte"),
+            "resumo": [str(x) for x in (meta.get("resumo") or [])][:4],
+            "tags_seo": list(dict.fromkeys([str(e).strip() for e in (meta.get("empresas") or []) if str(e).strip()][:6] + ([str(meta["setor"]).strip()] if meta.get("setor") else []))),
             "valor": None if re.match(r"\s*n[ãa]o\s+(divulgad|informad)", str(meta.get("valor") or ""), re.I) else meta.get("valor"),
             "empresas": meta.get("empresas") or [],
             "na_pratica": str(meta.get("na_pratica") or "").strip(),
@@ -539,6 +541,7 @@ def main():
     write("/privacidade/", render("privacidade.html", active=None, title="Política de privacidade"))
     write("/sobre/", render("sobre.html", active="sobre", title="Sobre"))
     write("/expediente/", render("expediente.html", active="sobre", title="Expediente"))
+    write("/divulgue-sua-startup/", render("divulgue.html", active="sobre", title="Divulgue sua startup"))
     write("/autor/leonardo-brasil/", render("autor.html", active="sobre", title="Leonardo Brasil, editor", lista=[x for x in drops if x["autor"] == "Leonardo Brasil"]))
     # Colunas: a página só existe quando a coluna já tem texto publicado
     for cslug, c in COLUNAS["colunas"].items():

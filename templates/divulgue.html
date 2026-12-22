@@ -1,0 +1,29 @@
+{% extends "base.html" %}
+{% block desc %}Como enviar a notícia da sua startup para a redação do StartupDrops: o que vira matéria, o que mandar e quando.{% endblock %}
+{% block intro %}<section class="intro compact"><div class="wrap"><div><div class="eyebrow">PAUTAS</div><h1>Sua startup tem <em>notícia?</em></h1></div></div></section>{% endblock %}
+{% block main %}
+<div class="news-layout"><article class="article prose">
+  <p>O StartupDrops cobre rodadas, aquisições e movimentos de empresas que interessam a quem empreende no Brasil. Se a sua startup tem um anúncio desse tipo, mande para <a href="mailto:{{ site.redacao_email }}?subject=Pauta%3A%20">{{ site.redacao_email }}</a>. Todas as pautas são lidas, e a publicação é gratuita.</p>
+  <h2>O que costuma virar matéria</h2>
+  <ul>
+    <li>Captação, com valor, estágio e investidores.</li>
+    <li>Aquisição, fusão ou venda de participação.</li>
+    <li>Números novos de receita, clientes ou crescimento.</li>
+    <li>Entrada em mercado novo, troca de comando ou encerramento de operação.</li>
+    <li>Dados próprios ou pesquisa inédita sobre um setor.</li>
+  </ul>
+  <p>Lançamento de funcionalidade, participação em evento, prêmio e nova identidade visual raramente viram notícia sozinhos.</p>
+  <h2>O que mandar</h2>
+  <ul>
+    <li>No assunto, o fato e o número. Exemplo: "Startup X capta R$ 10 milhões em seed liderada pelo fundo Y".</li>
+    <li>No corpo, primeiro o fato, o valor, a data e quem participou; depois o contexto e o que muda para o mercado.</li>
+    <li>Uma foto em boa resolução (de preferência com pelo menos 1.200 px de largura) e o crédito.</li>
+    <li>Nome, cargo e contato de quem pode falar com a redação.</li>
+    <li>Se houver embargo, data e horário logo na primeira linha.</li>
+  </ul>
+  <h2>Quando mandar</h2>
+  <p>De preferência antes do anúncio, com embargo, ou no próprio dia, de manhã. Notícia de rodada perde força em poucos dias.</p>
+  <h2>Como decidimos</h2>
+  <p>A escolha é editorial: publicamos o que tem relevância para fundadores e executivos, sempre com a nossa leitura do que o fato muda para o mercado. Cobertura editorial não se compra. Quem quiser divulgar a marca de forma paga tem os formatos de <a href="/anuncie/">conteúdo patrocinado</a>, que saem sempre identificados.</p>
+</article>{% include "_sidebar.html" %}</div>
+{% endblock %}
