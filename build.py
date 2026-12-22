@@ -260,6 +260,8 @@ def load_drops():
             "autor": (col_autor or {}).get("nome") or meta.get("autor") or (config.AUTOR_PATROCINADO if meta.get("patrocinado") else config.AUTOR_PADRAO),
             "autor_avatar": (col_autor or {}).get("foto") or config.AUTOR_AVATARES.get(meta.get("autor") or (config.AUTOR_PATROCINADO if meta.get("patrocinado") else config.AUTOR_PADRAO)),
             "coluna": col, "colunista": col_autor,
+            "autor_href": (f"/autor/{col['colunista']}/" if col_autor else
+                           "/autor/leonardo-brasil/" if ((col_autor or {}).get("nome") or meta.get("autor") or config.AUTOR_PADRAO) == "Leonardo Brasil" and not meta.get("patrocinado") else ""),
             "imagem": meta.get("imagem"),
             "alt_imagem": str(meta.get("alt_imagem") or "").strip(),
             "titulo_social": str(meta.get("titulo_social") or "").strip(),
@@ -356,7 +358,8 @@ def ld_auto(path, url, html):
         grafo.append({"@type": "Dataset", "@id": url + "#dataset", "name": "Base de Deals do StartupDrops", "description": desc or nome, "url": url,
                       "inLanguage": "pt-BR", "isAccessibleForFree": True, "creator": {"@id": base + "/#org"},
                       "measurementTechnique": "Operações publicadas em matérias do StartupDrops e em notícias públicas, com fonte por operação",
-                      "isBasedOn": base + "/metodologia/"})
+                      "isBasedOn": base + "/metodologia/", "license": "https://creativecommons.org/licenses/by/4.0/deed.pt-br",
+                      "creditText": "Fonte: StartupDrops"})
     return '<script type="application/ld+json">' + json.dumps({"@context": "https://schema.org", "@graph": grafo}, ensure_ascii=False) + "</script>"
 
 
@@ -650,6 +653,13 @@ def main():
     write("/expediente/", render("expediente.html", active="sobre", title="Expediente"))
     write("/divulgue-sua-startup/", render("divulgue.html", active="sobre", title="Divulgue sua startup"))
     write("/autor/leonardo-brasil/", render("autor.html", active="sobre", title="Leonardo Brasil, editor", lista=[x for x in drops if x["autor"] == "Leonardo Brasil"]))
+    # Páginas de autor dos colunistas (dados de content/colunas.json), só para quem já publicou
+    for aslug, a in COLUNAS["colunistas"].items():
+        textos_a = [d for d in drops if d.get("autor_href") == f"/autor/{aslug}/"]
+        if textos_a:
+            cols_a = [{**c, "href": f"/colunas/{cs}/"} for cs, c in COLUNAS["colunas"].items() if c.get("colunista") == aslug]
+            write(f"/autor/{aslug}/", render("autor_colunista.html", active="sobre", title=f"{a['nome']}, colunista", a={**a, "slug": aslug},
+                                              colunas=cols_a, lista=textos_a))
     # Colunas: a página só existe quando a coluna já tem texto publicado
     for cslug, c in COLUNAS["colunas"].items():
         textos = [d for d in drops if d.get("coluna") and d["coluna"]["slug"] == cslug]

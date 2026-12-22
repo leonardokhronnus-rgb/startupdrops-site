@@ -1,0 +1,16 @@
+{% extends "base.html" %}
+{% block desc %}{{ a.nome }}, {{ a.cargo }}, colunista do StartupDrops: bio, links e todos os textos publicados.{% endblock %}
+{% block schema %}{% set pessoa = {"@type":"Person","@id":site.url ~ "/autor/" ~ a.slug ~ "/#person","name":a.nome,"jobTitle":a.cargo,"description":a.bio,"url":site.url ~ "/autor/" ~ a.slug ~ "/","sameAs":(a.links | map(attribute="url") | list)} %}{% if a.foto %}{% set _ = pessoa.update({"image":site.url ~ a.foto}) %}{% endif %}<script type="application/ld+json">{{ {"@context":"https://schema.org","@type":"ProfilePage","mainEntity":pessoa} | tojson }}</script>{% endblock %}
+{% block intro %}<section class="intro compact"><div class="wrap"><div><div class="eyebrow">COLUNISTA</div><h1>{{ a.nome }}<em>.</em></h1></div></div></section>{% endblock %}
+{% block main %}
+<div class="news-layout"><div>
+<article class="article prose">
+  <div class="autor-head">{% if a.foto %}<img src="{{ a.foto }}" alt="{{ a.nome }}" width="120" height="120">{% endif %}<div><p class="autor-cargo">{{ a.cargo }}</p>
+  {% if a.links %}<p class="autor-links">{% for l in a.links %}<a href="{{ l.url }}" rel="noopener" target="_blank">{{ l.rotulo }}</a>{% if not loop.last %} · {% endif %}{% endfor %}</p>{% endif %}</div></div>
+  <p>{{ a.bio }}</p>
+  {% if colunas %}<p>No StartupDrops, assina {% for c in colunas %}a coluna <a href="{{ c.href }}">{{ c.nome }}</a>{% if not loop.last %}; {% endif %}{% endfor %}.</p>{% endif %}
+  <p class="pf-note">Colunas expressam a opinião de quem assina e passam pela revisão da redação antes de publicar.{% if a.aviso %} {{ a.aviso }}{% endif %}</p>
+  <h2>Textos publicados ({{ lista|length }})</h2>
+  <ul class="autor-lista">{% for x in lista %}<li><span>{{ x.data_curta }} · {{ x.ed_nome }}</span><a href="{{ x.href }}">{{ x.titulo }}</a></li>{% endfor %}</ul>
+</article></div>{% include "_sidebar.html" %}</div>
+{% endblock %}
