@@ -3,6 +3,7 @@
 Cada drop é um arquivo .md com um cabeçalho (entre ---) e o texto.
 Veja MODELO.md para o formato.
 """
+import html as _html
 import hashlib
 import json
 import os
@@ -315,6 +316,47 @@ def simbolo_padrao(d):
     return (fonte[:7] or {"economia": "%", "artigos": "✳", "modelos": "↗"}.get(d["editoria"], "SD"))
 
 
+_R_MATERIA = re.compile(r'href="(/(?:rodadas|modelos|economia|artigos)/[a-z0-9-]+/)"')
+_R_PERFIL = re.compile(r'href="(/investidores/[a-z0-9-]+/)"')
+
+
+def ld_auto(path, url, html):
+    """JSON-LD para páginas que não definem o próprio: só com o que a página já mostra (título, descrição, links)."""
+    base = config.SITE["url"].rstrip("/")
+    t = re.search(r"<title>(.*?)</title>", html, re.S)
+    d = re.search(r'<meta name="description" content="([^"]*)"', html)
+    nome = _html.unescape(t.group(1).strip()) if t else config.SITE["name"]
+    desc = _html.unescape(d.group(1)) if d else ""
+    partes = [p for p in path.split("/") if p]
+    tipo = {"sobre": "AboutPage", "expediente": "AboutPage", "contato": "ContactPage"}.get(partes[0] if partes else "", "WebPage")
+    itens = []
+    if partes and (partes[0] in ("noticias", "rodadas", "modelos", "economia", "artigos", "colunas", "educacao") or "pagina" in partes):
+        tipo = "CollectionPage"
+        corpo = html.split("<main", 1)[-1].split("</main>", 1)[0]
+        itens = [base + h for h in dict.fromkeys(_R_MATERIA.findall(corpo)) if h != path][:30]
+    pagina = {"@type": tipo, "@id": url, "url": url, "name": nome, "inLanguage": "pt-BR",
+              "isPartOf": {"@type": "WebSite", "@id": base + "/#website", "name": config.SITE["name"], "url": base + "/"},
+              "publisher": {"@type": "NewsMediaOrganization", "@id": base + "/#org", "name": config.SITE["name"], "url": base + "/"}}
+    if desc:
+        pagina["description"] = desc
+    if itens:
+        pagina["mainEntity"] = {"@type": "ItemList", "numberOfItems": len(itens),
+                                "itemListElement": [{"@type": "ListItem", "position": i + 1, "url": u} for i, u in enumerate(itens)]}
+    grafo = [pagina]
+    if path == "/relatorios/investidores/":
+        corpo = html.split("<main", 1)[-1].split("</main>", 1)[0]
+        perfis_l = list(dict.fromkeys(_R_PERFIL.findall(corpo)))[:50]
+        if perfis_l:
+            pagina["mainEntity"] = {"@type": "ItemList", "name": "Ranking de investidores do StartupDrops", "itemListOrder": "https://schema.org/ItemListOrderDescending",
+                                    "numberOfItems": len(perfis_l), "itemListElement": [{"@type": "ListItem", "position": i + 1, "url": base + u} for i, u in enumerate(perfis_l)]}
+    if path == "/relatorios/base-de-deals/":
+        grafo.append({"@type": "Dataset", "@id": url + "#dataset", "name": "Base de Deals do StartupDrops", "description": desc or nome, "url": url,
+                      "inLanguage": "pt-BR", "isAccessibleForFree": True, "creator": {"@id": base + "/#org"},
+                      "measurementTechnique": "Operações publicadas em matérias do StartupDrops e em notícias públicas, com fonte por operação",
+                      "isBasedOn": base + "/metodologia/"})
+    return '<script type="application/ld+json">' + json.dumps({"@context": "https://schema.org", "@graph": grafo}, ensure_ascii=False) + "</script>"
+
+
 def write(path, content):
     f = OUT / path.lstrip("/")
     if path.endswith("/"):
@@ -323,6 +365,8 @@ def write(path, content):
     if f.suffix == ".html" and "<head>" in content:
         url = config.SITE["url"].rstrip("/") + path
         extra = f'<link rel="canonical" href="{url}"><meta property="og:url" content="{url}">'
+        if "application/ld+json" not in content and 'content="noindex' not in content:
+            extra += ld_auto(path, url, content)
         content = content.replace("</head>", extra + "</head>", 1)
     f.write_text(content, encoding="utf-8")
 
@@ -690,10 +734,16 @@ def main():
              f"- [Ranking de investidores]({base}/relatorios/investidores/): fundos e investidores mais ativos, com portfólio e coinvestidores.",
              f"- [Setores]({base}/setores/) e [Empresas]({base}/empresas/): páginas por setor e por empresa.",
              f"- [Dicionário de startup]({base}/dicionario/): termos de captação, finanças, vendas e gestão explicados.",
-             f"- [Educação]({base}/educacao/): guias para fundadores.", "",
+             f"- [Educação]({base}/educacao/): guias para fundadores.",
+             f"- [Relatórios]({base}/relatorios/): Radar de Deals mensal e levantamentos próprios.",
+             f"- [Editais]({base}/editais/): editais e programas abertos para startups.",
+             f"- [Painel macro]({base}/painel-macro/): juros, inflação, câmbio e indicadores que afetam empresas.", "",
+             "## Como usar os dados", "",
+             f"- Os valores seguem a [metodologia]({base}/metodologia/#valores): total captado = equity + dívida; aquisições, IPOs e fundos de gestoras ficam à parte; valores estimados são marcados.",
+             "- Ao citar, use: Fonte: StartupDrops, com o link da página.", "",
              "## Matérias recentes", ""]
     llms += [f"- [{d['titulo']}]({base}{d['href']}): {d['linha_fina']}" for d in drops[:40]]
-    llms += ["", "## Sobre", "", f"- [Sobre]({base}/sobre/)", f"- [Expediente]({base}/expediente/)", f"- [Metodologia]({base}/metodologia/)",
+    llms += ["", "## Sobre", "", f"- [Sobre]({base}/sobre/)", f"- [Expediente]({base}/expediente/)", f"- [Leonardo Brasil, editor]({base}/autor/leonardo-brasil/)", f"- [Metodologia]({base}/metodologia/)", f"- [Contato]({base}/contato/)",
              f"- [Feed RSS]({base}/feed.xml)", ""]
     write("/llms.txt", "\n".join(llms))
     write("/robots.txt", f"User-agent: *\nAllow: /\nSitemap: {base}/sitemap.xml\nSitemap: {base}/news-sitemap.xml\n")
