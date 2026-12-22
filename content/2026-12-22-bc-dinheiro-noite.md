@@ -7,14 +7,14 @@ data: 2026-12-22 11:15
 setor: Pagamentos
 pais: Brasil
 simbolo: "R$ 30 mil"
-fonte: Portal N10 e Finsiders Brasil
-link_fonte: https://portaln10.com.br/economia/banco-central-limite-dinheiro-recebido-noite-fins-de-semana-2027-360736/
+fonte: Banco Central (Resolução BCB nº 639)
+link_fonte: https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20BCB&numero=639
 empresas: [Banco Central]
 na_pratica: "Levante quanto a sua empresa recebe das 20h às 6h, no sábado, no domingo e em feriados, e quanto precisa pagar nesses mesmos horários. Se a conta passa de R$ 30 mil, deixe saldo reservado antes do período começar, porque esse dinheiro não entra no limite. E peça já ao banco um teto maior, já que a análise depende dele."
 imagem: /static/img/drops/2026-12-22-bc-dinheiro-noite.jpg
 credito_imagem: "Imagem: StartupDrops (gerada por IA)"
 ---
-O dinheiro que cair na conta da empresa à noite, no fim de semana ou em feriado não vai mais estar todo disponível na hora. A Resolução BCB nº 639, publicada pelo Banco Central na sexta-feira (18), limita o uso desses valores a partir de 1º de março de 2027, segundo o [Portal N10](https://portaln10.com.br/economia/banco-central-limite-dinheiro-recebido-noite-fins-de-semana-2027-360736/). O objetivo é dificultar que golpistas espalhem rapidamente o dinheiro de fraudes, de acordo com o [Finsiders Brasil](https://finsidersbrasil.com.br/regulamentacao/bc-limita-transferencias-de-dinheiro-recebido-a-noite-e-em-feriados/).
+O dinheiro que cair na conta da empresa à noite, no fim de semana ou em feriado não vai mais estar todo disponível na hora. A [Resolução BCB nº 639](https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20BCB&numero=639), publicada pelo Banco Central na sexta-feira (18), limita o uso desses valores a partir de 1º de março de 2027. A medida faz parte das normas de prevenção a fraudes nos pagamentos.
 
 Os limites são estes:
 

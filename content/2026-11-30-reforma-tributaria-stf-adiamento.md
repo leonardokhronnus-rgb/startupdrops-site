@@ -14,7 +14,7 @@ na_pratica: "Não espere o STF decidir para se mexer. Se você fatura pelo Lucro
 imagem: /static/img/drops/2026-11-30-reforma-tributaria-stf-adiamento.jpg
 credito_imagem: "Foto: Reprodução"
 ---
-**Atualização em 22/12:** o STF homologou um acordo entre governo e entidades empresariais, e a cobrança começa em 1º de março de 2027. [Veja o que mudou](/economia/reforma-tributaria-fica-marco/). O texto abaixo é o original, de 30 de novembro.
+**Atualização em 22/12:** o STF homologou um acordo entre governo e entidades empresariais, e a cobrança passou para 1º de março de 2027. O plenário ainda vai julgar a decisão. [Veja o que mudou](/economia/reforma-tributaria-fica-marco/). O texto abaixo é o original, de 30 de novembro.
 
 A Confederação Nacional do Comércio de Bens, Serviços e Turismo (CNC), a Confederação da Agricultura e Pecuária do Brasil (CNA) e a Confederação Nacional do Transporte (CNT) protocolaram, em 25 de novembro, uma ação conjunta no Supremo Tribunal Federal (STF) com pedido de liminar para suspender o início da cobrança efetiva da Contribuição sobre Bens e Serviços (CBS) e das novas alíquotas do Imposto sobre Bens e Serviços (IBS), previsto para 1º de janeiro de 2027.
 

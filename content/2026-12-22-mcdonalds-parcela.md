@@ -7,21 +7,20 @@ data: 2026-12-22 11:12
 setor: Varejo / Alimentação
 pais: Brasil
 simbolo: "3x"
-fonte: Portal Tempo Novo e CNN Brasil
-link_fonte: https://www.portaltemponovo.com.br/mcdonalds-comeca-a-parcelar-lanches-em-ate-3-vezes-no-brasil/
+fonte: McDonald's (nota à imprensa), CNC e iFood
 empresas: [McDonald's, iFood]
 na_pratica: "Antes de copiar, faça a conta com a sua maquininha: some a taxa do parcelado e a da antecipação e veja quanto sobra em um pedido médio. Se ainda fizer sentido, coloque um valor mínimo acima do seu tíquete atual, para o cliente gastar mais, e não só pagar mais devagar. Teste em uma loja por um mês e compare o tíquete e a margem com as outras."
 imagem: /static/img/drops/2026-12-22-mcdonalds-parcela.jpg
 posicao: manchete
 credito_imagem: "Foto: Reprodução"
 ---
-O [McDonald's](https://www.mcdonalds.com.br) começou a testar no Brasil o parcelamento de pedidos em até três vezes sem juros no cartão de crédito, segundo o [Portal Tempo Novo](https://www.portaltemponovo.com.br/mcdonalds-comeca-a-parcelar-lanches-em-ate-3-vezes-no-brasil/). A opção aparece em restaurantes selecionados. Em uma das unidades, vale para compras a partir de R$ 85, inclusive no drive-thru.
+O [McDonald's](https://www.mcdonalds.com.br) começou a testar no Brasil o parcelamento de pedidos em até três vezes sem juros no cartão de crédito, confirmou a empresa. A opção aparece em restaurantes selecionados. Em uma das unidades, vale para compras a partir de R$ 85, inclusive no drive-thru.
 
-A novidade ganhou as redes no domingo (20), quando o influenciador Leo Mantovan publicou um vídeo com a placa da promoção. A empresa confirmou o projeto-piloto na segunda-feira. Diz que a ideia é atender pedidos maiores, como encontros de amigos, refeições em família e comemorações, e que vai avaliar a adesão. Não informou quantas lojas participam nem se pretende ampliar o teste.
+A novidade ganhou as redes no domingo (20), quando o influenciador Leo Mantovan publicou um vídeo com a placa da promoção. Na segunda-feira, em nota à imprensa, o McDonald's disse que se trata de um projeto-piloto, que a ideia é atender pedidos maiores, como encontros de amigos, refeições em família e comemorações, e que vai avaliar a adesão. Não informou quantas lojas participam nem se pretende ampliar o teste.
 
-Nas redes, muita gente leu a placa como sinal de aperto no bolso. O contexto ajuda a explicar a reação: 81,8% das famílias brasileiras tinham alguma dívida em novembro, segundo a CNC, e, entre elas, 85,7% deviam no cartão de crédito.
+Nas redes, muita gente leu a placa como sinal de aperto no bolso. O contexto ajuda a explicar a reação: 81,8% das famílias brasileiras tinham alguma dívida em novembro, segundo a [CNC](https://portaldocomercio.org.br/acoes-institucionais/cnc-endividamento-volta-a-subir-e-atinge-818-dos-brasileiros-em-novembro/), e, entre elas, 85,7% deviam no cartão de crédito.
 
-O McDonald's não é o primeiro. O iFood permite parcelar pedidos em até seis vezes desde dezembro de 2025, mas com juros, de acordo com o [Brasil Paralelo](https://www.brasilparalelo.com.br/noticias/mcdonalds-e-ifood-parcelados-um-retrato-da-economia-brasileira).
+O McDonald's não é o primeiro. O [iFood](https://institucional.ifood.com.br/clientes/parcelamento-no-cartao-de-credito/) começou a parcelar compras de farmácia e mercado em setembro de 2025 e estendeu a opção aos pedidos de comida no fim daquele ano.
 
 ## Por que importa?
 

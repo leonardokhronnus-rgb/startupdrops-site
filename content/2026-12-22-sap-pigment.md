@@ -12,8 +12,8 @@ fonte: SAP e Tech.eu
 link_fonte: https://news.sap.com/2026/12/sap-to-acquire-pigment-deliver-autonomous-enterprise-planning/
 empresas: [SAP, Pigment]
 na_pratica: "Se o seu produto roda em cima dos dados de um sistema grande, como SAP, Totvs ou Omie, esse fornecedor é ao mesmo tempo o seu maior risco e o seu comprador mais provável. Aproxime-se dele com uma integração bem feita e clientes em comum. É assim que a conversa de aquisição costuma começar."
-imagem: /static/img/drops/2026-12-22-sap-pigment.jpg
-credito_imagem: "Imagem: Divulgação/Pigment"
+imagem: /static/img/drops/2026-12-22-sap-pigment-2.jpg
+credito_imagem: "Imagem: StartupDrops (gerada por IA)"
 ---
 A [SAP](https://www.sap.com) anunciou nesta terça-feira (22) que entrou em negociação exclusiva para comprar a Pigment, empresa francesa de planejamento financeiro com IA, segundo [comunicado](https://news.sap.com/2026/12/sap-to-acquire-pigment-deliver-autonomous-enterprise-planning/). O valor não foi divulgado. A Pigment tinha sido avaliada em US$ 2,3 bilhões em outubro, de acordo com a [Dealroom](https://dealroom.co/news/184067-sap-to-buy-ai-planning-startup-pigment-valued-at-2-3b-in-october/).
 

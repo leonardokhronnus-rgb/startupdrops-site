@@ -7,14 +7,14 @@ data: 2026-12-22 10:45
 setor: IA / Pagamentos
 pais: Brasil
 simbolo: "Pix"
-fonte: Radar Startups e documentação da Lovable
-link_fonte: https://radarstartups.com.br/materia/lovable-fecha-parceria-com-asaas-para-pagamentos-nativos-no/
+fonte: Lovable (documentação oficial) e Asaas
+link_fonte: https://docs.lovable.dev/integrations/asaas
 empresas: [Lovable, Asaas]
 na_pratica: "Dá para testar uma ideia cobrando de verdade em poucos dias: crie o app, conecte a conta do Asaas e coloque um preço. Comece no ambiente de testes do Asaas, cole a chave de acesso só no formulário de conexão, nunca no chat do projeto, e confira as tarifas por transação antes de definir o preço."
 imagem: /static/img/drops/2026-12-22-lovable-asaas.jpg
 credito_imagem: "Imagem: StartupDrops (gerada por IA)"
 ---
-A sueca [Lovable](https://lovable.dev), plataforma que cria aplicativos a partir de conversas com IA, fechou parceria com o [Asaas](https://www.asaas.com), fintech de Joinville, para oferecer meios de pagamento brasileiros aos seus usuários, segundo o [Radar Startups](https://radarstartups.com.br/materia/lovable-fecha-parceria-com-asaas-para-pagamentos-nativos-no/).
+A sueca [Lovable](https://lovable.dev), plataforma que cria aplicativos a partir de conversas com IA, fechou parceria com o [Asaas](https://www.asaas.com), fintech de Joinville, para oferecer meios de pagamento brasileiros aos seus usuários.
 
 Com a integração, um app feito na Lovable pode mostrar o QR code do Pix na própria tela. Para cartão e boleto, o cliente é levado a uma página de pagamento do Asaas, de acordo com a [documentação da Lovable](https://docs.lovable.dev/integrations/asaas). Também dá para cobrar assinaturas e acompanhar quais pedidos foram pagos. As tarifas são cobradas pelo Asaas, direto na conta de quem vende.
 

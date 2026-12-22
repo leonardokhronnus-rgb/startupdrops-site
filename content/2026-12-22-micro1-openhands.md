@@ -8,20 +8,20 @@ setor: IA
 pais: EUA
 simbolo: "US$ 100 mi+"
 valor: "Mais de US$ 100 milhões"
-fonte: ai.info, com micro1 e Business Insider
-link_fonte: https://ai.info/pt/news/micro1-openhands-acquisition-ai-agent-data
+fonte: micro1 (comunicado)
+link_fonte: https://www.micro1.ai/blog/micro1-acquires-openhands
 empresas: [micro1, OpenHands]
 na_pratica: "Se oferecerem ações na compra da sua empresa, avalie a compradora como se fosse investir nela: quanto ela fatura, qual foi o preço da última rodada e quando você poderá vender. E descubra quanto do valor é pacote de retenção, que só é pago a quem fica. O número do anúncio quase nunca é o que cai na conta."
 imagem: /static/img/drops/2026-12-22-micro1-openhands.jpg
 credito_imagem: "Imagem: Divulgação/micro1"
 ---
-A [micro1](https://www.micro1.ai), empresa que fornece dados para treinar modelos de IA, fechou a compra da [OpenHands](https://openhands.dev), plataforma aberta de agentes de programação, por mais de US$ 100 milhões, segundo o [ai.info](https://ai.info/pt/news/micro1-openhands-acquisition-ai-agent-data), que cita o blog da micro1 e o Business Insider.
+A [micro1](https://www.micro1.ai), empresa que fornece dados para treinar modelos de IA, fechou acordo para comprar a [OpenHands](https://openhands.dev), plataforma aberta de agentes de programação, por mais de US$ 100 milhões, segundo [comunicado da empresa](https://www.micro1.ai/blog/micro1-acquires-openhands).
 
-O valor inclui o preço de compra, bônus e pacotes de retenção, e a maior parte será paga em ações. Pela conta da operação, a micro1 passa a valer US$ 8 bilhões, o dobro da avaliação anterior.
+O valor inclui pacotes de retenção. A maior parte será paga em ações, e a operação avalia a micro1 em US$ 8 bilhões, o dobro da avaliação anterior, segundo o Business Insider, citado pelo [ai.info](https://ai.info/pt/news/micro1-openhands-acquisition-ai-agent-data).
 
 A OpenHands tem mais de 60 milhões de downloads, segundo a micro1. Os cofundadores Robert Brennan e Graham Neubig e cerca de 25 pessoas da equipe vão para a compradora.
 
-O plano mostra o que a micro1 quer de verdade. Ela pretende oferecer o produto de graça ou com desconto a desenvolvedores que aceitarem compartilhar os dados de uso dos agentes. Esses dados serão repassados a empresas que treinam modelos.
+O plano mostra o que a micro1 quer de verdade. Ela vai dar créditos gratuitos a desenvolvedores que aceitarem compartilhar dados de uso dos agentes. Esses dados ajudam a treinar os modelos dos laboratórios de IA que são clientes dela.
 
 ## Por que importa?
 

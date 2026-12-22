@@ -8,14 +8,14 @@ setor: Software de gestão
 pais: Brasil
 simbolo: M&A
 valor: "Não divulgado"
-fonte: Baguete e Jornal do Comércio
-link_fonte: https://www.baguete.com.br/noticias/grupo-limber-compra-cybersul
+fonte: Grupo Limber
+link_fonte: https://limbersoftware.com.br
 empresas: [Grupo Limber, Cybersul]
 na_pratica: "Se você tem um software regional com clientes fiéis, liste os grupos que compram empresas do seu segmento e comece a conversa antes de precisar vender. O que eles olham é carteira ativa, cancelamento baixo e produto que funciona sem o fundador. Organize esses três números primeiro."
 imagem: /static/img/drops/2026-12-22-limber-cybersul.jpg
 credito_imagem: "Foto: Divulgação/Grupo Limber"
 ---
-O [Grupo Limber](https://limbersoftware.com.br), holding de software de Pato Branco (PR), comprou a Cybersul, empresa de Porto Alegre que desenvolve sistemas de gestão empresarial, segundo o [Baguete](https://www.baguete.com.br/noticias/grupo-limber-compra-cybersul). É a oitava aquisição do grupo. O valor não foi divulgado por causa de um acordo de confidencialidade, de acordo com o [Jornal do Comércio](https://www.jornaldocomercio.com/economia/2026/12/1274763-grupo-do-parana-adquire-empresa-gaucha-de-tecnologia-cybersul.html).
+O [Grupo Limber](https://limbersoftware.com.br), holding de software de Pato Branco (PR), comprou a Cybersul, empresa de Porto Alegre que desenvolve sistemas de gestão empresarial. É a oitava aquisição do grupo. O valor não foi divulgado por causa de um acordo de confidencialidade, segundo as empresas.
 
 Fundada em 2002, a Cybersul tem 30 funcionários e clientes principalmente no Rio Grande do Sul, em São Paulo e em Santa Catarina. O sistema cobre vendas, estoque, compras, finanças e impostos. A empresa mantém a sede em Porto Alegre e passa a ser a frente do Limber para varejo e indústria de médio e grande porte.
 
