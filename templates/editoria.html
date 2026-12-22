@@ -1,5 +1,5 @@
 {% extends "base.html" %}
-{% block desc %}{{ ed.descricao }}{% endblock %}
+{% block desc %}{{ ed.descricao }}{% if page and page > 1 %} Página {{ page }} de {{ pages }}.{% endif %}{% endblock %}
 {% block intro %}
 <section class="intro compact"><div class="wrap"><div><div class="eyebrow">EDITORIA</div><h1>{{ ed.nome }}<em>.</em></h1></div><p class="intro-desc">{{ ed.descricao }}</p></div></section>
 {% endblock %}
