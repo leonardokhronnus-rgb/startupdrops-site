@@ -1,5 +1,6 @@
 ---
 titulo: "Decade, do ex-CTO do Nubank, passa a executar investimentos com IA via BTG"
+titulo_seo: "Decade, de Vitor Olivier (ex-CTO do Nubank), executa investimentos com IA via BTG"
 linha_fina: "A startup chega a R$ 25 bilhões monitorados três meses depois de sair do sigilo e lança um plano de R$ 50 por mês. A execução de ordens começa pelo BTG Pactual."
 editoria: modelos
 data: 2026-12-08 11:00
