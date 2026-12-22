@@ -542,7 +542,7 @@ def main():
     write("/sobre/", render("sobre.html", active="sobre", title="Sobre"))
     write("/expediente/", render("expediente.html", active="sobre", title="Expediente"))
     write("/divulgue-sua-startup/", render("divulgue.html", active="sobre", title="Divulgue sua startup"))
-    write("/autor/leonardo-brasil/", render("autor.html", active="sobre", title="Leonardo Brasil, editor", lista=[x for x in drops if x["autor"] == "Leonardo Brasil"]))
+    write("/autor/leonardo-brasil/", "/divulgue-sua-startup/", render("autor.html", active="sobre", title="Leonardo Brasil, editor", lista=[x for x in drops if x["autor"] == "Leonardo Brasil"]))
     # Colunas: a página só existe quando a coluna já tem texto publicado
     for cslug, c in COLUNAS["colunas"].items():
         textos = [d for d in drops if d.get("coluna") and d["coluna"]["slug"] == cslug]
@@ -605,7 +605,7 @@ def main():
     write("/feed.xml", f'<?xml version="1.0" encoding="UTF-8"?><rss version="2.0"><channel><title>{config.SITE["name"]}</title>'
           f"<link>{base}/</link><description>{escape(config.SITE['tagline'])}</description><language>pt-br</language>{items}</channel></rss>")
     hoje_iso = now.strftime("%Y-%m-%d")
-    urls_estaticas = ["/", "/noticias/", "/deal-da-semana/", "/educacao/", "/relatorios/", "/relatorios/base-de-deals/", "/sobre/", "/expediente/", "/autor/leonardo-brasil/", "/metodologia/", "/anuncie/", "/privacidade/", "/contato/", "/termos/", "/cookies/"] + [f"/{k}/" for k in config.EDITORIAS] + inv_urls
+    urls_estaticas = ["/", "/noticias/", "/deal-da-semana/", "/educacao/", "/relatorios/", "/relatorios/base-de-deals/", "/sobre/", "/expediente/", "/autor/leonardo-brasil/", "/divulgue-sua-startup/", "/metodologia/", "/anuncie/", "/privacidade/", "/contato/", "/termos/", "/cookies/"] + [f"/{k}/" for k in config.EDITORIAS] + inv_urls
     sitemap_itens = [(u, hoje_iso) for u in urls_estaticas] + [(d["href"], d["dt"].strftime("%Y-%m-%d")) for d in todos]
     write("/sitemap.xml", '<?xml version="1.0" encoding="UTF-8"?><urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">'
           + "".join(f"<url><loc>{base}{u}</loc><lastmod>{lm}</lastmod></url>" for u, lm in sitemap_itens) + "</urlset>")
