@@ -542,7 +542,7 @@ def main():
     write("/sobre/", render("sobre.html", active="sobre", title="Sobre"))
     write("/expediente/", render("expediente.html", active="sobre", title="Expediente"))
     write("/divulgue-sua-startup/", render("divulgue.html", active="sobre", title="Divulgue sua startup"))
-    write("/autor/leonardo-brasil/", "/divulgue-sua-startup/", render("autor.html", active="sobre", title="Leonardo Brasil, editor", lista=[x for x in drops if x["autor"] == "Leonardo Brasil"]))
+    write("/autor/leonardo-brasil/", render("autor.html", active="sobre", title="Leonardo Brasil, editor", lista=[x for x in drops if x["autor"] == "Leonardo Brasil"]))
     # Colunas: a página só existe quando a coluna já tem texto publicado
     for cslug, c in COLUNAS["colunas"].items():
         textos = [d for d in drops if d.get("coluna") and d["coluna"]["slug"] == cslug]
