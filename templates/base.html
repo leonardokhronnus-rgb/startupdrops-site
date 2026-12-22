@@ -69,7 +69,8 @@ m.addEventListener('click',()=>{const o=n.classList.toggle('open');m.setAttribut
 s.addEventListener('click',()=>{const o=p.classList.toggle('open');s.setAttribute('aria-expanded',o);if(o)i.focus()});})();
 </script>
 {% block scripts %}{% endblock %}
-{% if analytics.umami_website_id %}<script defer src="https://cloud.umami.is/script.js" data-website-id="{{ analytics.umami_website_id }}"></script>{% endif %}
+{% if analytics.umami_website_id %}<script>/* Umami só para pessoas: robôs que se identificam (buscadores, pré-visualização de links, navegadores automatizados) não contam visita */
+(function(){var n=navigator,ua=n.userAgent||'';if(n.webdriver||/bot|crawl|spider|slurp|headless|lighthouse|pagespeed|preview|facebookexternalhit|meta-external|whatsapp|telegram|python|curl|wget|httpclient|phantom|puppeteer|playwright|selenium/i.test(ua)||!(n.languages&&n.languages.length)||!screen.width)return;var s=document.createElement('script');s.defer=true;s.src='https://cloud.umami.is/script.js';s.setAttribute('data-website-id','{{ analytics.umami_website_id }}');document.head.appendChild(s)})();</script>{% endif %}
 {% if analytics.cloudflare_token %}<script defer src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token": "{{ analytics.cloudflare_token }}"}'></script>{% endif %}
 {% if analytics.plausible_domain %}<script defer data-domain="{{ analytics.plausible_domain }}" src="https://plausible.io/js/script.js"></script>{% endif %}
 {% if site.newsletter_action %}<script>
