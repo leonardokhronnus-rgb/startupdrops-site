@@ -7,6 +7,7 @@ import metodologia
 
 ROOT = Path(__file__).parent
 NOMES = None
+SLUG = None
 RODADAS = []
 
 
@@ -52,8 +53,9 @@ def indice(slugify):
                 out.append(n)
         return out
 
-    global NOMES, RODADAS
+    global NOMES, RODADAS, SLUG
     NOMES = nomes
+    SLUG = slugify
     RODADAS = rodadas
     metodologia.anotar(rodadas)
     inv = defaultdict(list)
@@ -90,6 +92,7 @@ def gerar(perfis, pesquisado_em, drops, render, write):
         p.update(
             n=sum(1 for r in rs if r["nat"] in metodologia.CAPTACAO) or len(rs), so_outras=not any(r["nat"] in metodologia.CAPTACAO for r in rs),
             total=_fmt_usd(sum(r["cap"] for r in rs)), ultimo=rs[0]["data"],
+            empresas=list(dict.fromkeys(r["empresa"] for r in rs)),
             setores_base=setores.most_common(4), estagio_comum=estagios.most_common(1)[0][0] if estagios else None,
             coinv=[{"nome": n, "vezes": c, "href": perfis[n]["href"]} for n, c in co.most_common(10)],
             noticias=[d for d in drops if any(p["nome"].lower() == e.lower() for e in d["empresas"])][:6],
@@ -112,9 +115,33 @@ def gerar(perfis, pesquisado_em, drops, render, write):
     anos = sorted({r["data"][:4] for r in todas}, reverse=True)
     from datetime import datetime, timezone, timedelta
     agora = datetime.now(timezone(timedelta(hours=-3)))
+    # ranking do período padrão (mês e ano atuais) já no HTML: buscadores e IAs leem sem JavaScript
+    # e a página não "pula" quando o script roda; o script refaz a mesma conta ao trocar o filtro
+    ym = f"{agora.year}-{agora.month:02d}"
+    rs_mes = [r for r in dados["rod"] if r["m"] == ym]
+    cont = {}
+    for r in rs_mes:
+        for k in r["i"]:
+            x = cont.setdefault(k, {"k": k, "n": 0, "u": 0.0})
+            x["n"] += 1
+            x["u"] += r["u"]
+    ini = sorted(cont.values(), key=lambda x: (-x["n"], -x["u"], dados["inv"][x["k"]]["n"].casefold()))
+    ini = [dict(x, v=dados["inv"][x["k"]], u_fmt=_fmt_usd(x["u"])) for x in ini]
+    MESES = ["janeiro", "fevereiro", "março", "abril", "maio", "junho", "julho", "agosto", "setembro", "outubro", "novembro", "dezembro"]
+    rk_ini = dict(lista=ini, tot=_fmt_usd(sum(r["u"] for r in rs_mes)), rod=len(rs_mes), inv=len(ini),
+                  per=f"{MESES[agora.month - 1]} de {agora.year}")
     write("/relatorios/investidores/", render("relatorios_investidores.html", active="relatorios", title="Ranking de investidores",
                                               dados=json.dumps(dados, ensure_ascii=False, separators=(",", ":")), anos=anos,
-                                              mes_atual=agora.month, ano_atual=str(agora.year), lista=lista))
+                                              mes_atual=agora.month, ano_atual=str(agora.year), lista=lista, rk=rk_ini))
+    # grafias antigas (aliases) com endereço próprio levam ao perfil que ficou
+    meta = json.loads((ROOT / "content" / "investidores.json").read_text(encoding="utf-8"))
+    for velho, novo in meta["aliases"].items():
+        alvo = perfis.get(novo)
+        vs = alvo and SLUG(velho)
+        if alvo and vs and f"/investidores/{vs}/" != alvo["href"] and vs not in {x["slug"] for x in perfis.values()}:
+            h = alvo["href"]
+            write(f"/investidores/{vs}/", f'<!doctype html><meta charset="utf-8"><meta name="robots" content="noindex"><link rel="canonical" href="{h}">'
+                  f'<meta http-equiv="refresh" content="0;url={h}"><script>location.replace("{h}")</script><a href="{h}">{alvo["nome"]}</a>')
     ir = '<!doctype html><meta charset="utf-8"><meta name="robots" content="noindex"><link rel="canonical" href="/relatorios/investidores/"><meta http-equiv="refresh" content="0;url=/relatorios/investidores/">'
     write("/investidores/", ir)
     return ["/relatorios/investidores/"] + [p["href"] for p in lista if not p["noindex"]]
