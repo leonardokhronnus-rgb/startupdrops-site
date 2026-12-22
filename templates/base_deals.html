@@ -11,6 +11,7 @@
   {% for r in base.deals %}<tr data-t="{{ r.tipo }}" data-r="{{ r.regiao }}" data-s="{{ r.setor }}"><td><a href="{{ r.link }}">{{ r.empresa }}</a></td><td><span class="rl-pill{% if r.tipo == 'M&A' %} ma{% endif %}">{{ r.tipo }}</span></td><td>{{ r.regiao }}</td><td>{{ r.setor }}</td><td class="num">{{ r.valor }}</td></tr>{% endfor %}
   </tbody></table></div>
   </section>
+  <p class="pf-note" style="margin:18px 0 26px">Uso livre com citação: <b>Fonte: StartupDrops, Base de Deals</b>, com o link desta página (licença CC BY 4.0). <a href="/metodologia/#valores">Como contamos os valores</a> · <a href="/metodologia/#como-citar">Como citar</a>.</p>
 {% endblock %}
 {% block scripts %}<script>
 (function(){var rows=[].slice.call(document.querySelectorAll('#fBody tr')),sel={t:document.getElementById('fTipo'),r:document.getElementById('fReg'),s:document.getElementById('fSet')},c=document.getElementById('fCount');
