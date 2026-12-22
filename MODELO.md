@@ -56,6 +56,10 @@ Campo `resumo` no frontmatter: lista de 2 a 4 frases curtas com os fatos princip
 
 Quando houver, cite a fonte primária (comunicado da empresa, release, blog oficial, documento público) em `fonte`/`link_fonte`, em vez de outro veículo. Fale com a empresa ou use falas oficiais para ter citação direta.
 
+## Pautas recebidas (triagem)
+
+Vira matéria editorial (gratuita): captação, aquisição, venda de participação, número novo de receita/clientes, entrada em mercado, troca de comando, dado próprio. Autopromoção (lançamento de funcionalidade, prêmio, evento, contratação, parceria sem números) não vira matéria, salvo se a empresa for grande ou o fato tiver peso real para o mercado. Nos demais casos, responder oferecendo os pacotes de divulgação (/anuncie/#divulgacao), que saem como patrocinado.
+
 ## Links no texto
 
 - Só a empresa principal da matéria (a primeira da lista `empresas`) leva link, para o site dela.
