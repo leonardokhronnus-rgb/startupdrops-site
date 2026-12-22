@@ -3,21 +3,22 @@ titulo: "O rei do pornô vendeu o Pornhub e ainda não recebeu"
 titulo_seo: "Dono do Pornhub vendeu a empresa por US$ 400 milhões e ainda não recebeu, diz Forbes"
 linha_fina: "Bernd Bergmair vendeu a dona do Pornhub em 2023, financiou a compra do próprio bolso e ficou com a empresa como garantia. Três anos depois, quase todo o dinheiro ainda está por vir."
 editoria: rodadas
-data: 2026-12-22 14:30
+data: 2026-12-22 13:55
 setor: Internet
 pais: Canadá
 simbolo: "US$ 400 mi"
 valor: "US$ 400 milhões"
 fonte: Forbes
 link_fonte: https://www.forbes.com/sites/willyakowicz/2026/12/22/the-porn-king-sold-pornhub-for-400-million-he-never-let-go/
-empresas: [Aylo, Ethical Capital Partners]
+empresas: [Pornhub, Ethical Capital Partners]
 resumo:
   - "Em 2023, os donos da MindGeek, hoje Aylo, venderam a empresa por cerca de US$ 400 milhões à Ethical Capital Partners."
   - "A compradora deu uma entrada e pagou o resto com financiamento dos próprios vendedores, sem juros, dando a empresa como garantia."
   - "No fim do ano passado, ainda faltavam cerca de US$ 420 milhões a receber; a última parcela vence em março de 2027."
 na_pratica: "Antes de aceitar vender parcelado, pergunte o que acontece se o comprador parar de pagar. Garantia real, multa por atraso e direito de retomar a empresa protegem o vendedor, mas retomar um negócio que piorou nas mãos de outro raramente é uma vitória. Quanto maior a parte do preço que fica para depois, mais o vendedor continua sendo sócio do risco."
 autor: Leonardo Brasil
-rascunho: true
+imagem: /static/img/drops/2026-12-22-rei-do-porno-pornhub.jpg
+credito_imagem: "Foto: Sky News"
 ---
 O austríaco Bernd Bergmair, dono por trás da MindGeek, empresa do Pornhub que hoje se chama Aylo, vendeu o negócio há três anos e ainda não recebeu a maior parte do dinheiro, segundo reportagem da Forbes publicada nesta terça-feira (22). Bergmair, de 58 anos, nunca deu entrevista e só foi identificado como dono pelo Financial Times em 2020.
 
