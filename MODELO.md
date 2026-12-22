@@ -69,3 +69,19 @@ Vira matéria editorial (gratuita): captação, aquisição, venda de participa�
 ## Assinatura
 
 As matérias saem assinadas por Leonardo Brasil (padrão em `config.AUTOR_PADRAO`). Branded content sai como "Redação StartupDrops".
+
+## Campos opcionais de SEO e imagem (desde 22/12/2026)
+
+- `titulo_seo`: título para o Google, mais descritivo que o título curto do site.
+- `titulo_social`: título para LinkedIn, WhatsApp e redes (og:title). Sem ele, vale o título do site.
+- `descricao`: meta description própria. Sem ela, vale a linha fina.
+- `imagem_social`: imagem de compartilhamento diferente da foto da matéria (caminho em /static/...).
+- `alt_imagem`: descrição da foto principal para leitores de tela e buscadores. Sem ela, vale o título.
+- `imagem_ia: true`: ilustração gerada por IA; o crédito vira "Imagem ilustrativa gerada por inteligência artificial."
+- `atualizado: 2026-12-23 10:30`: só depois de mudança relevante no conteúdo. Nunca para "renovar" a data.
+
+## Base de deals (content/relatorios/rodadas-investidores.json)
+
+Total captado = equity + dívida. Aquisições, IPOs e fundos de gestoras ficam à parte (metodologia.py).
+Campos opcionais por operação: `natureza` (equity, divida, misto, ma, ipo, fundo; sem o campo é deduzida do tipo),
+`status: estimado`, `recompra_usd`, `linha: true` (limite de crédito), `gestora` (para fundos), `rodada_id` (liga a extensão à rodada original), `nota`.

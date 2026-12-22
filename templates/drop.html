@@ -1,5 +1,6 @@
 {% extends "base.html" %}
-{% block desc %}{{ d.linha_fina or d.titulo }}{% endblock %}
+{% block desc %}{{ d.descricao or d.linha_fina or d.titulo }}{% endblock %}
+{% block ogtitle %}{{ d.titulo_social or d.titulo }}{% endblock %}
 {% block ogtype %}article{% endblock %}
 {% block ogimg %}{{ d.og }}{% endblock %}
 {% block og %}<meta property="article:published_time" content="{{ d.dt.isoformat() }}"><meta property="article:modified_time" content="{{ (d.dt_mod or d.dt).isoformat() }}"><meta property="article:section" content="{{ d.ed_nome }}"><meta property="article:author" content="{{ d.autor }}">{% for t in d.tags_seo %}<meta property="article:tag" content="{{ t }}">{% endfor %}{% if d.tags_seo %}<meta name="news_keywords" content="{{ d.tags_seo|join(', ') }}">{% endif %}{% endblock %}

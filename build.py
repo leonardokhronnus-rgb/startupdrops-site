@@ -116,7 +116,7 @@ COLUNAS = json.loads(COLUNAS_ARQ.read_text(encoding="utf-8")) if COLUNAS_ARQ.exi
 
 CAMPOS = {"titulo", "titulo_seo", "linha_fina", "editoria", "formato", "data", "autor", "setor", "pais", "imagem",
           "credito_imagem", "fonte", "link_fonte", "resumo", "valor", "valuation", "deal_da_semana", "deal_atual", "leitura_valuation",
-          "empresas", "destaque", "na_pratica", "rascunho", "slug", "simbolo", "atualizado", "imagem_ia", "alt_imagem",
+          "empresas", "destaque", "na_pratica", "rascunho", "slug", "simbolo", "atualizado", "imagem_ia", "alt_imagem", "titulo_social", "descricao", "imagem_social",
           "patrocinado", "patrocinador", "aviso", "link_cta", "texto_cta", "site", "logo", "posicao", "coluna", "hrefs_antigos"}
 
 
@@ -262,6 +262,9 @@ def load_drops():
             "coluna": col, "colunista": col_autor,
             "imagem": meta.get("imagem"),
             "alt_imagem": str(meta.get("alt_imagem") or "").strip(),
+            "titulo_social": str(meta.get("titulo_social") or "").strip(),
+            "descricao": str(meta.get("descricao") or "").strip(),
+            "imagem_social": str(meta.get("imagem_social") or "").strip(),
             "imagem_ia": bool(meta.get("imagem_ia")),
             "credito_imagem": meta.get("credito_imagem") or ("Ilustração StartupDrops" if meta.get("imagem") else ""),
             "fonte": meta.get("fonte"),
@@ -448,7 +451,7 @@ def main():
                 im.convert("RGB").resize((1200, round(im.height * 1200 / im.width)), _Img.LANCZOS).save(alvo, "JPEG", quality=88)
                 d["img_1200"] = f"/static/img/web/{alvo.name}"
     for d in todos:
-        d["og"] = d.get("img_1200") or d["imagem"] or f"/static/og/{d['slug']}.png"
+        d["og"] = d.get("imagem_social") or d.get("img_1200") or d["imagem"] or f"/static/og/{d['slug']}.png"
         if not d["imagem"]:
             og.drop_image(d, OUT / "static" / "og" / f"{d['slug']}.png")
     og.home_image(config.SITE["tagline"], OUT / "static" / "og" / "home.png")

@@ -5,13 +5,13 @@
 <title>{% if seo_title %}{{ seo_title }}{% elif title %}{{ title }} · {{ site.name }}{% elif active=='home' %}{{ site.home_title }}{% else %}{{ site.name }}{% endif %}</title>
 <meta name="description" content="{% block desc %}{{ site.tagline }}{% endblock %}">
 <meta property="og:site_name" content="{{ site.name }}">
-<meta property="og:title" content="{% if title %}{{ title }}{% else %}{{ site.name }}{% endif %}">
+<meta property="og:title" content="{% block ogtitle %}{% if title %}{{ title }}{% else %}{{ site.name }}{% endif %}{% endblock %}">
 <meta property="og:description" content="{{ self.desc() }}">
 <meta property="og:type" content="{% block ogtype %}website{% endblock %}">
 <meta property="og:image" content="{{ site.url }}{% block ogimg %}/static/og/home.png{% endblock %}">
 <meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="{% if title %}{{ title }}{% else %}{{ site.name }}{% endif %}">
+<meta name="twitter:title" content="{{ self.ogtitle() }}">
 <meta name="twitter:description" content="{{ self.desc() }}">
 <meta name="twitter:image" content="{{ site.url }}{{ self.ogimg() }}">
 {% block og %}{% endblock %}
@@ -25,7 +25,7 @@
 </head>
 <body>
 <header class="header"><div class="wrap header-inner">
-  <a class="brand brand-stack" href="/" aria-label="{{ site.name }} início"><img class="brand-logo" src="/static/img/logo.png" alt="StartupDrops" width="205" height="56"><span class="brand-sub">O que um fundador precisa ler hoje.</span></a>
+  <a class="brand brand-stack" href="/" aria-label="{{ site.name }} início"><img class="brand-logo" src="/static/img/logo-410.webp" alt="StartupDrops" width="205" height="56"><span class="brand-sub">O que um fundador precisa ler hoje.</span></a>
   <nav class="mainnav" id="mainnav">
     <a href="/" {% if active=='home' %}class="selected"{% endif %}>Início</a>
     {% for k, ed in editorias.items() %}<a href="/{{ k }}/" {% if active==k %}class="selected"{% endif %}>{{ ed.nome }}</a>{% endfor %}
@@ -52,7 +52,7 @@
 <main class="wrap content">{% block main %}{% endblock %}</main>
 <footer class="footer"><div class="wrap">
   <div class="footer-content">
-    <div><img class="brand-logo" src="/static/img/logo.png" alt="StartupDrops" width="205" height="56"><p>{{ site.tagline }}</p></div>
+    <div><img class="brand-logo" src="/static/img/logo-410.webp" alt="StartupDrops" width="205" height="56"><p>{{ site.tagline }}</p></div>
     <div class="footer-cols">
       <div class="fcol"><h4>Editorias</h4>{% for k, ed in editorias.items() %}<a href="/{{ k }}/">{{ ed.nome }}</a>{% endfor %}<a href="/educacao/">Educação</a><a href="/dicionario/">Dicionário</a><a href="/relatorios/">Relatórios</a></div>
       <div class="fcol"><h4>Institucional</h4><a href="/anuncie/">Anuncie Aqui</a><a href="/contato/">Fale Conosco</a><a href="/sobre/">Sobre Nós</a><a href="/expediente/">Expediente</a><a href="/metodologia/">Metodologia</a>{% if site.linkedin %}<a href="{{ site.linkedin }}" target="_blank" rel="noopener me">LinkedIn</a>{% endif %}{% if site.instagram %}<a href="{{ site.instagram }}" target="_blank" rel="noopener me">Instagram</a>{% endif %}</div>
