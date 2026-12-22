@@ -1,8 +1,8 @@
 ---
-titulo: "Midas List: o que é e quem lidera em 2026"
-titulo_seo: "Midas List 2026: os maiores investidores de venture capital do mundo"
-linha_fina: "O ranking da Forbes com os 100 investidores de venture capital de melhor desempenho teve Vinod Khosla no topo, puxado pela OpenAI. Veja como a lista é feita e o que ela diz sobre onde o dinheiro está."
-slug: midas-list-2026
+titulo: "Os maiores investidores de startups do mundo"
+titulo_seo: "Os maiores investidores de startups do mundo em 2026, segundo a Midas List"
+linha_fina: "Vinod Khosla, o primeiro a apostar na OpenAI, lidera o ranking dos 100 investidores de venture capital de melhor desempenho em 2026. Veja quem são, como a lista é feita e onde está o dinheiro."
+slug: maiores-investidores-startups-mundo
 editoria: artigos
 formato: leitura
 data: 2026-12-22 15:00
@@ -19,7 +19,7 @@ na_pratica: "Use a Midas List como mapa, não como lista de contatos. Quem está
 autor: Leonardo Brasil
 rascunho: true
 ---
-A Midas List é o ranking anual da Forbes com os 100 investidores de venture capital de melhor desempenho do mundo. É feita em parceria com a TrueBridge Capital Partners e chegou à 25ª edição em 2026, publicada em maio. O nome vem do rei Midas, o que transformava em ouro tudo o que tocava.
+O ranking mais conhecido dos maiores investidores de startups do mundo é a Midas List, da Forbes, com os 100 investidores de venture capital de melhor desempenho do mundo. É feita em parceria com a TrueBridge Capital Partners e chegou à 25ª edição em 2026, publicada em maio. O nome vem do rei Midas, o que transformava em ouro tudo o que tocava.
 
 ## Quem lidera em 2026
 
