@@ -4,6 +4,8 @@ Não altera a base: o agrupamento de setores é feito aqui, só para as páginas
 """
 import json, re, statistics
 from pathlib import Path
+
+import metodologia
 from collections import Counter, defaultdict
 
 # Setores da base agrupados em páginas (a base usa nomes livres; aqui eles viram poucos grupos estáveis)
@@ -62,6 +64,9 @@ _f = Path(__file__).parent / "content" / "empresas.json"
 DOMINIOS = json.loads(_f.read_text(encoding="utf-8"))["dominios"] if _f.exists() else {}
 
 
+INDICE_FUNDOS = {}
+
+
 def indice(rodadas, slugify):
     """Monta empresas e setores. `rodadas` já vem com r["inv"] (lista de investidores) preenchida por perfis.indice."""
     emp, usados = {}, {}
@@ -69,7 +74,11 @@ def indice(rodadas, slugify):
         if r.get("pais") == "Estados Unidos":
             r["pais"] = "EUA"  # só na exibição; a base não é alterada
     por_emp = defaultdict(list)
+    fundos = {}
     for r in rodadas:
+        if (r.get("nat") or metodologia.natureza(r)) == "fundo":
+            fundos[r["empresa"].strip()] = r  # fundo de gestora não é empresa: vai para o perfil do investidor
+            continue
         por_emp[r["empresa"].strip()].append(r)
     for nome, rs in por_emp.items():
         slug = slugify(nome)
@@ -94,6 +103,8 @@ def indice(rodadas, slugify):
     emp_href = {n.lower(): e["href"] for n, e in emp.items()}
     setor_href = {s.lower(): setores[g]["href"] for s, g in _DE.items() if g in setores}
     setor_href.update({g.lower(): s["href"] for g, s in setores.items()})
+    INDICE_FUNDOS.clear()
+    INDICE_FUNDOS.update(fundos)
     return emp, setores, emp_href, setor_href
 
 
@@ -116,8 +127,9 @@ def gerar(emp, setores, perfis, drops, render, write):
         noticias.sort(key=lambda d: d["dt"], reverse=True)
         g = grupo(rs[0]["setor"])
         inv = list(dict.fromkeys(n for r in rs for n in r["inv"]))
+        rz = metodologia.resumo(rs)
         e.update(
-            n=len(rs), total=_fmt_usd(sum(r["usd"] or 0 for r in rs)), setor=rs[0]["setor"], pais=rs[0].get("pais") or "",
+            n=len(rs), total=_fmt_usd(rz["captado"]), rz=rz, rz_fmt={k: _fmt_usd(v) for k, v in rz.items() if not isinstance(v, bool)}, setor=rs[0]["setor"], pais=rs[0].get("pais") or "",
             setor_pag=setores.get(g), ultima=_br(rs[0]["data"]),
             investidores=[{"nome": n, "href": perfis[n]["href"] if n in perfis else None} for n in inv],
             noticias=noticias[:8],
@@ -141,14 +153,15 @@ def gerar(emp, setores, perfis, drops, render, write):
 
     for g, s in setores.items():
         rs = s["rodadas"]
-        vals = [r["usd"] for r in rs if r["usd"]]
+        vals = [r["cap"] for r in rs if r["cap"]]
+        rz = metodologia.resumo(rs)
         co = Counter(n for r in rs for n in r["inv"])
         s.update(
-            n=len(rs), total=_fmt_usd(sum(vals)), mediana=_fmt_usd(statistics.median(vals)) if vals else "—", n_valor=len(vals),
+            n=len(rs), total=_fmt_usd(rz["captado"]), rz=rz, rz_fmt={k: _fmt_usd(v) for k, v in rz.items() if not isinstance(v, bool)}, mediana=_fmt_usd(statistics.median(vals)) if vals else "—", n_valor=len(vals),
             desde=_br(min(r["data"] for r in rs)), ate=_br(rs[0]["data"]),
             br=sum(1 for r in rs if r.get("pais") == "Brasil"),
             top_inv=[{"nome": n, "vezes": c, "href": perfis[n]["href"]} for n, c in co.most_common(12) if n in perfis],
-            maiores=sorted([r for r in rs if r["usd"]], key=lambda r: r["usd"], reverse=True)[:5],
+            maiores=sorted([r for r in rs if r["cap"]], key=lambda r: r["cap"], reverse=True)[:5],
             noticias=por_setor_drop.get(g, [])[:8],
             empresas=sorted(s.get("empresas", []), key=lambda x: x["nome"].lower()),
         )

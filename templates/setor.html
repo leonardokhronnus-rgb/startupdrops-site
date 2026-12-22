@@ -9,16 +9,17 @@
 {% block main %}
 <div class="pf-stats">
   <div class="pf-stat lime"><b>{{ s.n }}</b><span>Operações na base</span></div>
-  <div class="pf-stat"><b>{{ s.total }}</b><span>Volume divulgado</span></div>
-  <div class="pf-stat"><b>{{ s.mediana }}</b><span>Mediana ({{ s.n_valor }} com valor)</span></div>
+  <div class="pf-stat"><b>{{ s.total }}</b><span>Total captado (equity {{ s.rz_fmt.equity }} · dívida {{ s.rz_fmt.divida }}{% if s.rz.misto %} · misto {{ s.rz_fmt.misto }}{% endif %})</span></div>
+  <div class="pf-stat"><b>{{ s.mediana }}</b><span>Mediana por captação ({{ s.n_valor }} com valor)</span></div>
 </div>
-{% if s.maiores %}<section class="pf-sec"><h2>Maiores operações</h2><ul class="pf-tl">
-{% for r in s.maiores %}<li><div class="d">{{ r.data[8:10] }}/{{ r.data[5:7] }}/{{ r.data[:4] }}{% if r.pais %} · {{ r.pais }}{% endif %}</div>
+{% if s.rz.ma or s.rz.ipo or s.rz.fundo %}<p class="pf-note" style="margin:0 0 26px">Fora do total captado: {% set partes = [] %}{% if s.rz.ma %}{% set _ = partes.append("aquisições somando " ~ s.rz_fmt.ma) %}{% endif %}{% if s.rz.ipo %}{% set _ = partes.append("IPOs somando " ~ s.rz_fmt.ipo) %}{% endif %}{% if s.rz.fundo %}{% set _ = partes.append("fundos captados por gestoras somando " ~ s.rz_fmt.fundo) %}{% endif %}{{ partes | join("; ") }}. <a href="/metodologia/#valores">Como contamos</a>.</p>{% endif %}
+{% if s.maiores %}<section class="pf-sec"><h2>Maiores captações</h2><ul class="pf-tl">
+{% for r in s.maiores %}<li><div class="d">{{ r.data[8:10] }}/{{ r.data[5:7] }}/{{ r.data[:4] }}{% if r.pais %} · {{ r.pais }}{% endif %}{% if r.nat != "equity" %} · {{ r.nat_rotulo }}{% endif %}{% if r.linha %} · linha de crédito{% endif %}{% if r.est %} · valor estimado{% endif %}</div>
 <div class="t">{% set h = emp_href.get(r.empresa | lower) %}{% if h %}<a href="{{ h }}" style="color:inherit">{{ r.empresa }}</a>{% else %}{{ r.empresa }}{% endif %} <em>{{ r.valor }}</em></div></li>{% endfor %}
 </ul></section>{% endif %}
 {% if s.top_inv %}<section class="pf-sec"><h2>Investidores mais ativos em {{ s.nome }}</h2><div class="pf-tags">{% for i in s.top_inv %}<a href="{{ i.href }}">{{ i.nome }}{% if i.vezes > 1 %}<span class="n">{{ i.vezes }}x</span>{% endif %}</a>{% endfor %}</div></section>{% endif %}
 <section class="pf-sec"><h2>Rodadas mais recentes</h2><div class="ent-tab"><table><thead><tr><th>Data</th><th>Empresa</th><th>Valor</th><th class="pf-hide-m">Investidores</th></tr></thead><tbody>
-{% for r in s.rodadas[:40] %}<tr><td>{{ r.data[8:10] }}/{{ r.data[5:7] }}/{{ r.data[2:4] }}</td><td>{% set h = emp_href.get(r.empresa | lower) %}{% if h %}<a href="{{ h }}">{{ r.empresa }}</a>{% else %}{{ r.empresa }}{% endif %}</td><td>{{ r.valor or "—" }}</td><td class="pf-hide-m">{{ r.inv[:3] | join(", ") }}{% if r.inv | length > 3 %} e mais {{ r.inv | length - 3 }}{% endif %}</td></tr>{% endfor %}
+{% for r in s.rodadas[:40] %}<tr><td>{{ r.data[8:10] }}/{{ r.data[5:7] }}/{{ r.data[2:4] }}</td><td>{% set h = emp_href.get(r.empresa | lower) %}{% if h %}<a href="{{ h }}">{{ r.empresa }}</a>{% else %}{{ r.empresa }}{% endif %}</td><td>{{ r.valor or "—" }}{% if r.nat != "equity" %} <small>({{ r.nat_rotulo | lower }})</small>{% endif %}</td><td class="pf-hide-m">{{ r.inv[:3] | join(", ") }}{% if r.inv | length > 3 %} e mais {{ r.inv | length - 3 }}{% endif %}</td></tr>{% endfor %}
 </tbody></table></div>{% if s.n > 40 %}<p class="pf-note">Mostrando as 40 mais recentes de {{ s.n }}. A lista completa está na <a href="/relatorios/base-de-deals/">Base de Deals</a> e nas páginas das empresas abaixo.</p>{% endif %}</section>
 {% if s.noticias %}<section class="pf-sec"><h2>Notícias de {{ s.nome }}</h2><div class="ent-news">{% for d in s.noticias %}<a href="{{ d.href }}"><small>{{ d.data_curta | upper }} · {{ d.ed_nome | upper }}</small><b>{{ d.titulo }}</b></a>{% endfor %}</div></section>{% endif %}
 {% if s.empresas %}<section class="pf-sec"><h2>Empresas de {{ s.nome }} na base</h2><div class="pf-tags">{% for x in s.empresas %}<a href="{{ x.href }}">{{ x.nome }}</a>{% endfor %}</div></section>{% endif %}

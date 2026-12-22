@@ -10,7 +10,7 @@
 {% endblock %}
 {% block main %}
 <div class="pf-stats">
-  <div class="pf-stat lime"><b>{{ p.n }}</b><span>{{ "Rodada" if p.n == 1 else "Rodadas" }} no StartupDrops</span></div>
+  <div class="pf-stat lime"><b>{{ p.n }}</b><span>{% if p.so_outras %}{{ "Operação" if p.n == 1 else "Operações" }}{% else %}{{ "Rodada" if p.n == 1 else "Rodadas" }}{% endif %} no StartupDrops</span></div>
   <div class="pf-stat"><b>{{ p.total }}</b><span>Volume das rodadas de que participou</span></div>
   <div class="pf-stat"><b>{{ p.estagio_comum or (p.setores_base[0][0] if p.setores_base else "—") }}</b><span>{{ "Estágio mais comum" if p.estagio_comum else "Setor principal" }}</span></div>
 </div>
@@ -29,7 +29,7 @@
 {% if p.linkedin %}<a href="{{ p.linkedin }}" target="_blank" rel="noopener" data-umami-event="investidor-linkedin">LinkedIn</a>{% endif %}
 </div>{% if not p.pitch %}<p class="pf-note">{% if p.email or p.contato %}O fundo não divulga um formulário de pitch. Use o contato acima ou peça a indicação de um fundador investido.{% else %}O caminho mais comum é a indicação de um fundador investido, que você encontra no portfólio abaixo.{% endif %}</p>{% endif %}</section>{% endif %}
 <section class="pf-sec"><h2>Rodadas no StartupDrops</h2><ul class="pf-tl">
-{% for r in p.rodadas %}<li><div class="d">{{ r.data[8:10] }}/{{ r.data[5:7] }}/{{ r.data[:4] }}{% if r.tipo == "Fundo" %} · Fundo{% elif r.estagio %} · {{ r.estagio }}{% endif %}{% if r.setor %} · {% set sh = setor_href.get(r.setor | lower) %}{% if sh %}<a href="{{ sh }}" style="color:inherit">{{ r.setor }}</a>{% else %}{{ r.setor }}{% endif %}{% endif %}</div>
+{% for r in p.rodadas %}<li><div class="d">{{ r.data[8:10] }}/{{ r.data[5:7] }}/{{ r.data[:4] }}{% if r.estagio %} · {{ r.estagio }}{% endif %}{% if r.nat != "equity" %} · {{ r.nat_rotulo }}{% endif %}{% if r.linha %} · linha de crédito{% endif %}{% if r.est %} · valor estimado{% endif %}{% if r.setor %} · {% set sh = setor_href.get(r.setor | lower) %}{% if sh %}<a href="{{ sh }}" style="color:inherit">{{ r.setor }}</a>{% else %}{{ r.setor }}{% endif %}{% endif %}</div>
 <div class="t">{% set eh = emp_href.get(r.empresa | lower) %}{% if eh %}<a href="{{ eh }}" style="color:inherit">{{ r.empresa }}</a>{% else %}{{ r.empresa }}{% endif %}{% if r.valor and r.valor != "Não divulgado" %} <em>{{ r.valor }}</em>{% endif %}</div>
 {% if r.ext %}<a class="lk" href="{{ r.link }}" target="_blank" rel="noopener nofollow">Fonte: {{ r.fonte or "link externo" }} ↗</a>{% else %}<a class="lk" href="{{ r.link }}">Ler a matéria →</a>{% endif %}</li>{% endfor %}
 </ul></section>

@@ -3,6 +3,8 @@ import json, re
 from collections import Counter, defaultdict
 from pathlib import Path
 
+import metodologia
+
 ROOT = Path(__file__).parent
 NOMES = None
 RODADAS = []
@@ -53,9 +55,15 @@ def indice(slugify):
     global NOMES, RODADAS
     NOMES = nomes
     RODADAS = rodadas
+    metodologia.anotar(rodadas)
     inv = defaultdict(list)
     for r in rodadas:
         r["inv"] = nomes(r["investidores"])
+        # fundo captado aparece também no perfil da gestora
+        if r.get("gestora"):
+            for g in nomes(r["gestora"]):
+                if g not in r["inv"]:
+                    r["inv"].append(g)
         for n in r["inv"]:
             inv[n].append(r)
     perfis = {}
@@ -80,7 +88,8 @@ def gerar(perfis, pesquisado_em, drops, render, write):
         setores = Counter(r["setor"] for r in rs if r["setor"])
         estagios = Counter(r["estagio"] for r in rs if r["estagio"])
         p.update(
-            n=len(rs), total=_fmt_usd(sum(r["usd"] or 0 for r in rs)), ultimo=rs[0]["data"],
+            n=sum(1 for r in rs if r["nat"] in metodologia.CAPTACAO) or len(rs), so_outras=not any(r["nat"] in metodologia.CAPTACAO for r in rs),
+            total=_fmt_usd(sum(r["cap"] for r in rs)), ultimo=rs[0]["data"],
             setores_base=setores.most_common(4), estagio_comum=estagios.most_common(1)[0][0] if estagios else None,
             coinv=[{"nome": n, "vezes": c, "href": perfis[n]["href"]} for n, c in co.most_common(10)],
             noticias=[d for d in drops if any(p["nome"].lower() == e.lower() for e in d["empresas"])][:6],
@@ -96,8 +105,9 @@ def gerar(perfis, pesquisado_em, drops, render, write):
     idx = {p["nome"]: i for i, p in enumerate(lista)}
     dados = dict(
         inv=[{"n": p["nome"], "h": p["href"], "br": p.get("pais") == "Brasil", "l": p["logo"], "a": p["ini"]} for p in lista],
-        rod=[{"m": r["data"][:7], "e": r["empresa"], "u": r["usd"] or 0, "r": r["tipo"] == "Rodada", "s": r["setor"] if r["setor"] not in ("", "Venture capital") else "Outros",
-              "i": [idx[n] for n in r["inv"] if n in idx]} for r in todas],
+        # só captações (equity, dívida, misto): comprador em M&A, bolsa de IPO e cotista de fundo não são investidores da rodada
+        rod=[{"m": r["data"][:7], "e": r["empresa"], "u": r["cap"], "r": True, "s": r["setor"] if r["setor"] not in ("", "Venture capital") else "Outros",
+              "i": [idx[n] for n in r["inv"] if n in idx]} for r in todas if r["nat"] in metodologia.CAPTACAO],
     )
     anos = sorted({r["data"][:4] for r in todas}, reverse=True)
     from datetime import datetime, timezone, timedelta

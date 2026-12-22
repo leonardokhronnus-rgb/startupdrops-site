@@ -11,12 +11,16 @@
 {% block main %}
 <div class="pf-stats">
   <div class="pf-stat lime"><b>{{ e.n }}</b><span>{{ "Operação" if e.n == 1 else "Operações" }} na base</span></div>
-  <div class="pf-stat"><b>{{ e.total }}</b><span>Volume divulgado</span></div>
+  {% if e.rz.captado %}<div class="pf-stat"><b>{{ e.total }}</b><span>Total captado{% if e.rz.divida or e.rz.misto %} ({% if e.rz.equity %}equity {{ e.rz_fmt.equity }}{% endif %}{% if e.rz.equity and (e.rz.divida or e.rz.misto) %} · {% endif %}{% if e.rz.divida %}dívida {{ e.rz_fmt.divida }}{% endif %}{% if e.rz.misto %}{% if e.rz.divida %} · {% endif %}misto {{ e.rz_fmt.misto }}{% endif %}){% endif %}{% if e.rz.tem_estimado %}, com valor estimado{% endif %}</span></div>
+  {% elif e.rz.ma %}<div class="pf-stat"><b>{{ e.rz_fmt.ma }}</b><span>Valor da aquisição</span></div>
+  {% elif e.rz.ipo %}<div class="pf-stat"><b>{{ e.rz_fmt.ipo }}</b><span>Oferta no IPO</span></div>
+  {% else %}<div class="pf-stat"><b>—</b><span>Total captado</span></div>{% endif %}
   <div class="pf-stat"><b>{{ e.ultima }}</b><span>Operação mais recente</span></div>
 </div>
 <section class="pf-sec"><h2>Rodadas e operações</h2><ul class="pf-tl">
-{% for r in e.rodadas %}<li><div class="d">{{ r.data[8:10] }}/{{ r.data[5:7] }}/{{ r.data[:4] }}{% if r.tipo != "Rodada" %} · {{ r.tipo }}{% elif r.estagio %} · {{ r.estagio }}{% endif %}</div>
+{% for r in e.rodadas %}<li><div class="d">{{ r.data[8:10] }}/{{ r.data[5:7] }}/{{ r.data[:4] }}{% if r.estagio %} · {{ r.estagio }}{% elif r.tipo not in ("Rodada", "M&A", "IPO", "Dívida e FIDC", "Fundo") %} · {{ r.tipo }}{% endif %}{% if r.nat != "equity" %} · {{ r.nat_rotulo }}{% endif %}{% if r.linha %} · linha de crédito{% endif %}{% if r.est %} · valor estimado{% endif %}</div>
 <div class="t">{% if r.valor and r.valor != "Não divulgado" %}<em>{{ r.valor }}</em>{% else %}Valor não divulgado{% endif %}</div>
+{% if r.nota %}<p class="pf-note" style="margin:2px 0 6px">{{ r.nota }}</p>{% endif %}
 {% if r.inv %}<div class="pf-tags" style="margin:0 0 8px">{% for n in r.inv %}{% set h = inv_href.get(n | lower) %}{% if h %}<a href="{{ h }}">{{ n }}</a>{% else %}<span>{{ n }}</span>{% endif %}{% endfor %}</div>{% endif %}
 {% if r.ext %}<a class="lk" href="{{ r.link }}" target="_blank" rel="noopener nofollow">Fonte: {{ r.fonte or "link externo" }} ↗</a>{% else %}<a class="lk" href="{{ r.link }}">Ler a matéria →</a>{% endif %}</li>{% endfor %}
 </ul></section>

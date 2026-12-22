@@ -11,7 +11,8 @@
   "investidores": "Community Investment Management",
   "link": "/rodadas/clad-capta-100-mi-divida/",
   "ext": false,
-  "fonte": ""
+  "fonte": "",
+  "linha": true
  },
  {
   "data": "2026-12-22",
@@ -67,7 +68,9 @@
   "investidores": "Driven VC, Innogen Capital",
   "link": "/rodadas/motai-capta-110-mi-motos/",
   "ext": false,
-  "fonte": ""
+  "fonte": "",
+  "natureza": "misto",
+  "nota": "A empresa não divulgou quanto é equity e quanto é dívida."
  },
  {
   "data": "2026-12-22",
@@ -137,7 +140,11 @@
   "investidores": "Qatar Investment Authority",
   "link": "/rodadas/catar-poe-40-mi-tractian/",
   "ext": false,
-  "fonte": ""
+  "fonte": "",
+  "status": "estimado",
+  "recompra_usd": 25,
+  "rodada_id": "tractian-serie-d-2026",
+  "nota": "Extensão da Série D. Valor do QIA não confirmado pelas partes; cerca de US$ 25 mi da Série D foram usados para recomprar ações de anjos e pequenos institucionais."
  },
  {
   "data": "2026-12-21",
@@ -361,7 +368,8 @@
   "investidores": "DFC",
   "link": "/rodadas/valor-e-dfc-criam-veiculo-400-mi/",
   "ext": false,
-  "fonte": ""
+  "fonte": "",
+  "gestora": "Valor Capital Group"
  },
  {
   "data": "2026-12-16",
@@ -795,7 +803,8 @@
   "investidores": "",
   "link": "/rodadas/t-rowe-price-capta-880-milhoes-startups-perto-ipo/",
   "ext": false,
-  "fonte": ""
+  "fonte": "",
+  "gestora": "T. Rowe Price"
  },
  {
   "data": "2026-12-04",
@@ -837,7 +846,8 @@
   "investidores": "BID Lab, Fundo Vale (Banzeiro)",
   "link": "/rodadas/kptl-refaz-fundo-a-amazonia-e-troca-o-modelo-venture-divida/",
   "ext": false,
-  "fonte": ""
+  "fonte": "",
+  "gestora": "KPTL"
  },
  {
   "data": "2026-12-04",
@@ -1131,7 +1141,8 @@
   "investidores": "ACE Ventures, Valetec",
   "link": "/rodadas/ace-e-valetec-lancam-fundo-500-milhoes-comprar-fatia-socio/",
   "ext": false,
-  "fonte": ""
+  "fonte": "",
+  "gestora": "ACE Ventures"
  },
  {
   "data": "2026-11-30",
@@ -1145,7 +1156,8 @@
   "investidores": "",
   "link": "/rodadas/quartzo-capital-lanca-fundo-100-milhoes-achar-startup-fora/",
   "ext": false,
-  "fonte": ""
+  "fonte": "",
+  "gestora": "Quartzo Capital"
  },
  {
   "data": "2026-11-27",
@@ -1229,7 +1241,8 @@
   "investidores": "",
   "link": "/rodadas/kaszek-fecha-fundo-650-milhoes-acima-meta-e-diz-vai-investir/",
   "ext": false,
-  "fonte": ""
+  "fonte": "",
+  "gestora": "Kaszek"
  },
  {
   "data": "2026-11-25",
@@ -1243,7 +1256,8 @@
   "investidores": "Tivit",
   "link": "/rodadas/tivit-estrutura-fundo-1-bilhao-comprar-techs-america-latina/",
   "ext": false,
-  "fonte": ""
+  "fonte": "",
+  "gestora": "Tivit"
  },
  {
   "data": "2026-11-25",
@@ -1411,7 +1425,8 @@
   "investidores": "BNDES, Finep",
   "link": "/rodadas/bossanova-vai-gerir-o-fundo-250-milhoes-bndes-e-finep/",
   "ext": false,
-  "fonte": ""
+  "fonte": "",
+  "gestora": "Bossa Invest"
  },
  {
   "data": "2026-11-20",
@@ -1803,7 +1818,8 @@
   "investidores": "Sapphire Ventures, M&G Catalyst, General Catalyst",
   "link": "/rodadas/tractian-capta-130-milhoes-vale-1-4-bilhao-e-vira-a-maior/",
   "ext": false,
-  "fonte": ""
+  "fonte": "",
+  "rodada_id": "tractian-serie-d-2026"
  },
  {
   "data": "2026-10-19",

@@ -586,6 +586,14 @@ def main():
             write(e["href"], ir(f"/relatorios/?abrir={e['slug']}"))
     inv_urls = perfis.gerar(INV, inv_data, drops, render, write)
     inv_urls += entidades.gerar(EMP, SETORES, INV, drops, render, write)
+    # Fundos de gestoras deixaram de ter página de empresa: o endereço antigo leva ao perfil da gestora
+    for _nome, _r in entidades.INDICE_FUNDOS.items():
+        _g = next((n for n in (perfis.NOMES(_r.get("gestora") or "") or []) if n in INV), None)
+        _dest = INV[_g]["href"] if _g else "/relatorios/base-de-deals/"
+        _slug = slugify(_nome)
+        if _slug and not (OUT / "empresas" / _slug / "index.html").exists():
+            write(f"/empresas/{_slug}/", f'<!doctype html><meta charset="utf-8"><meta name="robots" content="noindex"><link rel="canonical" href="{_dest}">'
+                  f'<meta http-equiv="refresh" content="0;url={_dest}"><script>location.replace("{_dest}")</script><a href="{_dest}">{_nome}</a>')
     inv_urls += dicionario.gerar(DIC, config.SITE["url"], render, write)
     write("/busca/", render("busca.html", active=None, title="Busca"))
     write("/busca.json", json.dumps([{"t": d["titulo"], "f": d["linha_fina"], "k": d["kicker"], "u": d["href"],
