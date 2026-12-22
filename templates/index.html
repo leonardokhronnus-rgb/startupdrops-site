@@ -1,10 +1,11 @@
 {% extends "base.html" %}
 {% block main %}
+<h1 class="sr-only">StartupDrops: notícias, investimentos e inteligência de mercado para startups</h1>
 {% if destaque %}{% set d = destaque %}
 <section aria-label="Destaques">
   <div class="cover-grid">
     <article class="cover-main {% if d.imagem %}has-img{% endif %}">
-      {% if d.imagem %}<a href="{{ d.href }}" tabindex="-1" aria-hidden="true"><img class="cover-img" src="{{ d.img_full }}" alt="" fetchpriority="high" decoding="async"></a>{% else %}
+      {% if d.imagem %}<a href="{{ d.href }}" tabindex="-1" aria-hidden="true"><img class="cover-img" src="{{ d.img_full }}" srcset="{{ d.thumb }} 720w, {{ d.img_full }} 1400w" sizes="(max-width:900px) 100vw, 900px" alt="" fetchpriority="high" decoding="async"></a>{% else %}
       <div class="cover-art" aria-hidden="true"><div class="news-sheet"><div class="bar"></div><div class="block">{{ d.simbolo }}</div><div class="line"></div><div class="line short"></div></div></div>{% endif %}
       <div class="cover-body">
         <span class="pill lime">● DESTAQUE DO DIA · {{ d.kicker | upper }}</span>
