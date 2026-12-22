@@ -1,25 +1,25 @@
 {
- "fonte": "Umami, visitas do Brasil, últimos 3 dias (atualização manual)",
- "gerado": "2026-12-21",
+ "fonte": "Umami, visitas do Brasil, últimos 3 dias (atualização automática)",
+ "gerado": "2026-12-22",
  "paginas": [
   {
-   "path": "/rodadas/skf-compra-a-dynamox-110-mi/",
-   "views": 2
+   "path": "/modelos/15-startups-norte-entram-aceleracao/",
+   "views": 11
   },
   {
-   "path": "/modelos/15-startups-norte-entram-aceleracao/",
-   "views": 2
+   "path": "/economia/secretaria-fazenda-piaui-abre-edital-200-mil-startups-todo/",
+   "views": 6
+  },
+  {
+   "path": "/modelos/oab-rj-30-dias-a-enter-mudar/",
+   "views": 5
   },
   {
    "path": "/rodadas/pragma-capta-1-75-mi/",
    "views": 2
   },
   {
-   "path": "/modelos/oab-rj-30-dias-a-enter-mudar/",
-   "views": 1
-  },
-  {
-   "path": "/economia/secretaria-fazenda-piaui-abre-edital-200-mil-startups-todo/",
+   "path": "/modelos/divida-domina-captacao-novembro/",
    "views": 1
   },
   {
@@ -31,11 +31,11 @@
    "views": 1
   },
   {
-   "path": "/rodadas/fundadores-reserva-compram-30-pixel-ai/",
+   "path": "/modelos/ia-brasileira-bate-recorde-captacao/",
    "views": 1
   },
   {
-   "path": "/rodadas/kptl-refaz-fundo-a-amazonia-e-troca-o-modelo-venture-divida/",
+   "path": "/rodadas/fundadores-reserva-compram-30-pixel-ai/",
    "views": 1
   }
  ]
