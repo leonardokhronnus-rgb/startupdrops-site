@@ -115,7 +115,7 @@ COLUNAS = json.loads(COLUNAS_ARQ.read_text(encoding="utf-8")) if COLUNAS_ARQ.exi
 
 CAMPOS = {"titulo", "titulo_seo", "linha_fina", "editoria", "formato", "data", "autor", "setor", "pais", "imagem",
           "credito_imagem", "fonte", "link_fonte", "resumo", "valor", "valuation", "deal_da_semana", "deal_atual", "leitura_valuation",
-          "empresas", "destaque", "na_pratica", "rascunho", "slug", "simbolo",
+          "empresas", "destaque", "na_pratica", "rascunho", "slug", "simbolo", "atualizado", "imagem_ia", "alt_imagem",
           "patrocinado", "patrocinador", "aviso", "link_cta", "texto_cta", "site", "logo", "posicao", "coluna", "hrefs_antigos"}
 
 
@@ -214,6 +214,15 @@ def load_drops():
         except ValueError as e:
             erros.append(f"{f.name}: {e}")
             continue
+        dt_mod = None
+        if meta.get("atualizado"):
+            try:
+                dt_mod = parse_date(meta["atualizado"])
+            except ValueError as e:
+                erros.append(f"{f.name}: atualizado: {e}")
+                continue
+            if dt_mod <= dt:
+                dt_mod = None
         ed = config.EDITORIAS.get(meta["editoria"]) or {"nome": "Branded Content", "cor": "#b9fc01", "descricao": ""}
         slug = meta.get("slug") or slugify(meta["titulo"])
         col = None
@@ -244,10 +253,15 @@ def load_drops():
             "data_curta": f"{dt.day} {MESES[dt.month - 1]} {dt.year}",
             "data_longa": f"{dt.day} de {MESES_LONGOS[dt.month - 1]} de {dt.year}",
             "hora": dt.strftime("%H:%M"),
+            "dt_mod": dt_mod,
+            "mod_br": f"{dt_mod.day:02d}/{dt_mod.month:02d}/{dt_mod.year}, {dt_mod.strftime('%Hh%M')}" if dt_mod else "",
+            "pub_br": f"{dt.day:02d}/{dt.month:02d}/{dt.year}, {dt.strftime('%Hh%M')}",
             "autor": (col_autor or {}).get("nome") or meta.get("autor") or (config.AUTOR_PATROCINADO if meta.get("patrocinado") else config.AUTOR_PADRAO),
             "autor_avatar": (col_autor or {}).get("foto") or config.AUTOR_AVATARES.get(meta.get("autor") or (config.AUTOR_PATROCINADO if meta.get("patrocinado") else config.AUTOR_PADRAO)),
             "coluna": col, "colunista": col_autor,
             "imagem": meta.get("imagem"),
+            "alt_imagem": str(meta.get("alt_imagem") or "").strip(),
+            "imagem_ia": bool(meta.get("imagem_ia")),
             "credito_imagem": meta.get("credito_imagem") or ("Ilustração StartupDrops" if meta.get("imagem") else ""),
             "fonte": meta.get("fonte"),
             "link_fonte": meta.get("link_fonte"),
@@ -311,6 +325,44 @@ def write(path, content):
         extra = f'<link rel="canonical" href="{url}"><meta property="og:url" content="{url}">'
         content = content.replace("</head>", extra + "</head>", 1)
     f.write_text(content, encoding="utf-8")
+
+
+def sitemap_auto(base, todos, extras=None):
+    """Sitemap montado a partir das páginas geradas: entra toda página indexável e canônica de si mesma.
+
+    Ficam fora: noindex, redirecionamentos, canonical apontando para outra URL, paginação e o 404.
+    lastmod: matéria = data de publicação (ou `atualizado`, se houver); outras páginas = data da matéria
+    mais recente que elas listam; páginas sem matérias ficam sem lastmod, em vez de ganhar a data do build.
+    """
+    datas = {d["href"]: (d.get("dt_mod") or d["dt"]).strftime("%Y-%m-%d") for d in todos}
+    r_robots = re.compile(r'<meta name="robots" content="([^"]*)"')
+    r_canon = re.compile(r'<link rel="canonical" href="([^"]+)"')
+    r_href = re.compile(r'href="(/[^"#?]*)"')
+    paginas = []
+    freq = {}
+    for f in sorted(OUT.rglob("index.html")):
+        u = "/" + f.parent.relative_to(OUT).as_posix() + "/" if f.parent != OUT else "/"
+        u = u.replace("//", "/")
+        if "/pagina/" in u:
+            continue
+        h = f.read_text(encoding="utf-8", errors="ignore")
+        rb = r_robots.search(h)
+        if (rb and "noindex" in rb.group(1)) or 'http-equiv="refresh"' in h:
+            continue
+        cn = r_canon.search(h)
+        if cn and cn.group(1).replace(base, "") != u:
+            continue
+        links = {x for x in r_href.findall(h) if x in datas}
+        for x in links:
+            freq[x] = freq.get(x, 0) + 1
+        paginas.append((u, links))
+    # Matérias linkadas em boa parte do site (mais lidas, menu, rodapé) não contam como mudança da página
+    comuns = {x for x, n in freq.items() if n > len(paginas) * 0.15}
+    extras = {"/": max(datas.values(), default=""), **(extras or {})}
+    itens = [(u, extras.get(u) or datas.get(u) or max((datas[x] for x in links - comuns), default="")) for u, links in paginas]
+    return ('<?xml version="1.0" encoding="UTF-8"?><urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">'
+            + "".join(f"<url><loc>{base}{u}</loc>" + (f"<lastmod>{lm}</lastmod>" if lm else "") + "</url>" for u, lm in itens)
+            + "</urlset>")
 
 
 def main():
@@ -459,7 +511,7 @@ def main():
     arq = [drops[i:i + per_arq] for i in range(0, max(len(drops), 1), per_arq)]
     for n, chunk in enumerate(arq, 1):
         write("/noticias/" if n == 1 else f"/noticias/pagina/{n}/", render(
-            "editoria.html", active=None, title="Todas as notícias",
+            "editoria.html", active=None, title="Todas as notícias" + (f" · Página {n}" if n > 1 else ""),
             ed={"nome": "Todas as notícias", "descricao": "Tudo o que já saiu no StartupDrops, do mais novo para o mais antigo."},
             ed_slug="noticias", itens=chunk, page=n, pages=len(arq), base="/noticias/"))
 
@@ -470,7 +522,7 @@ def main():
         paginas = [itens[i:i + per] for i in range(0, max(len(itens), 1), per)] or [[]]
         for n, chunk in enumerate(paginas, 1):
             write(f"/{k}/" if n == 1 else f"/{k}/pagina/{n}/", render(
-                "editoria.html", active=k, title=ed["nome"], ed=ed, ed_slug=k, itens=chunk,
+                "editoria.html", active=k, title=ed["nome"] + (f" · Página {n}" if n > 1 else ""), ed=ed, ed_slug=k, itens=chunk,
                 page=n, pages=len(paginas), base=f"/{k}/"))
 
     import dicionario
@@ -604,11 +656,12 @@ def main():
         f"<description>{escape(d['linha_fina'])}</description></item>" for d in drops[:40])
     write("/feed.xml", f'<?xml version="1.0" encoding="UTF-8"?><rss version="2.0"><channel><title>{config.SITE["name"]}</title>'
           f"<link>{base}/</link><description>{escape(config.SITE['tagline'])}</description><language>pt-br</language>{items}</channel></rss>")
-    hoje_iso = now.strftime("%Y-%m-%d")
-    urls_estaticas = ["/", "/noticias/", "/deal-da-semana/", "/educacao/", "/relatorios/", "/relatorios/base-de-deals/", "/sobre/", "/expediente/", "/autor/leonardo-brasil/", "/divulgue-sua-startup/", "/metodologia/", "/anuncie/", "/privacidade/", "/contato/", "/termos/", "/cookies/"] + [f"/{k}/" for k in config.EDITORIAS] + inv_urls
-    sitemap_itens = [(u, hoje_iso) for u in urls_estaticas] + [(d["href"], d["dt"].strftime("%Y-%m-%d")) for d in todos]
-    write("/sitemap.xml", '<?xml version="1.0" encoding="UTF-8"?><urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">'
-          + "".join(f"<url><loc>{base}{u}</loc><lastmod>{lm}</lastmod></url>" for u, lm in sitemap_itens) + "</urlset>")
+    _extras = {}
+    for _arq, _u in (("agenda.json", "/editais/"), ("macro.json", "/painel-macro/")):
+        _p = ROOT / "content" / "paginas" / _arq
+        if _p.exists():
+            _extras[_u] = str(json.loads(_p.read_text(encoding="utf-8")).get("atualizado") or "")[:10]
+    write("/sitemap.xml", sitemap_auto(base, todos, _extras))
     # Sitemap de notícias (Google News): só matérias dos últimos 2 dias
     limite = now - timedelta(days=2)
     recentes = [d for d in drops if d["dt"] >= limite]

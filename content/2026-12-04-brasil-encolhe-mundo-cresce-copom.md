@@ -19,7 +19,7 @@ O contraste com o resto do mundo é o que chama atenção. No mesmo mês, o PMI 
 
 ## Por que importa?
 
-O PMI é o termômetro mais rápido da economia, e ele confirma o que o IBGE mostrou na quarta-feira (2): [o PIB caiu 0,4% no terceiro trimestre](/economia/pib-cai-0-4-no-3o-trimestre-primeira-queda-desde-2021/), a primeira queda desde 2021, depois de altas de 1,1% no primeiro trimestre e de 0,5% no segundo. Ainda não é recessão técnica, que exige dois trimestres seguidos de queda. Mas os números de outubro e novembro não mostram reação.
+O PMI é o termômetro mais rápido da economia, e ele confirma o que o IBGE mostrou na quarta-feira (2): [o PIB caiu 0,4% no terceiro trimestre](/economia/pib-cai-0-4-3o-trimestre-primeira-queda-desde-2021/), a primeira queda desde 2021, depois de altas de 1,1% no primeiro trimestre e de 0,5% no segundo. Ainda não é recessão técnica, que exige dois trimestres seguidos de queda. Mas os números de outubro e novembro não mostram reação.
 
 ![Variação trimestral do PIB em 2026](/static/img/drops/2026-12-04-economia-pib-trimestral.jpg)
 
