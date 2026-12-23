@@ -1,5 +1,7 @@
 ---
-titulo: "Comprar escritórios e automatizar com IA"
+titulo: "Zinco capta € 23 mi para comprar escritórios de contabilidade e usar IA"
+slug: comprar-escritorios-e-automatizar-ia
+hrefs_antigos: /modelos/comprar-escritorios-e-automatizar-com-ia/
 linha_fina: "A espanhola Zinco captou € 23 milhões para comprar escritórios de contabilidade e modernizá-los com IA. Ela é a mais nova de uma onda de roll-ups que inclui Aries, Numica e Cynch."
 editoria: modelos
 data: 2026-12-15 10:00

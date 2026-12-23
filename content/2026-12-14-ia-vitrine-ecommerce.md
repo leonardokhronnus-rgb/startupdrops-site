@@ -1,5 +1,7 @@
 ---
-titulo: "A IA virou a vitrine do e-commerce"
+titulo: "Cliques vindos da IA dobram na Black Friday e convertem 68% mais"
+slug: a-ia-virou-a-vitrine-e-commerce
+hrefs_antigos: /modelos/a-ia-virou-a-vitrine-do-e-commerce/
 titulo_seo: "IA no e-commerce: como aparecer nas compras por chat"
 linha_fina: "Na Black Friday americana, os cliques vindos de ferramentas de IA dobraram e converteram 68% mais. Shopify abre as lojas para os agentes, e a Amazon fecha a porta."
 editoria: modelos

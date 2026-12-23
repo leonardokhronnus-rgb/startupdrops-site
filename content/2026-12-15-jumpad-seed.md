@@ -1,5 +1,7 @@
 ---
-titulo: "Jumpad, do fundador do MB, capta US$ 2,6 mi"
+titulo: "Jumpad, do cofundador do Mercado Bitcoin, capta US$ 2,6 mi"
+slug: jumpad-fundador-mb-capta-2-6-mi
+hrefs_antigos: /rodadas/jumpad-do-fundador-do-mb-capta-us-2-6-mi/
 linha_fina: "A startup de Maurício Chamati, cofundador do Mercado Bitcoin, fechou uma rodada seed liderada pela Citrino, fundo que tem a Totvs como principal cotista. Ela conecta empresas a modelos de IA sem perder o controle dos dados."
 editoria: rodadas
 data: 2026-12-15 08:30

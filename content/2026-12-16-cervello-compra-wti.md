@@ -1,5 +1,6 @@
 ---
-titulo: "Cervello compra a WTI sem earn-out"
+titulo: "Cervello compra a cearense WTI com caixa próprio e sem earn-out"
+slug: cervello-compra-a-wti-sem-earn-out
 linha_fina: "A empresa de software de gestão comprou 100% da cearense com caixa próprio, pagando em dois anos, e negocia mais duas aquisições. A meta é triplicar a receita em três anos."
 editoria: rodadas
 data: 2026-12-16 09:20

@@ -1,5 +1,7 @@
 ---
-titulo: "Allugg levanta R$ 30 mi em FIDC"
+titulo: "Allugg, de aluguel de notebooks, levanta R$ 30 mi em FIDC com a Polo"
+slug: allugg-levanta-30-mi-fidc
+hrefs_antigos: /rodadas/allugg-levanta-r-30-mi-em-fidc/
 titulo_seo: "Allugg capta R$ 30 milhões via FIDC com a Polo Capital para alugar notebooks com IA"
 linha_fina: "A startup de aluguel de equipamentos de TI para empresas fez nova emissão no seu fundo de recebíveis, com a Polo Capital como âncora, e mira R$ 50 milhões de receita em dois anos."
 editoria: rodadas

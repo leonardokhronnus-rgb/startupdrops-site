@@ -1,5 +1,7 @@
 ---
-titulo: "For People se une à Ortep"
+titulo: "For People se une à Ortep e cria grupo de RH com 15 mil clientes"
+slug: for-people-une-a-ortep
+hrefs_antigos: /rodadas/for-people-se-une-a-ortep/
 titulo_seo: "For People e Ortep se fundem e chegam a 15 mil clientes"
 linha_fina: "A fusão de duas empresas mineiras de departamento pessoal e RH criou uma operação com mais de 15 mil clientes. A projeção é aumentar o faturamento anual em 42%."
 editoria: rodadas

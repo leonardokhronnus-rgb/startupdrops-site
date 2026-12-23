@@ -1,5 +1,7 @@
 ---
-titulo: "Cyera capta US$ 1 bi e vale US$ 20 bi"
+titulo: "Cyera, de segurança de dados, capta US$ 1 bi e vale US$ 20 bi"
+slug: cyera-capta-1-bi-e-vale-20-bi
+hrefs_antigos: /rodadas/cyera-capta-us-1-bi-e-vale-us-20-bi/
 titulo_seo: "Cyera capta US$ 1 bilhão e passa a valer US$ 20 bilhões"
 linha_fina: "A empresa de segurança de dados quase dobrou de valor em seis meses. O dinheiro vai para proteger o que os agentes de IA podem ver e fazer dentro das empresas."
 editoria: rodadas

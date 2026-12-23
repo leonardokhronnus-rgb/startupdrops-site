@@ -1,5 +1,7 @@
 ---
-titulo: "Teto do Simples segue em R$ 4,8 mi"
+titulo: "Simples Nacional: teto segue em R$ 4,8 mi, e votação fica para 2027"
+slug: teto-simples-segue-4-8-mi
+hrefs_antigos: /economia/teto-do-simples-segue-em-r-4-8-mi/
 titulo_seo: "Teto do Simples Nacional: votação do PLP 108/2021 fica para 2027 e limite segue em R$ 4,8 milhões"
 linha_fina: "Sem acordo com o governo, a Câmara deixou para 2027 o projeto que levaria o limite a R$ 7 milhões. Quem está perto do teto precisa planejar a saída."
 editoria: economia

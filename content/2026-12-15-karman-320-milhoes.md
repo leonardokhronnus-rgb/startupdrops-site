@@ -1,5 +1,7 @@
 ---
-titulo: "Karman pivota e vale US$ 1,6 bi"
+titulo: "Karman capta US$ 320 mi para resfriar data centers e vale US$ 1,6 bi"
+slug: karman-pivota-e-vale-1-6-bi
+hrefs_antigos: /rodadas/karman-pivota-e-vale-us-1-6-bi/
 linha_fina: "A startup de bombas de calor trocou a indústria pelo resfriamento de data centers e captou US$ 320 milhões, com Google e Microsoft na rodada. Ela diz ter demanda de mais de 3 gigawatts antes da primeira entrega."
 editoria: rodadas
 data: 2026-12-15 09:30

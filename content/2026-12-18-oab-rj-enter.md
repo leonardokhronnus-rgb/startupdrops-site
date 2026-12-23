@@ -1,5 +1,7 @@
 ---
-titulo: "OAB-RJ dá 30 dias para a Enter mudar"
+titulo: "OAB-RJ dá 30 dias para a Enter, de IA jurídica, mudar a operação"
+slug: oab-rj-30-dias-a-enter-mudar
+hrefs_antigos: /modelos/oab-rj-da-30-dias-para-a-enter-mudar/
 titulo_seo: "OAB-RJ notifica a Enter e exige 24 mudanças no modelo da startup de IA jurídica"
 linha_fina: "A seccional fluminense quer que o unicórnio de IA jurídica deixe de intermediar a contratação de advogados e desligue funções que executam a estratégia processual sozinhas. Investidores também foram cobrados."
 editoria: modelos

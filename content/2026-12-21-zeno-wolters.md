@@ -1,5 +1,7 @@
 ---
-titulo: "Zeno vendida por 10 vezes a receita"
+titulo: "Zeno é vendida por até € 30 mi, cerca de 10 vezes a receita"
+slug: zeno-vendida-10-vezes-a-receita
+hrefs_antigos: /rodadas/zeno-vendida-por-10-vezes-a-receita/
 titulo_seo: "Wolters Kluwer compra a Zeno, startup holandesa de IA jurídica, por até € 30 milhões"
 linha_fina: "A gigante de informação profissional pagou € 20 milhões à vista e até € 10 milhões atrelados a metas por uma empresa de 34 funcionários que deve fechar o ano com mais de € 3 milhões de receita recorrente."
 editoria: rodadas

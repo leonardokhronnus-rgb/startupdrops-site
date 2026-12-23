@@ -1,5 +1,7 @@
 ---
-titulo: "Avla capta US$ 47 mi"
+titulo: "Avla, seguradora chilena, capta US$ 47 mi para crescer nos EUA"
+slug: avla-capta-47-mi
+hrefs_antigos: /rodadas/avla-capta-us-47-mi/
 titulo_seo: "Avla, seguradora com o Brasil como maior mercado, capta US$ 47 milhões"
 linha_fina: "A seguradora chilena, que tem no Brasil seu maior mercado, fez a maior captação da sua história para crescer nos EUA e em seguros para pequenas empresas na América Latina."
 editoria: rodadas

@@ -1,5 +1,7 @@
 ---
-titulo: "Dívida domina captação em novembro"
+titulo: "Startups latinas captam 26% mais em novembro, puxadas por dívida"
+slug: divida-domina-captacao-novembro
+hrefs_antigos: /modelos/divida-domina-captacao-em-novembro/
 titulo_seo: "Startups da América Latina captam US$ 618 milhões em novembro, e dívida e FIDCs somam 52% do volume"
 linha_fina: "A região levantou 26% mais que em outubro, mas o crescimento veio do crédito: o equity caiu 30% no mês. O Brasil ficou com metade do dinheiro, e fintechs com 87%."
 editoria: modelos

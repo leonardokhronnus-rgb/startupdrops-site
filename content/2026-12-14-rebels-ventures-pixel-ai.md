@@ -1,5 +1,7 @@
 ---
-titulo: "Fundadores da Reserva compram 30% da Pixel AI"
+titulo: "Rebels, dos fundadores da Reserva, compra 30% da Pixel AI"
+slug: fundadores-reserva-compram-30-pixel-ai
+hrefs_antigos: /rodadas/fundadores-da-reserva-compram-30-da-pixel-ai/
 linha_fina: "A Rebels Ventures entrou na startup que ajuda empresas a criar funcionários de IA. Fundada em fevereiro, ela já tem mais de 2 mil clientes e projeta R$ 20 milhões de receita em 2026."
 editoria: rodadas
 data: 2026-12-14 15:30

@@ -1,5 +1,7 @@
 ---
-titulo: "Apple vende assinatura por equipe"
+titulo: "App Store, da Apple, passa a vender assinatura para equipes de até 100"
+slug: apple-vende-assinatura-equipe
+hrefs_antigos: /modelos/apple-vende-assinatura-por-equipe/
 linha_fina: "A App Store passa a permitir que uma pessoa compre vários assentos de uma assinatura de uma vez, para até 100 usuários. O app vira canal de venda para empresas."
 editoria: modelos
 data: 2026-12-15 18:00

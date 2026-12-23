@@ -1,5 +1,7 @@
 ---
-titulo: "Testar IA virou negócio de unicórnio"
+titulo: "Irregular e Goodfire, que testam IA, captam US$ 200 mi cada no mesmo dia"
+slug: testar-ia-virou-negocio-unicornio
+hrefs_antigos: /rodadas/testar-ia-virou-negocio-de-unicornio/
 linha_fina: "Irregular e Goodfire, que auditam modelos para OpenAI, Anthropic e Google, captaram US$ 200 milhões cada no mesmo dia. Os laboratórios terceirizam a verificação do que constroem."
 editoria: rodadas
 data: 2026-12-16 09:50

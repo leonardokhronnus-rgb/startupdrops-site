@@ -1,5 +1,7 @@
 ---
-titulo: "Os números que o investidor vai pedir"
+titulo: "NRR, CAC e burn multiple: os números que o investidor vai pedir em 2027"
+slug: numeros-o-investidor-vai-pedir
+hrefs_antigos: /artigos/os-numeros-que-o-investidor-vai-pedir/
 titulo_seo: "Métricas de startup: NRR, payback de CAC e burn multiple"
 linha_fina: "Retenção líquida, payback de CAC, burn multiple e receita por funcionário: o que cada métrica mede, como calcular e quais são as faixas de referência de 2026."
 editoria: artigos

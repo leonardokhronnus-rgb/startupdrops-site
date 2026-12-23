@@ -1,5 +1,7 @@
 ---
-titulo: "Por que ninguém divulga o valor das aquisições"
+titulo: "Por que 6 em cada 10 aquisições no Brasil saem sem o valor"
+slug: ninguem-divulga-o-valor-aquisicoes
+hrefs_antigos: /artigos/por-que-ninguem-divulga-o-valor-das-aquisicoes/
 titulo_seo: "Valor de aquisição não divulgado: por que e como estimar"
 linha_fina: "Seis em cada dez compras de empresas no Brasil saem sem preço. O silêncio quase sempre tem uma razão, e dá para estimar o valor mesmo assim."
 editoria: artigos

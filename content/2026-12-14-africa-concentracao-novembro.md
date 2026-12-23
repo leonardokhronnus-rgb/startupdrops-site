@@ -1,5 +1,7 @@
 ---
-titulo: "Na África, dez startups levam 92% do dinheiro"
+titulo: "Startups africanas captam US$ 212,9 mi, e dez ficam com 92% do dinheiro"
+slug: africa-dez-startups-levam-92-dinheiro
+hrefs_antigos: /modelos/na-africa-dez-startups-levam-92-do-dinheiro/
 linha_fina: "As startups africanas captaram US$ 212,9 milhões em novembro, 63% menos que um ano antes. As dez maiores rodadas ficaram com quase tudo, e dois terços do valor vieram como dívida."
 editoria: modelos
 data: 2026-12-14 20:00

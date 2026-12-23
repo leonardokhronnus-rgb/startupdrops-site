@@ -1,5 +1,7 @@
 ---
-titulo: "IA brasileira bate recorde de captação"
+titulo: "Startups brasileiras de IA batem recorde de captação em 2026, diz MSW"
+slug: ia-brasileira-bate-recorde-captacao
+hrefs_antigos: /modelos/ia-brasileira-bate-recorde-de-captacao/
 titulo_seo: "Startups brasileiras de IA captam R$ 3,27 bilhões em 2026, mais que 2024 e 2025 somados"
 linha_fina: "Levantamento da MSW Capital mostra que as startups com IA no centro do produto levantaram mais neste ano do que nos dois anteriores juntos. Mas o dinheiro está concentrado: só a Tractian responde por 22% do total desde 2022."
 editoria: modelos

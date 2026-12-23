@@ -1,5 +1,6 @@
 ---
-titulo: "Replit compra a Cline"
+titulo: "Replit compra a Cline, de programação com IA, em sua maior aquisição"
+slug: replit-compra-a-cline
 titulo_seo: "Replit compra a Cline, de agentes de código, em sua maior aquisição"
 linha_fina: "É a maior aquisição da plataforma de programação com IA, que chegou ao Brasil neste ano. A Cline roda nos servidores do próprio cliente, o que abre a porta das grandes empresas."
 editoria: rodadas

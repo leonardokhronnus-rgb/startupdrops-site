@@ -1,5 +1,7 @@
 ---
-titulo: "Índia dá regra clara ao investidor estrangeiro"
+titulo: "Índia muda imposto para fundos de fora após caso Tiger Global"
+slug: india-regra-clara-investidor-estrangeiro
+hrefs_antigos: /economia/india-da-regra-clara-ao-investidor-estrangeiro/
 linha_fina: "Depois de o Tiger Global perder na Suprema Corte o caso da venda da Flipkart, o governo indiano mudou as regras de imposto para fundos de fora. Há mais segurança jurídica, mas também mais papelada."
 editoria: economia
 data: 2026-12-14 17:45

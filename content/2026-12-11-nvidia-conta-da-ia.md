@@ -1,5 +1,7 @@
 ---
-titulo: "Balanço da Nvidia mostra quem banca a conta da IA"
+titulo: "Nvidia tem US$ 518 bi em compromissos futuros: quem banca a conta da IA"
+slug: balanco-nvidia-mostra-quem-banca-a-conta-ia
+hrefs_antigos: /modelos/balanco-da-nvidia-mostra-quem-banca-a-conta-da-ia/
 linha_fina: "A maior empresa de chips do mundo tem US$ 518 bilhões em compromissos futuros e até US$ 118 bilhões em garantias, a maior parte ligada a um campus de data centers da OpenAI."
 editoria: modelos
 data: 2026-12-11 10:30

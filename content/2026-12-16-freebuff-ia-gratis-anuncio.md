@@ -1,5 +1,7 @@
 ---
-titulo: "IA de código grátis, paga por anúncio"
+titulo: "Freebuff dá IA de código grátis com anúncios e capta US$ 13,3 mi"
+slug: ia-codigo-gratis-paga-anuncio
+hrefs_antigos: /modelos/ia-de-codigo-gratis-paga-por-anuncio/
 linha_fina: "A Freebuff dá um agente de programação de graça e cobre a conta com anúncios, que já são 92% da receita. Quase fechou, trocou de modelo e captou US$ 13,3 milhões."
 editoria: modelos
 data: 2026-12-16 10:10

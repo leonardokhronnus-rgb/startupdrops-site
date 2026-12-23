@@ -1,5 +1,7 @@
 ---
-titulo: "Valor e DFC criam veículo de US$ 400 mi"
+titulo: "Valor Capital terá até US$ 400 mi dos EUA para techs da América Latina"
+slug: valor-e-dfc-criam-veiculo-400-mi
+hrefs_antigos: /rodadas/valor-e-dfc-criam-veiculo-de-us-400-mi/
 titulo_seo: "Valor Capital e DFC criam veículo de US$ 400 milhões para a América Latina"
 linha_fina: "A agência de desenvolvimento dos EUA vai colocar até US$ 400 milhões num veículo gerido pela Valor Capital para empresas de tecnologia em expansão na América Latina."
 editoria: rodadas

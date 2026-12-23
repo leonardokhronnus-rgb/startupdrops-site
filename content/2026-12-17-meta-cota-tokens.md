@@ -1,5 +1,7 @@
 ---
-titulo: "Meta põe cota de IA para funcionários"
+titulo: "Meta vai limitar o uso de IA dos funcionários com cota mensal"
+slug: meta-poe-cota-ia-funcionarios
+hrefs_antigos: /modelos/meta-poe-cota-de-ia-para-funcionarios/
 titulo_seo: "Meta vai dar cota mensal de tokens de IA a cada funcionário"
 linha_fina: "A partir de janeiro, cada funcionário terá um orçamento mensal de tokens de IA conforme a função. O gasto com IA de terceiros ajudou a subir as despesas da empresa."
 editoria: modelos

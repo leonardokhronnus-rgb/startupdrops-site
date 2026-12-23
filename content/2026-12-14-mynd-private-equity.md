@@ -1,5 +1,7 @@
 ---
-titulo: "Private equity compra o controle da Mynd"
+titulo: "Mynd, de influenciadores, muda de dono em operação de private equity"
+slug: private-equity-compra-o-controle-mynd
+hrefs_antigos: /rodadas/private-equity-compra-o-controle-da-mynd/
 linha_fina: "A agência de marketing de influência fundada por Fátima Pissarra passa para uma operação liderada por Marcello Azevedo, da Liga Entretenimento. O cofundador Carlos Scappini deixa a sociedade."
 editoria: rodadas
 data: 2026-12-14 16:00

@@ -1,5 +1,6 @@
 ---
-titulo: "Avenia quer comprar a Woovi"
+titulo: "Avenia, dona da stablecoin BRLA, quer comprar a Woovi, do Pix"
+slug: avenia-quer-comprar-a-woovi
 linha_fina: "A emissora da stablecoin BRLA pediu ao Banco Central para assumir o controle integral da instituição de pagamento ligada ao Pix. É a primeira compra depois de captar R$ 230 milhões no ano."
 editoria: rodadas
 data: 2026-12-16 11:40

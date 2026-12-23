@@ -1,5 +1,6 @@
 ---
-titulo: "micro1 compra a OpenHands"
+titulo: "micro1 compra a OpenHands e passa a valer US$ 8 bilhões"
+slug: micro1-compra-a-openhands
 titulo_seo: "micro1 compra a OpenHands, de agentes de IA de código aberto, por mais de US$ 100 milhões"
 linha_fina: "A empresa de dados para treinar IA paga quase tudo em ações e passa a valer US$ 8 bilhões. O interesse não é só no produto, mas nos dados de quem o usa."
 editoria: rodadas

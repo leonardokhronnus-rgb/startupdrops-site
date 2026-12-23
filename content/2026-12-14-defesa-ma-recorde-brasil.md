@@ -1,5 +1,7 @@
 ---
-titulo: "M&A de defesa bate recorde e chega ao Brasil"
+titulo: "Fusões na defesa batem recorde de US$ 74,4 bi e chegam a Akaer e Avibras"
+slug: m-a-defesa-bate-recorde-e-chega-brasil
+hrefs_antigos: /economia/m-a-de-defesa-bate-recorde-e-chega-ao-brasil/
 linha_fina: "As fusões e aquisições no setor somam US$ 74,4 bilhões em 2026. Aqui, os Emirados compraram a Akaer e os irmãos Batista assumiram a Avibras."
 editoria: economia
 data: 2026-12-14 09:00

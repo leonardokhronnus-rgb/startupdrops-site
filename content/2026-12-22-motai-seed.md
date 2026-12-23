@@ -1,5 +1,7 @@
 ---
-titulo: "Motai capta US$ 110 mi em motos"
+titulo: "Motai, fintech de motos da Colômbia, capta US$ 110 mi em seed"
+slug: motai-capta-110-mi-motos
+hrefs_antigos: /rodadas/motai-capta-us-110-mi-em-motos/
 titulo_seo: "Colombiana Motai capta US$ 110 milhões em seed com equity e dívida para financiar motos de trabalho"
 linha_fina: "A startup colombiana financia motos para quem trabalha com elas e diz ter feito a maior rodada seed da América Latina. Boa parte do pacote, porém, é dívida."
 editoria: rodadas

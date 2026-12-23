@@ -1,5 +1,6 @@
 ---
-titulo: "Quanto sobra quando você vende a empresa"
+titulo: "Venda de empresa: quanto sobra para o dono depois de dívidas e impostos"
+slug: quanto-sobra-quando-voce-vende-a-empresa
 titulo_seo: "Venda de empresa: quanto sobra depois de impostos e dívidas"
 linha_fina: "O preço que sai na notícia não é o que cai na conta do fundador. Dívida, capital de giro, escrow, earn-out, custos e imposto mudam o valor. Em uma venda típica de R$ 50 milhões, sobram cerca de R$ 30 milhões."
 editoria: artigos

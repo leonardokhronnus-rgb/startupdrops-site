@@ -1,5 +1,7 @@
 ---
-titulo: "Capital One compra a Cars.com"
+titulo: "Capital One compra a Cars.com, de anúncios de carros, por US$ 993 mi"
+slug: capital-one-compra-a-cars
+hrefs_antigos: /rodadas/capital-one-compra-a-cars-com/
 titulo_seo: "Capital One compra o marketplace Cars.com por US$ 993 milhões para vender mais financiamento de carros"
 linha_fina: "O banco americano paga US$ 993 milhões por um site de anúncios de carros. Quer chegar ao cliente antes da hora de pedir o financiamento."
 editoria: rodadas

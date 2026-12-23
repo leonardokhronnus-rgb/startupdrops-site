@@ -1,5 +1,7 @@
 ---
-titulo: "LocAgora paga R$ 30 mi para fabricar motos"
+titulo: "LocAgora compra a MGW por R$ 30 mi e vai fabricar motos em Manaus"
+slug: locagora-paga-30-mi-fabricar-motos
+hrefs_antigos: /rodadas/locagora-paga-r-30-mi-para-fabricar-motos/
 linha_fina: "A rede de aluguel de motos comprou a MGW, da rival Mobilli, e vai investir cerca de R$ 190 milhões em uma fábrica em Manaus. A meta é vender 80% da produção no varejo."
 editoria: rodadas
 data: 2026-12-14 16:30

@@ -1,5 +1,7 @@
 ---
-titulo: "IA do Google acha 100 falhas em 48 h"
+titulo: "Gemini Titanium: IA do Google acha mais de 100 falhas em 48 horas"
+slug: ia-google-acha-100-falhas-48-h
+hrefs_antigos: /modelos/ia-do-google-acha-100-falhas-em-48-h/
 titulo_seo: "Gemini Titanium: IA do Google acha mais de 100 falhas em 48 horas"
 linha_fina: "O Gemini Titanium é um modelo feito só para segurança digital. Em um teste com cinco grupos de pesquisadores, encontrou mais de 100 vulnerabilidades desconhecidas."
 editoria: modelos

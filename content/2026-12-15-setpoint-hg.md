@@ -1,5 +1,7 @@
 ---
-titulo: "Setpoint recebe US$ 330 mi da Hg"
+titulo: "Setpoint, de software para crédito, recebe US$ 330 mi da Hg"
+slug: setpoint-recebe-330-mi-hg
+hrefs_antigos: /rodadas/setpoint-recebe-us-330-mi-da-hg/
 linha_fina: "A plataforma americana de software para crédito lastreado em ativos vai usar o dinheiro para entrar na Europa e criar agentes de IA que automatizem o trabalho de credores e tomadores."
 editoria: rodadas
 data: 2026-12-15 12:00

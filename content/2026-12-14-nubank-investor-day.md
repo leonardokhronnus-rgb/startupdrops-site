@@ -1,5 +1,7 @@
 ---
-titulo: "Nubank promete ROE acima de 40% em 2031"
+titulo: "Nubank promete ROE acima de 40% em 2031 e quer ganhar mais por cliente"
+slug: nubank-promete-roe-acima-40-2031
+hrefs_antigos: /economia/nubank-promete-roe-acima-de-40-em-2031/
 linha_fina: "No primeiro Investor Day, o banco disse que quer quase dobrar a receita por cliente e vender ao mundo a tese que o fez crescer no Brasil. Os analistas se dividiram."
 editoria: economia
 data: 2026-12-14 11:00

@@ -1,5 +1,7 @@
 ---
-titulo: "Reforma tributária fica para março"
+titulo: "Reforma tributária: Toffoli adia cobrança dos novos tributos para março"
+slug: reforma-tributaria-fica-marco
+hrefs_antigos: /economia/reforma-tributaria-fica-para-marco/
 titulo_seo: "Reforma tributária adiada: STF homologa acordo e cobrança de CBS e IBS começa em 1º de março de 2027"
 linha_fina: "O ministro Dias Toffoli aceitou o acordo entre governo e empresas e deu mais dois meses para a adaptação. A decisão está valendo, mas o plenário do Supremo ainda vai julgá-la."
 editoria: economia

@@ -1,5 +1,7 @@
 ---
-titulo: "PIB de 2027 cai pela nona semana seguida"
+titulo: "Boletim Focus: previsão do PIB de 2027 cai pela nona semana, a 0,70%"
+slug: pib-2027-cai-nona-semana-seguida
+hrefs_antigos: /economia/pib-de-2027-cai-pela-nona-semana-seguida/
 linha_fina: "O primeiro Focus depois do Copom levou a previsão de crescimento do ano que vem a 0,70% e subiu a inflação de 2026 pela quarta semana, a 5,20%. A Selic esperada para o fim de 2027 segue em 13%."
 editoria: economia
 data: 2026-12-14 09:30

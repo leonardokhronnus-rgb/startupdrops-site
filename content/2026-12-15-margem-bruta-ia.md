@@ -1,5 +1,7 @@
 ---
-titulo: "A margem da IA não é a do SaaS"
+titulo: "Margem bruta: produtos de IA ficam em 45% a 53%; SaaS passa de 75%"
+slug: a-margem-ia-nao-e-a-saas
+hrefs_antigos: /artigos/a-margem-da-ia-nao-e-a-do-saas/
 titulo_seo: "Margem bruta de IA e de SaaS: diferença e como calcular"
 linha_fina: "Produtos de IA rodam com margem bruta média de 45% a 53%, contra 75% a 80% do software tradicional. Entenda por que, como calcular e o que fazer para recuperar margem."
 editoria: artigos

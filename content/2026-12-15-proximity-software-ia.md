@@ -1,5 +1,7 @@
 ---
-titulo: "O software que a IA não substitui"
+titulo: "Proximity capta € 40 mi para software que a IA não substitui"
+slug: o-software-a-ia-nao-substitui
+hrefs_antigos: /modelos/o-software-que-a-ia-nao-substitui/
 linha_fina: "A italiana Proximity Capital fecha € 40 milhões para investir em software B2B difícil de copiar. A tese: se a IA facilita construir, o valor está no que é difícil de trocar."
 editoria: modelos
 data: 2026-12-15 18:10

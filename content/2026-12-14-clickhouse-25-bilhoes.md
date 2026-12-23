@@ -1,5 +1,7 @@
 ---
-titulo: "ClickHouse passa a valer US$ 25 bilhões"
+titulo: "ClickHouse capta US$ 500 mi e passa a valer US$ 25 bilhões"
+slug: clickhouse-passa-a-valer-25-bilhoes
+hrefs_antigos: /rodadas/clickhouse-passa-a-valer-us-25-bilhoes/
 linha_fina: "O banco de dados que virou infraestrutura para agentes de IA captou US$ 500 milhões com o Goldman Sachs. Em menos de um ano, o valuation subiu de US$ 15 bilhões para US$ 25 bilhões."
 editoria: rodadas
 data: 2026-12-14 18:30

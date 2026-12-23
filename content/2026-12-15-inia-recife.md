@@ -1,5 +1,7 @@
 ---
-titulo: "Recife ganha Instituto Nacional de IA"
+titulo: "Recife ganha o Inia, Instituto Nacional de IA, com R$ 120,6 mi"
+slug: recife-ganha-instituto-nacional-ia
+hrefs_antigos: /economia/recife-ganha-instituto-nacional-de-ia/
 linha_fina: "O MCTI e o Porto Digital lançaram o Inia, com R$ 120,65 milhões do FNDCT. O instituto começa a funcionar em janeiro, terá espaço de aceleração para deeptechs e aposta em infraestrutura própria e código aberto."
 editoria: economia
 data: 2026-12-15 08:45

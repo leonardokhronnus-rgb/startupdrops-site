@@ -1,5 +1,7 @@
 ---
-titulo: "15 startups do Norte entram em aceleração"
+titulo: "ABVCAP e ApexBrasil escolhem 15 startups do Norte para aceleração"
+slug: 15-startups-norte-entram-aceleracao
+hrefs_antigos: /modelos/15-startups-do-norte-entram-em-aceleracao/
 titulo_seo: "Inova+Invest Norte: ABVCAP e ApexBrasil selecionam 15 startups do Amazonas, Pará e Amapá"
 linha_fina: "A segunda edição do programa da ABVCAP com a ApexBrasil, executado pela ACE Ventures, escolheu 15 empresas de 76 inscritas. Oito usam a biodiversidade amazônica."
 editoria: modelos

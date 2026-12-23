@@ -1,5 +1,7 @@
 ---
-titulo: "Busup pega R$ 21 mi em crédito"
+titulo: "Busup, de transporte corporativo, pega R$ 21 mi em crédito com o BBVA"
+slug: busup-pega-21-mi-credito
+hrefs_antigos: /rodadas/busup-pega-r-21-mi-em-credito/
 linha_fina: "A startup de transporte corporativo, que tem no Brasil 65% da receita, recebe financiamento do BBVA Spark para crescer nos EUA e investir em IA. É dívida, sem diluir os sócios."
 editoria: rodadas
 data: 2026-12-15 18:20

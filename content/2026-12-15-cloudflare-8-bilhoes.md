@@ -1,5 +1,7 @@
 ---
-titulo: "Cloudflare fecha contrato de US$ 8,6 bi com IA"
+titulo: "Cloudflare fecha contrato de US$ 8,6 bi com empresa de IA"
+slug: cloudflare-fecha-contrato-8-6-bi-ia
+hrefs_antigos: /modelos/cloudflare-fecha-contrato-de-us-8-6-bi-com-ia/
 linha_fina: "Uma empresa americana de IA, não identificada, vai pagar mais de US$ 8,6 bilhões em sete anos à Cloudflare, quase tudo em processadores comuns. Os agentes estão fazendo a CPU voltar a ser disputada."
 editoria: modelos
 data: 2026-12-15 10:30

@@ -1,5 +1,7 @@
 ---
-titulo: "A IA agora usa o computador por você"
+titulo: "OpenAI, Google e DeepSeek lançam agentes de IA que usam o computador"
+slug: a-ia-agora-usa-o-computador-voce
+hrefs_antigos: /modelos/a-ia-agora-usa-o-computador-por-voce/
 linha_fina: "No mesmo dia, OpenAI, Google e DeepSeek lançaram agentes que operam o computador e executam tarefas em segundo plano. A disputa saiu da janela de chat."
 editoria: modelos
 data: 2026-12-16 10:00

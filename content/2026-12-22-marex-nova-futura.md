@@ -1,5 +1,6 @@
 ---
-titulo: "Marex compra a Nova Futura"
+titulo: "Marex, listada na Nasdaq, compra a corretora brasileira Nova Futura"
+slug: marex-compra-a-nova-futura
 titulo_seo: "Marex compra a corretora brasileira Nova Futura e ganha acesso direto à B3"
 linha_fina: "O grupo financeiro listado na Nasdaq leva uma das maiores corretoras independentes do país para operar e liquidar direto na B3. O valor não foi divulgado."
 editoria: rodadas

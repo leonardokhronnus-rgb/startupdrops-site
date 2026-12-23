@@ -1,5 +1,7 @@
 ---
-titulo: "Por quanto as startups são vendidas"
+titulo: "Por quanto startups são vendidas: IA chega a 13 vezes a receita"
+slug: quanto-startups-sao-vendidas
+hrefs_antigos: /artigos/por-quanto-as-startups-sao-vendidas/
 titulo_seo: "Startups foram vendidas por 3,9 vezes a receita em 2024–2026: os múltiplos por setor, segundo a Dealroom"
 linha_fina: "O relatório anual da Dealroom mostra o preço de 583 vendas de empresas com venture capital. A IA chega a 13 vezes a receita; e-commerce e serviços ficam perto de 2 vezes. O que esses números dizem para quem pensa em vender."
 editoria: artigos

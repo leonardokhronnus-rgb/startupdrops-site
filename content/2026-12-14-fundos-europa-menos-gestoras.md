@@ -1,5 +1,7 @@
 ---
-titulo: "Europa capta mais para VC, com menos gestoras"
+titulo: "Fundos de venture capital da Europa captam € 18,2 bi, com menos gestoras"
+slug: europa-capta-mais-vc-menos-gestoras
+hrefs_antigos: /modelos/europa-capta-mais-para-vc-com-menos-gestoras/
 linha_fina: "Os fundos de venture capital europeus levantaram € 18,2 bilhões em 2026, 27% a mais que em 2025. Mas o número de fundos deve cair 22%, e os gestores novos foram os que mais perderam."
 editoria: modelos
 data: 2026-12-14 19:30

@@ -1,5 +1,7 @@
 ---
-titulo: "Caju quer pagar o seu salário"
+titulo: "Caju vai além do vale-refeição e mira folha de pagamento e crédito"
+slug: caju-quer-pagar-o-salario
+hrefs_antigos: /modelos/caju-quer-pagar-o-seu-salario/
 titulo_seo: "Caju testa folha de pagamento própria e estuda consignado privado enquanto espera aval da venda ao iFood"
 linha_fina: "A startup de benefícios, que deve fechar 2026 com R$ 20 bilhões em transações, quer usar o cartão de vale-refeição como porta para folha de pagamento e crédito."
 editoria: modelos

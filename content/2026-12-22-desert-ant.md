@@ -1,5 +1,6 @@
 ---
-titulo: "Desert Ant capta € 21 mi"
+titulo: "Desert Ant, de IA que roda no celular, capta € 21 mi"
+slug: desert-ant-capta-21-mi
 titulo_seo: "Desert Ant Labs capta € 21 milhões para rodar IA direto no celular, sem depender da nuvem"
 linha_fina: "A startup europeia cria modelos pequenos que funcionam no celular e no notebook. A promessa é tirar da nuvem as tarefas simples e cortar o custo da IA."
 editoria: rodadas

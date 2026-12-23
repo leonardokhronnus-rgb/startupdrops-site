@@ -1,5 +1,7 @@
 ---
-titulo: "Salmão vegetal vai ser feito no Brasil"
+titulo: "Oshi, de salmão vegetal, vai produzir no Brasil com a dona da Mr Veggy"
+slug: salmao-vegetal-vai-ser-feito-brasil
+hrefs_antigos: /modelos/salmao-vegetal-vai-ser-feito-no-brasil/
 titulo_seo: "Oshi vai produzir salmão à base de plantas em Santa Bárbara d'Oeste (SP)"
 linha_fina: "A foodtech americana, de origem israelense, adapta uma fábrica no interior de São Paulo com a dona da Mr Veggy e encerra hoje uma rodada de financiamento coletivo de US$ 4 milhões."
 editoria: modelos

@@ -1,5 +1,7 @@
 ---
-titulo: "Google põe agentes de IA dentro do Workspace"
+titulo: "Google libera agentes de IA do Gemini para empresas no Workspace"
+slug: google-poe-agentes-ia-dentro-workspace
+hrefs_antigos: /modelos/google-poe-agentes-de-ia-dentro-do-workspace/
 linha_fina: "O agente do Gemini sai da fase de testes e começa a chegar a empresas de todos os portes. Cada equipe pode criar seus próprios agentes, com e-mail e conta corporativa."
 editoria: modelos
 data: 2026-12-11 10:00

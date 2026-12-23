@@ -1,5 +1,7 @@
 ---
-titulo: "Kapital capta US$ 80 mi para PMEs"
+titulo: "Kapital, fintech mexicana, capta US$ 80 mi para crédito na Colômbia"
+slug: kapital-capta-80-mi-pmes
+hrefs_antigos: /rodadas/kapital-capta-us-80-mi-para-pmes/
 titulo_seo: "Kapital capta US$ 80 milhões em dívida com a Fasanara para emprestar a pequenas empresas na Colômbia"
 linha_fina: "A fintech mexicana levantou dívida lastreada em empréstimos e recebíveis para ampliar o crédito a pequenas empresas colombianas. O modelo é parente do nosso FIDC."
 editoria: rodadas

@@ -1,5 +1,6 @@
 ---
-titulo: "ForLogic compra a QualityStorm"
+titulo: "ForLogic compra a QualityStorm, de IA para inspeção industrial"
+slug: forlogic-compra-a-qualitystorm
 linha_fina: "O grupo paranaense de software de qualidade levou a startup de visão computacional para inspeção industrial. O que pesou foi a tecnologia, não o faturamento."
 editoria: rodadas
 data: 2026-12-16 09:30

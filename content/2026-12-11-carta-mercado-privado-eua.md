@@ -1,5 +1,7 @@
 ---
-titulo: "Nos EUA, mais dinheiro para menos startups"
+titulo: "Startups captam US$ 49,3 bi nos EUA em um trimestre, com 21% menos rodadas"
+slug: eua-mais-dinheiro-menos-startups
+hrefs_antigos: /economia/nos-eua-mais-dinheiro-para-menos-startups/
 linha_fina: "O relatório da Carta mostra US$ 49,3 bilhões captados no trimestre, valuations acima de 2021 e 21% menos rodadas. Quem consegue captar paga menos diluição; quem não consegue fica para trás."
 editoria: economia
 data: 2026-12-11 11:30

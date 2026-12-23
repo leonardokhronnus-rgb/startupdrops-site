@@ -1,5 +1,7 @@
 ---
-titulo: "Nvidia já vale metade do pico"
+titulo: "Nvidia perde US$ 2,9 tri e já vale metade do pico de outubro"
+slug: nvidia-ja-vale-metade-pico
+hrefs_antigos: /modelos/nvidia-ja-vale-metade-do-pico/
 titulo_seo: "Ações da Nvidia caem 50% desde o pico em meio à pressão sobre Jensen Huang"
 linha_fina: "A ação caiu 50% desde outubro e apagou cerca de US$ 2,9 trilhões em valor de mercado. O escândalo envolvendo Jensen Huang virou investigação e assunto de segurança nacional."
 editoria: modelos

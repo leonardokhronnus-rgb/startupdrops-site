@@ -1,5 +1,6 @@
 ---
-titulo: "SAP quer comprar a Pigment"
+titulo: "SAP negocia a compra da Pigment, de planejamento financeiro"
+slug: sap-quer-comprar-a-pigment
 titulo_seo: "SAP negocia compra da francesa Pigment, de planejamento financeiro com IA, avaliada em US$ 2,3 bilhões em outubro"
 linha_fina: "A gigante alemã entrou em negociação exclusiva para levar a plataforma de planejamento financeiro que dobrou de receita por três anos seguidos."
 editoria: rodadas

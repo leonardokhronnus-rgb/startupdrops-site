@@ -1,5 +1,7 @@
 ---
-titulo: "Clad capta US$ 100 mi em dívida"
+titulo: "Clad, do fundador do Educbank, capta US$ 100 mi em dívida"
+slug: clad-capta-100-mi-divida
+hrefs_antigos: /rodadas/clad-capta-us-100-mi-em-divida/
 titulo_seo: "Clad, do fundador do Educbank, capta até US$ 100 milhões em dívida para financiar escolas privadas nos EUA"
 linha_fina: "A fintech de Danilo Costa, que vendeu o Educbank para a Cogna, garante mensalidades de escolas americanas. A linha veio da gestora CIM e exigiu uma rodada de equity junto."
 editoria: rodadas

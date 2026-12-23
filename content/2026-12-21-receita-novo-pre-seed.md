@@ -1,5 +1,6 @@
 ---
-titulo: "Receita é o novo pré-seed"
+titulo: "Captar seed sem receita ficou mais difícil, diz a Andreessen Horowitz"
+slug: receita-e-o-novo-pre-seed
 titulo_seo: "a16z prevê que a rodada seed sem receita vai desaparecer em 2027: o que muda para quem vai captar"
 linha_fina: "Na lista anual de grandes ideias da Andreessen Horowitz, a equipe do programa Speedrun diz que o investidor de seed passou a precificar a empresa pela receita, e que o dinheiro antes dela ficou com anjos e aceleradoras."
 editoria: artigos

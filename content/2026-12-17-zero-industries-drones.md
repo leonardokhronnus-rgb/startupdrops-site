@@ -1,5 +1,6 @@
 ---
-titulo: "Drone sem GPS capta € 3,2 mi"
+titulo: "Zero Industries, de drones sem GPS, capta € 3,2 mi"
+slug: drone-sem-gps-capta-3-2-mi
 titulo_seo: "Zero Industries capta € 3,2 milhões para drones que voam sem GPS"
 linha_fina: "A Zero Industries, de Toulouse, fundada por três engenheiros portugueses, levantou uma rodada seed a € 25 milhões de valuation para produzir um sistema de navegação que dispensa satélite."
 editoria: rodadas

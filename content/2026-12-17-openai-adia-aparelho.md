@@ -1,5 +1,6 @@
 ---
-titulo: "OpenAI adia o primeiro aparelho"
+titulo: "OpenAI adia para março ou abril seu primeiro aparelho, um alto-falante"
+slug: openai-adia-o-primeiro-aparelho
 titulo_seo: "OpenAI adia seu primeiro aparelho, feito com Jony Ive, para 2027"
 linha_fina: "O alto-falante sem tela desenhado com Jony Ive deve chegar só em março ou abril de 2027. A meta anterior era fevereiro."
 editoria: modelos

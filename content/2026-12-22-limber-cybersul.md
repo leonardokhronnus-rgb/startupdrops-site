@@ -1,5 +1,6 @@
 ---
-titulo: "Limber compra a Cybersul"
+titulo: "Limber compra a gaúcha Cybersul e chega a 12,8 mil clientes"
+slug: limber-compra-a-cybersul
 titulo_seo: "Grupo Limber compra a gaúcha Cybersul, de ERP, em sua oitava aquisição"
 linha_fina: "A holding de software de Pato Branco leva o sistema de gestão gaúcho com 24 anos de mercado e chega a 12,8 mil clientes. O valor não foi divulgado."
 editoria: rodadas

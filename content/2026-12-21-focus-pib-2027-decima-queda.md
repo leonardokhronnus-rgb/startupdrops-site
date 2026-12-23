@@ -1,5 +1,7 @@
 ---
-titulo: "PIB de 2027 cai pela décima semana"
+titulo: "Boletim Focus: previsão do PIB de 2027 cai pela décima semana, a 0,60%"
+slug: pib-2027-cai-decima-semana
+hrefs_antigos: /economia/pib-de-2027-cai-pela-decima-semana/
 titulo_seo: "Focus: PIB de 2027 cai a 0,60% e mercado passa a ver Selic de 12,75% no fim do ano que vem"
 linha_fina: "O último Focus antes do Natal cortou o crescimento esperado para o ano que vem de 0,70% para 0,60% e subiu a inflação de 2027 a 5,38%. Mesmo assim, o mercado passou a prever um corte a mais na Selic."
 editoria: economia

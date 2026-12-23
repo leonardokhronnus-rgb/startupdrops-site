@@ -1,5 +1,7 @@
 ---
-titulo: "Criadora do FLUX compra startup de robôs"
+titulo: "Black Forest Labs, criadora do FLUX, compra a Mimic, de robôs"
+slug: criadora-flux-compra-startup-robos
+hrefs_antigos: /rodadas/criadora-do-flux-compra-startup-de-robos/
 linha_fina: "A Black Forest Labs, dos modelos de imagem FLUX, comprou a suíça Mimic Robotics em um negócio de nove dígitos. É a maior aquisição de startup de robótica da Europa."
 editoria: rodadas
 data: 2026-12-14 10:00

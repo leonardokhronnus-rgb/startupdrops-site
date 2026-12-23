@@ -1,5 +1,7 @@
 ---
-titulo: "Banco Central Europeu sobe os juros"
+titulo: "Banco Central Europeu sobe os juros por causa da inflação persistente"
+slug: banco-central-europeu-sobe-juros
+hrefs_antigos: /economia/banco-central-europeu-sobe-os-juros/
 titulo_seo: "Banco Central Europeu sobe juros em 0,25 ponto e taxa de depósito vai a 2,75% por choque de energia"
 linha_fina: "O banco central da zona do euro elevou as três taxas de juros, citando pressões de inflação mais persistentes desde o choque energético de março. O crescimento, diz o banco central, segue com riscos para baixo."
 editoria: economia

@@ -1,5 +1,7 @@
 ---
-titulo: "OpenAI monta o time do IPO"
+titulo: "OpenAI contrata para o IPO e aponta 2027 como ano mais provável"
+slug: openai-monta-o-time-ipo
+hrefs_antigos: /modelos/openai-monta-o-time-do-ipo/
 titulo_seo: "OpenAI contrata relações com investidores pessoa física e mira IPO em 2027"
 linha_fina: "A empresa abriu duas vagas de RI com salário de até US$ 325 mil, uma só para o investidor de varejo, e o presidente Greg Brockman apontou 2027 como o ano mais provável para a abertura de capital."
 editoria: modelos

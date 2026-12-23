@@ -1,5 +1,7 @@
 ---
-titulo: "Cide-Digital aprovada, com desconto ao delivery"
+titulo: "Cide-Digital cobra 5% de grandes plataformas e dá desconto ao delivery"
+slug: cide-digital-aprovada-desconto-delivery
+hrefs_antigos: /economia/cide-digital-aprovada-com-desconto-ao-delivery/
 titulo_seo: "Cide-Digital: o que é, quem paga e desconto para delivery"
 linha_fina: "O Congresso aprovou a contribuição de 5% sobre a receita das grandes plataformas digitais. Quem provar atividade essencial ou uso intensivo de mão de obra com carteira assinada pode pagar até 75% menos, ou 1,25%."
 editoria: economia

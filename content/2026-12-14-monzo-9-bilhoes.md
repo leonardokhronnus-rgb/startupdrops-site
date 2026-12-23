@@ -1,5 +1,7 @@
 ---
-titulo: "Monzo vale US$ 9,4 bi após recuo do Nubank"
+titulo: "Monzo capta US$ 500 mi e vale US$ 9,4 bi após recuo do Nubank"
+slug: monzo-vale-9-4-bi-apos-recuo-nubank
+hrefs_antigos: /rodadas/monzo-vale-us-9-4-bi-apos-recuo-do-nubank/
 linha_fina: "O banco digital britânico captou US$ 500 milhões com a D.E. Shaw, depois que o Nubank desistiu de comprá-lo e as conversas com fundos de private equity travaram. O dinheiro vai para a expansão na Europa."
 editoria: rodadas
 data: 2026-12-14 19:00

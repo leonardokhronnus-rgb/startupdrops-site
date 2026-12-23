@@ -1,5 +1,7 @@
 ---
-titulo: "Núclea fecha compra da Data Rudder"
+titulo: "Núclea conclui a compra da Data Rudder, de prevenção a fraudes"
+slug: nuclea-fecha-compra-data-rudder
+hrefs_antigos: /rodadas/nuclea-fecha-compra-da-data-rudder/
 titulo_seo: "Núclea conclui compra de 100% da Data Rudder, startup antifraude de Florianópolis, após aval do BC"
 linha_fina: "Anunciado em julho, o negócio recebeu a aprovação do Banco Central. A startup fundada por duas mulheres bloqueou R$ 76,4 bilhões em tentativas de fraude neste ano."
 editoria: rodadas

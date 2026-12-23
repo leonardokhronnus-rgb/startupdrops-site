@@ -1,5 +1,7 @@
 ---
-titulo: "Nvidia e Anthropic viram financiadoras da IA"
+titulo: "Nvidia e Anthropic passam a financiar fornecedores e clientes de IA"
+slug: nvidia-e-anthropic-viram-financiadoras-ia
+hrefs_antigos: /modelos/nvidia-e-anthropic-viram-financiadoras-da-ia/
 linha_fina: "A Nvidia deu à Amazon até 364 dias para pagar chips, e a Anthropic vai bancar parte dos juros de títulos da TeraWulf. Fornecedores e clientes da IA estão financiando uns aos outros para manter a obra de pé."
 editoria: modelos
 data: 2026-12-15 09:00

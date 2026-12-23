@@ -1,5 +1,6 @@
 ---
-titulo: "BC trava dinheiro recebido à noite"
+titulo: "Banco Central limita a R$ 30 mil o uso do que a empresa recebe à noite"
+slug: bc-trava-dinheiro-recebido-a-noite
 titulo_seo: "Banco Central limita uso de dinheiro recebido à noite e no fim de semana: R$ 30 mil para empresas a partir de março de 2027"
 linha_fina: "A partir de 1º de março, empresas só poderão usar até R$ 30 mil do que entrar à noite, no fim de semana ou em feriado. O resto fica parado até o dia útil seguinte."
 editoria: economia

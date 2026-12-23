@@ -1,5 +1,7 @@
 ---
-titulo: "Perplexity passa a valer US$ 35 bi"
+titulo: "Perplexity passa a valer US$ 35 bi, com 48% da receita de empresas"
+slug: perplexity-passa-a-valer-35-bi
+hrefs_antigos: /rodadas/perplexity-passa-a-valer-us-35-bi/
 linha_fina: "A rodada teve apoio relevante da Nvidia, segundo o CEO, mas o valor captado não foi divulgado. A empresa diz que clientes corporativos já são 48% da receita e que 74% do uso vem de agentes."
 editoria: rodadas
 data: 2026-12-15 09:15

@@ -1,5 +1,7 @@
 ---
-titulo: "Sequoia monta fundo só de Stripe"
+titulo: "Sequoia monta fundo só com ações da Stripe, avaliada em US$ 159 bi"
+slug: sequoia-monta-fundo-so-stripe
+hrefs_antigos: /modelos/sequoia-monta-fundo-so-de-stripe/
 linha_fina: "A gestora levanta bilhões para um veículo de um ativo só, com a Stripe avaliada em cerca de US$ 159 bilhões. Investidores podem sair ou aumentar a posição sem esperar IPO."
 editoria: modelos
 data: 2026-12-15 12:40

@@ -1,5 +1,6 @@
 ---
-titulo: "Palo Alto compra a Clutch"
+titulo: "Palo Alto compra a israelense Clutch, que protege agentes de IA"
+slug: palo-alto-compra-a-clutch
 titulo_seo: "Palo Alto Networks compra a Clutch Security, que protege agentes de IA, em negócio de cerca de US$ 500 milhões"
 linha_fina: "A startup israelense, fundada no fim de 2023, mapeia as credenciais que os agentes de IA usam dentro das empresas. É a sexta compra da Palo Alto em Israel neste ano."
 editoria: rodadas

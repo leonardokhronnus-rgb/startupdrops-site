@@ -1,5 +1,7 @@
 ---
-titulo: "Coleira de vaca vale US$ 5,3 bi"
+titulo: "Halter, da coleira para vacas, capta US$ 255 mi e vale US$ 5,3 bi"
+slug: coleira-vaca-vale-5-3-bi
+hrefs_antigos: /rodadas/coleira-de-vaca-vale-us-5-3-bi/
 linha_fina: "A neozelandesa Halter capta US$ 255 milhões na Série F, mais que dobra o valuation no ano e planeja chegar ao Brasil. Funcionários também puderam vender ações."
 editoria: rodadas
 data: 2026-12-16 09:40

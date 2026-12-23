@@ -1,5 +1,7 @@
 ---
-titulo: "Galaxies capta R$ 23 mi"
+titulo: "Galaxies, que simula consumidores com IA, capta R$ 23 mi com o Google"
+slug: galaxies-capta-23-mi
+hrefs_antigos: /rodadas/galaxies-capta-r-23-mi/
 titulo_seo: "Galaxies capta R$ 23 milhões com Google, Monashees e DGF para testar campanhas com consumidores sintéticos"
 linha_fina: "A startup brasileira cria versões simuladas dos consumidores de uma marca para testar campanhas antes de gastar com mídia. Tem L'Oréal, Ambev e Nubank entre os 20 clientes e diz já dar lucro."
 editoria: rodadas

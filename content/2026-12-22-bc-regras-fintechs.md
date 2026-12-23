@@ -1,5 +1,7 @@
 ---
-titulo: "BC aperta regras para fintechs"
+titulo: "Banco Central aperta regras para abrir e manter fintechs"
+slug: bc-aperta-regras-fintechs
+hrefs_antigos: /economia/bc-aperta-regras-para-fintechs/
 titulo_seo: "Banco Central endurece regras para fintechs e corretoras de cripto: sede própria, capital à vista e prazo de 12 meses para operar"
 linha_fina: "Sete resoluções mudam a autorização de instituições de pagamento, bancos, consórcios e corretoras de cripto. Coworking deixa de valer como sede também para bancos, e licença parada pode ser perdida."
 editoria: economia

@@ -1,5 +1,7 @@
 ---
-titulo: "Pragma capta US$ 1,75 mi"
+titulo: "Pragma, de ex-CEO da FCamara, capta US$ 1,75 mi com a Caravela"
+slug: pragma-capta-1-75-mi
+hrefs_antigos: /rodadas/pragma-capta-us-1-75-mi/
 titulo_seo: "Pragma capta US$ 1,75 milhão com Caravela para medir o custo das más decisões"
 linha_fina: "A startup de inteligência decisória, fundada por um ex-CEO da FCamara e um engenheiro formado em Oxford, levantou uma rodada seed liderada pela Caravela Capital com quatro meses de operação."
 editoria: rodadas

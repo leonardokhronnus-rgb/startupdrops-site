@@ -1,5 +1,7 @@
 ---
-titulo: "Gestoras de VC estão fechando as portas"
+titulo: "Maveron e Dawn Capital desistem de novos fundos: gestoras de VC encolhem"
+slug: gestoras-vc-estao-fechando-portas
+hrefs_antigos: /economia/gestoras-de-vc-estao-fechando-as-portas/
 titulo_seo: "Por que gestoras de venture capital estão fechando"
 linha_fina: "A Maveron, de Howard Schultz, não vai levantar um novo fundo, e a Dawn Capital desistiu do próximo. O dinheiro está indo para poucas gestoras grandes e para a IA."
 editoria: economia

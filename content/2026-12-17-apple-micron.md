@@ -1,5 +1,7 @@
 ---
-titulo: "Apple garante US$ 8,5 bi em memória"
+titulo: "Apple garante US$ 8,5 bi em memórias da Micron feitas nos EUA"
+slug: apple-garante-8-5-bi-memoria
+hrefs_antigos: /modelos/apple-garante-us-8-5-bi-em-memoria/
 titulo_seo: "Apple fecha US$ 8,5 bilhões em compra de memória da Micron nos EUA"
 linha_fina: "A Apple fechou compromissos de compra com a Micron para memórias feitas nos EUA, que vão equipar os modems 5G da própria Apple a partir de 2028."
 editoria: modelos

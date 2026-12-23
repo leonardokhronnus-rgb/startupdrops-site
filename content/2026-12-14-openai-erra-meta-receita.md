@@ -1,5 +1,7 @@
 ---
-titulo: "OpenAI fica 42% abaixo da meta com empresas"
+titulo: "OpenAI fica 42% abaixo da meta de receita com empresas"
+slug: openai-fica-42-abaixo-meta-empresas
+hrefs_antigos: /modelos/openai-fica-42-abaixo-da-meta-com-empresas/
 linha_fina: "A receita anualizada parou em US$ 50 bilhões em novembro, 20% abaixo do plano. A resposta veio em um novo modelo, um chip próprio e a primeira empresa na China."
 editoria: modelos
 data: 2026-12-14 07:00
