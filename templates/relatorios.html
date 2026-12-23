@@ -1,18 +1,15 @@
 {% extends "base.html" %}
 {% block popup %}{% endblock %}
-{% block desc %}Relatórios do StartupDrops: o Radar de Deals mensal e a base de rodadas e M&As, no Brasil e no mundo.{% endblock %}
+{% block desc %}Relatórios do StartupDrops: o Radar de Deals, resumo mensal de rodadas e aquisições no Brasil e no mundo, em PDF.{% endblock %}
 {% block og %}<link rel="stylesheet" href="/static/relatorios.css?v={{ rl_css_v }}">{% endblock %}
 {% block intro %}
-<section class="intro compact"><div class="wrap"><div><div class="eyebrow">RELATÓRIOS</div><h1>Os números do mercado, <em>com a nossa leitura.</em></h1></div><p class="intro-desc">Dados sobre rodadas, M&A e múltiplos, organizados para quem precisa decidir.</p></div></section>
+<section class="intro compact"><div class="wrap"><div><div class="eyebrow">RELATÓRIOS</div><h1>Os números do mercado, <em>com a nossa leitura.</em></h1></div><p class="intro-desc">Relatórios e pesquisas do StartupDrops sobre rodadas, M&A e múltiplos. Para consultar os dados, veja o <a href="/data/" style="color:#fff;text-decoration:underline">StartupDrops Data</a>.</p></div></section>
 {% endblock %}
 {% block main %}
 <section class="rl-section"><div class="rl-shelf">
 {% for x in edicoes %}
   <button type="button" class="rl-book" data-rl="{{ x.slug }}" data-pdf="{{ x.pdf }}" data-capa="{{ x.capa }}" data-titulo="{{ x.serie_nome }} {{ x.mes }}" data-umami-event="radar-abrir"><img src="{{ x.capa }}" alt="Capa do {{ x.serie_nome }} de {{ x.mes }}" width="600" height="800" loading="lazy"><div><h3>{{ x.serie_nome }} {{ x.mes }}</h3><span class="rl-date">RELATÓRIO MENSAL · PDF</span><p>{{ x.card_desc }}</p><span class="rl-link">Baixar o PDF grátis →</span></div></button>
 {% endfor %}
-  <a class="rl-book" href="/relatorios/base-de-deals/"><img src="/static/img/relatorios/base-de-deals-tabela.jpg" alt="Ilustração de uma tabela de deals com filtros" width="600" height="800" loading="lazy"><div><h3>Base de Deals</h3><span class="rl-date">ATUALIZADA TODO DIA</span><p>Consulte e filtre cada rodada, M&A e fundo noticiado, por tipo, região e setor.</p><span class="rl-link">Consultar a base →</span></div></a>
-  <a class="rl-book" href="/relatorios/investidores/"><img src="/static/img/relatorios/ranking-investidores.jpg" alt="Ilustração de um ranking com gráfico de barras" width="600" height="800" loading="lazy"><div><h3>Ranking de Investidores</h3><span class="rl-date">ATUALIZADO TODO DIA</span><p>Os fundos mais ativos do mês e do histórico, com o perfil, a tese e o contato de cada um.</p><span class="rl-link">Ver o ranking →</span></div></a>
-  <a class="rl-book" href="/painel-macro/"><img src="/static/img/relatorios/painel-macro.jpg" alt="Ilustração de um painel com indicadores e gráfico de linha" width="600" height="800" loading="lazy"><div><h3>Painel Macro</h3><span class="rl-date">ATUALIZADO TODA SEGUNDA</span><p>Selic, inflação, PIB e dólar com as projeções do Boletim Focus e a nossa leitura do que muda para startups.</p><span class="rl-link">Ver o painel →</span></div></a>
   <div class="rl-book soon"><div class="rl-cover-soon"><span>Em breve</span><b>Relatórios<br>setoriais</b></div><div><h3>Relatórios setoriais</h3><span class="rl-date">EM BREVE</span><p>Fintech, IA, saúde e outros setores em profundidade: rodadas, compradores e múltiplos de cada mercado.</p></div></div>
 </div></section>
 
