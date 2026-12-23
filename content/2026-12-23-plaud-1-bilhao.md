@@ -12,10 +12,9 @@ fonte: "Inc."
 link_fonte: https://www.inc.com/aaron-mok/this-note-taking-startup-is-eyeing-560-million-in-sales-its-biggest-hurdle-is-a-social-taboo/91435180
 empresas: [Plaud, Vertex Ventures, Carbide Ventures]
 na_pratica: "Olhe para o seu produto e procure uma venda única que abra a porta para uma mensalidade. A Plaud ganha na entrega do aparelho e continua ganhando com a assinatura. E, antes de buscar investidor, teste se dá para vender antes de produzir: a pré-venda prova a demanda e paga o primeiro lote."
-data: 2026-12-23 11:50
+data: 2026-12-23 11:44
 imagem: /static/img/drops/2026-12-23-plaud-1-bilhao.jpg
-credito_imagem: "Foto: Divulgação"
-rascunho: true
+credito_imagem: "Foto: Divulgação/Plaud"
 ---
 A Plaud, que vende um pequeno gravador com inteligência artificial, captou US$ 73 milhões em uma rodada série A e passou a valer mais de US$ 1 bilhão. O presidente e cofundador, Nathan Xu, revelou os números em entrevista exclusiva à revista americana Inc. Entre os investidores estão a Vertex Ventures e a Carbide Ventures.
 

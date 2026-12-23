@@ -9,10 +9,9 @@ simbolo: "4 mi"
 fonte: "Receita Federal"
 link_fonte: https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/novembro/perdao-das-dividas-do-mei-sera-automatico-nao-e-preciso-fazer-pedido
 na_pratica: "Coloque a guia do MEI em débito automático antes de janeiro. As seis primeiras de 2027 decidem se o perdão fica de pé. E confira à parte o ICMS e o ISS atrasados, porque esses continuam sendo cobrados. Se receber mensagem pedindo taxa ou Pix para liberar o benefício, é golpe."
-data: 2026-12-23 11:30
+data: 2026-12-23 11:46
 imagem: /static/img/drops/2026-12-23-mei-perdao-dividas.jpg
-credito_imagem: "Foto: Divulgação"
-rascunho: true
+credito_imagem: "Imagem: StartupDrops (gerada por IA)"
 ---
 Quem é microempreendedor individual e deve ao INSS vai começar 2027 com essa conta zerada. A partir de 1º de janeiro, a [Receita Federal](https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/novembro/perdao-das-dividas-do-mei-sera-automatico-nao-e-preciso-fazer-pedido) cancela sozinha as contribuições previdenciárias do MEI vencidas até 13 de outubro de 2026, com juros e multas. Cerca de 4 milhões de pessoas devem ser beneficiadas.
 

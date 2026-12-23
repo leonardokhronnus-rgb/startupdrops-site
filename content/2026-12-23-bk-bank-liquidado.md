@@ -8,10 +8,9 @@ pais: Brasil
 simbolo: "17/12"
 fonte: "Banco Central"
 na_pratica: "Confira hoje onde fica o dinheiro do seu negócio. Veja se a instituição é autorizada pelo Banco Central, não deixe o caixa inteiro em um só lugar e tenha uma segunda conta pronta para receber Pix e pagar a folha. Se você usa uma empresa de maquininha ou de conta digital, pergunte quem é a instituição por trás dela."
-data: 2026-12-23 12:10
+data: 2026-12-23 11:42
 imagem: /static/img/drops/2026-12-23-bk-bank-liquidado.jpg
-credito_imagem: "Foto: Divulgação"
-rascunho: true
+credito_imagem: "Imagem: Divulgação/BK Bank"
 ---
 O Banco Central decretou em 17 de dezembro a liquidação extrajudicial da BK Instituição de Pagamento, conhecida como BK Bank. Isso significa que a empresa deixa de operar e passa a ter seus bens e dívidas apurados para o pagamento dos credores.
 

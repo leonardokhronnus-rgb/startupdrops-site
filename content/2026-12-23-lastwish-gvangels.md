@@ -11,10 +11,9 @@ fonte: "Dealroom"
 link_fonte: https://dealroom.co/news/184250-gvangels-backs-brazilian-deathtech-lastwish-in-angel-round/
 empresas: [LastWish, GVAngels, SRM Ventures]
 na_pratica: "Procure no seu mercado um momento em que o cliente tem patrimônio, mas não tem dinheiro na mão. É ali que o crédito vende sozinho. Antes de lançar, teste com um parceiro que já tenha o capital, como fez a LastWish, e só monte um fundo próprio quando a procura estiver provada."
-data: 2026-12-23 12:50
+data: 2026-12-23 11:39
 imagem: /static/img/drops/2026-12-23-lastwish-gvangels.jpg
-credito_imagem: "Foto: Divulgação"
-rascunho: true
+credito_imagem: "Foto: Divulgação/LastWish"
 ---
 A LastWish, startup de Belo Horizonte que ajuda famílias a organizar heranças e a pagar o inventário, recebeu investimento do GVAngels, grupo de investidores-anjo ligado à Fundação Getulio Vargas. O valor não foi divulgado.
 

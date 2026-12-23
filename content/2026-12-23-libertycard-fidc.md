@@ -10,10 +10,9 @@ valor: "R$ 305 mi"
 fonte: "LibertyCard"
 empresas: [LibertyCard, B3 Digitas]
 na_pratica: "Se você quer captar com dívida, responda primeiro à pergunta que o investidor vai fazer: de onde sai o pagamento e quem garante? Desconto em folha, cartão e contrato assinado valem mais do que promessa de crescimento. Monte um histórico de pelo menos 12 meses de carteira, com atraso e perda, antes de procurar um gestor."
-data: 2026-12-23 13:30
+data: 2026-12-23 11:36
 imagem: /static/img/drops/2026-12-23-libertycard-fidc.jpg
-credito_imagem: "Foto: Divulgação"
-rascunho: true
+credito_imagem: "Foto: Divulgação/LibertyCard"
 ---
 A LibertyCard, empresa de Goiânia que empresta para servidores públicos com desconto em folha, anunciou uma estrutura de R$ 305 milhões para crescer. São R$ 300 milhões em um fundo de recebíveis, o FIDC, voltado a grandes investidores, e R$ 5 milhões em títulos digitais, os tokens, emitidos na B3 Digitas, a unidade de ativos digitais da bolsa.
 

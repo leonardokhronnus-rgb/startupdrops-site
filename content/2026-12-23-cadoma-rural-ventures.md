@@ -11,10 +11,9 @@ fonte: "Rural Ventures"
 link_fonte: https://rural.com.vc/insights/rural-ventures-investe-cadoma-agtech-ia-peixes/
 empresas: [Cadoma, Rural Ventures]
 na_pratica: "Ache o maior custo do seu cliente e mostre quanto você corta dele, em reais e por mês. A Cadoma vende menos ração desperdiçada, não inteligência artificial. E, na hora de escolher o investidor, pergunte quais três clientes ele pode apresentar nos próximos 60 dias. Se não houver nomes, é só dinheiro."
-data: 2026-12-23 13:50
+data: 2026-12-23 11:34
 imagem: /static/img/drops/2026-12-23-cadoma-rural-ventures.jpg
-credito_imagem: "Foto: Divulgação"
-rascunho: true
+credito_imagem: "Foto: Divulgação/Cadoma"
 ---
 A Cadoma, startup de Registro (SP) que usa inteligência artificial para alimentar peixes de criação, recebeu R$ 1 milhão da [Rural Ventures](https://rural.com.vc/insights/rural-ventures-investe-cadoma-agtech-ia-peixes/). É o primeiro cheque do novo fundo da gestora para empresas em estágio inicial, formado por investidores do agro.
 

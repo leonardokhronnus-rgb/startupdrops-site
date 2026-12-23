@@ -1,6 +1,42 @@
 {
- "atualizado": "2026-12-22",
+ "atualizado": "2026-12-23",
  "deals": [
+  {
+   "data": "2026-12-23",
+   "empresa": "Paranoá",
+   "tipo": "M&A",
+   "regiao": "Brasil",
+   "setor": "Indústria",
+   "valor": "€ 37 mi",
+   "link": "/rodadas/fabrica-diadema-e-vendida-4-vezes-o-ebitda/"
+  },
+  {
+   "data": "2026-12-23",
+   "empresa": "Plaud",
+   "tipo": "Rodada",
+   "regiao": "Exterior",
+   "setor": "Hardware",
+   "valor": "US$ 73 mi",
+   "link": "/rodadas/o-gravador-passou-1-bilhao/"
+  },
+  {
+   "data": "2026-12-23",
+   "empresa": "LastWish",
+   "tipo": "Rodada",
+   "regiao": "Brasil",
+   "setor": "Fintech",
+   "valor": "Não divulgado",
+   "link": "/rodadas/lastwish-capta-financiar-inventarios/"
+  },
+  {
+   "data": "2026-12-23",
+   "empresa": "Cadoma",
+   "tipo": "Rodada",
+   "regiao": "Brasil",
+   "setor": "Agtech",
+   "valor": "R$ 1 mi",
+   "link": "/rodadas/cadoma-capta-1-mi-e-mira-a-china/"
+  },
   {
    "data": "2026-12-22",
    "empresa": "Clad",

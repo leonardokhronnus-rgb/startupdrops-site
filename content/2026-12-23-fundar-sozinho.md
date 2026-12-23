@@ -10,10 +10,9 @@ simbolo: "-49%"
 fonte: "W. P. Carey School of Business, da Universidade do Estado do Arizona"
 link_fonte: https://news.wpcarey.asu.edu/20261218-what-founders-should-know-heading-2027-asu-research-ai-talent-ethics-and-going-solo
 na_pratica: "Escreva as quatro funções de um sócio, que são competência, contraponto, continuidade e credibilidade, e coloque um nome ao lado de cada uma. Onde não houver nome, está o seu próximo passo. Comece pelo contraponto: convide alguém que já discordou de você para uma conversa mensal de uma hora, com números na mesa."
-data: 2026-12-23 13:10
+data: 2026-12-23 11:37
 imagem: /static/img/drops/2026-12-23-fundar-sozinho.jpg
-credito_imagem: "Foto: Divulgação"
-rascunho: true
+credito_imagem: "Imagem: StartupDrops (gerada por IA)"
 ---
 Fundar sozinho está na moda. Com a inteligência artificial escrevendo código, atendendo clientes e montando apresentações, muita gente acha que o sócio virou opcional. Uma série de pesquisas ligadas à [Universidade do Estado do Arizona](https://news.wpcarey.asu.edu/20261218-what-founders-should-know-heading-2027-asu-research-ai-talent-ethics-and-going-solo), a ASU, ajuda a colocar número nessa conversa. A resposta é menos confortável do que a moda sugere, mas também não é uma sentença.
 

@@ -10,10 +10,9 @@ valor: "Mídia, sem valor"
 fonte: "Integração Ventures e Handzo, em entrevista ao Startups"
 empresas: [Handzo, Integração Ventures, Grupo Integração, Sapiens Agro]
 na_pratica: "Se um grupo de mídia da sua região tem espaço sobrando, proponha um teste de três a seis meses antes de falar em participação. Combine por escrito o que será medido: contatos recebidos, custo por cliente e vendas. Com esses números na mão, você negocia a fatia sabendo quanto a mídia realmente vale."
-data: 2026-12-23 13:40
+data: 2026-12-23 11:35
 imagem: /static/img/drops/2026-12-23-handzo-midia.jpg
-credito_imagem: "Foto: Divulgação"
-rascunho: true
+credito_imagem: "Foto: Divulgação/Handzo"
 ---
 A Handzo, startup de gestão financeira de Uberlândia (MG), fechou uma parceria com a Integração Ventures, braço de investimentos do Grupo Integração, dono da afiliada da Globo na região. São 12 meses de espaço nos veículos do grupo. Não entra dinheiro e, nesta primeira fase, a startup não entrega participação.
 

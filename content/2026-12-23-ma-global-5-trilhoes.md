@@ -9,10 +9,9 @@ simbolo: "US$ 5,1 tri"
 fonte: "Reuters, com dados da LSEG"
 link_fonte: https://www.investing.com/news/economy-news/analysismegadeals-to-drive-global-ma-surge-into-2027-bankers-say-5099494
 na_pratica: "Se vender a empresa está nos seus planos, faça uma lista de dez compradores e inclua pelo menos quatro de fora do Brasil. Para cada um, escreva em uma frase o que ele ganha ao comprar você: cliente, licença, produto ou presença na região. Comece a conversa como parceiro, bem antes de precisar vender."
-data: 2026-12-23 13:00
+data: 2026-12-23 11:38
 imagem: /static/img/drops/2026-12-23-ma-global-5-trilhoes.jpg
-credito_imagem: "Foto: Divulgação"
-rascunho: true
+credito_imagem: "Imagem: StartupDrops (gerada por IA)"
 ---
 As fusões e aquisições no mundo somaram US$ 5,1 trilhões em 2026 até 21 de dezembro, alta de 16% sobre o ano passado, segundo dados da LSEG publicados pela Reuters. E os bancos esperam outro ano forte em 2027.
 

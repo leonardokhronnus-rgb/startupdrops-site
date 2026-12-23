@@ -9,10 +9,9 @@ simbolo: "55 dias"
 fonte: "Ilya Strebulaev, professor de Stanford"
 link_fonte: https://ilyastrebulaev.substack.com/p/vcs-decide-faster-own-less-and-do
 na_pratica: "Deixe a sala de documentos pronta antes da primeira reunião: contrato social, tabela de sócios, números dos últimos 12 meses e contratos principais. E inverta a checagem: ligue para dois fundadores que já receberam dinheiro daquele fundo e pergunte com que frequência o investidor aparece. Se você precisa de ajuda, e não só de cheque, isso vale mais do que o valuation."
-data: 2026-12-23 12:30
+data: 2026-12-23 11:40
 imagem: /static/img/drops/2026-12-23-vc-decide-rapido.jpg
-credito_imagem: "Foto: Divulgação"
-rascunho: true
+credito_imagem: "Imagem: StartupDrops (gerada por IA)"
 ---
 Os fundos de investimento em startups estão decidindo mais rápido, estudando menos cada empresa e aceitando fatias menores. É o que mostra uma pesquisa de [Ilya Strebulaev](https://ilyastrebulaev.substack.com/p/vcs-decide-faster-own-less-and-do), professor de Stanford, que repetiu em 2026 um estudo feito dez anos antes. Foram 1.683 respostas, das quais 1.234 de investidores de fundos profissionais.
 
