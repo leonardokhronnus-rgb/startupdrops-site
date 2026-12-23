@@ -51,7 +51,7 @@
  <div class="mc-k"><span>Selic hoje</span><b>{{ '%.2f'|format(mc.selic_atual)|replace('.',',') }}%</b><small>{{ mc.selic_nota }}</small></div>
  <div class="mc-k"><span>IPCA 2026</span><b>{{ '%.2f'|format(s.ipca26[-1])|replace('.',',') }}%</b><small class="neg">acima do teto de {{ '%.1f'|format(mc.teto)|replace('.',',') }}%</small></div>
  <div class="mc-k"><span>PIB 2027</span><b>{{ '%.2f'|format(s.pib27[-1])|replace('.',',') }}%</b><small class="neg">{{ '%+.2f'|format(s.pib27[-1]-s.pib27[-2])|replace('.',',') }} p.p. na semana</small></div>
- <div class="mc-k"><span>Dólar fim de 2026</span><b>R$ 5,60</b><small>estável na semana</small></div>
+ {% set ns = namespace(dl=none) %}{% for r in mc.tabela %}{% if r[0].startswith("Dólar") %}{% set ns.dl = r %}{% endif %}{% endfor %}{% set dl = ns.dl %}{% if dl %}{% set dv = dl[1] | replace("R$", "") | replace(",", ".") | trim | float %}<div class="mc-k"><span>Dólar fim de 2026</span><b>{{ dl[1] }}</b>{% if mc.dolar26_semana_anterior %}{% set dd = dv - mc.dolar26_semana_anterior %}<small{% if dd > 0.005 %} class="neg"{% endif %}>{% if dd|abs < 0.005 %}estável na semana{% else %}{{ ('%+.2f' | format(dd)) | replace('.', ',') }} na semana{% endif %}</small>{% endif %}</div>{% endif %}
 </div>
 <div class="mc-read"><b>Nossa leitura.</b> {{ mc.leitura }} <a href="{{ mc.materia }}">Leia a matéria da semana →</a></div>
 <div class="mc-grid">

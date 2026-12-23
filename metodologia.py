@@ -11,6 +11,10 @@ Campos opcionais em cada operação de content/relatorios/rodadas-investidores.j
   linha         true quando o valor é o limite de uma linha de crédito ou FIDC, não o valor já usado
   gestora       para fundos: nome da gestora, cujo perfil de investidor mostra o fundo
   rodada_id     identificador da rodada; eventos com o mesmo id (anúncio, extensão) são a mesma rodada
+  operacao      identificador único da transação. Matérias diferentes sobre a mesma transação (anúncio,
+                conclusão, repercussão) levam o mesmo id e a operação entra uma vez só nas listas e totais.
+                Sem o campo, a mesma empresa com a mesma natureza e o mesmo valor em até 60 dias conta como
+                a mesma operação. Ids diferentes impedem essa junção automática.
 """
 import re
 
@@ -47,6 +51,60 @@ def captado(r):
     if natureza(r) not in CAPTACAO or not r.get("usd"):
         return 0
     return max(r["usd"] - (r.get("recompra_usd") or 0), 0)
+
+
+JANELA_DIAS = 60
+
+
+def _chave_valor(r):
+    if r.get("usd"):
+        return round(float(r["usd"]), 2)
+    v = re.sub(r"\s+", " ", (r.get("valor") or "").lower()).strip()
+    return v if re.search(r"\d", v) else None
+
+
+def chave_operacao(r):
+    """Chave automática: empresa, natureza e valor (None quando não há valor para comparar)."""
+    kv = _chave_valor(r)
+    if kv is None:
+        return None
+    return (re.sub(r"\W+", "", (r.get("empresa") or "").lower()), natureza(r), kv)
+
+
+def unicas(rows):
+    """Uma linha por transação. Mantém a primeira notícia (data mais antiga) e guarda os links das demais
+    em `outras_materias`. Devolve a lista na ordem original, sem as repetições."""
+    from datetime import date
+    grupos, por_id, saida = [], {}, []
+    for r in sorted(rows, key=lambda x: x.get("data") or ""):
+        alvo = None
+        if r.get("operacao"):
+            alvo = por_id.get(r["operacao"])
+        if alvo is None:
+            k = chave_operacao(r)
+            if k:
+                for g in reversed(grupos):
+                    a = g[0]
+                    if a.get("operacao") and r.get("operacao") and a["operacao"] != r["operacao"]:
+                        continue
+                    if chave_operacao(a) == k and a.get("data") and r.get("data") and abs((date.fromisoformat(r["data"]) - date.fromisoformat(a["data"])).days) <= JANELA_DIAS:
+                        alvo = g
+                        break
+        if alvo is None:
+            alvo = [r]
+            grupos.append(alvo)
+        else:
+            alvo.append(r)
+        if r.get("operacao"):
+            por_id[r["operacao"]] = alvo
+    manter = set()
+    for g in grupos:
+        g[0].setdefault("outras_materias", [])
+        for o in g[1:]:
+            if o.get("link") and o["link"] != g[0].get("link") and o["link"] not in g[0]["outras_materias"]:
+                g[0]["outras_materias"].append(o["link"])
+        manter.add(id(g[0]))
+    return [r for r in rows if id(r) in manter]
 
 
 def anotar(rodadas):

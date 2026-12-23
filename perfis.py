@@ -22,6 +22,7 @@ def _fmt_usd(v):
 def indice(slugify):
     meta = json.loads((ROOT / "content" / "investidores.json").read_text(encoding="utf-8"))
     rodadas = json.loads((ROOT / "content" / "relatorios" / "rodadas-investidores.json").read_text(encoding="utf-8"))
+    rodadas = metodologia.unicas(rodadas)  # matérias diferentes sobre a mesma transação contam uma vez
     aliases, excluir = meta["aliases"], {x.lower() for x in meta["excluir"]}
 
     def nomes(txt):

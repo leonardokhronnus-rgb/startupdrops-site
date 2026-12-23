@@ -10,7 +10,7 @@
   </div>
   {% if colunistas_ultimos %}
   <div class="side-section"><h3 class="side-heading">Colunistas</h3>
-    {% for a in colunistas_ultimos %}<a class="coluna-mini" href="{{ a.href }}"><div class="cm-row"><img class="cm-av" src="{{ a.autor_avatar }}" alt="{{ a.autor }}" loading="lazy"><div class="cm-txt"><small>{{ a.autor }}{% if a.coluna %} · {{ a.coluna.nome }}{% endif %}</small></div></div><strong class="cm-titulo">{{ a.titulo }}</strong></a>{% endfor %}
+    {% for a in colunistas_ultimos %}<a class="coluna-mini" href="{{ a.href }}"><div class="cm-row"><img class="cm-av" src="{{ a.autor_avatar }}" alt="{{ a.autor }}" width="44" height="44" loading="lazy" decoding="async"><div class="cm-txt"><small>{{ a.autor }}{% if a.coluna %} · {{ a.coluna.nome }}{% endif %}</small></div></div><strong class="cm-titulo">{{ a.titulo }}</strong></a>{% endfor %}
     <a class="side-more" href="/artigos/">Ver todos os artigos e colunas</a>
   </div>
   {% endif %}

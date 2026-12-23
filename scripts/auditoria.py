@@ -23,6 +23,7 @@ R_DESC = re.compile(r'<meta name="description" content="([^"]*)"', re.I)
 R_HREF = re.compile(r'<a\b[^>]*\bhref="([^"#?]+)', re.I)
 R_LD = re.compile(r'<script type="application/ld\+json">', re.I)
 R_H1 = re.compile(r"<h1\b", re.I)
+R_IMG = re.compile(r"<img\b[^>]*>", re.I)
 
 
 def url_de(f):
@@ -73,6 +74,8 @@ def auditar():
             "url": u, "tipo": tipo_de(u), "noindex": "noindex" in robots, "canonical": canon,
             "redireciona_para": redir, "titulo": (t.group(1).strip() if t else ""), "descricao": (d.group(1) if d else ""),
             "json_ld": bool(R_LD.search(h)), "h1": len(R_H1.findall(h)),
+            "imgs_sem_alt": [m for m in R_IMG.findall(h) if not re.search(r"\balt=", m)],
+            "imgs_sem_tamanho": [m for m in R_IMG.findall(h) if not (re.search(r"\bwidth=", m) and re.search(r"\bheight=", m))],
             "links": {urlparse(x).path for x in R_HREF.findall(h) if x.startswith("/") or x.startswith(BASE)},
         }
     recebidos = Counter()
@@ -148,6 +151,9 @@ def resumo(paginas, sm, news):
         "descricoes_repetidas": {k[:80]: v for k, v in desc.items() if len(v) > 1},
         "sem_json_ld_por_tipo": Counter(p["tipo"] for p in idx if not p["json_ld"]),
         "sem_h1": [p["url"] for p in idx if p["h1"] == 0],
+        "imgs_sem_alt": [p["url"] for p in paginas.values() if p["imgs_sem_alt"] and not p["redireciona_para"]],
+        "imgs_sem_tamanho": sorted({(p["url"].split("/")[1] or "/") + ": " + re.sub(r'(src|srcset)="[^"]*"', "", m)[:60]
+                                    for p in paginas.values() if not p["redireciona_para"] for m in p["imgs_sem_tamanho"]}),
         "orfas": orfas,
     }
 
@@ -231,17 +237,82 @@ def checar(paginas, sm, r):
         for suf in ("-capital", "-ventures", "-vc", "-partners", "-investimentos", "-invest", "-fund"):
             if s + suf in slugs:
                 alert.append(f"perfis de investidor possivelmente duplicados: /investidores/{s}/ e /investidores/{s}{suf}/")
-    # operações financeiras duplicadas: mesma empresa e mesmo valor em até 7 dias
+    # operações financeiras: cada transação aparece uma vez (metodologia.unicas junta matérias da mesma operação)
+    import copy
+    sys.path.insert(0, str(ROOT))
+    import metodologia
+    from datetime import date
+    for nome_base, arq, lista in (("base de rodadas", "rodadas-investidores.json", None), ("base de deals", "base-de-deals.json", "deals")):
+        try:
+            dados = json.loads((ROOT / "content" / "relatorios" / arq).read_text(encoding="utf-8"))
+            rows = dados[lista] if lista else dados
+            unic = metodologia.unicas(copy.deepcopy(rows))
+            if len(unic) < len(rows):
+                info.append(f"{nome_base}: {len(rows) - len(unic)} matéria(s) repetida(s) sobre a mesma operação, juntadas na publicação: "
+                            f"{[(r['empresa'], r.get('valor')) for r in unic if r.get('outras_materias')][:5]}")
+            # mesma empresa, valores diferentes, em até 60 dias e sem rodada_id/operacao em comum: revisar à mão
+            por_emp = defaultdict(list)
+            for r in unic:
+                por_emp[re.sub(r"\W+", "", r["empresa"].lower())].append(r)
+            for rs in por_emp.values():
+                rs.sort(key=lambda r: r.get("data") or "")
+                for a, b in zip(rs, rs[1:]):
+                    ligados = any(a.get(c) and a.get(c) == b.get(c) for c in ("rodada_id", "operacao"))
+                    if not ligados and metodologia.natureza(a) == metodologia.natureza(b) and a.get("data") and b.get("data") \
+                            and (date.fromisoformat(b["data"]) - date.fromisoformat(a["data"])).days <= 60:
+                        alert.append(f"{nome_base}: {a['empresa']} tem duas operações em {a['data']} ({a.get('valor')}) e {b['data']} ({b.get('valor')}); "
+                                     "se for a mesma transação, dê o mesmo campo operacao; se for extensão, o mesmo rodada_id")
+        except (OSError, ValueError, KeyError) as e:
+            crit.append(f"{nome_base} ilegível: {e}")
+    # a tabela publicada da base de deals não pode repetir operação
+    bd = SITE / "relatorios" / "base-de-deals" / "index.html"
+    if bd.exists():
+        linhas = re.findall(r'<tr data-t="([^"]*)"[^>]*><td><a href="[^"]*">([^<]*)</a></td>.*?<td class="num">([^<]*)</td>', bd.read_text(encoding="utf-8"))
+        rep = [k for k, n in Counter((e.lower(), v) for _, e, v in linhas).items() if n > 1]
+        if rep:
+            crit.append(f"base de deals publicada com operação repetida: {rep[:5]}")
+    # painel macro: destaque, tabela, séries e texto vêm do mesmo arquivo e precisam concordar
     try:
-        rods = json.loads((ROOT / "content" / "relatorios" / "rodadas-investidores.json").read_text(encoding="utf-8"))
-        vistos = {}
-        for x in sorted(rods, key=lambda x: x["data"]):
-            k = (x["empresa"].strip().lower(), x.get("usd"))
-            if x.get("usd") and k in vistos and (datetime.fromisoformat(x["data"]) - datetime.fromisoformat(vistos[k])).days <= 7:
-                alert.append(f"possível operação duplicada: {x['empresa']} {x.get('valor')} em {vistos[k]} e {x['data']}")
-            vistos[k] = x["data"]
-    except (OSError, ValueError, KeyError) as e:
-        alert.append(f"base de rodadas ilegível: {e}")
+        mc = json.loads((ROOT / "content" / "paginas" / "macro.json").read_text(encoding="utf-8"))
+        tpl = (ROOT / "templates" / "macro.html").read_text(encoding="utf-8")
+        if re.search(r'class="mc-k"><span>[^<]*</span><b>[^{<]*\d', tpl):
+            crit.append("painel macro: número digitado direto no modelo da página (use o macro.json)")
+        num = lambda s: float(re.sub(r"[^\d,.-]", "", s).replace(",", "."))
+        tab = {r[0].split()[0].lower(): r for r in mc["tabela"]}
+        s = mc["series"]
+        pares = [("ipca", 1, "ipca26"), ("ipca", 2, "ipca27"), ("pib", 1, "pib26"), ("pib", 2, "pib27"), ("selic", 1, "selic26"), ("selic", 2, "selic27")]
+        for lin, col, ser in pares:
+            if lin in tab and s.get(ser) and abs(num(tab[lin][col]) - s[ser][-1]) > 0.005:
+                crit.append(f"painel macro: tabela {tab[lin][0]} {tab[lin][col]} diverge da série {ser} ({s[ser][-1]})")
+        if "dólar" in tab:
+            dol = num(tab["dólar"][1])
+            for m in re.finditer(r"dólar[^.]*?R\$ ?(\d+,\d{2})", mc.get("leitura", ""), re.I):
+                if abs(num(m.group(1)) - dol) > 0.005 and "2027" not in m.group(0) and "2028" not in m.group(0):
+                    crit.append(f"painel macro: texto cita dólar R$ {m.group(1)} e a tabela R$ {tab['dólar'][1]}")
+        pg = SITE / "painel-macro" / "index.html"
+        if pg.exists():
+            h = pg.read_text(encoding="utf-8")
+            for rot, lin in (("Dólar fim de 2026", "dólar"), ("IPCA 2026", "ipca")):
+                m = re.search(rf"<span>{rot}</span><b>([^<]*)</b>", h)
+                if m and lin in tab and abs(num(m.group(1)) - num(tab[lin][1])) > 0.005:
+                    crit.append(f"painel macro publicado: destaque {rot} {m.group(1)} diverge da tabela {tab[lin][1]}")
+    except (OSError, ValueError, KeyError, IndexError) as e:
+        crit.append(f"painel macro ilegível: {e}")
+    # canonical de página publicada aponta para página que existe, indexável e sem redirecionamento
+    for p in paginas.values():
+        c = p["canonical"]
+        if c and c != p["url"] and not p["redireciona_para"] and not p["noindex"]:
+            alvo = paginas.get(c)
+            if not alvo or alvo["redireciona_para"] or alvo["noindex"]:
+                crit.append(f"canonical de {p['url']} aponta para {c}, que não existe, redireciona ou é noindex")
+    for p in paginas.values():
+        if p["redireciona_para"] and p["canonical"] and p["canonical"] != p["redireciona_para"]:
+            crit.append(f"redirecionamento {p['url']} com canonical ({p['canonical']}) diferente do destino ({p['redireciona_para']})")
+    # imagens: todas com alt; largura e altura nas que ficam no conteúdo
+    if r.get("imgs_sem_alt"):
+        crit.append(f"imagens sem atributo alt: {r['imgs_sem_alt'][:5]}")
+    if r.get("imgs_sem_tamanho"):
+        alert.append(f"imagens sem width/height (risco de layout pulando): {r['imgs_sem_tamanho'][:5]}")
     sem_ld = [p["url"] for p in paginas.values() if p["indexavel"] and not p["json_ld"]]
     if sem_ld:
         info.append(f"{len(sem_ld)} página(s) indexável(is) sem JSON-LD: {sem_ld[:5]}")

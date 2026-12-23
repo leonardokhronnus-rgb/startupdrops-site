@@ -1312,7 +1312,8 @@
   "investidores": "CrowdStrike",
   "link": "/rodadas/crowdstrike-compra-a-zscaler-43-9-bilhoes-a-maior-aquisicao/",
   "ext": false,
-  "fonte": ""
+  "fonte": "",
+  "operacao": "crowdstrike-compra-zscaler-2026"
  },
  {
   "data": "2026-11-25",
@@ -3036,7 +3037,8 @@
   "investidores": "Headline XP, Actyus",
   "link": "https://startupi.com.br/hero-seguros-capta-r-35-milhoes/",
   "ext": true,
-  "fonte": "Startupi"
+  "fonte": "Startupi",
+  "operacao": "hero-seguros-rodada-2026-03"
  },
  {
   "data": "2026-04-01",
@@ -3120,7 +3122,8 @@
   "investidores": "Headline, Actyus",
   "link": "https://braziljournal.com/a-rodada-da-hero-que-quer-transformar-o-seguro-viagem",
   "ext": true,
-  "fonte": "Brazil Journal"
+  "fonte": "Brazil Journal",
+  "operacao": "hero-seguros-rodada-2026-03"
  },
  {
   "data": "2026-03-23",

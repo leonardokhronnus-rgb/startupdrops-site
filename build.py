@@ -20,6 +20,7 @@ from jinja2 import Environment, FileSystemLoader, select_autoescape
 
 import config
 import og
+import metodologia
 
 ROOT = Path(__file__).parent
 _dl = ROOT / "content" / "relatorios" / "deal-links.json"
@@ -633,6 +634,7 @@ def main():
     if edicoes:
         env.globals["rl_css_v"] = _h.md5((ROOT / "static" / "relatorios.css").read_bytes()).hexdigest()[:8]
         base_deals = json.loads((ROOT / "content" / "relatorios" / "base-de-deals.json").read_text(encoding="utf-8"))
+        base_deals["deals"] = metodologia.unicas(base_deals["deals"])  # uma linha por transação
         # "Rodada" genérica vira o estágio da rodada (Seed, Série A, Série D...) quando a base de rodadas o conhece
         _est = {r["link"]: r.get("estagio", "").strip() for r in json.loads((ROOT / "content" / "relatorios" / "rodadas-investidores.json").read_text(encoding="utf-8"))}
         for _d in base_deals["deals"]:
