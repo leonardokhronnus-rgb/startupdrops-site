@@ -3,7 +3,7 @@
 {% block ogtitle %}{{ d.titulo_social or d.titulo }}{% endblock %}
 {% block ogtype %}article{% endblock %}
 {% block ogimg %}{{ d.og }}{% endblock %}
-{% block og %}<meta property="article:published_time" content="{{ d.dt.isoformat() }}"><meta property="article:modified_time" content="{{ (d.dt_mod or d.dt).isoformat() }}"><meta property="article:section" content="{{ d.ed_nome }}"><meta property="article:author" content="{{ d.autor }}">{% for t in d.tags_seo %}<meta property="article:tag" content="{{ t }}">{% endfor %}{% if d.tags_seo %}<meta name="news_keywords" content="{{ d.tags_seo|join(', ') }}">{% endif %}{% endblock %}
+{% block og %}{% if d.formato == "guia" %}<link rel="stylesheet" href="/static/relatorios.css?v={{ rl_css_v }}">{% endif %}<meta property="article:published_time" content="{{ d.dt.isoformat() }}"><meta property="article:modified_time" content="{{ (d.dt_mod or d.dt).isoformat() }}"><meta property="article:section" content="{{ d.ed_nome }}"><meta property="article:author" content="{{ d.autor }}">{% for t in d.tags_seo %}<meta property="article:tag" content="{{ t }}">{% endfor %}{% if d.tags_seo %}<meta name="news_keywords" content="{{ d.tags_seo|join(', ') }}">{% endif %}{% endblock %}
 {% block schema %}
 {% set crumbs = [{"@type":"ListItem","position":1,"name":"Início","item":site.url ~ "/"},{"@type":"ListItem","position":2,"name":d.ed_nome,"item":site.url ~ "/" ~ d.editoria ~ "/"},{"@type":"ListItem","position":3,"name":d.titulo,"item":site.url ~ d.href}] %}{% include "_crumbs.html" %}
 <script type="application/ld+json">
@@ -16,6 +16,7 @@
     <article class="article {% if d.patrocinado %}sponsored{% endif %}">
       {% if d.patrocinado %}<div class="disclosure"><b>BRANDED CONTENT</b> · Oferecido por {{ d.patrocinador }}. {{ d.aviso }}</div>{% endif %}
       {% if not d.patrocinado %}<div><span class="pill blue"><a href="/{{ d.editoria }}/">{{ d.kicker | upper }}</a>{% if d.setor %} · {% set sh = setor_href.get(d.setor | lower) %}{% if sh %}<a href="{{ sh }}">{{ d.setor | upper }}</a>{% else %}{{ d.setor | upper }}{% endif %}{% endif %}</span>{% if d.valor %}<span class="amount">{{ d.valor }}</span>{% endif %}</div>{% endif %}
+      {% if d.formato == "guia" %}<p class="print-head">STARTUPDROPS · GUIA</p>{% endif %}
       <h1>{{ d.titulo }}</h1>
       {% if d.linha_fina %}<p class="lead">{{ d.linha_fina }}</p>{% endif %}
       <div class="meta-row"><div class="article-meta">{% if d.autor_avatar %}<img class="autor-avatar" src="{{ d.autor_avatar }}" alt="{{ d.autor }}" width="20" height="20" loading="lazy" decoding="async">{% endif %}POR {% if d.autor_href %}<a class="autor-link" href="{{ d.autor_href }}">{{ d.autor | upper }}</a>{% else %}{{ d.autor | upper }}{% endif %} · <time datetime="{{ d.dt.isoformat() }}">{{ d.pub_br }}</time>{% if d.dt_mod %} · ATUALIZADO EM <time datetime="{{ d.dt_mod.isoformat() }}">{{ d.mod_br }}</time>{% endif %}</div>{% set share_cls = "share-top" %}{% set share_label = "" %}{% set share_google = true %}{% include "_share.html" %}</div>
@@ -39,6 +40,17 @@
       {% if d.fonte_html %}<div class="source">Com informações de {{ d.fonte_html | safe }}.</div>{% elif d.fonte %}<div class="source">Com informações de {% if d.link_fonte %}<a href="{{ d.link_fonte }}" target="_blank" rel="noopener nofollow" data-umami-event="fonte-original">{{ d.fonte }}</a>{% else %}{{ d.fonte }}{% endif %}.</div>{% endif %}
       {% if d.editoria == "rodadas" %}<div class="cta-pauta">Sua startup captou ou foi vendida? <a href="/divulgue-sua-startup/" data-umami-event="cta-pauta">Envie para a redação →</a></div>{% endif %}
       {% if d.eh_deal %}<p class="radar-selo">✳︎ Este deal entra no <a href="/relatorios/">Radar de Deals</a>, o relatório mensal de rodadas e M&A do StartupDrops.</p>{% endif %}
+      {% if d.formato == "guia" %}<p class="print-foot">Guia publicado pelo StartupDrops em {{ site.url }}{{ d.href }}. Uso livre com crédito ao StartupDrops.</p>{% endif %}
+      {% if d.formato == "guia" %}{% set pdf = "/static/guias/" ~ d.href.strip("/").split("/")[-1] ~ ".pdf" %}<div class="guia-pdf" data-guia-pdf="{{ pdf }}"><div><b>Leve este guia com você</b><p>Baixe a versão em PDF para ler depois, imprimir ou mandar para os sócios.</p></div><button type="button" class="guia-btn" id="guiaBtn" data-umami-event="guia-pdf-abrir">BAIXAR EM PDF</button></div>
+      <div class="rl-modal" id="guiaModal" hidden><div class="rl-modal-bg" data-close></div>
+        <div class="rl-modal-box" role="dialog" aria-modal="true" aria-labelledby="guiaT" style="display:block;max-width:460px"><button type="button" class="rl-x" data-close aria-label="Fechar">×</button>
+          <div class="rl-modal-body">
+            <div id="guiaF1"><span class="rl-tag dk">DOWNLOAD GRATUITO</span><h3 id="guiaT">Guia em PDF</h3><p>Deixe seu e-mail para baixar o guia. Você também passa a receber a newsletter do StartupDrops.</p>
+              <form id="guiaForm" method="post" target="guiaFrame" data-a="{{ site.newsletter_action }}"><input type="hidden" name="tag" value="guia-pdf"><input type="email" name="email" aria-label="Seu e-mail" required placeholder="Seu melhor e-mail"><button type="submit">BAIXAR O GUIA</button></form>
+              <p class="fine">Ao enviar, você concorda com a <a href="/privacidade/">Política de Privacidade</a>. Cancele quando quiser.</p></div>
+            <div id="guiaOk" hidden><span class="rl-tag dk">PRONTO</span><h3>O download começou.</h3><p>Se não começou, use o botão abaixo.</p><a class="rl-btn" href="{{ pdf }}" download data-umami-event="guia-pdf-baixar">BAIXAR DE NOVO</a></div>
+          </div></div></div>
+      <iframe name="guiaFrame" title="Inscrição" hidden></iframe>{% endif %}
       {% set share_cls = "share-end" %}{% set share_label = "Compartilhar essa notícia" %}{% set share_google = false %}{% include "_share.html" %}
     </article>
     {% include "_news_end.html" %}
@@ -53,3 +65,12 @@
   {% include "_sidebar.html" %}
 </div>
 {% endblock %}
+{% block scripts %}{% if d.formato == "guia" %}<script>(function(){var bx=document.querySelector('[data-guia-pdf]');if(!bx)return;var U=bx.dataset.guiaPdf,m=document.getElementById('guiaModal'),f=document.getElementById('guiaForm');
+function ok(){try{return localStorage.getItem('rl_email')}catch(e){return null}}
+function baixar(){var a=document.createElement('a');a.href=U;a.download='';document.body.appendChild(a);a.click();a.remove()}
+function fechar(){m.hidden=true;document.body.style.overflow=''}
+document.getElementById('guiaBtn').addEventListener('click',function(){if(ok()){baixar();return}document.getElementById('guiaF1').hidden=false;document.getElementById('guiaOk').hidden=true;m.hidden=false;document.body.style.overflow='hidden';setTimeout(function(){f.querySelector('input[type=email]').focus()},50)});
+[].forEach.call(m.querySelectorAll('[data-close]'),function(x){x.addEventListener('click',fechar)});
+document.addEventListener('keydown',function(e){if(e.key==='Escape'&&!m.hidden)fechar()});
+f.addEventListener('submit',function(){try{localStorage.setItem('rl_email','1')}catch(e){}baixar();document.getElementById('guiaF1').hidden=true;document.getElementById('guiaOk').hidden=false;if(window.umami)umami.track('guia-pdf-email')});
+f.action=f.dataset.a})();</script>{% endif %}{% endblock %}

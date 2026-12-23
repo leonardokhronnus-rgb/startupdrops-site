@@ -331,6 +331,11 @@ def checar(paginas, sm, r):
                 Path(tmp.name).unlink(missing_ok=True)
                 if res.returncode:
                     crit.append(f"JavaScript com erro de sintaxe em /{rel}/ (script {n + 1}): {res.stderr.strip().splitlines()[-3] if res.stderr.strip() else ''}")
+    # guia publicado precisa do PDF que o botão de download promete
+    for f in (SITE / "artigos").glob("*/index.html"):
+        m = re.search(r'data-guia-pdf="([^"]+)"', f.read_text(encoding="utf-8"))
+        if m and not (SITE / m.group(1).lstrip("/")).exists():
+            crit.append(f"guia /artigos/{f.parent.name}/ sem o PDF {m.group(1)} (rode scripts/pdf_guias.py depois do build)")
     # imagens: todas com alt; largura e altura nas que ficam no conteúdo
     if r.get("imgs_sem_alt"):
         crit.append(f"imagens sem atributo alt: {r['imgs_sem_alt'][:5]}")
