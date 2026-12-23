@@ -6,14 +6,13 @@ data: 2026-12-16 11:40
 setor: Fintech
 pais: Brasil
 simbolo: "M&A"
-fonte: Valor Econômico (via BitNotícias)
-link_fonte: https://bitnoticias.com.br/noticias/avenia-woovi-pix-stablecoins
+fonte: "Valor Econômico e Banco Central (Comunicado nº 46.390)"
 empresas: [Avenia, Woovi, Lightspeed Faction, Banco Central]
 na_pratica: "Em mercados regulados, comprar uma empresa que já tem licença costuma ser mais rápido do que pedir a própria. Se a sua fintech tem autorização do Banco Central e infraestrutura funcionando, ela tem valor estratégico para compradores que precisam dessa licença, mesmo que o resultado ainda seja negativo."
 imagem: /static/img/drops/2026-12-16-avenia-quer-woovi.jpg
 credito_imagem: "Foto: Divulgação/Avenia"
 ---
-A Avenia, emissora da stablecoin BRLA e empresa de pagamentos internacionais, quer assumir o controle integral da Woovi, instituição de pagamento que participa diretamente do Pix, segundo o Valor Econômico. A informação foi reproduzida pelo [BitNotícias](https://bitnoticias.com.br/noticias/avenia-woovi-pix-stablecoins). O valor do negócio não foi divulgado.
+A Avenia, emissora da stablecoin BRLA e empresa de pagamentos internacionais, quer assumir o controle integral da Woovi, instituição de pagamento que participa diretamente do Pix, segundo o Valor Econômico. O valor do negócio não foi divulgado.
 
 A compra depende de aprovação do Banco Central. O pedido de mudança de controle foi apresentado em 4 de setembro e tornado público no Comunicado nº 46.390, de 30 de novembro, que abriu prazo de 15 dias para objeções. Não há data para a conclusão.
 

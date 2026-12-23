@@ -6,14 +6,13 @@ data: 2026-12-16 09:00
 setor: M&A
 pais: Brasil
 simbolo: "-30%"
-fonte: Acorn Advisory e TTR Data (via Capital Aberto) e UBS BB (via Brazil Journal)
-link_fonte: https://capitalaberto.com.br/economia-e-financas/2026/12/m-and-a-recua-30-em-2026-e-capital-se-concentra-em-megadeals
+fonte: "Acorn Advisory (com dados do TTR Data) e UBS BB (entrevista ao Brazil Journal)"
 empresas: [Acorn Advisory, TTR Data, UBS BB]
 na_pratica: "Se você pensa em vender a empresa em 2027, o comprador mais provável é estrangeiro ou um grupo atrás de sinergia, e ele vai pagar com base em preço deprimido. Organize números, contratos e governança agora: em mercado concentrado, só os ativos prontos para diligência chegam à mesa. Para empresas pequenas, a saída mais realista continua sendo a venda estratégica para um player do setor."
 imagem: /static/img/drops/2026-12-16-ma-cai-30-por-cento.jpg
 credito_imagem: "Foto: Reprodução"
 ---
-O mercado brasileiro de fusões e aquisições chega ao fim de 2026 menor e mais concentrado. Levantamento da boutique Acorn Advisory com dados da TTR Data, publicado pela [Capital Aberto](https://capitalaberto.com.br/economia-e-financas/2026/12/m-and-a-recua-30-em-2026-e-capital-se-concentra-em-megadeals), aponta 1.294 transações entre janeiro e novembro, 30% a menos que no mesmo período de 2025. A queda acelerou ao longo do ano: foi de 16% no primeiro semestre e de 44% entre julho e novembro.
+O mercado brasileiro de fusões e aquisições chega ao fim de 2026 menor e mais concentrado. Levantamento da boutique Acorn Advisory com dados da TTR Data aponta 1.294 transações entre janeiro e novembro, 30% a menos que no mesmo período de 2025. A queda acelerou ao longo do ano: foi de 16% no primeiro semestre e de 44% entre julho e novembro.
 
 O dinheiro, porém, não sumiu. As 107 operações acima de R$ 500 milhões concentraram 87% dos R$ 333 bilhões com valor divulgado, contra 81% em 2025. Essa foi a única faixa que cresceu, saindo de 91 para 107 negócios. Quanto menor o ticket, maior a queda: as operações entre R$ 100 milhões e R$ 500 milhões recuaram 23%, as de R$ 10 milhões a R$ 50 milhões caíram 29%, e as abaixo de R$ 5 milhões encolheram 52%.
 

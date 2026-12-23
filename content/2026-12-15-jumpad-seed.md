@@ -7,14 +7,14 @@ setor: Inteligência artificial
 pais: Brasil
 simbolo: "Seed"
 valor: "US$ 2,6 mi"
-fonte: Brazil Journal, via SpaceMoney
-link_fonte: https://www.spacemoney.com.br/tecnologia/jumpad-capta-us-26-milhoes-ia-corporativa
+fonte: "Brazil Journal"
+link_fonte: https://braziljournal.com/jumpad-do-fundador-do-mercado-bitcoin-aposta-em-ai-com-soberania-dos-dados
 empresas: [Jumpad, Citrino Ventures, Totvs, Headline, Linx Ventures, Mercado Bitcoin]
 na_pratica: "Ter um fundo corporativo na rodada vale tanto pela distribuição quanto pelo dinheiro. Com a Citrino, a Jumpad ganha uma porta para a base de clientes da Totvs, algo que levaria anos de vendas. Se o seu produto vende para empresas, mapeie quais grandes grupos têm fundo de corporate venture e para quem eles vendem: um CVC com sinergia comercial pode encurtar o seu ciclo de vendas mais do que um cheque maior."
 imagem: /static/img/drops/2026-12-15-jumpad-seed.jpg
 credito_imagem: "Imagem: Divulgação/Jumpad"
 ---
-A Jumpad, startup criada por Maurício Chamati, cofundador do Mercado Bitcoin, fechou uma rodada seed de US$ 2,6 milhões, segundo o Brazil Journal. A rodada foi liderada pela Citrino, gestora cujo principal cotista é a Totvs, com participação da Headline e da Linx Ventures.
+A Jumpad, startup criada por Maurício Chamati, cofundador do Mercado Bitcoin, fechou uma rodada seed de US$ 2,6 milhões, segundo o [Brazil Journal](https://braziljournal.com/jumpad-do-fundador-do-mercado-bitcoin-aposta-em-ai-com-soberania-dos-dados). A rodada foi liderada pela Citrino, gestora cujo principal cotista é a Totvs, com participação da Headline e da Linx Ventures.
 
 A empresa funciona como uma ponte entre as companhias e os milhares de modelos de inteligência artificial disponíveis no mercado, com foco em uso seguro e em controle sobre dados sensíveis. A tese, nas palavras do cofundador e CTO Danilo Barsotti em comunicado do ano passado, é que se as ideias e os dados discutidos com um modelo não voltam para a empresa, ela está financiando o modelo, e não o próprio negócio.
 

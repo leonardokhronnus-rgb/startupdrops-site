@@ -6,14 +6,14 @@ data: 2026-12-15 18:20
 setor: Mobilidade
 pais: Brasil
 simbolo: "R$ 21,4 mi"
-fonte: Startups
-link_fonte: https://startups.com.br/negocios/busup-capta-r-214m-em-credito-com-bbva-spark/
+fonte: "BBVA (comunicado)"
+link_fonte: https://www.bbva.com/en/innovation/bbva-spark-provides-e3-5-million-in-financing-to-support-busups-u-s-expansion-and-ai-investment/
 empresas: [Busup, BBVA Spark, Bonsai Partners]
 na_pratica: "Dívida para startup deixou de ser exceção. Se você já tem receita recorrente e previsível, venture debt pode financiar expansão sem vender participação. A condição é ter caixa para pagar as parcelas mesmo se o crescimento atrasar."
 imagem: /static/img/drops/2026-12-15-busup-credito-bbva.jpg
 credito_imagem: "Foto: Reprodução"
 ---
-A Busup, startup de transporte corporativo fundada em Barcelona, levantou cerca de R$ 21,4 milhões em crédito com o BBVA Spark, unidade do banco espanhol voltada a startups e empresas de alto crescimento, segundo o [Startups](https://startups.com.br/negocios/busup-capta-r-214m-em-credito-com-bbva-spark/). O financiamento conta com apoio do programa NextGenerationEU, da União Europeia, e do Fundo Europeu de Investimento, por meio do InvestEU.
+A Busup, startup de transporte corporativo fundada em Barcelona, levantou € 3,5 milhões (cerca de R$ 21,4 milhões) em crédito com o BBVA Spark, unidade do banco espanhol voltada a startups e empresas de alto crescimento, segundo [comunicado do BBVA](https://www.bbva.com/en/innovation/bbva-spark-provides-e3-5-million-in-financing-to-support-busups-u-s-expansion-and-ai-investment/). O financiamento conta com apoio do programa NextGenerationEU, da União Europeia, e do Fundo Europeu de Investimento, por meio do InvestEU.
 
 Por ser dívida, a operação não dilui os sócios atuais, mas cria uma obrigação de pagamento. O dinheiro vai para a expansão internacional, com foco nos Estados Unidos, e para o desenvolvimento de IA na plataforma, como análise de dados e coordenação das operações.
 

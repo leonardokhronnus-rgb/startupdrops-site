@@ -7,14 +7,14 @@ data: 2026-12-17 09:00
 setor: Inteligência artificial
 pais: Estados Unidos
 simbolo: "15 mi downloads"
-fonte: Startups e The Information
-link_fonte: https://startups.com.br/negocios/ma/replit-faz-sua-maior-aquisicao-e-leva-a-cline-para-emplacar-agentes-no-b2b/
+fonte: "Replit (comunicado) e The Information"
+link_fonte: https://www.replit.com/news/replit-acquires-cline
 empresas: [Replit, Cline]
 na_pratica: "Grandes empresas querem decidir onde o agente de IA roda e qual modelo ele usa, por segurança e custo. Se você vende IA para esse público, ter uma opção que rode na infraestrutura do cliente pode valer mais que uma funcionalidade nova. E um produto de código aberto com muitos usuários pode valer como ativo mesmo com receita pequena."
 imagem: /static/img/drops/2026-12-17-replit-compra-cline.jpg
 credito_imagem: "Foto: Reprodução"
 ---
-A Replit, plataforma que permite criar software conversando com a IA, anunciou nesta quarta-feira (16) a compra da Cline, empresa de agentes de programação de código aberto, segundo o [Startups](https://startups.com.br/negocios/ma/replit-faz-sua-maior-aquisicao-e-leva-a-cline-para-emplacar-agentes-no-b2b/). É a quarta e maior aquisição da história da Replit.
+A Replit, plataforma que permite criar software conversando com a IA, anunciou nesta quarta-feira (16) a compra da Cline, empresa de agentes de programação de código aberto, segundo [comunicado da empresa](https://www.replit.com/news/replit-acquires-cline). É a quarta e maior aquisição da história da Replit.
 
 O valor não foi divulgado. O site The Information, citando uma fonte, diz que o pagamento foi em ações e ficou perto da última avaliação da Cline, de US$ 110 milhões. A equipe inteira, de 17 pessoas, entra na Replit, incluindo o fundador Saoud Rizwan.
 

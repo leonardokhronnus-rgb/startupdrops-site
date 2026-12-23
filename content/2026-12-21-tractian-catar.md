@@ -12,18 +12,18 @@ pais: Brasil
 simbolo: "US$ 40 mi"
 valor: "US$ 40 milhões"
 valuation: "US$ 1,4 bilhão"
-fonte: Pipeline, via Negócios Agora
-link_fonte: https://negociosagora.com.br/2026/12/21/tractian-capta-us-40-milhoes-com-fundo-soberano-do-catar/
+fonte: "Pipeline (Valor Econômico) e Qatar Investment Authority"
+link_fonte: https://www.qatar-tribune.com/article/270785/latest-news/qia-invests-in-us-industrial-ai-company-tractian
 empresas: [Tractian, Qatar Investment Authority, Sapphire Ventures, M&G Catalyst]
 na_pratica: "Fundo soberano não entra só pelo retorno: entra pela porta que abre. Se você vende para indústria, energia ou infraestrutura, vale mapear quais investidores também são donos de grandes clientes no seu setor. O cheque estratégico costuma vir junto com contratos e mercados que seriam difíceis de abrir sozinho."
 imagem: /static/img/drops/2026-12-21-tractian-catar.jpg
 credito_imagem: "Foto: Divulgação/Tractian"
 ---
-A [Tractian](https://tractian.com), startup brasileira de sensores e inteligência artificial para manutenção industrial, recebeu mais US$ 40 milhões do [Qatar Investment Authority](https://www.qia.qa) (QIA), o fundo soberano do Catar, segundo o Pipeline, do Valor Econômico, reproduzido pelo [Negócios Agora](https://negociosagora.com.br/2026/12/21/tractian-capta-us-40-milhoes-com-fundo-soberano-do-catar/). As duas partes confirmam a transação, mas não validam o valor.
+A [Tractian](https://tractian.com), startup brasileira de sensores e inteligência artificial para manutenção industrial, recebeu mais US$ 40 milhões do [Qatar Investment Authority](https://www.qia.qa) (QIA), o fundo soberano do Catar, segundo o Pipeline, do Valor Econômico. As duas partes confirmam a transação, [anunciada pelo próprio fundo](https://www.qatar-tribune.com/article/270785/latest-news/qia-invests-in-us-industrial-ai-company-tractian), mas não validam o valor.
 
 O dinheiro estende a Série D anunciada em outubro, de US$ 130 milhões, liderada pela [Sapphire Ventures](https://sapphireventures.com) e pela Catalyst, braço de growth da britânica M&G. Com o reforço, a rodada passa a US$ 145 milhões e o valuation fica mantido em US$ 1,4 bilhão. Para limitar a diluição e abrir espaço para o QIA, a Tractian recomprou cerca de US$ 25 milhões em participações de investidores-anjo e pequenos institucionais.
 
-Segundo a reportagem, as conversas começaram em 22 de outubro, dia do anúncio da Série D, e o acordo foi assinado oito semanas depois. É o primeiro investimento conhecido de um fundo soberano do Golfo numa empresa brasileira de tecnologia. O QIA tem participações na Anthropic e na xAI.
+Segundo o Pipeline, as conversas começaram em 22 de outubro, dia do anúncio da Série D, e o acordo foi assinado oito semanas depois. É o primeiro investimento conhecido de um fundo soberano do Golfo numa empresa brasileira de tecnologia. O QIA tem participações na Anthropic e na xAI.
 
 O dinheiro vai para pesquisa e desenvolvimento, compra de processadores da Nvidia e expansão na Ásia, a começar por Singapura. A empresa também estuda um produto para o consumidor final, voltado a ar-condicionado residencial e carros. A receita está perto de US$ 100 milhões, metade nos Estados Unidos, e o CEO Igor Marinelli espera ao menos mais uma rodada antes de abrir capital em Nova York.
 

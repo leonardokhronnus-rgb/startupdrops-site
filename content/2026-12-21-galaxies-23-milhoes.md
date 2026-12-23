@@ -8,14 +8,14 @@ setor: IA / Marketing
 pais: Brasil
 simbolo: "R$ 23 mi"
 valor: "R$ 23 milhões"
-fonte: Startups
-link_fonte: https://startups.com.br/negocios/rodada-de-investimento/galaxies-capta-r-23m-para-testar-campanhas-com-consumidores-que-nao-existem/
+fonte: "Galaxies"
+link_fonte: https://www.galaxieslabs.com/pt/home
 empresas: [Galaxies, Google AI Futures Fund, Monashees, Gama Fund, DGF]
 na_pratica: "Testar uma campanha antes de pagar a mídia deixou de ser privilégio de quem tem verba para pesquisa. Mesmo sem uma ferramenta dessas, a lógica vale para qualquer empresa: valide mensagem, oferta e criativo em pequena escala antes de colocar o orçamento inteiro. E desconfie de qualquer simulação que você não consiga comparar com o comportamento real do seu cliente."
 imagem: /static/img/drops/2026-12-21-galaxies-23-milhoes.jpg
 credito_imagem: "Foto: Divulgação/Galaxies"
 ---
-A [Galaxies](https://www.galaxieslabs.com/pt/home), startup brasileira de inteligência artificial para marketing, captou R$ 23 milhões (cerca de US$ 4 milhões) numa rodada seed, segundo o [Startups](https://startups.com.br/negocios/rodada-de-investimento/galaxies-capta-r-23m-para-testar-campanhas-com-consumidores-que-nao-existem/). A rodada foi coliderada pelo [Google AI Futures Fund](https://labs.google/aifuturesfund) e pela [Monashees](https://www.monashees.com), por meio do [Gama Fund](/rodadas/gama-fund-google-a-monashees-escolhe-quatro-primeiras/), e pela [DGF](https://www.dgf.com.br). Mexagono, Paros Ventures, Mago Capital, Hiker, Canastra Ventures e Link School of Business também participaram.
+A [Galaxies](https://www.galaxieslabs.com/pt/home), startup brasileira de inteligência artificial para marketing, captou R$ 23 milhões (cerca de US$ 4 milhões) numa rodada seed, segundo a empresa. A rodada foi coliderada pelo [Google AI Futures Fund](https://labs.google/aifuturesfund) e pela [Monashees](https://www.monashees.com), por meio do [Gama Fund](/rodadas/gama-fund-google-a-monashees-escolhe-quatro-primeiras/), e pela [DGF](https://www.dgf.com.br). Mexagono, Paros Ventures, Mago Capital, Hiker, Canastra Ventures e Link School of Business também participaram.
 
 Fundada em 2022 por Daniel Victorino (CEO), Pietro Lancieri e Rafael Tortella, a empresa cria "personas sintéticas", versões simuladas dos consumidores de uma marca, na plataforma Nexus. Com elas, as marcas testam campanhas, mensagens, peças e embalagens antes de investir em mídia. Segundo a startup, as personas têm de 83% a 95% de concordância com as respostas de pessoas reais e geram cerca de 30% de eficiência em mídia digital.
 

@@ -6,8 +6,7 @@ data: 2026-12-14 15:00
 setor: Cripto
 pais: Brasil
 simbolo: "PL 4.308"
-fonte: Base Comunica (BRA 1) e TechCripto
-link_fonte: https://www.bra1.com.br/economia/id-743632/camara_recebe_novo_texto_do_projeto_que_regulamenta_stablecoins_no_brasil
+fonte: "Câmara dos Deputados (PL 4.308/2024) e TechCripto"
 empresas: [Banco Central]
 na_pratica: "Se a sua empresa usa stablecoin para pagar fornecedor lá fora ou receber de clientes no exterior, acompanhe esse projeto: ele pode mudar quem pode emitir, como as reservas são guardadas e quais garantias você tem de resgate. Enquanto a lei não sai, valem as regras do Banco Central, como o teto de US$ 100 mil por operação com contraparte não autorizada no câmbio. Se você pensa em lançar uma stablecoin ou um produto em cima delas, esse é o momento de conversar com advogado, antes de o texto fechar."
 imagem: /static/img/drops/2026-12-14-pl-stablecoins-camara.jpg

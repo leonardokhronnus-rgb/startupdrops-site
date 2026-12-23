@@ -7,14 +7,14 @@ data: 2026-12-18 13:30
 setor: Ecossistema
 pais: Brasil
 simbolo: "15 startups"
-fonte: Startups
-link_fonte: https://startups.com.br/dealflow/abvcap-apex-e-ace-se-unem-para-apoiar-startups-do-norte-do-brasil/
+fonte: "ABVCAP, ApexBrasil e ACE Ventures"
+link_fonte: https://abvcap.com.br/programas/inova-invest/
 empresas: [ABVCAP, ApexBrasil, ACE Ventures, AeroRiver, DruGet, MedBolso, Communy, GETTER]
 na_pratica: "Se você investe ou procura deal fora do eixo Rio-São Paulo, a lista é um bom ponto de partida: sete das 15 já faturam mais de R$ 1 milhão por ano. E se você é fundador no Norte ou no Nordeste, vale acompanhar as próximas edições: o programa leva a startup até investidores que dificilmente olhariam para ela sozinhos."
 imagem: /static/img/drops/2026-12-18-inova-invest-norte.jpg
 credito_imagem: "Foto: Divulgação/ABVCAP"
 ---
-A Associação Brasileira de Private Equity e Venture Capital (ABVCAP) e a ApexBrasil selecionaram 15 startups da Região Norte para a segunda edição do Inova+Invest, programa de aceleração executado pela ACE Ventures, segundo o [Startups](https://startups.com.br/dealflow/abvcap-apex-e-ace-se-unem-para-apoiar-startups-do-norte-do-brasil/).
+A Associação Brasileira de Private Equity e Venture Capital (ABVCAP) e a ApexBrasil selecionaram 15 startups da Região Norte para a segunda edição do [Inova+Invest](https://abvcap.com.br/programas/inova-invest/), programa de aceleração executado pela ACE Ventures.
 
 O programa recebeu 76 inscrições em outubro e novembro, de seis estados. Trinta foram pré-selecionadas para uma banca com 34 avaliadores de 28 organizações. O Amazonas ficou com oito vagas, o Pará com cinco e o Amapá com duas.
 

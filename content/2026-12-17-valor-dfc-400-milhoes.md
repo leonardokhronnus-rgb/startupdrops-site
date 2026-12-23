@@ -8,14 +8,14 @@ setor: Venture capital
 pais: Brasil
 simbolo: "US$ 400 mi"
 valor: "até US$ 400 milhões"
-fonte: Let's Money e DFC
-link_fonte: https://www.letsmoney.com.br/noticias/valor-capital-dfc-veiculo-400-milhoes-america-latina/
+fonte: "Valor Capital Group e DFC (comunicado)"
+link_fonte: https://ffnews.com/news/valor-capital-group-and-dfc-launch-growth-investment-vehicle-for-critical-techno-052894ac
 empresas: [Valor Capital Group, DFC, CloudWalk, Mottu, Wellhub]
 na_pratica: "Dinheiro para growth na América Latina está chegando com um objetivo declarado: expandir tecnologia e padrões americanos na região. Se você está na fase de expansão, em IA, finanças ou infraestrutura digital, esse é um capital a mapear. Mostre como seu produto se conecta a tecnologias e parceiros dos EUA, porque essa é a tese do veículo."
 imagem: /static/img/drops/2026-12-17-valor-dfc-400-milhoes.jpg
 credito_imagem: "Foto: Reprodução"
 ---
-A Valor Capital Group e a DFC, agência do governo americano que financia o desenvolvimento em outros países, criaram um veículo de até US$ 400 milhões para investir em empresas de tecnologia na América Latina, segundo o [Let's Money](https://www.letsmoney.com.br/noticias/valor-capital-dfc-veiculo-400-milhoes-america-latina/). A gestão fica com a Valor.
+A Valor Capital Group e a DFC, agência do governo americano que financia o desenvolvimento em outros países, criaram um veículo de até US$ 400 milhões para investir em empresas de tecnologia na América Latina, segundo [comunicado das duas instituições](https://ffnews.com/news/valor-capital-group-and-dfc-launch-growth-investment-vehicle-for-critical-techno-052894ac). A gestão fica com a Valor.
 
 O conselho da DFC aprovou a operação em 11 de dezembro, dentro de um pacote de US$ 3,7 bilhões em novos investimentos. O desenho prevê US$ 200 milhões iniciais e uma opção para mais US$ 200 milhões. A DFC diz que ainda há etapas antes do fechamento, como a notificação ao Congresso americano.
 

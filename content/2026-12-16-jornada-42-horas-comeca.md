@@ -6,8 +6,8 @@ data: 2026-12-16 07:00
 setor: Trabalho
 pais: Brasil
 simbolo: "42h"
-fonte: Emenda Constitucional 141/2026 e decreto de regulamentação, via IstoÉ, Folha PE e brapi
-link_fonte: https://www.folhape.com.br/economia/entenda-o-decreto-que-regulamenta-o-fim-da-escala-6x1/525173/
+fonte: "Emenda Constitucional 141/2026, Decreto 13.173/2026 e STF"
+link_fonte: https://noticias.stf.jus.br/?p=167784
 empresas: []
 na_pratica: "Se a sua empresa tem time em escala, revise hoje as escalas, os acordos de banco de horas e o custo da hora extra, que subiu. Atualize os contratos no eSocial até janeiro. Refaça a conta da folha para 2027 considerando a próxima redução, para 40 horas em dezembro de 2027, e decida desde já onde automatizar ou reorganizar turnos. Se você é pequena empresa, acompanhe o PLC 201/2026, que pode criar regras de transição próprias."
 imagem: /static/img/drops/2026-12-16-jornada-42-horas-comeca.jpg
@@ -19,7 +19,7 @@ O decreto que regulamenta a transição reduz o divisor usado para calcular o va
 
 Cláusulas de banco de horas incompatíveis com a emenda perdem efeito a partir de hoje, e a folga compensatória tem de ser dada em dia de trabalho, não nos dois repousos. As empresas precisam atualizar os contratos no eSocial até janeiro de 2027. Micro e pequenas empresas ainda não têm regra própria: uma lei complementar poderá criar medidas de transição, e o tema está no PLC 201/2026, no Senado.
 
-O calendário foi confirmado na véspera. Na terça-feira (15), o plenário do STF concluiu o julgamento das ações de entidades empresariais e decidiu, por maioria, manter o início da transição nesta quarta, segundo a [TVT News](https://tvtnews.com.br/stf-plenario-maioria-manter-transicao-escala-5x2/). Os ministros acompanharam o relator, Flávio Dino, e rejeitaram o adiamento defendido pela Procuradoria-Geral da República, que considerava insuficiente o prazo de adaptação. A decisão mantém a flexibilização definida por Dino: as 42 horas podem ser distribuídas em cinco dias de até 8h24, sem que os minutos a mais contem como hora extra.
+O calendário foi confirmado na véspera. Na terça-feira (15), o plenário do STF concluiu o julgamento das ações de entidades empresariais e decidiu, por maioria, manter o início da transição nesta quarta. Os ministros acompanharam o relator, Flávio Dino, e rejeitaram o adiamento defendido pela Procuradoria-Geral da República, que considerava insuficiente o prazo de adaptação. A decisão mantém a [flexibilização definida por Dino](https://noticias.stf.jus.br/?p=167784) em novembro: as 42 horas podem ser distribuídas em cinco dias de até 8h24, sem que os minutos a mais contem como hora extra.
 
 ## Por que importa?
 

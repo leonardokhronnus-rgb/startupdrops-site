@@ -8,18 +8,18 @@ setor: Fintech / Antifraude
 pais: Brasil
 simbolo: "R$ 76,4 bi"
 valor: "Não divulgado"
-fonte: Brasil Inovador e Startupz
-link_fonte: https://brasilinovador.com.br/nuclea-conclui-compra-da-data-rudder-apos-aval-do-banco-central-para-reforco-antifraude/
+fonte: "Núclea (comunicado) e Latam Fintech Hub"
+link_fonte: https://www.latamfintech.co/articles/fintech-nuclea-recibe-aprobacion-del-banco-central-de-brasil-para-adquirir-data-rudder-y-fortalecer-sus-soluciones-antifraude
 empresas: [Núclea, Data Rudder]
 na_pratica: "Em mercado regulado, a venda não termina na assinatura. Entre o anúncio e o fechamento da Data Rudder foram cinco meses de espera pelo Banco Central. Se você atua em fintech e pensa em vender, prepare a empresa para a análise do regulador desde já: governança, documentação e compliance em ordem encurtam esse prazo."
 imagem: /static/img/drops/2026-12-21-nuclea-data-rudder.jpg
 credito_imagem: "Foto: Divulgação/Data Rudder"
 ---
-A [Núclea](https://www.nuclea.com.br), empresa de infraestrutura tecnológica para o sistema financeiro, concluiu a compra de 100% da Data Rudder depois de receber a aprovação do Banco Central, segundo o [Brasil Inovador](https://brasilinovador.com.br/nuclea-conclui-compra-da-data-rudder-apos-aval-do-banco-central-para-reforco-antifraude/). O acordo tinha sido anunciado em julho, e o valor não foi divulgado.
+A [Núclea](https://www.nuclea.com.br), empresa de infraestrutura tecnológica para o sistema financeiro, concluiu a compra de 100% da Data Rudder depois de receber a aprovação do Banco Central, segundo comunicado da empresa citado pelo [Latam Fintech Hub](https://www.latamfintech.co/articles/fintech-nuclea-recibe-aprobacion-del-banco-central-de-brasil-para-adquirir-data-rudder-y-fortalecer-sus-soluciones-antifraude). O acordo tinha sido anunciado em julho, e o valor não foi divulgado.
 
 Fundada em 2020 em Florianópolis por Rafaela Helbling e Thais Nolasco, que seguem no comando, a Data Rudder monitora cerca de R$ 40 bilhões em transações por mês. De janeiro a novembro, bloqueou R$ 76,4 bilhões em tentativas de fraude, alta de 95,7% sobre 2025. Entre os clientes estão Mercedes-Benz Bank, PagBank, Citibank e Crefisa.
 
-Com a compra, a Núclea passa a oferecer ferramentas como o antifraude para Pix e transações da Data Rudder, e quer encurtar o tempo entre a identificação de um golpe e o bloqueio do dinheiro. Segundo a [Startupz](https://www.startupz.com.br/artigo/nuclea-compra-100-da-data-rudder-e-mira-recuperar-ate-46-dos-valores-contestados-por-fraude), a meta é recuperar até 46% dos valores contestados por fraude.
+Com a compra, a Núclea passa a oferecer ferramentas como o antifraude para Pix e transações da Data Rudder, e quer encurtar o tempo entre a identificação de um golpe e o bloqueio do dinheiro. A meta é recuperar até 46% dos valores contestados por fraude.
 
 ## Por que importa?
 

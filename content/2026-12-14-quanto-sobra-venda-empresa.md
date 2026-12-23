@@ -8,15 +8,14 @@ data: 2026-12-14 11:00
 setor: M&A
 pais: Brasil
 simbolo: "61%"
-fonte: Ártica Clairfield, BZCP e Insper; SRS Acquiom; Seyfarth; Receita Federal
-link_fonte: https://startups.com.br/negocios/ma/no-ma-fundadores-nem-sempre-recebem-tudo-que-foi-negociado/
+fonte: "Ártica Clairfield, BZCP e Insper; SRS Acquiom; Seyfarth; Receita Federal"
 na_pratica: "Antes de assinar a carta de intenções, peça ao comprador a ponte completa do preço anunciado até o valor das quotas e monte a sua própria cascata até o líquido no bolso. Negocie quatro pontos que mexem mais no resultado do que alguns milhões no preço: a meta de capital de giro, o tamanho e o prazo do escrow, a métrica e o controle do earn-out e a ordem de recebimento entre os sócios. Leve um tributarista para a conversa antes de fechar a estrutura, não depois."
 imagem: /static/img/drops/2026-12-19-quanto-sobra-venda-empresa.jpg
 credito_imagem: "Imagem: StartupDrops"
 ---
 Quando uma venda de empresa vira notícia, o número que aparece é quase sempre o *enterprise value*: quanto o comprador diz que o negócio vale. Esse número não é o que o fundador recebe. Entre o preço anunciado e o dinheiro na conta há uma sequência de descontos, retenções e condições. Cada uma foi negociada em uma cláusula que, na hora da euforia, parecia detalhe.
 
-Um estudo da Ártica Clairfield, do escritório BZCP e do Insper resume bem o problema. Os autores ouviram 30 empreendedores que venderam empresas de tecnologia entre 2020 e 2026, em operações que somam mais de R$ 3 bilhões. Na média, só 64% do preço foi pago à vista no fechamento, e apenas 12% das transações foram pagas integralmente à vista. O restante veio parcelado (15%) ou condicionado a metas futuras, o earn-out (21%). [A reportagem do Startups](https://startups.com.br/negocios/ma/no-ma-fundadores-nem-sempre-recebem-tudo-que-foi-negociado/) resume o estudo.
+Um estudo da Ártica Clairfield, do escritório BZCP e do Insper resume bem o problema. Os autores ouviram 30 empreendedores que venderam empresas de tecnologia entre 2020 e 2026, em operações que somam mais de R$ 3 bilhões. Na média, só 64% do preço foi pago à vista no fechamento, e apenas 12% das transações foram pagas integralmente à vista. O restante veio parcelado (15%) ou condicionado a metas futuras, o earn-out (21%).
 
 Este artigo percorre o caminho completo, do preço anunciado ao valor líquido, com um exemplo numérico e os dados de mercado de cada etapa.
 

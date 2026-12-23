@@ -7,8 +7,8 @@ setor: Marketing
 pais: Brasil
 simbolo: "M&A"
 valor: "Não divulgado"
-fonte: Meio & Mensagem e Propmark
-link_fonte: https://meioemensagem.com.br/midia/mynd-tem-controle-adquirido-por-fundo-de-private-equity
+fonte: "Mynd e Dealroom"
+link_fonte: https://dealroom.co/news/181232-pe-fund-buys-control-of-brazil-s-mynd-as-creator-marketing-consolidates/
 empresas: [Mynd, Liga Entretenimento]
 na_pratica: "Se você tem uma agência ou uma empresa de serviços, o caso da Mynd mostra o que um comprador valoriza: dados próprios, ferramentas e processos que funcionam sem depender só dos sócios. Transforme o conhecimento do time em sistema, como uma base de campanhas e resultados. E, se houver mais de um sócio, alinhe cedo o que cada um quer em uma venda, porque é comum um sair e o outro ficar."
 imagem: /static/img/drops/2026-12-14-mynd-private-equity.jpg
