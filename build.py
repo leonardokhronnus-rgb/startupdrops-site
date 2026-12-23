@@ -270,7 +270,8 @@ def load_drops():
             # ilustrações da casa são geradas por IA (confirmado pelo editor em 22/12/2026)
             "imagem_ia": bool(meta.get("imagem_ia")) or (bool(meta.get("imagem")) and (
                 str(meta.get("credito_imagem") or "Ilustração StartupDrops").strip() == "Ilustração StartupDrops"
-                or "gerada por ia" in str(meta.get("credito_imagem") or "").lower())),
+                or "gerada por ia" in str(meta.get("credito_imagem") or "").lower()
+                or str(meta.get("credito_imagem") or "").strip() == "Imagem: StartupDrops")),
             "vinculo": str(meta.get("vinculo") or "").strip(),
             "credito_imagem": meta.get("credito_imagem") or ("Ilustração StartupDrops" if meta.get("imagem") else ""),
             "fonte": meta.get("fonte"),
