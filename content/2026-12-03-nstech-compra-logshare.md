@@ -1,5 +1,7 @@
 ---
 titulo: "nstech compra a LogShare, startup que acaba com caminhão voltando vazio"
+slug: nstech-compra-a-logshare-startup-que-acaba-com-caminhao-voltando-vazio
+hrefs_antigos: ["/rodadas/nstech-compra-a-logshare-startup-acaba-caminhao-voltando/"]
 linha_fina: "A maior empresa de software para logística da América Latina já fatura mais de R$ 1,5 bilhão em receita recorrente e conecta 2,4 milhões de motoristas."
 editoria: rodadas
 data: 2026-12-03 09:00

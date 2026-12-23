@@ -1,5 +1,7 @@
 ---
 titulo: Como transformar estratégia em apresentações que convencem
+slug: como-transformar-estrategia-em-apresentacoes-que-convencem
+hrefs_antigos: ["/patrocinado/como-transformar-estrategia-apresentacoes-convencem/"]
 linha_fina: Reunião de conselho, proposta comercial, resultado do trimestre, palco de evento: em todas, a apresentação decide se a mensagem chega. Veja o que muda quando ela é tratada como ferramenta de negócio.
 patrocinado: true
 patrocinador: Elevu

@@ -1,5 +1,7 @@
 ---
 titulo: "Zeta Global compra a Tealium por US$ 525 milhões, e mais US$ 200 milhões dependem de metas"
+slug: zeta-global-compra-a-tealium-por-us-525-milhoes-e-mais-us-200-milhoes-dependem-d
+hrefs_antigos: ["/rodadas/zeta-global-compra-a-tealium-525-milhoes-e-mais-200-milhoes/"]
 linha_fina: "Só um terço do preço é pago em dinheiro. O resto vem em ações e em um earn-out que pode levar o negócio a US$ 725 milhões até 2029."
 editoria: rodadas
 data: 2026-12-03 10:00

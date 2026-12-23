@@ -1,5 +1,7 @@
 ---
 titulo: "Secretaria da Fazenda do Piauí abre edital de R$ 200 mil para startups de todo o Brasil"
+slug: secretaria-da-fazenda-do-piaui-abre-edital-de-r-200-mil-para-startups-de-todo-o
+hrefs_antigos: ["/economia/secretaria-fazenda-piaui-abre-edital-200-mil-startups-todo/"]
 linha_fina: "O governo quer testar até duas ferramentas para antecipar riscos às finanças do estado, com contratos de até R$ 100 mil cada. As inscrições vão até 23 de dezembro e, se o teste der certo, a solução pode virar contrato de fornecimento."
 editoria: economia
 data: 2026-12-01 08:45

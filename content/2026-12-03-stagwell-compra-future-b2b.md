@@ -1,5 +1,7 @@
 ---
 titulo: "Stagwell paga 4,2 vezes o EBITDA pela divisão de mídia B2B da Future"
+slug: stagwell-paga-4-2-vezes-o-ebitda-pela-divisao-de-midia-b2b-da-future
+hrefs_antigos: ["/rodadas/stagwell-paga-4-2-vezes-o-ebitda-divisao-midia-b2b-future/"]
 linha_fina: "O negócio de US$ 74 milhões em dinheiro mostra quanto vale uma empresa de mídia madura e lucrativa, longe dos múltiplos de tecnologia."
 editoria: rodadas
 data: 2026-12-03 11:00

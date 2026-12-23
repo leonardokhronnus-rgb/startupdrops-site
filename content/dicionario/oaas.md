@@ -31,4 +31,4 @@ A receita é menos previsível do que uma mensalidade. O custo de entregar o res
 
 Não definir o resultado com precisão no contrato. Sem um critério claro e mensurável, cada fatura vira uma discussão.
 
-Leia também: [OaaS muitas vezes é prestação de serviço disfarçada de software](/artigos/oaas-muitas-vezes-e-prestacao-servico-disfarcada-software/).
+Leia também: [OaaS muitas vezes é prestação de serviço disfarçada de software](/artigos/oaas-muitas-vezes-e-prestacao-de-servico-disfarcada-de-software/).

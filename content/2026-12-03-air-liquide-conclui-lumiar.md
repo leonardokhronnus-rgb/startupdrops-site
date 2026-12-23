@@ -1,5 +1,7 @@
 ---
 titulo: "Air Liquide conclui compra da Lumiar, empresa familiar de cuidado respiratório em casa"
+slug: air-liquide-conclui-compra-da-lumiar-empresa-familiar-de-cuidado-respiratorio-em
+hrefs_antigos: ["/rodadas/air-liquide-conclui-compra-lumiar-empresa-familiar-cuidado/"]
 linha_fina: "A empresa brasileira tem 650 funcionários e atende pacientes crônicos no Brasil e no Uruguai. O Cade aprovou a operação sem restrições."
 editoria: rodadas
 data: 2026-12-03 09:30

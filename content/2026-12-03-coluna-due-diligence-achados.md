@@ -1,5 +1,7 @@
 ---
 titulo: 'Os achados de due diligence que mais derrubam o preço de uma venda'
+slug: os-achados-de-due-diligence-que-mais-derrubam-o-preco-de-uma-venda
+hrefs_antigos: ["/artigos/achados-due-diligence-mais-derrubam-o-preco-venda/"]
 linha_fina: A maioria das vendas não morre na negociação do preço, e sim depois, quando o comprador abre os documentos. Os problemas costumam ser os mesmos, e quase todos podem ser resolvidos antes de ir a mercado.
 imagem: /static/img/drops/2026-12-03-coluna-due-diligence-achados.jpg
 credito_imagem: "Foto: Reprodução"

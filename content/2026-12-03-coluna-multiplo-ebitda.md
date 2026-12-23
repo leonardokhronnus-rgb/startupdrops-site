@@ -1,5 +1,7 @@
 ---
 titulo: 'Por que a mesma empresa vale 4 ou 10 vezes o EBITDA'
+slug: por-que-a-mesma-empresa-vale-4-ou-10-vezes-o-ebitda
+hrefs_antigos: ["/artigos/a-mesma-empresa-vale-4-ou-10-vezes-o-ebitda/"]
 linha_fina: Duas empresas com o mesmo lucro podem valer o dobro uma da outra. O múltiplo não é uma tabela por setor; é o preço que o comprador dá ao risco de esse lucro continuar existindo.
 imagem: /static/img/drops/2026-12-03-coluna-multiplo-ebitda.jpg
 credito_imagem: "Foto: Reprodução"

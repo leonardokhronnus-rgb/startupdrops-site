@@ -1,5 +1,7 @@
 ---
 titulo: "Character.ai, que já valeu US$ 1 bilhão, é vendida em leilão de falência por cerca de US$ 32 milhões"
+slug: character-ai-que-ja-valeu-us-1-bilhao-e-vendida-em-leilao-de-falencia-por-cerca
+hrefs_antigos: ["/rodadas/character-ai-ja-valeu-1-bilhao-e-vendida-leilao-falencia/"]
 linha_fina: "O aplicativo, a marca e os modelos de IA vão para um fundo de Nova York. A Disney pagou US$ 20 milhões por uma licença de parte da propriedade intelectual."
 editoria: rodadas
 data: 2026-12-03 10:30

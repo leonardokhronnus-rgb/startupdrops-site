@@ -1,5 +1,7 @@
 ---
 titulo: Quanto vale a sua empresa?
+slug: quanto-vale-a-sua-empresa
+hrefs_antigos: ["/patrocinado/quanto-vale-a-empresa/"]
 titulo_seo: "Valuation de empresas: como funciona a avaliação da StartupHero (conteúdo patrocinado)"
 linha_fina: Captação, venda, entrada ou saída de sócio: em todas essas decisões, a primeira pergunta é o valor da empresa. Veja como funciona um valuation feito por quem já avaliou milhares de negócios.
 patrocinado: true

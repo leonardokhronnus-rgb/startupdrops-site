@@ -1,5 +1,7 @@
 ---
 titulo: 'Capital de giro na venda: o ajuste que tira dinheiro do vendedor no fechamento'
+slug: capital-de-giro-na-venda-o-ajuste-que-tira-dinheiro-do-vendedor-no-fechamento
+hrefs_antigos: ["/artigos/capital-giro-venda-o-ajuste-tira-dinheiro-vendedor/"]
 linha_fina: O preço acertado na proposta raramente é o que cai na conta. Entre a assinatura e o pagamento, o ajuste de capital de giro pode reduzir o valor em milhões, e quase sempre é negociado sem atenção.
 imagem: /static/img/drops/2026-12-03-coluna-capital-de-giro-venda.jpg
 credito_imagem: "Foto: Reprodução"
