@@ -7,8 +7,8 @@ setor: Fintech
 pais: Colômbia
 simbolo: "Série A"
 valor: "R$ 50 mi"
-fonte: Startups
-link_fonte: https://startups.com.br/negocios/rodada-de-investimento/l4-lidera-rodada-de-r-50m-na-plataforma-de-investimentos-trii/
+fonte: "Trii e Latam Fintech Hub"
+link_fonte: "https://www.latamfintech.co/articles/wealthtech-colombiana-trii-cierra-ronda-serie-a-de-us-9m-para-impulsar-su-crecimiento-en-colombia-peru-y-chile"
 empresas: [Trii, L4 Venture Builder, B3, Headline, VanEck, XP, Y Combinator]
 na_pratica: "A tese do investidor aqui é de mercado, não de produto: Colômbia, Peru e Chile estariam onde o Brasil estava há 15 ou 20 anos, antes da XP popularizar o investimento. Se você constrói algo que já deu certo em um mercado maduro, a pergunta que o investidor faz é se o mercado de destino está no ponto de virada. Mostre por que agora, com dados de adoção, e não só que o modelo funcionou em outro lugar."
 imagem: /static/img/drops/2026-12-03-trii-serie-a-l4.jpg

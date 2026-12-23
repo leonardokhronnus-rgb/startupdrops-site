@@ -7,8 +7,8 @@ setor: Inteligência artificial
 pais: Brasil
 simbolo: "R$ 10 mi"
 valor: "R$ 10 milhões"
-fonte: Brazil Journal
-link_fonte: https://braziljournal.com/big-bets-e-vivo-investem-na-khal-que-automatiza-call-centers-com-ai
+fonte: "Khal"
+link_fonte: "https://khal.ai/pt-br/newsroom/2026-12-01-khal-rodada-seed-big-bets"
 empresas: [Khal, Big Bets, Vivo Ventures, Norte Ventures, Valutia, Vivo, Hapvida, Cogna, Gira, Santander]
 na_pratica: "A Khal começou como consultoria de IA e virou produto depois do primeiro projeto. É um caminho que funciona para quem vende para empresa grande: o serviço paga as contas, mostra onde está a dor de verdade e gera o primeiro cliente de referência. O cuidado é não ficar preso no modelo de consultoria. A própria Khal diz que hoje ainda precisa mandar alguém do time para ajustar os agentes, e quer que o cliente consiga fazer isso sozinho."
 imagem: /static/img/drops/2026-12-01-khal-seed-10-milhoes.jpg

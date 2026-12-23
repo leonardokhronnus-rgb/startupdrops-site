@@ -8,8 +8,8 @@ data: 2026-11-23 08:00
 setor: Macroeconomia
 pais: Brasil
 simbolo: AGENDA
-fonte: InfoMoney, Paranoá Energia e ISTOÉ Dinheiro
-link_fonte: https://www.infomoney.com.br/mercados/boletim-focus-projecoes-23112026/
+fonte: "Banco Central (Boletim Focus) e agenda pública de indicadores"
+link_fonte: "https://www.bcb.gov.br/publicacoes/focus"
 na_pratica: "O mercado já espera juros altos por mais tempo e dólar mais caro em 2027. Se você vai fazer o orçamento do ano que vem, use Selic perto de 13% e dólar acima de R$ 5,50 como cenário base. Se tiver custos em dólar, considere travar parte deles agora."
 ---
 Toda segunda-feira, o StartupDrops reúne os números e eventos da semana que podem mexer com juros, dólar e o humor do mercado, e explica o que cada um significa para quem empreende.
@@ -35,5 +35,3 @@ Em outras palavras: o mercado acha que os juros vão cair menos e mais devagar d
 ## Por que importa?
 
 O IPCA-15 de quinta é o dado que pode mudar a conversa sobre juros. Se vier alto, reforça a ideia de que a Selic fica em 13,75% por mais tempo, o que encarece o crédito e torna as rodadas de investimento mais difíceis. Com o feriado nos Estados Unidos, a semana lá fora fica mais curta e o mercado tende a ter menos movimento.
-
-Com informações de [InfoMoney](https://www.infomoney.com.br/mercados/boletim-focus-projecoes-23112026/), [Paranoá Energia](https://www.paranoaenergia.com.br/noticias/2026/11/23/relatoriofocus-projeta-ipca-com-alta-moderada-cambio-sobe-e-selic-fica-estavel/), [ISTOÉ Dinheiro](https://istoedinheiro.com.br/calendario-economico-semana-23-27-novembro-2026) e [brapi](https://brapi.dev/news/yduqs-aprova-protocolo-de-incorporacao-da-afya-e-convoca-assembleia-para-25-da716ed8).

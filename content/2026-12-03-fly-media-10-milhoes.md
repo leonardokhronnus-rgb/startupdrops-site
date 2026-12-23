@@ -6,8 +6,8 @@ data: 2026-12-03 16:00
 setor: Mídia e entretenimento
 pais: Brasil
 valor: "US$ 10 mi"
-fonte: Startups
-link_fonte: https://startups.com.br/negocios/fly-media-dos-fundadores-do-ng-cash-capta-us-10m/
+fonte: "Fly Media (comunicado, PR Newswire)"
+link_fonte: "https://www.webull.com/news/16030211849544704"
 empresas: [Fly Media, LiveMode, CazéTV, NG.Cash, FJ Labs, Daphni, Big Bets, Norte Ventures, MAYA Capital, Valutia, NR Sports]
 na_pratica: "A Fly Media não aposta em um personagem, aposta em um processo: lança vários formatos curtos, mede a resposta do público e só então concentra dinheiro nos que funcionam. É a mesma lógica de um fundo de venture aplicada a conteúdo. Se você tem várias ideias de produto, teste barato e rápido antes de escolher onde colocar o caixa, e deixe o dado decidir no lugar da sua preferência."
 imagem: /static/img/drops/2026-12-03-fly-media-time.jpg

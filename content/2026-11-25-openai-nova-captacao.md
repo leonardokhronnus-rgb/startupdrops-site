@@ -7,8 +7,7 @@ setor: Inteligência artificial
 pais: EUA
 simbolo: US$1,4tri
 valor: US$ 30 bilhões
-fonte: Bloomberg Línea, InvestNews
-link_fonte: https://www.bloomberglinea.com.br/tech/apos-adiar-ipo-openai-avalia-nova-captacao-com-valuation-de-us-14-tri-dizem-fontes/
+fonte: "Bloomberg News"
 empresas: [OpenAI, Anthropic, ChatGPT]
 na_pratica: "Quando a empresa mais valiosa do setor prefere uma rodada privada a um IPO, é sinal de que o apetite por IA segue alto, mas também de que ela quer evitar a exposição e a cobrança trimestral de uma bolsa enquanto ainda queima caixa pesado. Se você vende para ou depende do ecossistema de IA generativa, essa captação é um termômetro: dinheiro chegando fácil para o topo da cadeia costuma, com defasagem de alguns meses, aliviar também quem capta rodadas menores no mesmo tema."
 imagem: /static/img/drops/2026-11-25-openai-nova-captacao.jpg

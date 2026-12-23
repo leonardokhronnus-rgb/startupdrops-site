@@ -9,8 +9,8 @@ setor: Fintech
 pais: Brasil
 simbolo: US$24M
 valor: US$ 24 milhões
-fonte: The Paypers, Startup Researcher e TV SIM Brasil
-link_fonte: https://thepaypers.com/payments/news/nova-raises-usd-24-mln-to-link-credit-cards-to-brazils-pix
+fonte: "The Paypers e Startup Researcher"
+link_fonte: "https://thepaypers.com/payments/news/nova-raises-usd-24-mln-to-link-credit-cards-to-brazils-pix"
 empresas: [Nova, Canaan, Propel Venture Partners, Canary, Monashees]
 na_pratica: "Se a sua startup tem funcionários com opções de ações, pense em reservar uma parte pequena da próxima rodada para recomprar parte delas. Isso ajuda a segurar quem é importante sem diluir mais o fundador. Combine com o investidor líder antes, porque esse dinheiro não entra no caixa da empresa."
 ---
@@ -29,5 +29,3 @@ A empresa diz ter mais de R$ 60 milhões de receita anualizada, com cerca de 20 
 Dois pontos chamam atenção. O primeiro é a eficiência: mais de R$ 60 milhões de receita com cerca de 20 pessoas é um número alto para uma empresa nesse estágio.
 
 O segundo é a secundária para funcionários dentro da rodada. Com as saídas cada vez mais distantes, mais startups estão usando parte das rodadas para dar liquidez ao time, um tema que também aparece na nova frente da gestora Spectra.
-
-Com informações de [The Paypers](https://thepaypers.com/payments/news/nova-raises-usd-24-mln-to-link-credit-cards-to-brazils-pix), [Startup Researcher](https://www.startupresearcher.com/news/nova-raises-us-24-million-series-a) e [TV SIM Brasil](https://tvsimbrasil.com.br/brasil/negocios/noticia/2026/11/18/fintech-nova-capta-24-milhoes-rodada-canaan).

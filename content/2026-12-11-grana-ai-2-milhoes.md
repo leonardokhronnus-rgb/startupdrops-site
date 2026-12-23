@@ -7,8 +7,8 @@ setor: Fintech
 pais: Brasil
 simbolo: "Pré-seed"
 valor: "R$ 2,1 mi"
-fonte: Radar Startups e Beauty Fair Tech
-link_fonte: https://radarstartups.com.br/materia/grana-ai-capta-r-2-1-milhoes-com-domo-vc-e-mira-r-3-bilhoes/
+fonte: "Grana.ai e Latam Fintech Hub"
+link_fonte: "https://www.latamfintech.co/articles/fintech-brasilena-grana-ai-capta-us-378-000-para-expandir-su-infraestructura-de-gestion-de-cuentas-por-cobrar"
 empresas: [Grana.ai, DOMO.VC, Criatec 4, Crescera Capital, Triaxis Capital, SC Angels, WOW Aceleradora]
 na_pratica: "Se a sua empresa vende no cartão e precisa de capital de giro, o recebível virou garantia que vale mais do que parece, e há cada vez mais credores disputando esse ativo. Vale comparar ofertas de antecipação e de crédito com garantia antes de aceitar a primeira taxa. Para quem constrói fintech, o caso mostra um caminho com menos concorrência: vender a infraestrutura para quem empresta, em vez de disputar o cliente final."
 imagem: /static/img/drops/2026-12-11-grana-ai-2-milhoes.jpg

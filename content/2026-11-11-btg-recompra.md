@@ -8,8 +8,7 @@ data: 2026-11-11 20:14
 setor: Bancos
 simbolo: R$5,3B
 valor: até R$ 2 bilhões
-fonte: Seu Dinheiro
-link_fonte: https://www.seudinheiro.com/2026/empresas/apos-lucro-recorde-no-3t26-btg-pactual-bpac11-prepara-uma-nova-tacada-na-bolsa-recompra-de-units-pode-chegar-a-r-2-bilhoes-miql/
+fonte: "BTG Pactual (resultado do 3º trimestre e comunicado ao mercado)"
 empresas: [BTG Pactual]
 na_pratica: Recompra é uma decisão de alocação de capital, e a lógica vale para qualquer empresa com lucro sobrando. Antes de distribuir ou reinvestir, compare as opções: quanto rende colocar o dinheiro em crescimento, quanto rende pagar dívida, quanto rende devolver aos sócios. Se você tem sócios minoritários, comprar a parte deles quando a empresa está barata também é uma forma de recompra.
 ---

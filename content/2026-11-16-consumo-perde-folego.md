@@ -8,8 +8,7 @@ data: 2026-11-16 11:50
 setor: Varejo e serviços
 pais: Brasil
 simbolo: +0,2%
-fonte: Gazeta Mercantil, Correio Braziliense e Metrópoles
-link_fonte: https://gazetamercantil.com/varejo-setembro-2026-vendas-ibge
+fonte: "IBGE (pesquisas mensais de comércio e de serviços)"
 na_pratica: "Se você vende bens de valor alto, que dependem de parcelamento, como móveis, eletrodomésticos e carros, espere um fim de ano mais difícil. Teste formas de reduzir o valor de entrada, como planos de assinatura, aluguel ou kits menores, e reforce o pós-venda com quem já é cliente. Vender de novo para quem já comprou custa menos do que buscar cliente novo num mercado parado."
 ---
 As vendas do comércio varejista subiram 0,2% em setembro em relação a agosto, segundo o IBGE. O resultado veio acima do esperado, já que o mercado previa queda de 0,2%, mas o próprio instituto classificou o número como estabilidade.
@@ -31,5 +30,3 @@ O volume de serviços recuou 0,1% em setembro, a segunda queda seguida. O result
 Os segmentos que mais caíram são justamente os que dependem de crédito e parcelamento. Com juro alto, o consumidor adia compras grandes. Já produtos de valor menor e reposição, como roupas e itens de informática, seguem vendendo.
 
 Para quem empreende, o recado é que o consumidor está mais seletivo, e a temporada de Black Friday e Natal deve premiar quem oferece condições de pagamento e preços de entrada mais baixos.
-
-Com informações de [Gazeta Mercantil](https://gazetamercantil.com/varejo-setembro-2026-vendas-ibge), [Correio Braziliense](https://www.correiobraziliense.com.br/economia/2026/11/7538028-comercio-varejista-fica-estavel-em-setembro-com-alta-de-02-aponta-ibge.html) e [Jornal do Comércio](https://www.jornaldocomercio.com/economia/2026/11/1270076-volume-de-servicos-recua-01-em-setembro-ante-agosto-revela-ibge.html).

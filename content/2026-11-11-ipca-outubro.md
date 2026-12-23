@@ -6,8 +6,7 @@ credito_imagem: Foto: Reprodução
 editoria: economia
 data: 2026-11-12 09:30
 simbolo: 0,14%
-fonte: IBGE, via InfoMoney e Estadão Conteúdo
-link_fonte: https://www.infomoney.com.br/economia/ipca-inflacao-outubro-2026-dados-ibge/
+fonte: "IBGE (IPCA de outubro)"
 empresas: [IBGE, Banco Central, Copom]
 na_pratica: Um IPCA fraco aumenta a chance de o Copom voltar a cortar juros em dezembro ou no começo de 2027, mas um mês só não muda o quadro. Se você vai renegociar dívida ou contratar crédito, vale esperar a reunião de 8 e 9 de dezembro para ver o tom do Banco Central. E não monte o orçamento de 2027 contando com queda forte: trate qualquer corte como bônus.
 ---

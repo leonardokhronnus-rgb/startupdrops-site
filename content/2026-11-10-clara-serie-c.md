@@ -8,8 +8,8 @@ credito_imagem: Fundadores da Clara. Foto: Divulgação
 setor: Fintech
 simbolo: US$105M
 valor: US$ 105 milhões
-fonte: Startups
-link_fonte: https://startups.com.br/negocios/fintech/clara-capta-us-105m-com-serie-c-e-linha-da-general-catalyst/
+fonte: "Clara (comunicado)"
+link_fonte: "https://www.clara.com/resources/newsroom/clara-raises-105-million-series-c-and-growth-financing"
 empresas: [Clara, Kaszek, Citius, DEG, General Catalyst]
 na_pratica: Nem todo dinheiro precisa vir de venda de participação. Se a sua empresa tem receita previsível, uma parte do crescimento pode ser financiada com dívida, que não dilui os sócios. A regra prática: use equity para o que é arriscado, como produto novo e expansão, e dívida para o que tem retorno mais previsível, como capital de giro e aquisição de clientes com retorno conhecido.
 ---

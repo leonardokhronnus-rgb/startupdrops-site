@@ -7,8 +7,8 @@ setor: Fintech
 pais: Brasil
 simbolo: "R$ 8 mi"
 valor: "R$ 8 milhões"
-fonte: Startups e Business Moment
-link_fonte: https://startups.com.br/negocios/rodada-de-investimento/transferbank-capta-r-8m-e-vira-fx55-para-ganhar-a-america-latina/
+fonte: "FX55 e Latam Fintech Hub"
+link_fonte: "https://www.latamfintech.co/articles/transferbank-fintech-brasilena-de-pagos-internacionales-recibe-inversion-de-us-1-44m-y-cambia-su-nombre-a-fx55"
 empresas: [FX55, Transferbank, EBANX, XP, BTG Pactual, Banco Central]
 na_pratica: "A FX55 recebeu ofertas para comprar corretoras de câmbio prontas por R$ 2 a 5 milhões e recusou todas. Nas palavras do CEO, se for para ter a licença, ele prefere fazer do zero e não assumir o passivo de outra empresa. É um raciocínio que vale para qualquer aquisição feita só para ganhar licença ou CNPJ: o preço baixo costuma esconder contingências que custam mais que o atalho."
 imagem: /static/img/drops/2026-12-01-transferbank-vira-fx55.jpg

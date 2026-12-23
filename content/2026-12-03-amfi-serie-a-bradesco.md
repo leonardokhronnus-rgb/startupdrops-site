@@ -7,8 +7,8 @@ setor: Fintech
 pais: Brasil
 simbolo: "Série A"
 valor: "não divulgado"
-fonte: Brazil Journal
-link_fonte: https://braziljournal.com/bradesco-investe-na-amfi-que-esta-criando-uma-infra-para-o-credito-privado
+fonte: "AmFi e Dealroom"
+link_fonte: "https://dealroom.co/news/178166-bradesco-backs-amfi-s-private-credit-infrastructure-play/"
 empresas: [AmFi, Bradesco, Volpe Capital, Maven 11, DCG, Taisu Ventures, QI Tech, Vórtx, PagSeguro]
 na_pratica: "Os três fundadores estão na terceira empresa juntos, sempre no mesmo mercado, e já venderam as duas anteriores. Para o investidor, isso reduz o risco mais difícil de medir, que é o de execução. Se você empreende em um setor que conhece a fundo, seu histórico nele é parte do pitch: mostre o que já construiu, para quem vendeu e o que aprendeu."
 imagem: /static/img/drops/2026-12-03-amfi-serie-a-bradesco.jpg

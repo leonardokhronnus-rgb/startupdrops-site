@@ -7,8 +7,8 @@ setor: Inteligência artificial
 pais: Brasil
 simbolo: "R$ 11 mi"
 valor: "R$ 11 milhões"
-fonte: Exame
-link_fonte: https://exame.com/negocios/startup-que-fecha-compras-pelo-whatsapp-com-ia-capta-r-12-milhoes-e-mira-os-eua/
+fonte: "Agent.Shop e The SaaS News"
+link_fonte: "https://thesaasnews.com/news/agent-shop-raises-2m-other"
 empresas: [Agent.Shop, Caravela Capital, MSW Capital, BB Ventures, Maya Capital, Mira Capital, James Delivery, Grupo Pão de Açúcar, Shopify, VTEX]
 na_pratica: "Se você vende pelo WhatsApp, a pergunta não é mais se um agente de IA vai atender seus clientes, mas quanto da venda ele consegue fechar sozinho. Vale medir hoje quantas conversas viram pedido e quanto tempo o time gasta em dúvidas repetidas sobre frete, estoque e troca. Esses números são a base para comparar qualquer ferramenta que prometa automatizar a venda."
 imagem: /static/img/drops/2026-12-01-agent-shop-12-milhoes.jpg

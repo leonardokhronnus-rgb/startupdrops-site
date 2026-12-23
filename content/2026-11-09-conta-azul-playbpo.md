@@ -9,8 +9,8 @@ credito_imagem: Lázuli Santos e José Marques, fundadores da PlayBPO. Foto: Div
 simbolo: M&A
 deal_da_semana: true
 valor: valor não divulgado
-fonte: Baguete, Conta Azul e ACATE
-link_fonte: https://www.baguete.com.br/noticias/conta-azul-compra-playbpo
+fonte: "Conta Azul e ACATE"
+link_fonte: "https://contaazul.com/blog/conta-azul-compra-playbpo/"
 empresas: [Conta Azul, PlayBPO, Visma, Mister Contador, ACATE, Anjos do Brasil]
 leitura_valuation: O valor não foi divulgado, mas a estrutura do negócio diz muito. A Conta Azul já era investidora da PlayBPO desde 2021, então comprou uma empresa que conhecia por dentro, com pouca assimetria de informação. Esse é o comprador que mais paga: ele não está comprando uma planilha, está comprando um canal. Cada escritório de BPO que usa a PlayBPO atende dezenas de PMEs, e PME é exatamente o cliente da Conta Azul. Quando o ativo vira porta de entrada para a base de clientes do comprador, o preço deixa de ser só múltiplo de receita e passa a incluir o valor dessa distribuição. Manter a marca e os fundadores na operação também é sinal de que parte do preço deve estar atrelada a metas futuras.
 na_pratica: Se você tem uma empresa que atende o cliente de uma empresa maior, faça a lista dos seus compradores naturais hoje, não no dia em que quiser vender. Investimento minoritário de um player do setor é, muitas vezes, o primeiro passo de uma aquisição. Trate esse investidor como seu futuro comprador e mostre números organizados desde o primeiro dia.

@@ -6,8 +6,7 @@ data: 2026-11-23 08:30
 setor: Varejo e e-commerce
 pais: Brasil
 simbolo: R$13,3B
-fonte: Central do Varejo e ISTOÉ Dinheiro
-link_fonte: https://centraldovarejo.com.br/?p=47443
+fonte: "Confi/Neotrust, E-Commerce Brasil e Confederação Nacional do Comércio"
 empresas: [Neotrust, Confi, CNC]
 na_pratica: "Com tíquete menor e anúncio mais caro, vender muito na Black Friday pode dar prejuízo. Antes de definir os descontos, calcule a margem de cada produto depois de frete, taxa do marketplace e custo do anúncio. Corte da promoção o que fica no vermelho e prefira desconto em kits, que aumentam o valor do pedido."
 imagem: /static/img/drops/2026-11-23-black-friday-projecoes.jpg
@@ -28,5 +27,3 @@ A Confederação Nacional do Comércio prevê R$ 11,52 bilhões em vendas na Bla
 ## Por que importa?
 
 As duas projeções contam a mesma história: o dinheiro está migrando para o online, mas o bolo total quase não cresce. Quem ganha volume na Black Friday está, em boa parte, tirando venda de outro canal ou de outro mês. Crescer em pedidos não garante crescer em lucro.
-
-Com informações de [Central do Varejo](https://centraldovarejo.com.br/?p=47443) e [ISTOÉ Dinheiro](https://istoedinheiro.com.br/?p=3482999).

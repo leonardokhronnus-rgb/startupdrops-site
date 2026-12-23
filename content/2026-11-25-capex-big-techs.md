@@ -6,8 +6,7 @@ data: 2026-11-25 06:55
 setor: Infraestrutura de IA
 pais: EUA
 simbolo: US$725B
-fonte: Bloomberg, via InfoMoney e BP Money; Moody's, via Convergência Digital
-link_fonte: https://www.infomoney.com.br/?p=3312706
+fonte: "Bloomberg e Moody's"
 empresas: [Amazon, Alphabet, Microsoft, Meta, Moody's, Kaszek]
 na_pratica: "Na corrida do ouro, quem mais ganhou dinheiro foi quem vendeu pá. Olhe para a sua empresa e pergunte se ela vende algo que essa onda de data centers precisa: energia, eficiência energética, refrigeração, construção, conectividade, manutenção, segurança ou software de gestão de infraestrutura. Mesmo um fornecedor pequeno de um fornecedor grande pode crescer muito nesse ciclo."
 imagem: /static/img/drops/2026-11-25-capex-big-techs.jpg

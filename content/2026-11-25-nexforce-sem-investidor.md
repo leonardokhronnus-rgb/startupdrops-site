@@ -6,8 +6,7 @@ data: 2026-11-25 07:55
 setor: Software B2B
 pais: Brasil
 simbolo: R$125M
-fonte: Comunicado da empresa, via DINO
-link_fonte: https://radardigitalbrasilia.com.br/noticias-corporativas-dino/340196-sem-investidores-nexforce-projeta-r-240-mi-em-5-paises/
+fonte: "Nexforce (comunicado)"
 empresas: [Nexforce, Santander]
 na_pratica: "Antes de abrir uma rodada, pergunte se o seu negócio precisa mesmo de capital de risco ou se pode crescer com o próprio caixa. Negócios que vendem para empresas, recebem antes de entregar e têm margem bruta boa costumam conseguir. Se esse for o seu caso, crescer sem investidor deixa você com mais participação e mais liberdade, e uma eventual rodada no futuro sai em condições muito melhores."
 imagem: /static/img/drops/2026-11-25-nexforce-sem-investidor.jpg

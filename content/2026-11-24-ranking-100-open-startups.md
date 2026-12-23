@@ -6,8 +6,7 @@ data: 2026-11-24 15:40
 setor: Inovação aberta
 pais: Brasil
 simbolo: R$18,5B
-fonte: Exame e 100 Open Startups
-link_fonte: https://exame.com/negocios/conheca-as-20-melhores-startups-do-brasil-no-ranking-100-open-startups-2026/
+fonte: "100 Open Startups"
 empresas: [100 Open Startups, Petrobras, Vale, Gerdau, Natura, Vivo, B3, Raízen, Sicredi, ArcelorMittal, Novo Nordisk]
 na_pratica: "Se você vende para empresas grandes, este é o canal mais previsível do momento: o contrato médio subiu para mais de US$ 200 mil e quase metade dos acordos é renovada. Comece com uma prova de conceito pequena e bem medida, tenha um patrocinador interno na área de negócio, e não só na de inovação, e registre os contratos no ranking. Aparecer na lista funciona como referência na próxima venda."
 imagem: /static/img/drops/2026-11-24-ranking-100-open-startups.jpg

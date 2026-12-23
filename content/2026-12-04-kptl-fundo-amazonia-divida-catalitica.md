@@ -8,8 +8,8 @@ setor: Venture capital
 pais: Brasil
 simbolo: "Fundo"
 valor: "US$ 9 mi"
-fonte: Startups
-link_fonte: https://startups.com.br/negocios/kptl-redesenha-fundo-para-a-amazonia-com-us-9m-de-divida-catalitica/
+fonte: "KPTL (encontro com jornalistas) e Startup Researcher"
+link_fonte: "https://www.startupresearcher.com/news/kptl-redesigns-amazon-fund-with-catalytic-debt"
 empresas: [KPTL, Amazonia Regenerate, BID Lab, Fundo Vale, Ages Bioactive, Cedro Capital, Mirscience, In Situ]
 na_pratica: "Para startups de bioeconomia, a porta de entrada pode ser dívida em condições melhores, não equity. Se você está nesse setor, entenda o blended finance: capital filantrópico ou de banco de fomento que aceita o maior risco para trazer o investidor privado junto. Uma empresa com receita validada e um bom histórico de pagamento tem mais chance de captar assim do que numa rodada tradicional."
 imagem: /static/img/drops/2026-12-04-kptl-fundo-amazonia-divida-catalitica.jpg

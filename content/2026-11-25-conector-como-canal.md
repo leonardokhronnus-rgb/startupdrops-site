@@ -6,8 +6,7 @@ formato: playbook
 data: 2026-11-25 08:35
 setor: 6 min de leitura
 simbolo: MCP
-fonte: StartupDrops, com base em Brasil Inovador e documentação do Model Context Protocol
-link_fonte: https://brasilinovador.com.br/jusratio-integra-plataforma-norte-americana-harvey-e-amplia-presenca-de-dados-juridicos-brasileiros-em-inteligencia-artificial/
+fonte: "StartupDrops, com base na documentação do Model Context Protocol"
 empresas: [Jusratio, Harvey, Anthropic, OpenAI]
 na_pratica: "Liste os dados ou serviços que só a sua empresa tem e que um assistente de IA precisaria para responder bem a uma pergunta do seu cliente. Se a lista tiver pelo menos um item forte, peça a um desenvolvedor uma estimativa para criar um conector MCP simples, só de leitura, e teste com cinco clientes que já usam Claude ou ChatGPT no trabalho. Meça quantas consultas eles fazem por semana antes de investir mais."
 imagem: /static/img/drops/2026-11-25-conector-como-canal.jpg

@@ -9,8 +9,8 @@ setor: Fintech / Cripto
 pais: Argentina
 simbolo: US$14,5M
 valor: US$ 14,5 milhões
-fonte: Startups.com.br
-link_fonte: https://startups.com.br/negocios/fintech/depois-da-nomad-tether-investe-na-lemon-para-expandir-em-usdt/
+fonte: "Tether, Lemon e Unchained"
+link_fonte: "https://unchainedcrypto.com/argentine-app-lemon-says-tether-deal-is-worth-14-5-million-mostly-product-incentives/"
 empresas: [Tether, Lemon, Circle, Nomad, Mercado Bitcoin, Ualá, Belo, Orionx, Peso, Adecoagro]
 na_pratica: "A Lemon não está vendendo cripto pro usuário comum - está vendendo uma conta em dólar que roda em rail de stablecoin, pra gente que vive com inflação e câmbio instável. 85% do volume do app já é em moeda local, não em trade. Pra fintech brasileira, esse é o case a observar: dolarização de poupança do dia a dia, não especulação, é o produto que está escalando primeiro na América Latina."
 ---
@@ -31,5 +31,3 @@ A Lemon encerrou operações no Brasil em 2025, por considerar que o capital exi
 ## Por que importa
 
 A Lemon é a mais recente de uma série de apostas da Tether na região. A emissora, que tem US$ 184 bilhões em tokens em circulação, investiu US$ 15 milhões na Nomad em 16 de novembro (parte de uma Série C que avaliou a fintech brasileira em R$ 4 bilhões), além de US$ 20 milhões no Mercado Bitcoin, US$ 20 milhões no banco digital argentino Ualá, e aportes na argentina Belo, na chilena Orionx e na boliviana Peso — fora o controle da Adecoagro, gigante do agronegócio sul-americano. O pano de fundo ajuda: a Argentina é a segunda maior economia cripto da América Latina, com US$ 88,5 bilhões em atividade entre julho de 2025 e junho de 2026, alta de 15,3% segundo a Chainalysis.
-
-Com informações do [Startups.com.br](https://startups.com.br/negocios/fintech/depois-da-nomad-tether-investe-na-lemon-para-expandir-em-usdt/).

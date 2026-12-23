@@ -8,8 +8,8 @@ data: 2026-11-16 12:00
 setor: Macroeconomia
 pais: Brasil
 simbolo: -0,9%
-fonte: Banco Central, Melhor Investimento, Exame e WSCOM
-link_fonte: https://melhorinvestimento.net/noticias/ibc-br-setembro-2026-terceiro-trimestre
+fonte: "Banco Central (IBC-Br e Boletim Focus)"
+link_fonte: "https://www.bcb.gov.br/publicacoes/focus"
 na_pratica: "Economia mais fraca com juro alto é o cenário em que o caixa aperta primeiro. Revise agora o orçamento de 2027 com duas premissas conservadoras: vendas crescendo pouco e crédito caro o ano inteiro. Se o plano só fecha com corte de juros no meio do ano, ele está otimista demais."
 ---
 O Índice de Atividade Econômica do Banco Central, o IBC-Br, considerado uma prévia do PIB, caiu 0,2% em setembro em relação a agosto. Com isso, a atividade terminou o terceiro trimestre com queda de 0,9% em relação ao segundo. O dado foi divulgado nesta segunda-feira (16).
@@ -33,5 +33,3 @@ A Selic está hoje em 13,75%, mantida pelo Copom no início do mês, e o dólar 
 É a combinação mais difícil para quem empreende: a economia desacelerando, o que reduz as vendas, e o juro alto por mais tempo, o que encarece o crédito e o capital de giro. Uma economia mais fraca normalmente abriria espaço para cortes de juros, mas a inflação esperada para 2027 está alta, e isso trava o Banco Central.
 
 O PIB oficial do trimestre ainda vai ser divulgado pelo IBGE. Com a queda da prévia, aumentou a chance de o número vir negativo.
-
-Com informações de [Melhor Investimento](https://melhorinvestimento.net/noticias/ibc-br-setembro-2026-terceiro-trimestre), [Exame](https://exame.com/economia/focus-mercado-eleva-previsao-de-inflacao-para-5-e-da-selic-para-1275-em-2027/) e [WSCOM](https://wscom.com.br/economia/2026/11/16/boletim-focus-mercado-reduz-projecao-da-inflacao-para-511-e-corta-previsao-do-pib-em-2026/).

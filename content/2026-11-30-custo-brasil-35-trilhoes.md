@@ -8,8 +8,7 @@ credito_imagem: "Foto: Reprodução"
 setor: Ambiente de negócios
 pais: Brasil
 simbolo: "R$ 3,5 tri / 27,5% do PIB"
-fonte: Folha de Pernambuco e Jornal do Comércio, com base em estudo do Movimento Brasil Competitivo (MBC) e consultoria Monitor Deloitte
-link_fonte: https://www.folhape.com.br/economia/juro-alto-crime-e-infraestrutura-precaria-custo-brasil-chega-a-r/524861/
+fonte: "Movimento Brasil Competitivo e Monitor Deloitte (estudo Custo Brasil)"
 empresas: []
 na_pratica: "Juros reais altos e burocracia jurídica não são só uma reclamação genérica de empresário — eles entram direto na taxa de desconto que qualquer avaliação por fluxo de caixa descontado usa para precificar uma empresa brasileira; quando esse custo sobe, o valuation de quem opera aqui dentro cai, mesmo sem nada mudar na operação."
 ---

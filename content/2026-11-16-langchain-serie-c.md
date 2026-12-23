@@ -10,8 +10,8 @@ pais: EUA
 simbolo: US$300M
 valor: US$ 300 milhões
 deal_da_semana: true
-fonte: iMasters
-link_fonte: https://imasters.com.br/noticia/langchain-chega-a-avaliacao-de-us-3-bilhoes-apos-rodada-de-us-300-milhoes
+fonte: "LangChain e Verdict"
+link_fonte: "https://www.verdict.co.uk/langchain-secures-300m/"
 empresas: [LangChain, CapitalG, GIC, IVP, DFJ Growth, Sapphire Ventures]
 leitura_valuation: "Há cerca de um ano, a LangChain captou US$ 125 milhões a uma avaliação de US$ 1,25 bilhão. Agora vale US$ 3 bilhões, 2,4 vezes mais. A empresa não divulga receita, então não dá para calcular o múltiplo, mas o investidor está pagando por duas coisas: a base de desenvolvedores que já usa a biblioteca gratuita e a capacidade de transformar parte deles em clientes do produto pago. Um código aberto popular funciona como um canal de vendas que não custa nada. O risco é o contrário: se a camada paga não acompanhar, a empresa fica com muitos usuários e pouca receita, e o valuation passa a depender de promessa."
 na_pratica: "Dar uma parte do produto de graça só funciona quando existe um caminho claro para a parte paga. Antes de lançar um plano gratuito, escreva qual problema o cliente vai ter quando crescer e que só a versão paga resolve. No caso da LangChain, é colocar os agentes para rodar com segurança em produção. Se você não consegue nomear esse problema, o gratuito vira custo, não canal."
@@ -27,5 +27,3 @@ A empresa nasceu em 2022 como uma biblioteca de código aberto, ou seja, um conj
 O caso mostra um modelo de negócio que funciona bem em software: dar de graça a ferramenta que atrai os desenvolvedores e cobrar pelo que as empresas precisam quando passam a depender dela. A biblioteca gratuita espalha a marca e cria o hábito. O produto pago resolve o problema que aparece depois, que é colocar os agentes para rodar com segurança, monitoramento e controle.
 
 Também mostra para onde está indo o dinheiro de IA. Depois de bilhões em modelos, os investidores estão apostando nas empresas que fornecem a infraestrutura para que outras empresas usem esses modelos no dia a dia.
-
-Com informações de [iMasters](https://imasters.com.br/noticia/langchain-chega-a-avaliacao-de-us-3-bilhoes-apos-rodada-de-us-300-milhoes).

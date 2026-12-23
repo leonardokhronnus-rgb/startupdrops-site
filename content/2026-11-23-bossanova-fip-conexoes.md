@@ -7,8 +7,7 @@ setor: Venture capital
 pais: Brasil
 simbolo: R$250M
 valor: R$ 250 milhões
-fonte: Canal Rural, SpaceMoney e TV SIM Brasil
-link_fonte: https://www.spacemoney.com.br/investimentos/fundos-de-investimentos/bndes-finep-bossanova-fip-startups
+fonte: "BNDES e Finep"
 empresas: [Bossanova, BNDES, Finep]
 na_pratica: "Se a sua startup já passou por algum programa público, como BNDES Garagem, Centelha, Tecnova, Inovacred ou Mulheres Inovadoras, guarde a comprovação e coloque isso no pitch. É o principal filtro do novo fundo. E comece a organizar agora o que um gestor institucional vai pedir: contrato social em ordem, acordo de sócios, números mensais e governança básica."
 imagem: /static/img/drops/2026-11-23-bossanova-fip-conexoes.jpg

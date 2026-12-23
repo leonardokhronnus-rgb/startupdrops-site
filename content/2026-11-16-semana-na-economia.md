@@ -8,8 +8,8 @@ data: 2026-11-16 08:00
 setor: Macroeconomia
 pais: Brasil
 simbolo: AGENDA
-fonte: BP Money
-link_fonte: https://bpmoney.com.br/economia/previa-pib-ata-fed-destaques-semana-calendario-indicadores/
+fonte: "Banco Central (IBC-Br e Boletim Focus) e agenda pública de indicadores"
+link_fonte: "https://www.bcb.gov.br/publicacoes/focus"
 na_pratica: "Com o feriado na sexta-feira, bancos e o mercado financeiro fecham no dia 20. Antecipe para quinta-feira pagamentos, transferências e o fechamento de câmbio que você faria no fim da semana, e confira se boletos com vencimento na sexta passam para segunda."
 ---
 Toda segunda-feira, o StartupDrops reúne os números e eventos da semana que podem mexer com juros, dólar e o humor do mercado, e explica o que cada um significa para quem empreende.
@@ -35,5 +35,3 @@ Com dois dados fortes logo cedo. O IBC-Br, prévia do PIB, mostrou que a economi
 ## Por que importa?
 
 O destaque é a ata do Fed, na quarta-feira. Ela mostra como os diretores do banco central americano estão pensando sobre os juros. Quando os juros nos Estados Unidos ficam altos por mais tempo, o dinheiro tende a sair de países emergentes, como o Brasil, e o dólar sobe. O dólar já fechou a semana passada em R$ 5,65, o maior valor desde junho de 2025, o que pesa para quem importa produtos ou paga ferramentas e serviços em dólar.
-
-Com informações de [BP Money](https://bpmoney.com.br/economia/previa-pib-ata-fed-destaques-semana-calendario-indicadores/) e [Melhor Investimento](https://melhorinvestimento.net/noticias/ibc-br-setembro-2026-terceiro-trimestre).

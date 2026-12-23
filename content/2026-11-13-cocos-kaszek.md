@@ -9,8 +9,8 @@ setor: Fintech
 pais: Argentina
 simbolo: US$34M
 valor: US$ 34 milhões
-fonte: Exame
-link_fonte: https://exame.com/insight/fintech-cocos-capta-us-34-milhoes-com-kaszek-enquanto-aguarda-aval-para-aquisicao-no-brasil/p
+fonte: "Cocos e Forbes Argentina"
+link_fonte: "https://www.forbesargentina.com/negocios/cocos-levanto-us-34-millones-escalar-su-banco-digital-region-supero-us-500-millones-valuacion-n102345"
 empresas: [Cocos, Kaszek, Spice Ventures, Warren]
 na_pratica: Crescer com o próprio caixa antes de buscar investidor muda a negociação. A Cocos chegou à primeira rodada com receita de US$ 150 milhões por ano e escolheu o sócio. Se a sua empresa já se paga, use isso para pedir menos dinheiro, ceder menos participação e escolher quem entra.
 ---
@@ -25,5 +25,3 @@ No Brasil, a Cocos fechou em julho a compra de ativos da Warren, incluindo a ant
 A Kaszek, fundada por ex-executivos do Mercado Livre, participou da primeira rodada do Nubank e investiu em Creditas e QuintoAndar. Quando ela aposta numa fintech argentina que quer entrar no Brasil comprando uma operação pronta, o recado é que o mercado de investimentos do varejo brasileiro ainda tem espaço para novos competidores, mesmo com XP, BTG e os bancos digitais grandes já instalados.
 
 O outro ponto é o caminho escolhido: em vez de pedir licença do zero, a Cocos comprou uma corretora já autorizada. Em setores regulados, comprar uma empresa com licença costuma ser o atalho mais rápido.
-
-Com informações de [Exame](https://exame.com/insight/fintech-cocos-capta-us-34-milhoes-com-kaszek-enquanto-aguarda-aval-para-aquisicao-no-brasil/p).

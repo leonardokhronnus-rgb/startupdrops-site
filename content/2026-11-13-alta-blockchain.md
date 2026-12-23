@@ -8,8 +8,8 @@ data: 2026-11-13 12:00
 setor: Fintech
 simbolo: US$47,5M
 valor: US$ 47,5 milhões
-fonte: Let's Money
-link_fonte: https://www.letsmoney.com.br/cripto/alta-capta-blockchain-instituicoes-financeiras/
+fonte: "Alta e The Block"
+link_fonte: "https://theblock.co/news/business/2026-11-10-alta-raises-80-million-build-blockchain-banks-payment-firms-437244"
 empresas: [Alta, Index Ventures, GV, Airwallex]
 na_pratica: Em mercados regulados, o cliente grande não compra tecnologia nova, compra tecnologia nova que respeita as regras que ele já tem. Se você vende para bancos, seguradoras ou governo, comece pelo que eles não podem abrir mão, como privacidade, auditoria e conformidade, e construa o produto a partir daí.
 ---
@@ -24,5 +24,3 @@ A Airwallex, empresa global de pagamentos, aderiu à blockchain da Alta para con
 Depois da euforia e da queda das criptomoedas, o dinheiro sério voltou para blockchain por outro caminho: infraestrutura para instituições financeiras tradicionais, como liquidação de pagamentos, stablecoins e tokenização de ativos. A ideia é menos especulação e mais encanamento.
 
 No Brasil, o Drex e o avanço das stablecoins mostram que o mercado local também caminha nessa direção. Para fintechs brasileiras, a oportunidade está em ser a ponte entre essas redes novas e os bancos que ainda operam no sistema antigo.
-
-Com informações de [Let's Money](https://www.letsmoney.com.br/cripto/alta-capta-blockchain-instituicoes-financeiras/).

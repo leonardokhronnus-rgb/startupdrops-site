@@ -6,8 +6,7 @@ linha_fina: São 31 trimestres seguidos crescendo dois dígitos. A nuvem já sob
 editoria: economia
 data: 2026-11-05 10:00
 simbolo: R$2BI
-fonte: Baguete
-link_fonte: https://www.baguete.com.br/noticias/totvs-fatura-r-2-bilhoes-no-trimestre
+fonte: "Totvs (resultado do 3º trimestre)"
 empresas: [Totvs]
 na_pratica: Na hora de vender ou captar, Ebitda e recorrência pesam mais que crescimento a qualquer custo. Se você tem software, separe no seu demonstrativo a receita recorrente da receita de projeto ou implantação. É a recorrente que puxa o múltiplo para cima, e quem compra ou investe vai pedir esse número logo na primeira conversa.
 ---

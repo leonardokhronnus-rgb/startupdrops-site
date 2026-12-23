@@ -9,8 +9,7 @@ setor: Fintech
 pais: Brasil
 simbolo: M&A
 valor: valor não divulgado
-fonte: Gazeta Mercantil e BitNotícias
-link_fonte: https://bitnoticias.com.br/regulacao/bc-autoriza-aquisicao-bancaria-nubank-brasil/
+fonte: "Banco Central e Nubank"
 empresas: [Nubank, Banco Porto Real]
 na_pratica: "Quando a regra muda, às vezes é mais rápido comprar do que pedir. Se o seu negócio depende de uma licença ou autorização, mapeie quais empresas pequenas já têm o que você precisa. Em setores regulados, uma empresa com licença pode valer mais pela autorização do que pelo faturamento."
 ---
@@ -27,5 +26,3 @@ Segundo a empresa, a nova licença não vai exigir capital ou liquidez adicionai
 ## Por que importa?
 
 É o caminho mais rápido para uma licença: em vez de pedir autorização do zero, um processo longo, o Nubank comprou uma instituição que já tinha. A mesma lógica apareceu na semana passada com a argentina Cocos, que está comprando ativos da Warren para entrar no Brasil.
-
-Com informações de [BitNotícias](https://bitnoticias.com.br/regulacao/bc-autoriza-aquisicao-bancaria-nubank-brasil/) e [Gazeta Mercantil](https://gazetamercantil.com/cosan-csan3-nubank-nu-correios-destaques-16-novembro-2026).

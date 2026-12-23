@@ -7,8 +7,7 @@ data: 2026-11-25 06:35
 setor: Mercado de capitais
 pais: EUA
 simbolo: US$107B
-fonte: InvestNews, Times Brasil, Money Times, Trademap e Brapi
-link_fonte: https://investnews.com.br/negocios/acoes-da-anthropic-sobem-34-apos-ipo-bater-recorde-empresa-vale-us-2-trilhoes/amp/
+fonte: "Anthropic (prospecto do IPO) e CNBC"
 empresas: [Anthropic, SpaceX, OpenAI, Goldman Sachs, Morgan Stanley, Amazon, Google]
 na_pratica: "IPO grande que dá certo devolve dinheiro aos fundos, e fundo com dinheiro de volta investe de novo. Esse efeito leva meses para chegar ao early stage, mas chega. Se você planeja captar em 2027, use o começo do ano para arrumar números e narrativa. E não conte com o efeito para qualquer empresa: o dinheiro tende a ir primeiro para quem tem IA no centro do produto, não como enfeite."
 imagem: /static/img/drops/2026-11-25-anthropic-uma-semana-ipo.jpg

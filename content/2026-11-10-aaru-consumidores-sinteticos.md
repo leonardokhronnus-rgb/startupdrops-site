@@ -7,8 +7,7 @@ imagem: /static/img/drops/2026-11-10-aaru-consumidores-sinteticos.jpg
 credito_imagem: Fundadores da Aaru. Foto: Divulgação
 setor: Inteligência artificial
 simbolo: US$1B
-fonte: InvestNews (The Wall Street Journal)
-link_fonte: https://investnews.com.br/the-wall-street-journal/a-startup-de-us-1-bilhao-fundada-por-tres-adolescentes/
+fonte: "The Wall Street Journal"
 empresas: [Aaru, McDonald's, EY, Redpoint Ventures]
 na_pratica: Dá para testar a ideia em pequena escala hoje, com qualquer modelo de IA. Antes de lançar um produto, mudar preço ou rodar uma campanha, descreva os perfis dos seus clientes e peça para o modelo reagir como cada um. Use isso para filtrar ideias ruins rápido e barato, mas não para tomar a decisão final: confirme com clientes reais antes de gastar dinheiro de verdade.
 ---

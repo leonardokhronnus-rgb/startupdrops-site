@@ -7,8 +7,7 @@ setor: Programa de investimento
 pais: Brasil
 simbolo: 30/11
 valor: até R$ 800 mil
-fonte: Startups, Agência Sebrae e Click Petróleo e Gás
-link_fonte: https://startups.com.br/branded-content/inova-startups-investe-ate-r-800-mil-em-negocios-com-potencial-de-escala/
+fonte: "Sebrae Santa Catarina (Inova Startups)"
 empresas: [Sebrae/SC, Bossa Invest]
 na_pratica: "Antes de se inscrever, confira se você passa nos filtros das edições anteriores: receita recorrente de pelo menos R$ 10 mil por mês, produto rodando, time complementar e valuation de até R$ 15 milhões. E leia o edital com atenção ao formato do aporte: em geral ele vira participação na empresa, então calcule quanto do capital você está disposto a ceder antes de aceitar."
 imagem: /static/img/drops/2026-11-23-inova-startups.jpg
