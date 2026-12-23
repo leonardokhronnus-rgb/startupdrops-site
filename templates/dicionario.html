@@ -1,6 +1,6 @@
 {% extends "base.html" %}
 {% block desc %}Dicionário de startup: {{ termos | length }} termos de captação, finanças, vendas, gestão e pessoas explicados de forma direta, com fórmula, exemplo e o erro mais comum.{% endblock %}
-{% block og %}<link rel="stylesheet" href="/static/perfis.css?v=10">{% endblock %}
+{% block og %}<link rel="stylesheet" href="/static/perfis.css?v={{ pf_css_v }}">{% endblock %}
 {% block schema %}<script type="application/ld+json">{{ {"@context":"https://schema.org","@type":"DefinedTermSet","@id":site.url ~ "/dicionario/","name":"Dicionário de startup","inLanguage":"pt-BR"} | tojson }}</script>{% endblock %}
 {% block intro %}
 <section class="intro compact"><div class="wrap"><div><div class="eyebrow"><a href="/educacao/" style="color:inherit;text-decoration:none">EDUCAÇÃO</a></div><h1>Dicionário de <em>startup.</em></h1></div><p class="intro-desc">{{ termos | length }} termos de captação, finanças, vendas, gestão e pessoas, explicados com fórmula, exemplo e o erro mais comum.</p></div></section>

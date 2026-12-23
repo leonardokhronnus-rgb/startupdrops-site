@@ -468,6 +468,7 @@ def main():
     env = Environment(loader=FileSystemLoader(ROOT / "templates"), autoescape=select_autoescape(["html"]))
     import hashlib as _h
     env.globals["css_v"] = _h.md5((ROOT / "static" / "style.css").read_bytes()).hexdigest()[:8]
+    env.globals["pf_css_v"] = _h.md5((ROOT / "static" / "perfis.css").read_bytes()).hexdigest()[:8]
     now = datetime.now(BRT)
     por_ed = {k: [d for d in drops if d["editoria"] == k] for k in config.EDITORIAS}
     # Sidebar "Colunistas": artigo mais recente de cada autor com foto (a Redação fica de fora)

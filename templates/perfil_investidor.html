@@ -1,7 +1,7 @@
 {% extends "base.html" %}
 {% block robots %}{% if p.noindex %}noindex, follow{% else %}max-image-preview:large{% endif %}{% endblock %}
 {% block desc %}{% if p.descricao_seo %}{{ p.descricao_seo }}{% else %}Em quais startups a {{ p.nome }} investiu{% if p.empresas %}: {{ p.empresas[:3] | join(", ") }}{% if p.empresas | length > 3 %} e mais {{ p.empresas | length - 3 }}{% endif %}{% endif %}. Valores, estágios, setores{% if p.pitch or p.email or p.contato %} e como enviar pitch ao fundo{% else %} e quem mais investe junto{% endif %}.{% endif %}{% endblock %}
-{% block og %}<link rel="stylesheet" href="/static/perfis.css?v=10"><link rel="stylesheet" href="/static/relatorios.css">{% endblock %}
+{% block og %}<link rel="stylesheet" href="/static/perfis.css?v={{ pf_css_v }}"><link rel="stylesheet" href="/static/relatorios.css">{% endblock %}
 {% block schema %}{% set crumbs = [{"@type":"ListItem","position":1,"name":"Início","item":site.url ~ "/"},{"@type":"ListItem","position":2,"name":"Ranking de investidores","item":site.url ~ "/relatorios/investidores/"},{"@type":"ListItem","position":3,"name":p.nome,"item":site.url ~ p.href}] %}{% include "_crumbs.html" %}<script type="application/ld+json">{{ ld_investidor(p, title) | tojson }}</script>{% endblock %}
 {% block intro %}
 <section class="intro compact"><div class="wrap"><div><div class="eyebrow"><a href="/relatorios/investidores/" style="color:inherit;text-decoration:none">RANKING DE INVESTIDORES</a></div><div class="pf-tit"><span class="av xl"><i>{{ p.ini }}</i>{% if p.logo %}<img src="{{ p.logo }}" alt="Logo {{ p.nome }}" width="128" height="128" onerror="this.remove()">{% endif %}</span><h1>{{ p.nome }}<em>.</em></h1></div>

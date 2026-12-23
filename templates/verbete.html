@@ -1,6 +1,6 @@
 {% extends "base.html" %}
 {% block desc %}{{ t.curta }}{% endblock %}
-{% block og %}<link rel="stylesheet" href="/static/perfis.css?v=10">{% endblock %}
+{% block og %}<link rel="stylesheet" href="/static/perfis.css?v={{ pf_css_v }}">{% endblock %}
 {% block schema %}
 <script type="application/ld+json">{{ {"@context":"https://schema.org","@type":"DefinedTerm","name":t.termo,"description":t.curta,"url":site.url ~ t.href,"inDefinedTermSet":site.url ~ "/dicionario/"} | tojson }}</script>
 {% set crumbs = [{"@type":"ListItem","position":1,"name":"Início","item":site.url ~ "/"},{"@type":"ListItem","position":2,"name":"Dicionário de startup","item":site.url ~ "/dicionario/"},{"@type":"ListItem","position":3,"name":t.termo,"item":site.url ~ t.href}] %}{% include "_crumbs.html" %}

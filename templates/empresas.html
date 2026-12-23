@@ -1,6 +1,6 @@
 {% extends "base.html" %}
 {% block desc %}Startups e empresas com rodadas na base do StartupDrops: quanto cada uma captou, com quais investidores e as notícias sobre ela.{% endblock %}
-{% block og %}<link rel="stylesheet" href="/static/perfis.css?v=10"><link rel="stylesheet" href="/static/relatorios.css">{% endblock %}
+{% block og %}<link rel="stylesheet" href="/static/perfis.css?v={{ pf_css_v }}"><link rel="stylesheet" href="/static/relatorios.css">{% endblock %}
 {% block intro %}
 <section class="intro compact"><div class="wrap"><div><div class="eyebrow">RELATÓRIOS</div><h1>Empresas<em>.</em></h1></div><p class="intro-desc">{{ empresas | length }} empresas com rodadas, investidores e notícias no StartupDrops.</p></div></section>
 {% endblock %}
