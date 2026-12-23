@@ -14,7 +14,7 @@ empresas: [Pornhub, Ethical Capital Partners]
 resumo:
   - "Em 2023, os donos da MindGeek, hoje Aylo, venderam a empresa por cerca de US$ 400 milhões à Ethical Capital Partners."
   - "A compradora deu uma entrada e pagou o resto com financiamento dos próprios vendedores, sem juros, dando a empresa como garantia."
-  - "No fim do ano passado, ainda faltavam cerca de US$ 420 milhões a receber; a última parcela vence em março de 2027."
+  - "Até setembro de 2025, a compradora tinha pago só cerca de US$ 50 milhões, segundo um juiz americano; a última parcela vence em março de 2027."
 na_pratica: "Antes de aceitar vender parcelado, pergunte o que acontece se o comprador parar de pagar. Garantia real, multa por atraso e direito de retomar a empresa protegem o vendedor, mas retomar um negócio que piorou nas mãos de outro raramente é uma vitória. Quanto maior a parte do preço que fica para depois, mais o vendedor continua sendo sócio do risco."
 autor: Leonardo Brasil
 imagem: /static/img/drops/2026-12-22-rei-do-porno-pornhub.jpg
@@ -28,7 +28,9 @@ Em 2023, a Ethical Capital Partners, gestora de private equity fundada por advog
 
 Para garantir o pagamento, a compradora deu como garantia as ações que comprou e as empresas usadas na operação. A última parcela vence em março de 2027. Se não for paga, os vendedores podem executar a garantia e retomar a empresa. Eles também podem contestar vendas de ativos feitas abaixo do valor de mercado, e qualquer atraso gera juros de 10% ao ano.
 
-Segundo a Forbes, a holding de Bergmair em Luxemburgo ainda tinha cerca de US$ 420 milhões a receber no fim do ano passado. Em setembro de 2025, um juiz federal americano afirmou que a compradora tinha pago cerca de US$ 50 milhões até então.
+Em setembro de 2025, um juiz federal americano afirmou que a compradora tinha pago só cerca de US$ 50 milhões até então.
+
+Há um número que não fecha com o preço da venda. Segundo a Forbes, no fim de 2023 a holding de Bergmair em Luxemburgo tinha cerca de US$ 420 milhões a receber, mais do que os US$ 400 milhões do negócio inteiro. A reportagem não explica a diferença nem detalha o que entra nesse valor.
 
 ## Uma empresa que encolheu
 
