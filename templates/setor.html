@@ -13,6 +13,7 @@
   <div class="pf-stat"><b>{{ s.mediana }}</b><span>Mediana por captação ({{ s.n_valor }} com valor)</span></div>
 </div>
 {% if s.rz.ma or s.rz.ipo or s.rz.fundo %}<p class="pf-note" style="margin:0 0 26px">Fora do total captado: {% set partes = [] %}{% if s.rz.ma %}{% set _ = partes.append("aquisições somando " ~ s.rz_fmt.ma) %}{% endif %}{% if s.rz.ipo %}{% set _ = partes.append("IPOs somando " ~ s.rz_fmt.ipo) %}{% endif %}{% if s.rz.fundo %}{% set _ = partes.append("fundos captados por gestoras somando " ~ s.rz_fmt.fundo) %}{% endif %}{{ partes | join("; ") }}. <a href="/metodologia/#valores">Como contamos</a>.</p>{% endif %}
+{% if s.abertura %}<section class="pf-sec"><p class="pf-p" style="font-size:1.05rem;line-height:1.7">{{ s.abertura }}</p></section>{% endif %}
 {% if s.maiores %}<section class="pf-sec"><h2>Maiores captações</h2><ul class="pf-tl">
 {% for r in s.maiores %}<li><div class="d">{{ r.data[8:10] }}/{{ r.data[5:7] }}/{{ r.data[:4] }}{% if r.pais %} · {{ r.pais }}{% endif %}{% if r.nat != "equity" %} · {{ r.nat_rotulo }}{% endif %}{% if r.linha %} · linha de crédito{% endif %}{% if r.est %} · valor estimado{% endif %}</div>
 <div class="t">{% set h = emp_href.get(r.empresa | lower) %}{% if h %}<a href="{{ h }}" style="color:inherit">{{ r.empresa }}</a>{% else %}{{ r.empresa }}{% endif %} <em>{{ r.valor }}</em></div></li>{% endfor %}

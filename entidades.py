@@ -6,6 +6,8 @@ import json, re, statistics
 from pathlib import Path
 
 import metodologia
+
+ROOT = Path(__file__).resolve().parent
 from collections import Counter, defaultdict
 
 # Setores da base agrupados em páginas (a base usa nomes livres; aqui eles viram poucos grupos estáveis)
@@ -119,9 +121,20 @@ def gerar(emp, setores, perfis, drops, render, write):
         if g:
             por_setor_drop[g].append(d)
 
+    # Fichas pesquisadas (content/empresas-perfis.json): só fatos com fonte nas nossas matérias
+    fp = ROOT / "content" / "empresas-perfis.json"
+    fichas = json.loads(fp.read_text(encoding="utf-8")) if fp.exists() else {"perfis": {}}
+    por_arquivo = {d["file"].removesuffix(".md"): d for d in drops}
+    fichas_l = {k.lower(): v for k, v in fichas["perfis"].items()}
+
     urls = []
     for e in emp.values():
         rs = e["rodadas"]
+        f = fichas_l.get(e["nome"].lower())
+        if f:
+            mats = [por_arquivo[m] for m in f.get("materias", []) if m in por_arquivo]
+            e["ficha"] = {**f, "fontes": [{"titulo": m["titulo"], "href": m["href"], "orig": m.get("link_fonte") or "", "veiculo": m.get("fonte") or ""} for m in mats],
+                          "atualizado": _br(fichas.get("_atualizado_em", ""))}
         internas = {r["link"] for r in rs if not r.get("ext")}
         noticias = list({d["href"]: d for d in cita.get(e["nome"].lower(), []) + [d for d in drops if d["href"] in internas]}.values())
         noticias.sort(key=lambda d: d["dt"], reverse=True)
@@ -165,6 +178,24 @@ def gerar(emp, setores, perfis, drops, render, write):
             noticias=por_setor_drop.get(g, [])[:8],
             empresas=sorted(s.get("empresas", []), key=lambda x: x["nome"].lower()),
         )
+        # Abertura em texto, montada só com os números da base (sem adjetivos nem previsões)
+        br_rs = [r for r in rs if r.get("pais") == "Brasil" and r["cap"]]
+        br_tot = sum(r["cap"] for r in br_rs)
+        frases = [f"De {s['desde']} a {s['ate']}, o StartupDrops registrou {s['n']} operações de {g if g == 'RH' else g.lower()}, "
+                  f"{s['br']} delas no Brasil."]
+        if vals:
+            frases.append(f"As captações com valor divulgado ({len(vals)}) somam {s['total']}, com mediana de {s['mediana']} por operação.")
+        if br_rs:
+            frases.append(f"No Brasil, foram {len(br_rs)} captações com valor, somando {_fmt_usd(br_tot)}.")
+        if s["maiores"]:
+            m = s["maiores"][0]
+            frases.append(f"A maior foi a da {m['empresa']}{' (' + m['pais'] + ')' if m.get('pais') else ''}: {m['valor']}.")
+        if s["top_inv"][:3]:
+            nomes_i = [i["nome"] for i in s["top_inv"][:3]]
+            frases.append("Os investidores que mais aparecem são " + (", ".join(nomes_i[:-1]) + " e " + nomes_i[-1] if len(nomes_i) > 1 else nomes_i[0]) + ".")
+        if rz["ma"] or rz["ipo"]:
+            frases.append("Aquisições e IPOs aparecem na lista, mas ficam fora do total captado.")
+        s["abertura"] = " ".join(frases)
         s["desc"] = (f"{s['n']} rodadas e operações de {g} na base do StartupDrops, {s['br']} no Brasil: "
                      f"quem captou, quanto, os investidores mais ativos e as notícias do setor.")
         write(s["href"], render("setor.html", active="relatorios", title=f"{g}: rodadas, startups e investidores do setor", s=s))
