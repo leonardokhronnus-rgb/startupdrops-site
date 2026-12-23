@@ -218,7 +218,22 @@
     "Redpoint": {
       "tipo": "VC",
       "pais": "EUA",
-      "dominio": "redpoint.com"
+      "dominio": "redpoint.com",
+      "titulo_seo": "Redpoint Ventures: tese, fundos e rodadas recentes",
+      "descricao_seo": "Redpoint Ventures, gestora do Vale do Silício que investe da seed ao growth: US$ 8 bilhões sob gestão, fundos atuais e rodadas recentes como Irregular e Fractile.",
+      "site": "https://www.redpoint.com/",
+      "estagios": "Seed a growth, com um fundo early (seed a série B) e um fundo early-growth (série B em diante)",
+      "setores": "Software, infraestrutura de nuvem, ferramentas para desenvolvedores e IA",
+      "ticket": "De US$ 2 milhões a US$ 15 milhões no fundo early, segundo a gestora em 2022",
+      "tese": "Gestora de venture capital fundada em 1999 no Vale do Silício, com investimentos como Netflix, Stripe, Twilio e HashiCorp. Investe da primeira rodada ao growth e trata IA como foco de todos os fundos. Não confundir com a Redpoint eventures, gestora brasileira criada em 2012 em parceria com a Redpoint e a e.ventures, que investiu em cerca de 50 startups com dois fundos e decidiu não captar um terceiro.",
+      "tamanho_fundo": "Redpoint Ventures X (early): US$ 650 milhões (2025); quinto fundo early-growth: US$ 740 milhões (2024)",
+      "capital_gestao": "US$ 8 bilhões em 15 fundos, segundo a gestora",
+      "fontes": [
+        "https://www.redpoint.com",
+        "https://techcrunch.com/2025/05/15/redpoint-raises-650m-3-years-after-its-last-big-early-stage-fund",
+        "https://techcrunch.com/2022/08/01/techs-riskiest-founders-are-getting-a-650-million-bet-from-redpoint-ventures",
+        "https://neofeed.com.br/startups/sem-terceiro-fundo-socios-da-redpoint-eventures-seguem-caminhos-separados/"
+      ]
     },
     "BNDES": {
       "tipo": "Fomento",
@@ -297,7 +312,20 @@
     "General Catalyst": {
       "tipo": "VC",
       "pais": "EUA",
-      "site": "https://www.generalcatalyst.com/"
+      "site": "https://www.generalcatalyst.com/",
+      "titulo_seo": "General Catalyst no Brasil: investidas, tese e rodadas",
+      "descricao_seo": "General Catalyst no Brasil: Genial Care e Tractian, a tese em IA, saúde e fintech, mais de US$ 43 bilhões sob gestão e as rodadas recentes do fundo.",
+      "estagios": "Seed a growth, além de financiamento sem participação pelo Customer Value Fund",
+      "setores": "IA aplicada, saúde, defesa, indústria, energia e fintech",
+      "tese": "Fundada em 2000 em Cambridge, nos EUA, e comandada por Hemant Taneja, investe da seed ao growth e também cria empresas. Mantém o Customer Value Fund, que financia gastos com aquisição de clientes sem pedir participação. No Brasil, liderou a série A de US$ 10 milhões da Genial Care em 2023, seu primeiro investimento em healthtech no país, e voltou a liderar a série B da startup em 2026; também está na série D da Tractian.",
+      "tamanho_fundo": "US$ 8 bilhões captados em 2024, a maior captação da gestora",
+      "capital_gestao": "Mais de US$ 43 bilhões (set/2025)",
+      "fontes": [
+        "https://www.generalcatalyst.com",
+        "https://techcrunch.com/2024/10/24/general-catalyst-raises-8b-in-fresh-funds-to-back-startups-globally",
+        "https://startups.com.br/negocios/genial-care-levanta-us-10-milhoes-com-a-general-catalyst/",
+        "https://startups.com.br/negocios/tres-anos-depois-general-catalyst-investe-de-novo-na-genial-care/"
+      ]
     },
     "Headline": {
       "tipo": "VC",
@@ -317,7 +345,19 @@
     "Andreessen Horowitz": {
       "tipo": "VC",
       "pais": "EUA",
-      "site": "https://a16z.com/"
+      "site": "https://a16z.com/",
+      "titulo_seo": "Andreessen Horowitz (a16z): investidas no Brasil e rodadas",
+      "descricao_seo": "Andreessen Horowitz (a16z) no Brasil: Loft, Inventa, NG.Cash, Tako e Segura, mais de US$ 90 bilhões sob gestão e as rodadas recentes da gestora.",
+      "estagios": "Seed a growth",
+      "setores": "IA, cripto, fintech, defesa e indústria (American Dynamism), saúde e consumo",
+      "tese": "Fundada em 2009 por Marc Andreessen e Ben Horowitz, com investimentos como Facebook, Airbnb e Coinbase. O primeiro cheque no Brasil foi na Loft, em 2020, seguido da série A de R$ 115 milhões da Inventa em 2022, coliderada com a Monashees. Desde então entrou em NG.Cash, Tako, Segura (seed de R$ 45 milhões, com a Kaszek) e Telepatia AI.",
+      "tamanho_fundo": "Mais de US$ 15 bilhões captados em janeiro de 2026, em cinco fundos; o fundo de growth chegou a US$ 8,5 bilhões",
+      "capital_gestao": "Mais de US$ 90 bilhões (jan/2026)",
+      "fontes": [
+        "https://techcrunch.com/2026/01/09/the-venture-firm-that-ate-silicon-valley",
+        "https://www.infomoney.com.br/?p=1767668",
+        "https://www.bloomberglinea.com.br/startups/segura-atrai-andreessen-horowitz-e-kaszek-em-rodada-seed-de-r-45-milhoes/"
+      ]
     },
     "GV": {
       "tipo": "CVC",
@@ -327,7 +367,18 @@
     "Khosla Ventures": {
       "tipo": "VC",
       "pais": "EUA",
-      "site": "https://www.khoslaventures.com/"
+      "site": "https://www.khoslaventures.com/",
+      "titulo_seo": "Khosla Ventures: tese, investimento no Brasil e rodadas",
+      "descricao_seo": "Khosla Ventures, gestora de Vinod Khosla e primeira investidora institucional da OpenAI: a tese, o primeiro investimento no Brasil (Comp) e as rodadas recentes.",
+      "estagios": "Seed a growth, com fundo de oportunidade para rodadas maiores",
+      "setores": "IA, saúde, energia e clima, fintech, robótica e software",
+      "tese": "Criada em 2004 por Vinod Khosla, cofundador da Sun Microsystems, a gestora aposta em projetos ousados e de estágio inicial e foi a primeira investidora institucional da OpenAI. O primeiro investimento no Brasil veio em fevereiro de 2026: a série A de R$ 100 milhões da Comp, startup de RH com IA, liderada por Keith Rabois, com Kaszek e Canary na rodada.",
+      "capital_gestao": "Mais de US$ 15 bilhões",
+      "fontes": [
+        "https://braziljournal.com/comp-levanta-r-100-milhoes-para-fazer-do-rh-uma-experiencia-magica/",
+        "https://techcrunch.com/2026/02/25/khoslas-keith-rabois-backs-comp-which-wants-to-bolster-hr-teams-with-ai/",
+        "https://www.baguete.com.br/noticias/comp-levanta-r-100-milhoes"
+      ]
     },
     "Kleiner Perkins": {
       "tipo": "VC",
@@ -725,7 +776,17 @@
     "Sequoia Capital": {
       "pais": "EUA",
       "tipo": "VC",
-      "site": "https://www.sequoiacap.com"
+      "site": "https://www.sequoiacap.com",
+      "titulo_seo": "Sequoia Capital no Brasil: Nubank, Enter e rodadas",
+      "descricao_seo": "Sequoia Capital no Brasil: do primeiro cheque no Nubank à Enter, de IA jurídica, mais a tese da gestora e as rodadas recentes de que participou.",
+      "estagios": "Seed a growth",
+      "setores": "Software, IA, fintech e consumo",
+      "tese": "Uma das gestoras mais antigas do Vale do Silício, com investimentos como Stripe, Airbnb, DoorDash e PayPal. No Brasil, contratou David Vélez para avaliar a abertura de um escritório e acabou financiando a empresa que ele fundou: liderou em 2014 a primeira rodada do Nubank, de US$ 14,3 milhões, seu primeiro investimento no país. Mais de dez anos depois voltou ao Brasil com a Enter, de IA jurídica, que chegou a valuation de US$ 1,2 bilhão em 2026, e diz querer novos negócios no país.",
+      "fontes": [
+        "https://techcrunch.com/2014/09/25/finance-startup-nubank-nabs-14-3m-in-sequoias-first-brazil-investment",
+        "https://www.sequoiacap.com/?p=733",
+        "https://www.bloomberglinea.com.br/startups/queremos-novos-negocios-no-brasil-diz-sequoia-apos-primeiro-aporte-em-12-anos/"
+      ]
     },
     "Seeders Ventures": {
       "pais": "Brasil",
@@ -1568,8 +1629,19 @@
       "pais": "EUA"
     },
     "General Atlantic": {
-      "tipo": "PE",
-      "pais": "EUA"
+      "tipo": "Growth equity",
+      "pais": "EUA",
+      "site": "https://www.generalatlantic.com/",
+      "titulo_seo": "General Atlantic no Brasil: investidas, tese e rodadas",
+      "descricao_seo": "A General Atlantic no Brasil: escritório em São Paulo, 14 investidas (Hotmart, QuintoAndar, Neon, QI Tech) e plano de investir mais de US$ 500 milhões em 2026.",
+      "estagios": "Growth: empresas já em escala, com aportes minoritários e, às vezes, compra de controle",
+      "setores": "Serviços financeiros, tecnologia, saúde e consumo",
+      "tese": "Gestora americana de growth equity que fez seus primeiros investimentos na América Latina no começo dos anos 2000 e tem escritório em São Paulo, liderado por Rodrigo Catunda e Luiz Ribeiro. O portfólio brasileiro tem 14 empresas, entre elas Hotmart, Unico, Neon, QuintoAndar, XP e Pague Menos; em 2025 entrou na Starian, spin-off da Softplan, e voltou a aportar em Wellhub, QI Tech e LiveMode, da CazéTV. Investiu cerca de US$ 450 milhões por ano no país nos últimos três anos e planeja passar de US$ 500 milhões em 2026.",
+      "fontes": [
+        "https://www.bloomberglinea.com.br/startups/e-um-dos-melhores-momentos-para-investir-em-anos-diz-head-da-general-atlantic-no-pais/",
+        "https://www.generalatlantic.com/team/?loc=34",
+        "https://generalatlantic.com/our-story/"
+      ]
     },
     "OutField": {
       "tipo": "VC",
