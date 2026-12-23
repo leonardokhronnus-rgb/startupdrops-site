@@ -5,6 +5,23 @@
 <section class="intro compact"><div class="wrap"><div><div class="eyebrow">RELATÓRIOS</div><h1>Empresas<em>.</em></h1></div><p class="intro-desc">{{ empresas | length }} empresas com rodadas, investidores e notícias no StartupDrops.</p></div></section>
 {% endblock %}
 {% block main %}
-{% for letra, grupo in empresas | groupby("inicial") %}<section class="pf-sec"><h2>{{ letra }}</h2><div class="em-grid">{% for e in grupo %}<a class="em-card" href="{{ e.href }}"><span class="av lg"><i>{{ e.ini }}</i>{% if e.logo %}<img src="{{ e.logo }}" alt="Logo {{ e.nome }}" width="128" height="128" loading="lazy" onerror="this.remove()">{% endif %}</span><div><b>{{ e.nome }}</b><small>{{ e.setor_pag.nome if e.setor_pag else e.setor }}{% if e.total != "—" %} · {{ e.total }}{% endif %}</small></div></a>{% endfor %}</div></section>{% endfor %}
+<div class="rl-filters rk-filters">
+  <input id="eBusca" type="search" placeholder="Buscar empresa" aria-label="Buscar empresa" class="em-busca">
+  <select id="eSet" aria-label="Setor"><option value="">Todos os setores</option>{% for st, g in empresas | groupby("setor_filtro") %}{% if st %}<option value="{{ st }}">{{ st }} ({{ g | length }})</option>{% endif %}{% endfor %}</select>
+  <div class="rk-orig"><button type="button" data-o="" class="on">Todas</button><button type="button" data-o="br">Só brasileiras</button></div>
+  <span class="count" id="eCount">{{ empresas | length }} empresas</span>
+</div>
+<p class="pf-p" id="eVazio" hidden>Nenhuma empresa com esses filtros.</p>
+{% for letra, grupo in empresas | groupby("inicial") %}<section class="pf-sec"><h2>{{ letra }}</h2><div class="em-grid">{% for e in grupo %}<a class="em-card" href="{{ e.href }}" data-s="{{ e.setor_filtro }}" data-br="{{ 1 if e.pais == 'Brasil' else 0 }}"><span class="av lg"><i>{{ e.ini }}</i>{% if e.logo %}<img src="{{ e.logo }}" alt="Logo {{ e.nome }}" width="128" height="128" loading="lazy" onerror="this.remove()">{% endif %}</span><div><b>{{ e.nome }}</b><small>{{ e.setor_pag.nome if e.setor_pag else e.setor }}{% if e.total != "—" %} · {{ e.total }}{% endif %}</small></div></a>{% endfor %}</div></section>{% endfor %}
 <div class="pf-cta"><div><b>Prefere ver por mercado?</b><p>Volume, mediana e investidores mais ativos de cada setor.</p></div><a href="/setores/">VER SETORES</a></div>
 {% endblock %}
+{% block scripts %}<style>.em-card[hidden],.pf-sec[hidden]{display:none}.em-busca{border:1px solid var(--border);background:#fff;border-radius:8px;padding:9px 12px;font:inherit;font-size:14px;color:var(--navy);min-width:220px}</style>
+<script>(function(){var $=function(i){return document.getElementById(i)},o='',cards=[].slice.call(document.querySelectorAll('.em-card')),secs=[].slice.call(document.querySelectorAll('.pf-sec'));
+function norm(t){return t.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,'')}
+cards.forEach(function(c){c._n=norm(c.querySelector('b').textContent)});
+function f(){var s=$('eSet').value,q=norm($('eBusca').value.trim()),n=0;
+cards.forEach(function(c){var ok=(!s||c.getAttribute('data-s')===s)&&(!o||c.getAttribute('data-br')==='1')&&(!q||c._n.indexOf(q)>-1);c.hidden=!ok;if(ok)n++});
+secs.forEach(function(x){if(x.querySelector('.em-card'))x.hidden=!x.querySelector('.em-card:not([hidden])')});
+$('eCount').textContent=n+(n===1?' empresa':' empresas');$('eVazio').hidden=n>0}
+$('eSet').addEventListener('change',f);$('eBusca').addEventListener('input',f);
+[].forEach.call(document.querySelectorAll('.rk-orig button'),function(b){b.addEventListener('click',function(){o=this.getAttribute('data-o');[].forEach.call(document.querySelectorAll('.rk-orig button'),function(x){x.classList.toggle('on',x===b)});f()})})})();</script>{% endblock %}

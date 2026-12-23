@@ -1,5 +1,5 @@
 {% extends "base.html" %}
-{% block desc %}Calculadora de valuation por múltiplo de receita: escolha o setor, informe a receita anual e veja uma estimativa indicativa do valor da empresa.{% endblock %}
+{% block desc %}Calculadora de valuation por múltiplo de receita: escolha o setor, informe a receita anual e veja uma faixa indicativa do valor da empresa.{% endblock %}
 {% block og %}<link rel="stylesheet" href="/static/perfis.css?v={{ pf_css_v }}">{% include "_calc_css.html" %}{% endblock %}
 {% block intro %}<section class="intro compact"><div class="wrap"><div><div class="eyebrow"><a href="/data/" style="color:inherit;text-decoration:none">STARTUPDROPS DATA</a> · <a href="/data/ferramentas/" style="color:inherit;text-decoration:none">FERRAMENTAS</a></div><h1>Calculadora de <em>valuation.</em></h1></div><p class="intro-desc">Uma estimativa indicativa do valor da empresa pelo múltiplo de receita do setor.</p></div></section>{% endblock %}
 {% block main %}
@@ -12,7 +12,7 @@
   <label class="cv-f"><span>Dívidas e demais passivos (opcional)</span><div class="cv-in"><i>R$</i><input id="cvDiv" inputmode="numeric" autocomplete="off" placeholder="0"></div><small>Empréstimos, financiamentos, impostos parcelados e outras obrigações.</small></label>
  </form>
  <div class="cv-card cv-res" aria-live="polite">
-  <h2>Valor estimado</h2>
+  <h2>Faixa de valor estimada</h2>
   <p class="cv-vazio" id="cvVazio">Escolha o setor e informe a receita para ver a estimativa.</p>
   <div id="cvOut" hidden>
    <p class="cv-val" id="cvVal"></p>
@@ -27,7 +27,7 @@
 </div>
 <div class="cv-cta"><div><b>Quer um valuation completo?</b><p>A StartupHero entrega o laudo da sua empresa com a média ponderada de até 4 métodos, incluindo fluxo de caixa descontado.</p></div><a class="cv-btn" href="https://startuphero.com.br/servico-valuation/?utm_source=startupdrops&utm_medium=calculadora&utm_campaign=valuation" target="_blank" rel="noopener" data-umami-event="calc-valuation-startuphero">FALE COM A STARTUPHERO</a></div>
 <section class="pf-sec"><h2>Como a conta é feita</h2>
-<p class="pf-p">A calculadora multiplica a receita bruta anual pelo múltiplo de receita do setor e, se você informar, soma o caixa e subtrai as dívidas. A faixa mostrada é de 20% para baixo e para cima do valor central, porque o múltiplo é uma média do setor e cada empresa fica acima ou abaixo dela.</p>
+<p class="pf-p">A calculadora multiplica a receita bruta anual pelo múltiplo de receita do setor e, se você informar, soma o caixa e subtrai as dívidas. O resultado é uma faixa, de 20% para baixo e para cima do valor calculado, porque o múltiplo é uma média do setor e cada empresa fica acima ou abaixo dela.</p>
 <p class="pf-p">Os múltiplos são os da <a href="{{ mult.url }}" target="_blank" rel="noopener">tabela da StartupHero</a>, atualizada em {{ mult.atualizado }}. Segundo a StartupHero, eles ponderam dados de empresas abertas do Brasil e dos Estados Unidos e de transações privadas, para chegar a uma média de pequenas e médias empresas no Brasil.</p>
 <p class="pf-p"><b>Limites.</b> O múltiplo de receita não olha margem, crescimento, geração de caixa nem risco. Serve como primeira referência, não como laudo, e não substitui uma avaliação profissional em venda, captação ou saída de sócio.</p>
 <p class="pf-note">Transparência: a StartupHero é empresa de Leonardo Brasil, editor do StartupDrops. Os valores digitados ficam só no seu navegador; nada é enviado ou guardado.</p></section>
@@ -37,7 +37,7 @@ function num(i){var v=$(i).value.replace(/\D/g,'');return v?parseInt(v,10):0}
 function brl(v){var s=v<0?'-':'';v=Math.abs(v);if(v>=1e9)return s+'R$ '+(v/1e9).toFixed(2).replace('.',',')+' bi';if(v>=1e6)return s+'R$ '+(v/1e6).toFixed(2).replace('.',',')+' mi';return s+'R$ '+Math.round(v).toLocaleString('pt-BR')}
 function calc(){var m=parseFloat($('cvSetor').value),r=num('cvRec');if(!m||!r){$('cvOut').hidden=true;$('cvVazio').hidden=false;return}
 var ev=r*m,liq=num('cvCx')-num('cvDiv'),v=ev+liq;$('cvVazio').hidden=true;$('cvOut').hidden=false;
-$('cvVal').textContent=v>0?brl(v):'R$ 0';$('cvFx').textContent=v>0?'Faixa indicativa: '+brl(v*0.8)+' a '+brl(v*1.2):'As dívidas informadas superam o valor estimado pelo múltiplo.';
+$('cvVal').textContent=v>0?brl(v*0.8)+' a '+brl(v*1.2):'R$ 0';$('cvFx').textContent=v>0?'Faixa indicativa, 20% abaixo e acima do valor pelo múltiplo do setor.':'As dívidas informadas superam o valor estimado pelo múltiplo.';
 $('cRec').textContent=brl(r);$('cEv').textContent=brl(ev);$('cLiqL').hidden=!liq;$('cLiq').textContent=(liq>0?'+ ':'')+brl(liq)}
 ids.forEach(function(i){$(i).addEventListener('input',function(){var v=this.value.replace(/\D/g,'');this.value=v?parseInt(v,10).toLocaleString('pt-BR'):'';calc()})});
 $('cvSetor').addEventListener('change',calc)})();</script>{% endblock %}

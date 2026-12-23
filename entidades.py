@@ -210,5 +210,6 @@ def gerar(emp, setores, perfis, drops, render, write):
     lista_emp = sorted([e for e in emp.values() if not e["noindex"]], key=lambda e: e["nome"].lower())
     for x in lista_emp:
         x["inicial"] = x["nome"][0].upper() if x["nome"][0].isalpha() else "0-9"
+        x["setor_filtro"] = (x["setor_pag"]["nome"] if x.get("setor_pag") else x.get("setor")) or ""
     write("/empresas/", render("empresas.html", active="relatorios", title="Empresas: rodadas e investidores de cada startup", empresas=lista_emp))
     return ["/setores/", "/empresas/"] + urls
