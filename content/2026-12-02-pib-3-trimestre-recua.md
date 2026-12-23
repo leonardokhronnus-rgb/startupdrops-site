@@ -6,8 +6,8 @@ data: 2026-12-02 09:15
 setor: Economia
 pais: Brasil
 simbolo: "-0,4%"
-fonte: IBGE, via InfoMoney e Money Times
-link_fonte: https://www.infomoney.com.br/economia/pib-brasil-terceiro-trimestre-2026-ibge/
+fonte: "IBGE (Contas Nacionais Trimestrais)"
+link_fonte: "https://agenciadenoticias.ibge.gov.br/agencia-sala-de-imprensa/2013-agencia-de-noticias/releases/48823-pib-varia-0-4-no-terceiro-trimestre-de-2026"
 empresas: [IBGE]
 na_pratica: "Quando o investimento das empresas cai, os orçamentos de compra encolhem e os ciclos de venda B2B ficam mais longos. Se você vende para outras empresas, este é o momento de rever as previsões de 2027, alongar o caixa e mostrar ao cliente o retorno da sua solução em meses, não em anos."
 imagem: /static/img/drops/2026-12-02-pib-3-trimestre-recua.jpg

@@ -6,8 +6,7 @@ data: 2026-12-02 11:00
 setor: Fintech
 pais: América Latina
 simbolo: "US$ 6,4 bi"
-fonte: Startups
-link_fonte: https://startups.com.br/pesquisas/divida-supera-equity-e-pagamentos-na-america-latina-captam-us-64b/
+fonte: "LatAm Payments Report 2026, da SaaSholic e do Torq"
 empresas: [SaaSholic, Torq, Evertec, CloudWalk, Asaas, Itaú BBA, Bradesco BBI, Clip]
 na_pratica: "Se a sua empresa gera recebíveis, você talvez não precise vender participação para crescer. Um FIDC permite captar usando a carteira de crédito como garantia, sem diluir os sócios. O caminho é ter dados limpos de inadimplência e histórico da carteira, porque é isso que o banco estruturador vai analisar."
 imagem: /static/img/drops/2026-12-02-pagamentos-divida-supera-equity.jpg

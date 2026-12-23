@@ -7,8 +7,7 @@ setor: M&A
 pais: Brasil
 simbolo: "R$ 219 bi"
 valor: "não divulgado"
-fonte: Finsiders Brasil
-link_fonte: https://finsidersbrasil.com.br/giro-noticias/qi-tech-compra-finaxis-amplia-negocios-em-fundos-e-espera-aval-do-bc-para-z1/
+fonte: "QI Tech (anúncio da compra)"
 empresas: [QI Tech, Finaxis, Z1, Singulare, Zaig, Builders Bank, Autobanking]
 na_pratica: "A QI Tech cresce comprando o que levaria anos para construir: licenças, carteiras e equipes prontas. Repare que a Finaxis vai continuar operando de forma independente. Quando o ativo comprado é a relação com clientes, integrar rápido demais pode destruir justamente o que se pagou para ter."
 imagem: /static/img/drops/2026-12-03-qi-tech-compra-finaxis.jpg

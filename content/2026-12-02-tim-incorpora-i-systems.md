@@ -7,8 +7,7 @@ setor: M&A
 pais: Brasil
 simbolo: "R$ 947 mi"
 valor: "R$ 947 milhões"
-fonte: TV Sim Brasil
-link_fonte: https://tvsimbrasil.com.br/brasil/negocios/noticia/2026/12/01/tim-incorpora-i-systems-unifica-fibra-optica
+fonte: "TIM (fato relevante à CVM)"
 empresas: [TIM, I-Systems, Vértis Torres, IHS Brasil, Vivo, Fibrasil]
 na_pratica: "Joint venture é ótima para dividir o investimento no começo e ruim quando o ativo vira estratégico, porque toda decisão passa a depender do sócio. Se você está montando uma sociedade em um ativo central do seu negócio, deixe escrito desde o início como cada lado pode comprar a parte do outro, e a que preço."
 imagem: /static/img/drops/2026-12-02-tim-incorpora-i-systems.jpg

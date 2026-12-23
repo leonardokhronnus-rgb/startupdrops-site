@@ -7,8 +7,7 @@ setor: Venture capital
 pais: Brasil
 simbolo: "Fundo"
 valor: "R$ 400 mi"
-fonte: Régia Capital, BB Asset e Ore Investments, via Capital Aberto, Bloomberg Línea e Canal Rural
-link_fonte: https://capitalaberto.com.br/economia-e-financas/2026/12/fundo-de-minerais-criticos-levanta-r-400-mi-no-1-closing
+fonte: "Régia Capital, BB Asset e Ore Investments (anúncio do fundo)"
 empresas: [Régia Capital, BB Asset, Ore Investments, JGP, BNDES, Vale, Banco do Nordeste]
 na_pratica: "Se a sua startup atua em mineração, materiais para baterias, reciclagem de metais ou tecnologia para exploração mineral, há um novo comprador de risco no mercado, com instrumentos flexíveis: participação, crédito estruturado e debêntures conversíveis. Os gestores falam em projetos de exploração na casa de dezenas de milhões de reais, então o fundo tende a olhar empresas com ativo mineral ou tecnologia já validada, não ideias no papel."
 imagem: /static/img/drops/2026-12-09-fundo-minerais-criticos-400-milhoes.jpg

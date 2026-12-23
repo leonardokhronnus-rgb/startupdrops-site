@@ -7,8 +7,8 @@ setor: Saúde
 pais: Brasil
 simbolo: "650"
 valor: "não divulgado"
-fonte: Saúde Digital News
-link_fonte: https://saudedigitalnews.com.br/02/12/2026/air-liquide-conclui-a-aquisicao-da-lumiar/
+fonte: "Air Liquide e gasworld"
+link_fonte: "https://www.gasworld.com/story/air-liquide-completes-buyout-of-lumiar-healthcare/2264951.article/"
 empresas: [Air Liquide, Lumiar Healthcare]
 na_pratica: "Empresas familiares de médio porte em setores com demanda crescente, como saúde para idosos, estão no radar de multinacionais que querem crescer comprando operação pronta. Para o dono, o que mais valoriza o negócio nessa conversa é ter contratos, equipe técnica e processos que funcionem sem depender da família no dia a dia."
 imagem: /static/img/drops/2026-12-03-air-liquide-conclui-lumiar.jpg

@@ -7,8 +7,7 @@ setor: M&A
 pais: Brasil
 simbolo: "R$ 1,5 bi"
 valor: "não divulgado"
-fonte: Jornal Empresas & Negócios
-link_fonte: https://jornalempresasenegocios.com.br/outras-colunas/news-ti/newsti-03-12-2026/
+fonte: "nstech (anúncio da compra)"
 empresas: [nstech, LogShare]
 na_pratica: "Startups que resolvem um pedaço do problema de um setor dominado por uma plataforma grande têm um comprador natural. Se esse é o seu caso, construa desde cedo a integração com essa plataforma e acompanhe o que ela está montando, porque o consolidador compra o que encaixa rápido no que ele já tem."
 imagem: /static/img/drops/2026-12-03-nstech-compra-logshare.jpg

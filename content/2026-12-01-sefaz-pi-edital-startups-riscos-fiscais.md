@@ -7,8 +7,7 @@ setor: Editais
 pais: Brasil
 simbolo: "R$ 200 mil"
 valor: "R$ 200 mil"
-fonte: Portal Contábeis
-link_fonte: https://www.contabeis.com.br/noticias/81206/sefaz-pi-abre-edital-para-startups-com-investimento-de-ate-r-200-mil/
+fonte: "Secretaria da Fazenda do Piauí (edital)"
 empresas: [Sefaz-PI, Sebrae-PI]
 na_pratica: "Contrato de teste com governo é uma das portas mais subestimadas para startup B2G. O valor é pequeno, mas o prêmio está no passo seguinte: se a solução for validada, pode virar contrato de fornecimento sem uma licitação tradicional do zero, e o caso vira referência para vender a outros estados. Se você tem uma solução de dados, risco ou finanças, vale ler o edital no portal da Sefaz-PI e se inscrever até 23/12."
 imagem: /static/img/drops/2026-12-01-sefaz-pi-edital-startups-riscos-fiscais.jpg

@@ -6,8 +6,7 @@ data: 2026-12-01 10:15
 setor: Bancos
 pais: Brasil
 simbolo: 600
-fonte: Revista Fórum, com dados de sindicatos, Reuters e Febraban
-link_fonte: https://revistaforum.com.br/brasil/setor-bancario-demissoes/
+fonte: "Sindicatos de bancários, Reuters e Febraban"
 empresas: [Itaú Unibanco, Banco Inter, Banco BV, Febraban, Deloitte]
 na_pratica: "O caso do Itaú é o mais didático: a área de atendimento humano a pequenas empresas foi substituída por uma plataforma com IA. Antes de automatizar uma função na sua empresa, decida o que acontece com quem faz o trabalho hoje. O Itaú realocou parte do time para outras áreas. Planejar isso com antecedência custa menos do que demitir e recontratar, e preserva a confiança de quem fica."
 imagem: /static/img/drops/2026-12-01-bancos-demitem-600-funcionarios-ia.jpg

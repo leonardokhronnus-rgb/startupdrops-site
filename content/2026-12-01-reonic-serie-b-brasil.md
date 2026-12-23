@@ -7,14 +7,14 @@ setor: Energia
 pais: Alemanha
 simbolo: "€ 40 mi"
 valor: "€ 40 milhões (cerca de R$ 242 milhões)"
-fonte: Startups e Business Moment
-link_fonte: https://startups.com.br/negocios/rodada-de-investimento/reonic-capta-e-40m-para-ampliar-agentes-de-ia-entre-instaladores-solares/
+fonte: "Reonic, Tech.eu e entrevista de Felipe Godoi ao Startups"
+link_fonte: "https://tech.eu/2026/12/01/ai-operating-system-for-installers-reonic-raises-40m/"
 empresas: [Reonic, Lazard Elaia Capital, Acton Capital, Rabobank, Northzone, Point Nine]
 na_pratica: "Repare em por que um software alemão ganhou mil clientes na região em pouco mais de um ano: ele resolve a operação inteira de uma pequena empresa que hoje vive em planilha, CRM e WhatsApp separados, e foi adaptado às regras locais, como fio B e compensação de créditos. Se você vende software para PME, o espaço está em consolidar a jornada de um setor específico, não em ser mais uma ferramenta solta."
 imagem: /static/img/drops/2026-12-01-reonic-serie-b-brasil.jpg
 credito_imagem: "Foto: Reprodução"
 ---
-A Reonic, startup alemã que desenvolve um software com inteligência artificial para empresas que vendem e instalam sistemas de energia renovável, captou € 40 milhões, cerca de R$ 242 milhões, em uma rodada Série B liderada pela Lazard Elaia Capital, com participação da Acton Capital e do Rabobank. Com aportes anteriores da Northzone e da Point Nine, o total captado desde a fundação, em 2021, chega a € 57 milhões.
+A Reonic, startup alemã que desenvolve um software com inteligência artificial para empresas que vendem e instalam sistemas de energia renovável, captou € 40 milhões, cerca de R$ 242 milhões, em uma rodada Série B liderada pela Lazard Elaia Capital, com participação da Acton Capital e da Rabo Investments, do Rabobank. Com aportes anteriores da Northzone e da Point Nine, o total captado desde a fundação, em 2021, chega a € 57 milhões.
 
 A plataforma reúne em um só lugar a gestão de clientes, as propostas comerciais e o planejamento técnico dos projetos, principalmente de energia solar. Atende desde instaladores com uma ou duas pessoas até empresas com 300 a 400 funcionários. São mais de 4.500 clientes no mundo.
 

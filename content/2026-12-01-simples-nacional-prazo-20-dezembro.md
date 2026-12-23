@@ -6,13 +6,15 @@ data: 2026-12-01 09:00
 setor: Tributário
 pais: Brasil
 simbolo: 20/12
-fonte: Correio da Manhã
-link_fonte: https://www.correiodamanha.com.br/economia/correio-economico/2026/11/332421-opcao-pelo-simples-pode-ser-cancelado-ate-20-de-dezembro.html
+fonte: "Receita Federal"
+link_fonte: "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/setembro/simples-nacional-2027-entenda-os-novos-prazos-e-faca-sua-escolha-com-consciencia-e-tranquilidade"
 empresas: [Sebrae, Comitê Gestor do Simples Nacional]
 na_pratica: "Se você vende para outras empresas, sente com o contador antes do dia 20. No regime regular, o cliente que compra de você consegue aproveitar crédito integral de IBS e CBS, o que pode deixar seu preço mais competitivo, mas a apuração fica mais complexa. No Simples, a guia é única e mais simples. Use o simulador do Sebrae e decida com números, porque depois não dá para voltar atrás em 2027."
 imagem: /static/img/drops/2026-12-01-simples-nacional-prazo-20-dezembro.jpg
 credito_imagem: "Foto: Reprodução"
 ---
+*Atualizado em 23/12: o prazo terminou no domingo, 20 de dezembro, e o cancelamento não está mais disponível.*
+
 Pequenos negócios que querem mudar a forma como vão recolher os novos tributos da reforma tributária em 2027 têm até 20 de dezembro para formalizar a decisão. Quem optou pelo Simples Nacional ou pelo regime regular de IBS e CBS pode cancelar essa opção dentro do prazo, e a mudança passa a valer em 1º de janeiro de 2027.
 
 Segundo as regras do Comitê Gestor do Simples Nacional, depois de feito o cancelamento não pode ser desfeito.

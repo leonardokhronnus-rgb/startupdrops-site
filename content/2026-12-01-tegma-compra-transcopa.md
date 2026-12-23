@@ -7,8 +7,7 @@ setor: M&A
 pais: Brasil
 simbolo: "R$ 99,4 mi"
 valor: "R$ 99,4 milhões"
-fonte: Fato relevante da Tegma à CVM, via Atlas Público
-link_fonte: https://atlaspublico.com.br/cvm/noticias/tegma-conclui-aquisicao-de-70pct-da-transcopa-por-rs-99-4-106165
+fonte: "Tegma (fato relevante à CVM)"
 empresas: [Tegma, Tegma Cargas Especiais, Transcopa, TSS Holding, Cade]
 na_pratica: "Se você está vendendo uma empresa com passivo judicial, espere que o comprador peça escrow. Aqui, mais de um terço do preço ficou retido. A negociação boa é sobre os detalhes: por quanto tempo o dinheiro fica preso, quais processos específicos ele cobre e o que é liberado conforme cada ação é encerrada. Levantar e provisionar o passivo antes de ir a mercado reduz esse valor retido."
 imagem: /static/img/drops/2026-12-01-tegma-compra-transcopa.jpg

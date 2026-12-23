@@ -6,16 +6,16 @@ data: 2026-12-09 09:35
 setor: Tributação
 pais: Brasil
 simbolo: "5%"
-fonte: PL 6.155/2026, via Gazeta do Povo, Estadão Conteúdo, BM&C News, CNN Brasil e Agência Brasil
-link_fonte: https://www.gazetadopovo.com.br/economia/camara-aprova-urgencia-de-projeto-de-ajuste-fiscal-que-taxa-big-techs-e-bancos/
+fonte: "Câmara dos Deputados (PL 6.155/2026) e Agência Brasil"
+link_fonte: "https://www.camara.leg.br/noticias/1328526-camara-conclui-votacao-de-projeto-do-ajuste-fiscal-que-taxa-big-techs-texto-segue-para-sancao"
 empresas: [Câmara dos Deputados, Ministério da Fazenda, Receita Federal, Banco Central]
 na_pratica: "Para a maioria das startups, nada muda no imposto: os limites da Cide-Digital deixam de fora praticamente todo o ecossistema brasileiro. Se você opera marketplace, publicidade digital ou dados e tem um grande parceiro de distribuição, como loja de aplicativos ou rede de anúncios, vale acompanhar se ele vai repassar o novo custo nas taxas. Se você tem uma fintech com licença de instituição de pagamento, sua alíquota de CSLL segue a regra já aprovada em 2025: 12% até o fim de 2027 e 15% a partir de 2028."
 imagem: /static/img/drops/2026-12-09-ajuste-fiscal-csll-cide-digital.jpg
 credito_imagem: "Imagem: StartupDrops"
 ---
-*Atualizado em 10/12, às 9h, com o texto aprovado pela Câmara.*
+*Atualizado em 23/12: depois desta matéria, o Senado mudou pontos do texto, e a Câmara [concluiu a votação](https://www.camara.leg.br/noticias/1328526-camara-conclui-votacao-de-projeto-do-ajuste-fiscal-que-taxa-big-techs-texto-segue-para-sancao) na madrugada de 11/12. O projeto foi para sanção. Veja [como ficou a Cide-Digital](/economia/cide-digital-aprovada-desconto-delivery/).*
 
-A Câmara aprovou na noite de quarta-feira (9), por 361 votos a 122, o projeto de lei que concentra a parte de arrecadação do novo ajuste fiscal do governo. O texto segue agora para o Senado. O PL 6.155/2026 foi apresentado pelo líder do governo, Paulo Pimenta (PT-RS), e aprovado na forma de um substitutivo do relator, Cláudio Cajado (PP-BA), que mudou pontos da proposta original ao longo do dia.
+A Câmara aprovou na noite de quarta-feira (9), por 361 votos a 122, o projeto de lei que concentra a parte de arrecadação do novo ajuste fiscal do governo. Dali, o texto seguiu para o Senado. O PL 6.155/2026 foi apresentado pelo líder do governo, Paulo Pimenta (PT-RS), e aprovado na forma de um substitutivo do relator, Cláudio Cajado (PP-BA), que mudou pontos da proposta original ao longo do dia.
 
 O projeto faz parte do pacote anunciado na segunda (7), que o governo estima em R$ 100,4 bilhões de impacto no resultado de 2027. São R$ 22 bilhões do projeto de lei e R$ 78,4 bilhões de uma proposta de emenda à Constituição que limita o crescimento dos gastos.
 
@@ -29,7 +29,7 @@ O projeto também dá aos bancos uma compensação. Eles poderão escolher, até
 
 ## Quem paga a Cide-Digital
 
-A novidade para o setor de tecnologia é a Cide-Digital, uma contribuição de 5% sobre a receita bruta obtida no Brasil por grandes empresas digitais. Ela só vale para quem cumpriu, no ano anterior, dois limites ao mesmo tempo: receita global de pelo menos € 750 milhões, cerca de R$ 3 bilhões, e receita de pelo menos R$ 100 milhões no Brasil com serviços digitais.
+A novidade para o setor de tecnologia é a Cide-Digital, uma contribuição de 5% sobre a receita bruta obtida no Brasil por grandes empresas digitais. Ela só vale para quem cumpriu, no ano anterior, dois limites ao mesmo tempo: receita global de pelo menos € 750 milhões, cerca de R$ 4,5 bilhões, e receita de pelo menos R$ 100 milhões no Brasil com serviços digitais.
 
 Entram três tipos de serviço: venda e segmentação de publicidade, plataformas que conectam usuários, como marketplaces, lojas de aplicativos e redes sociais, e venda ou licenciamento de dados de usuários no Brasil. Ficam de fora os serviços financeiros e de pagamento regulados pelo Banco Central ou pela CVM, as telecomunicações, a venda direta pelo próprio fornecedor e a publicidade em veículos jornalísticos. A Receita Federal vai administrar a cobrança, e empresas estrangeiras terão de se registrar e nomear um representante no país.
 
@@ -41,4 +41,4 @@ Outra novidade é o Imposto de Renda de 5%, retido na fonte, sobre os rendimento
 
 ## Por que importa?
 
-Os limites da Cide-Digital foram desenhados para as big techs, e quase nenhuma startup brasileira chega perto deles. O efeito indireto, porém, pode chegar a quem depende dessas plataformas: lojas de aplicativos, redes de anúncios e marketplaces podem repassar parte do custo nas taxas que cobram de anunciantes e vendedores. No setor financeiro, o texto aumenta a diferença de imposto entre bancos e fintechs, que vinha diminuindo desde a lei de 2025. O IR sobre LCI e LCA reduz a vantagem desses papéis para o investidor e tende a encarecer o funding de bancos e cooperativas que emprestam ao agro e ao imobiliário. O Senado ainda pode alterar o texto.
+Os limites da Cide-Digital foram desenhados para as big techs, e quase nenhuma startup brasileira chega perto deles. O efeito indireto, porém, pode chegar a quem depende dessas plataformas: lojas de aplicativos, redes de anúncios e marketplaces podem repassar parte do custo nas taxas que cobram de anunciantes e vendedores. No setor financeiro, o texto aumenta a diferença de imposto entre bancos e fintechs, que vinha diminuindo desde a lei de 2025. O IR sobre LCI e LCA reduz a vantagem desses papéis para o investidor e tende a encarecer o funding de bancos e cooperativas que emprestam ao agro e ao imobiliário.

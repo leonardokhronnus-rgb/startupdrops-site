@@ -7,8 +7,8 @@ setor: Saúde
 pais: Chile e Colômbia
 simbolo: "M&A"
 valor: "US$ 1 bi"
-fonte: Bloomberg Línea
-link_fonte: https://www.bloomberglinea.com.br/negocios/patria-adquire-ativos-da-unitedhealth-no-chile-e-na-colombia-em-negocio-de-us-1-bilhao/
+fonte: "Pátria Investments (comunicado), Reuters e Bloomberg"
+link_fonte: "https://www.larepublica.co/globoeconomia/grupo-brasileno-patria-completa-adquisicion-de-activos-de-banmedica-en-chile-y-colombia-4539480"
 empresas: [Pátria, UnitedHealth, Banmédica, Vida Tres, Colmédica, Aliansalud, Linzor Capital Partners, Zentria]
 na_pratica: "A UnitedHealth vendeu um negócio que dava prejuízo e que ela já tinha decidido deixar, depois de anos de perdas contábeis na região. Quem vende porque precisa sair negocia com pouco poder, e o fundo do outro lado sabe disso. Se você pensa em vender um dia, comece a preparar a empresa antes de precisar: o melhor preço vem de quem pode dizer não."
 imagem: /static/img/drops/2026-12-03-patria-compra-unitedhealth-chile-colombia.jpg

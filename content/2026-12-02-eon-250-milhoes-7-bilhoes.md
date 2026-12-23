@@ -8,8 +8,8 @@ pais: Estados Unidos
 simbolo: "US$ 250 mi"
 valor: "US$ 250 milhões"
 valuation: "US$ 7 bilhões"
-fonte: AVNews
-link_fonte: https://www.ativovirtual.com.br/avnews/artigos/eon-capta-us-250-milhoes-e-vale-us-7-bilhoes
+fonte: "Eon e Tech Funding News"
+link_fonte: "https://techfundingnews.com/eon-raises-250m-at-7b-valuation-led-by-georgian-as-it-moves-from-cloud-backup-into-ai-agents/"
 empresas: [Eon, Georgian, Sequoia Capital, Lightspeed, Greenoaks, AWS, CloudEndure]
 na_pratica: "Os mesmos fundos voltaram a colocar dinheiro, e isso diz mais que o valuation. Quando quem já está no cap table acompanha a rodada seguinte, o mercado lê que quem vê os números por dentro gostou do que viu. Antes de buscar investidor novo, vale saber se os seus atuais colocariam mais dinheiro, porque essa é a primeira pergunta que o novo vai fazer."
 imagem: /static/img/drops/2026-12-02-eon-250-milhoes-7-bilhoes.jpg

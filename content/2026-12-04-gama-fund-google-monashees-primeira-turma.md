@@ -8,8 +8,7 @@ setor: Inteligência artificial
 pais: Brasil
 simbolo: "Aceleração"
 valor: "até US$ 2 mi por startup"
-fonte: Startups
-link_fonte: https://startups.com.br/negocios/aceleracao/gama-fund-do-google-e-da-monashees-anuncia-1a-turma-de-investidas/
+fonte: "Google e Monashees (anúncio do Gama Fund)"
 empresas: [Gama Fund, Google, Monashees, Google AI Futures Fund, Gaidly, Galaxies, KonaSense, Nimbe, Google DeepMind, B3]
 na_pratica: "Dos 1.200 inscritos, quatro passaram. Os critérios divulgados dizem muito sobre o que o investidor de IA quer hoje: fundadores tecnicamente fortes, tração no modelo de negócio e um produto que já use bem os modelos de IA disponíveis. Ter uma ideia com IA não basta. Mostre que você sabe construir e que alguém já paga."
 imagem: /static/img/drops/2026-12-04-gama-fund-google-monashees-primeira-turma.jpg

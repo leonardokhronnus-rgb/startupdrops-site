@@ -6,8 +6,7 @@ data: 2026-12-11 11:00
 setor: Inteligência artificial
 pais: Brasil
 simbolo: "1 em 5"
-fonte: Insi e Fundação Dom Cabral (DXi), via Startups.com.br
-link_fonte: https://startups.com.br/negocios/inteligencia-artificial/maioria-das-empresas-ja-tem-agentes-mas-nao-os-monitora-mostra-pesquisa/
+fonte: "Insi e Fundação Dom Cabral (Índice de Transformação Digital, DXi)"
 empresas: [Insi, Fundação Dom Cabral, Instituto Caldeira]
 na_pratica: "Se você vende IA para empresas, controle virou argumento de venda: mostre quem aprova o que o agente faz, onde ficam os registros e como desligar com um clique. Ajude o cliente a medir o antes, para provar o resultado depois. E se a sua startup usa agentes internamente, dê um dono para cada um, com login próprio e limite de gasto, antes que um deles comece a consumir tokens ou tomar decisões sem ninguém olhar."
 imagem: /static/img/drops/2026-12-11-agentes-ia-sem-dono.jpg

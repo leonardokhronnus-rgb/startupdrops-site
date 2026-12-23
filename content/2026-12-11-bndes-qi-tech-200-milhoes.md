@@ -7,8 +7,8 @@ setor: Fintech
 pais: Brasil
 simbolo: "Dívida"
 valor: "R$ 200 mi"
-fonte: BNDES, via Times Brasil, Finsiders e Baguete
-link_fonte: https://finsidersbrasil.com.br/giro-noticias/bndes-libera-r-200-mi-para-qi-tech-investir-em-ia-e-tokenizacao/
+fonte: "Agência BNDES de Notícias"
+link_fonte: "https://agenciadenoticias.bndes.gov.br/noticia/BNDES-aprova-R$-200-mi-para-QI-Tech-acelerar-e-expandir-infraestrutura-financeira-com-IA"
 empresas: [QI Tech, BNDES]
 na_pratica: "Se a sua empresa já fatura e tem um projeto de inovação claro, crédito de fomento pode financiar P&D sem diluir. O BNDES Mais Inovação financia diretamente a partir de R$ 20 milhões (R$ 10 milhões no Norte e no Nordeste), mas há linhas menores por agentes financeiros e na Finep. O processo é mais lento e burocrático que uma rodada, então vale começar antes de precisar do dinheiro."
 imagem: /static/img/drops/2026-12-11-bndes-qi-tech-200-milhoes.jpg

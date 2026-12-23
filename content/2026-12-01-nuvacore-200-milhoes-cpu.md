@@ -8,14 +8,14 @@ pais: Estados Unidos
 simbolo: "US$ 2,2 bi"
 valor: "US$ 200 milhões"
 valuation: "US$ 2,2 bilhões"
-fonte: Startups e Reuters
-link_fonte: https://startups.com.br/negocios/inteligencia-artificial/com-coatue-e-arm-nuvacore-capta-us-200m-para-cpus-de-nova-geracao/
+fonte: "Nuvacore (comunicado) e Reuters"
+link_fonte: "https://www.hpcwire.com/off-the-wire/nuvacore-to-raise-over-200m-to-advance-cpu-performance-for-the-ai-era/"
 empresas: [Nuvacore, Coatue, Sequoia Capital, Arm, Qualcomm, Nuvia, Apple, Intel, Etched, d-Matrix]
 na_pratica: "A Nuvacore não tem produto e mesmo assim vale US$ 2,2 bilhões. O que está sendo precificado é o histórico do time: os mesmos três fundadores já construíram e venderam a Nuvia. Para quem vai captar, a lição é que exit anterior vira ativo de valuation. Se você ou seu sócio já venderam uma empresa, isso precisa estar na primeira página do pitch, com números."
 imagem: /static/img/drops/2026-12-01-nuvacore-200-milhoes-cpu.jpg
 credito_imagem: "Foto: Reprodução"
 ---
-A Nuvacore, startup americana de processadores fundada há oito meses, captou mais de US$ 200 milhões em uma Série A liderada pela Coatue, que avalia a empresa em mais de US$ 2,2 bilhões. A Sequoia Capital, que liderou a rodada seed poucos meses antes, continua no cap table, e a Arm entra como sócia estratégica.
+A Nuvacore, startup americana de processadores fundada há oito meses, anunciou uma Série A de mais de US$ 200 milhões, em fase final de fechamento, liderada pela Coatue. A rodada avalia a empresa em mais de US$ 2,2 bilhões. A Sequoia Capital, que liderou a rodada seed poucos meses antes, continua no cap table, e a Arm planeja entrar como sócia estratégica.
 
 Os fundadores são Gerard Williams, John Bruno e Ram Srinivasan, ex-engenheiros da Apple que já tinham criado a Nuvia, vendida à Qualcomm por US$ 1,4 bilhão em 2021. Williams, que é o CEO, diz que a empresa ainda está "muito no início da fase de design do chip". O plano é lançar o primeiro processador em poucos anos. Hoje a Nuvacore tem cerca de 140 funcionários em quatro escritórios, incluindo Vale do Silício e Austin.
 

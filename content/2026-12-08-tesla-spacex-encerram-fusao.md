@@ -6,8 +6,8 @@ data: 2026-12-08 11:40
 setor: Mercado
 pais: Estados Unidos
 simbolo: "US$ 3,4 tri"
-fonte: Tesla e SpaceX (documentos à SEC), via Bloomberg Línea
-link_fonte: https://www.bloomberglinea.com.br/mercados/tesla-e-spacex-encerram-negociacoes-sobre-fusao-apos-impasse-em-valuation/
+fonte: "Tesla (documento enviado à SEC) e Bloomberg"
+link_fonte: "https://www.sec.gov/Archives/edgar/data/0001318605/000162828026077532/tsla-20261207.htm"
 empresas: [Tesla, SpaceX, xAI]
 na_pratica: "Mesmo com o mesmo controlador dos dois lados, a fusão travou no preço. Se você pensa em juntar duas empresas suas ou fundir com um parceiro, comece pelo método de valuation, e não pela tese estratégica: é ali que os acordos morrem. Combinar antes quem avalia, com qual método e qual intervalo é aceitável economiza meses de negociação."
 imagem: /static/img/drops/2026-12-08-tesla-spacex-encerram-fusao.jpg

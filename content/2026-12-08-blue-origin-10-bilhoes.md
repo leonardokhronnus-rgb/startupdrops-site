@@ -7,8 +7,8 @@ setor: Espaço e infraestrutura
 pais: Estados Unidos
 simbolo: "US$ 10 bi"
 valor: "Mais de US$ 10 bilhões"
-fonte: Blue Origin, via GeekZilla
-link_fonte: https://www.geekzilla.com.br/blue-origin-capta-10-bilhoes-new-glenn-terawave-project-sunrise/
+fonte: "Blue Origin e GeekWire"
+link_fonte: "https://www.geekwire.com/2026/blue-origin-raises-10b-in-its-first-outside-funding-round-with-amazon-among-the-investors/"
 empresas: [Blue Origin, Coatue, Amazon, Nvidia, OpenAI]
 na_pratica: "Quando OpenAI e Nvidia entram num cheque de foguete, o recado é que a disputa por capacidade de computação saiu da Terra. Para quem constrói em IA, isso reforça uma tendência: o custo de infraestrutura vai continuar alto e concentrado em poucos donos. Startups que dependem de computação devem negociar contratos longos agora e ter mais de um fornecedor, em vez de apostar que o preço vai cair sozinho."
 imagem: /static/img/drops/2026-12-08-blue-origin-10-bilhoes.jpg

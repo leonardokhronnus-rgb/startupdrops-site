@@ -8,8 +8,7 @@ pais: Estados Unidos
 simbolo: "US$ 20 bi"
 valor: "até US$ 20 bilhões"
 valuation: "US$ 1,25 trilhão"
-fonte: Startups, com informações do Financial Times
-link_fonte: https://startups.com.br/negocios/inteligencia-artificial/apos-ipo-da-anthropic-openai-enfrenta-dificuldades-para-captar-us-20b/
+fonte: "Financial Times"
 empresas: [OpenAI, Anthropic]
 na_pratica: "Até a empresa mais famosa do setor sente quando o concorrente abre o capital e passa a ter preço diário na bolsa. Investidor compara: se existe uma alternativa com valor público, a empresa privada precisa justificar o seu. Se um concorrente seu captou ou foi vendido recentemente, espere que esse número apareça na mesa da sua negociação."
 imagem: /static/img/drops/2026-12-02-openai-dificuldade-captar.jpg

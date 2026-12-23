@@ -6,8 +6,8 @@ data: 2026-12-09 15:20
 setor: M&A
 pais: Brasil
 simbolo: "M&A"
-fonte: VTEX, via Brazil Economy
-link_fonte: https://brazileconomy.com.br/empresas/2026/12/vtex-compra-troquecommerce-e-aposta-no-pos-venda-para-fidelizar-consumidores/
+fonte: "VTEX (comunicado) e Dealroom"
+link_fonte: "https://dealroom.co/news/180442-vtex-returns-to-m-a-buying-troquecommerce-to-power-new-returns-module/"
 empresas: [VTEX, Troquecommerce, Farm, Hering, Havaianas, Sephora, Crocs, Osklen]
 na_pratica: "Se você vende online, olhe para a troca como ferramenta de retenção, não só como custo: oferecer crédito na loja em vez de estorno e reservar o estoque do novo tamanho mantém a venda dentro de casa. Se você tem uma startup que vende para varejistas de uma plataforma grande, o caso mostra um caminho de saída comum no setor: virar a solução preferida dentro do ecossistema até a plataforma decidir que é mais barato comprar do que construir."
 imagem: /static/img/drops/2026-12-09-vtex-compra-troquecommerce.jpg

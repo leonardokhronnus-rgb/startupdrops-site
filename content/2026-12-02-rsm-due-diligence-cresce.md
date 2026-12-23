@@ -6,8 +6,7 @@ data: 2026-12-02 11:15
 setor: M&A
 pais: Brasil
 simbolo: "+92%"
-fonte: RSM Brasil, via Tribuna do Sertão
-link_fonte: https://www.tribunadosertao.com.br/economia/2026/12/01/1034443-cresce-preparacao-para-fusoes-e-aquisicoes-por-parte-das-empresas-aponta-rsm-brasil
+fonte: "RSM Brasil (levantamento próprio)"
 empresas: [RSM Brasil]
 na_pratica: "O comprador está mais exigente no preço e mais fundo na análise de risco. Quem pretende vender nos próximos dois anos ganha ao fazer uma due diligence própria antes de ir a mercado. Problemas encontrados por você viram ajustes; encontrados pelo comprador, viram desconto no preço ou dinheiro retido em garantia."
 imagem: /static/img/drops/2026-12-02-rsm-due-diligence-cresce.jpg
