@@ -10,6 +10,7 @@ fonte: "MCTI e RNP"
 link_fonte: https://www.gov.br/mcti/pt-br/acompanhe-o-mcti/noticias/2026/12/mcti-e-prefeitura-do-rio-de-janeiro-firmam-acordo-para-viabilizar-instalacao-de-supercomputador-na-cidade
 na_pratica: "Não mude seu plano por causa da máquina, mas prepare-se para disputar o acesso. Se o seu produto usa muito processamento, aproxime-se agora de uma universidade ou instituto de pesquisa, porque projetos em parceria costumam ser a porta de entrada para esse tipo de estrutura. Enquanto isso, construa de um jeito que permita trocar de modelo sem refazer o produto."
 data: 2026-12-23 11:33
+posicao: manchete
 imagem: /static/img/drops/2026-12-23-supercomputador-rio.jpg
 credito_imagem: "Imagem: StartupDrops (gerada por IA)"
 ---

@@ -11,7 +11,6 @@ fonte: McDonald's (nota à imprensa), CNC e iFood
 empresas: [McDonald's, iFood]
 na_pratica: "Antes de copiar, faça a conta com a sua maquininha: some a taxa do parcelado e a da antecipação e veja quanto sobra em um pedido médio. Se ainda fizer sentido, coloque um valor mínimo acima do seu tíquete atual, para o cliente gastar mais, e não só pagar mais devagar. Teste em uma loja por um mês e compare o tíquete e a margem com as outras."
 imagem: /static/img/drops/2026-12-22-mcdonalds-parcela.jpg
-posicao: manchete
 credito_imagem: "Foto: Reprodução"
 ---
 O [McDonald's](https://www.mcdonalds.com.br) começou a testar no Brasil o parcelamento de pedidos em até três vezes sem juros no cartão de crédito, confirmou a empresa. A opção aparece em restaurantes selecionados. Em uma das unidades, vale para compras a partir de R$ 85, inclusive no drive-thru.

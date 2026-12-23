@@ -19,7 +19,6 @@ na_pratica: "Use a Midas List como mapa, não como lista de contatos. Quem está
 autor: Leonardo Brasil
 imagem: /static/img/drops/2026-12-22-maiores-investidores-startups-mundo.jpg
 credito_imagem: "Imagem: Forbes"
-posicao: lateral-1
 ---
 O ranking mais conhecido dos maiores investidores de startups do mundo é a Midas List, da Forbes, com os 100 investidores de venture capital de melhor desempenho do mundo. É feita em parceria com a TrueBridge Capital Partners e chegou à 25ª edição em 2026, publicada em maio. O nome vem do rei Midas, o que transformava em ouro tudo o que tocava.
 
