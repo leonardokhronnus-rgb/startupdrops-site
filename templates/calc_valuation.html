@@ -1,0 +1,67 @@
+{% extends "base.html" %}
+{% block desc %}Calculadora de valuation por múltiplo de receita: escolha o setor, informe a receita anual e veja uma estimativa indicativa do valor da empresa.{% endblock %}
+{% block og %}<link rel="stylesheet" href="/static/perfis.css?v={{ pf_css_v }}"><style>
+.cv-wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:16px;margin:0 0 18px;align-items:start}
+.cv-card{background:#fff;border:1px solid var(--border);border-radius:16px;padding:24px}
+.cv-card h2{font:700 20px var(--display);color:var(--navy);margin:0 0 16px}
+.cv-f{display:block;margin:0 0 16px}
+.cv-f span{display:block;font-size:13px;font-weight:700;color:var(--navy);margin:0 0 6px}
+.cv-f small{display:block;font-size:12px;color:#5a6785;margin-top:5px;line-height:1.4}
+.cv-f select,.cv-f input{width:100%;box-sizing:border-box;border:1px solid var(--border);border-radius:12px;padding:13px 14px;font:600 16px inherit;color:var(--navy);background:#fff}
+.cv-f select:focus,.cv-f input:focus{outline:2px solid var(--blue);outline-offset:1px}
+.cv-in{position:relative}.cv-in i{position:absolute;left:14px;top:50%;transform:translateY(-50%);font-style:normal;font-weight:700;color:#5a6785}.cv-in input{padding-left:44px}
+.cv-res{background:var(--navy);border-color:var(--navy);color:#fff;position:sticky;top:16px}
+.cv-res h2{color:#fff}
+.cv-val{font:700 40px/1.1 var(--display);color:var(--lime);margin:0 0 4px}
+.cv-fx{font-size:14.5px;color:#d5dcf0;margin:0 0 18px}
+.cv-conta{border-top:1px solid #ffffff26;padding-top:14px;font-size:14px;line-height:1.7;color:#d5dcf0}
+.cv-conta b{color:#fff;font-variant-numeric:tabular-nums}
+.cv-conta div{display:flex;justify-content:space-between;gap:12px}
+.cv-vazio{font-size:15px;line-height:1.5;color:#d5dcf0}
+.cv-cta{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:14px;background:#fff;border:1px solid var(--border);border-radius:16px;padding:20px 24px;margin:0 0 18px}
+.cv-cta b{display:block;font:700 19px var(--display);color:var(--navy)}.cv-cta p{margin:4px 0 0;font-size:14px;color:#5a6785;max-width:640px;line-height:1.5}
+.cv-btn{background:var(--lime);color:var(--navy);font-weight:800;font-size:13.5px;letter-spacing:.03em;padding:14px 20px;border-radius:12px;text-decoration:none;white-space:nowrap}
+.cv-tb{width:100%;border-collapse:collapse;font-size:14px}.cv-tb th,.cv-tb td{padding:9px 8px;border-bottom:1px solid #edf0f7;text-align:left}.cv-tb th:last-child,.cv-tb td:last-child{text-align:right;font-variant-numeric:tabular-nums}
+.cv-tb thead th{font-size:11.5px;letter-spacing:.06em;text-transform:uppercase;color:#5a6785}
+@media(max-width:820px){.cv-wrap{grid-template-columns:1fr}.cv-res{position:static}.cv-val{font-size:32px}}
+</style>{% endblock %}
+{% block intro %}<section class="intro compact"><div class="wrap"><div><div class="eyebrow"><a href="/data/" style="color:inherit;text-decoration:none">STARTUPDROPS DATA</a> · FERRAMENTAS</div><h1>Calculadora de <em>valuation.</em></h1></div><p class="intro-desc">Uma estimativa indicativa do valor da empresa pelo múltiplo de receita do setor.</p></div></section>{% endblock %}
+{% block main %}
+<div class="cv-wrap">
+ <form class="cv-card" id="cvForm" onsubmit="return false">
+  <h2>Dados da empresa</h2>
+  <label class="cv-f"><span>Setor</span><select id="cvSetor"><option value="">Escolha o setor</option>{% for s in mult.setores %}<option value="{{ s.receita }}">{{ s.nome }}</option>{% endfor %}</select></label>
+  <label class="cv-f"><span>Receita bruta dos últimos 12 meses</span><div class="cv-in"><i>R$</i><input id="cvRec" inputmode="numeric" autocomplete="off" placeholder="0"></div></label>
+  <label class="cv-f"><span>Caixa e aplicações (opcional)</span><div class="cv-in"><i>R$</i><input id="cvCx" inputmode="numeric" autocomplete="off" placeholder="0"></div></label>
+  <label class="cv-f"><span>Dívidas e demais passivos (opcional)</span><div class="cv-in"><i>R$</i><input id="cvDiv" inputmode="numeric" autocomplete="off" placeholder="0"></div><small>Empréstimos, financiamentos, impostos parcelados e outras obrigações.</small></label>
+ </form>
+ <div class="cv-card cv-res" aria-live="polite">
+  <h2>Valor estimado</h2>
+  <p class="cv-vazio" id="cvVazio">Escolha o setor e informe a receita para ver a estimativa.</p>
+  <div id="cvOut" hidden>
+   <p class="cv-val" id="cvVal"></p>
+   <p class="cv-fx" id="cvFx"></p>
+   <div class="cv-conta">
+    <div><span>Receita anual</span><b id="cRec"></b></div>
+    <div><span>Valor pelo múltiplo de receita do setor</span><b id="cEv"></b></div>
+    <div id="cLiqL"><span>Caixa menos dívidas</span><b id="cLiq"></b></div>
+   </div>
+  </div>
+ </div>
+</div>
+<div class="cv-cta"><div><b>Quer um valuation completo?</b><p>A StartupHero entrega o laudo da sua empresa com a média ponderada de até 4 métodos, incluindo fluxo de caixa descontado.</p></div><a class="cv-btn" href="https://startuphero.com.br/servico-valuation/?utm_source=startupdrops&utm_medium=calculadora&utm_campaign=valuation" target="_blank" rel="noopener" data-umami-event="calc-valuation-startuphero">FALE COM A STARTUPHERO</a></div>
+<section class="pf-sec"><h2>Como a conta é feita</h2>
+<p class="pf-p">A calculadora multiplica a receita bruta anual pelo múltiplo de receita do setor e, se você informar, soma o caixa e subtrai as dívidas. A faixa mostrada é de 20% para baixo e para cima do valor central, porque o múltiplo é uma média do setor e cada empresa fica acima ou abaixo dela.</p>
+<p class="pf-p">Os múltiplos são os da <a href="{{ mult.url }}" target="_blank" rel="noopener">tabela da StartupHero</a>, atualizada em {{ mult.atualizado }}. Segundo a StartupHero, eles ponderam dados de empresas abertas do Brasil e dos Estados Unidos e de transações privadas, para chegar a uma média de pequenas e médias empresas no Brasil.</p>
+<p class="pf-p"><b>Limites.</b> O múltiplo de receita não olha margem, crescimento, geração de caixa nem risco. Serve como primeira referência, não como laudo, e não substitui uma avaliação profissional em venda, captação ou saída de sócio.</p>
+<p class="pf-note">Transparência: a StartupHero é empresa de Leonardo Brasil, editor do StartupDrops. Os valores digitados ficam só no seu navegador; nada é enviado ou guardado.</p></section>
+{% endblock %}
+{% block scripts %}<script>(function(){var $=function(i){return document.getElementById(i)},ids=['cvRec','cvCx','cvDiv'];
+function num(i){var v=$(i).value.replace(/\D/g,'');return v?parseInt(v,10):0}
+function brl(v){var s=v<0?'-':'';v=Math.abs(v);if(v>=1e9)return s+'R$ '+(v/1e9).toFixed(2).replace('.',',')+' bi';if(v>=1e6)return s+'R$ '+(v/1e6).toFixed(2).replace('.',',')+' mi';return s+'R$ '+Math.round(v).toLocaleString('pt-BR')}
+function calc(){var m=parseFloat($('cvSetor').value),r=num('cvRec');if(!m||!r){$('cvOut').hidden=true;$('cvVazio').hidden=false;return}
+var ev=r*m,liq=num('cvCx')-num('cvDiv'),v=ev+liq;$('cvVazio').hidden=true;$('cvOut').hidden=false;
+$('cvVal').textContent=v>0?brl(v):'R$ 0';$('cvFx').textContent=v>0?'Faixa indicativa: '+brl(v*0.8)+' a '+brl(v*1.2):'As dívidas informadas superam o valor estimado pelo múltiplo.';
+$('cRec').textContent=brl(r);$('cEv').textContent=brl(ev);$('cLiqL').hidden=!liq;$('cLiq').textContent=(liq>0?'+ ':'')+brl(liq)}
+ids.forEach(function(i){$(i).addEventListener('input',function(){var v=this.value.replace(/\D/g,'');this.value=v?parseInt(v,10).toLocaleString('pt-BR'):'';calc()})});
+$('cvSetor').addEventListener('change',calc)})();</script>{% endblock %}

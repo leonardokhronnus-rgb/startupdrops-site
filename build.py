@@ -664,6 +664,9 @@ def main():
             write(e["href"], ir(f"/relatorios/?abrir={e['slug']}"))
     inv_urls = perfis.gerar(INV, inv_data, drops, render, write)
     inv_urls += entidades.gerar(EMP, SETORES, INV, drops, render, write)
+    _mult = json.loads((ROOT / "content" / "multiplos-startuphero.json").read_text(encoding="utf-8"))
+    write("/data/calculadora-de-valuation/", render("calc_valuation.html", active="relatorios", title="Calculadora de valuation por múltiplo de receita", mult=_mult))
+    inv_urls.append("/data/calculadora-de-valuation/")
     import data_hub
     inv_urls += data_hub.gerar(perfis.RODADAS, INV, inv_mapa, emp_href, EMP, len(SETORES), render, write)
     # Fundos de gestoras deixaram de ter página de empresa: o endereço antigo leva ao perfil da gestora
