@@ -1,0 +1,208 @@
+{
+  "_como_usar": "Ficha de empresa: só fatos com fonte. 'materias' lista os arquivos de content/ (sem .md) de onde os dados saíram; o link da matéria e o da fonte original aparecem na página. Campo sem fonte fica fora.",
+  "_atualizado_em": "2026-12-22",
+  "perfis": {
+    "Tractian": {
+      "descricao": "Startup de inteligência artificial para a indústria: seus sensores monitoram equipamentos, diagnosticam falhas e sugerem o que fazer antes que a máquina pare.",
+      "fundacao": "2019",
+      "fundadores": [
+        "Igor Marinelli",
+        "Gabriel Lameirinhas",
+        "Leonardo Vieira"
+      ],
+      "sede": "Atlanta (EUA)",
+      "materias": [
+        "2026-10-22-tractian-unicornio",
+        "2026-12-21-tractian-catar"
+      ]
+    },
+    "Enter": {
+      "descricao": "Startup de inteligência artificial jurídica.",
+      "materias": [
+        "2026-12-18-oab-rj-enter"
+      ]
+    },
+    "QI Tech": {
+      "descricao": "Empresa de infraestrutura para quem concede crédito.",
+      "fundadores": [
+        "Pedro Mac Dowell (fundador e CEO)"
+      ],
+      "materias": [
+        "2026-12-11-bndes-qi-tech-200-milhoes"
+      ]
+    },
+    "Avenia": {
+      "descricao": "Plataforma que usa blockchain para pagamentos internacionais e emissora da BRLA, stablecoin lastreada em real.",
+      "fundadores": [
+        "Hector Fardin",
+        "Matheus Moura",
+        "Luiz Castelo Branco",
+        "Leandro Noel",
+        "Lucas Giorgio"
+      ],
+      "materias": [
+        "2026-12-16-avenia-quer-woovi"
+      ]
+    },
+    "Turbi": {
+      "descricao": "Locadora de carros por aplicativo.",
+      "fundadores": [
+        "Daniel Prado (fundador e CEO)"
+      ],
+      "materias": [
+        "2026-12-09-turbi-750-milhoes"
+      ]
+    },
+    "Agent.Shop": {
+      "descricao": "Startup brasileira que cria vendedores de inteligência artificial para o varejo, que montam o carrinho, calculam o frete e cobram via Pix.",
+      "materias": [
+        "2026-12-01-agent-shop-12-milhoes"
+      ]
+    },
+    "Decade": {
+      "descricao": "Startup de gestão de patrimônio com inteligência artificial.",
+      "fundadores": [
+        "Vitor Olivier (ex-CTO do Nubank)",
+        "Felipe Meneses (cofundador da Hyperplane)"
+      ],
+      "materias": [
+        "2026-12-08-decade-ordens-ia-btg"
+      ]
+    },
+    "KonaSense": {
+      "descricao": "Startup de segurança e governança do uso de inteligência artificial nas empresas: define regras para o uso de IA por funcionários e agentes, restringe acesso a dados confidenciais e bloqueia ações destrutivas.",
+      "materias": [
+        "2026-12-04-konasense-6-milhoes"
+      ]
+    },
+    "Sunrize": {
+      "descricao": "Marca de proteína vegetal em pó, feita de arroz e ervilha, sem lactose, vendida no e-commerce e em franquias de shakes.",
+      "fundacao": "2024",
+      "fundadores": [
+        "Christian \"Crica\" Wolthers (CEO)",
+        "Nádia Gonçalves"
+      ],
+      "materias": [
+        "2026-12-02-sunrize-2-milhoes-franquias"
+      ]
+    },
+    "Nomad": {
+      "descricao": "Plataforma de conta em dólar e investimentos no exterior para brasileiros.",
+      "materias": [
+        "2026-11-17-nomad-serie-c",
+        "2026-12-01-nomad-demite-20-por-cento"
+      ]
+    },
+    "Rivio": {
+      "descricao": "Healthtech que usa agentes de inteligência artificial para melhorar a eficiência de hospitais.",
+      "fundacao": "2025",
+      "materias": [
+        "2026-11-04-rivio"
+      ]
+    },
+    "NeoSpace": {
+      "descricao": "Desenvolve modelos fundacionais de IA para grandes volumes de dados, usados em crédito, CRM e prevenção a fraudes.",
+      "fundadores": [
+        "Bruno Pierobon (CEO)",
+        "Felipe Almeida",
+        "Gustavo Debs"
+      ],
+      "materias": [
+        "2026-10-26-itau-neospace"
+      ]
+    },
+    "Pagaleve": {
+      "descricao": "Fintech de parcelamento via Pix, no modelo \"compre agora, pague depois\": antecipa o recebimento ao lojista e parcela o pagamento para o consumidor.",
+      "fundadores": [
+        "Henrique Weaver (cofundador e CEO)"
+      ],
+      "materias": [
+        "2026-11-25-pagaleve-fidc"
+      ]
+    },
+    "Galaxies": {
+      "descricao": "Cria personas sintéticas, versões simuladas dos consumidores de uma marca, para testar campanhas antes do lançamento, na plataforma Nexus.",
+      "fundacao": "2022",
+      "fundadores": [
+        "Daniel Victorino (CEO)",
+        "Pietro Lancieri",
+        "Rafael Tortella"
+      ],
+      "materias": [
+        "2026-12-21-galaxies-23-milhoes"
+      ]
+    },
+    "Allugg": {
+      "descricao": "Startup de locação de notebooks, desktops e outros equipamentos de tecnologia para empresas.",
+      "fundacao": "2021",
+      "fundadores": [
+        "Francisco Rabaçal (CEO)"
+      ],
+      "materias": [
+        "2026-12-18-allugg-fidc"
+      ]
+    },
+    "Mottu": {
+      "descricao": "Aluga motos para entregadores, mototaxistas e outros trabalhadores urbanos; começou com 50 motos numa garagem em São Paulo.",
+      "fundacao": "2020",
+      "fundadores": [
+        "Rubens Zanelatto (presidente do conselho)"
+      ],
+      "sede": "São Paulo",
+      "materias": [
+        "2026-12-08-mottu-uber-unicornio"
+      ]
+    },
+    "Ozav": {
+      "descricao": "Startup de stablecoins que fornece infraestrutura para empresas que querem operar com ativos digitais.",
+      "fundadores": [
+        "Ariel Fogelman (fundador e CEO)"
+      ],
+      "materias": [
+        "2026-12-04-ozav-18-milhoes-saasholic"
+      ]
+    },
+    "AmFi": {
+      "descricao": "Infraestrutura para gestoras de FIDCs; começou estruturando, emitindo e monitorando operações de crédito privado.",
+      "fundacao": "2022",
+      "materias": [
+        "2026-12-03-amfi-serie-a-bradesco"
+      ]
+    },
+    "Khal": {
+      "descricao": "Ajuda grandes empresas a colocar agentes de inteligência artificial para atender clientes no call center.",
+      "fundadores": [
+        "Antônio Gouvea (criou a Gira, vendida ao Santander)",
+        "Raphael Rosa"
+      ],
+      "materias": [
+        "2026-12-01-khal-seed-10-milhoes"
+      ]
+    },
+    "Avra": {
+      "descricao": "Startup brasileira que desenvolveu um modelo fundacional de IA para decisões de crédito, fraude e aquisição de clientes.",
+      "fundadores": [
+        "Viviane Meister (CEO e cofundadora)"
+      ],
+      "materias": [
+        "2026-11-27-avra-capta-6-milhoes"
+      ]
+    },
+    "Zippy": {
+      "descricao": "Usa inteligência artificial para proteger crianças na internet e avisa os pais pelo WhatsApp quando identifica risco.",
+      "fundadores": [
+        "Gabriel Vallejo (fundador e CEO)"
+      ],
+      "materias": [
+        "2026-11-24-zippy-pre-seed"
+      ]
+    },
+    "Granto": {
+      "descricao": "Insurtech de Uberaba (MG) que vende seguro garantia, inclusive embutido nas plataformas de compras de grandes empresas.",
+      "sede": "Uberaba (MG)",
+      "materias": [
+        "2026-12-01-granto-br-angels-valuation-33-milhoes"
+      ]
+    }
+  }
+}
