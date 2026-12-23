@@ -1,5 +1,6 @@
 ---
 titulo: "Conselho de administração: por que o board só enxerga o que o CEO mostra"
+titulo_seo: "Conselho de administração: como fugir da visão do CEO"
 linha_fina: "Dois artigos recentes da Harvard Business Review atacam o mesmo problema por ângulos diferentes: conselhos montados à imagem do fundador e avaliações que nunca saem da sala de reunião."
 editoria: artigos
 formato: leitura

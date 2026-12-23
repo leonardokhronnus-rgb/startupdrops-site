@@ -1,5 +1,6 @@
 ---
 titulo: 'Drag-along e tag-along: as cláusulas que decidem se você pode vender ou ser obrigado a vender'
+titulo_seo: "Drag along e tag along: qual é a diferença"
 slug: drag-along-e-tag-along-as-clausulas-que-decidem-se-voce-pode-vender-ou-ser-obrig
 hrefs_antigos: ["/artigos/drag-along-e-tag-along-clausulas-decidem-voce-pode-vender-ou/"]
 linha_fina: Uma garante ao minoritário o direito de sair junto quando o controlador vende. A outra permite que a maioria force todos a vender. Mal escritas, as duas podem travar uma venda ou entregar sua participação por um preço que você não aceitaria.

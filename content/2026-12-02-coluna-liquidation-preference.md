@@ -1,5 +1,6 @@
 ---
 titulo: 'Liquidation preference: quem recebe primeiro quando a startup é vendida'
+titulo_seo: "Liquidation preference: o que é e quem recebe primeiro"
 linha_fina: A cláusula mais importante do term sheet raramente é o valuation. É ela que decide quanto do preço de venda chega ao fundador, e a diferença entre uma versão e outra pode passar de 30% do que você leva.
 imagem: /static/img/drops/2026-12-02-coluna-liquidation-preference.jpg
 credito_imagem: "Foto: Reprodução"

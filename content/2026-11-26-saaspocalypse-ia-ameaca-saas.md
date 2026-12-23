@@ -1,5 +1,6 @@
 ---
 titulo: "SaaSpocalypse": por que investidores americanos estão descontando o valor do SaaS
+titulo_seo: "SaaSpocalypse: a IA vai acabar com o SaaS?"
 linha_fina: Agentes de IA estão tornando mais barato construir software do que comprar, e isso já derrubou quase US$ 1 trilhão em valor de mercado de empresas de SaaS nos EUA. O que isso significa pra quem vende software por assinatura no Brasil?
 editoria: modelos
 data: 2026-11-26 08:00

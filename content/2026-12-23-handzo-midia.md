@@ -1,6 +1,6 @@
 ---
 titulo: "Handzo ganha mídia sem ceder participação"
-titulo_seo: "Handzo fecha acordo de mídia com a Integração Ventures sem dinheiro e sem ceder participação"
+titulo_seo: "Handzo e Integração Ventures: media for equity sem ceder ações"
 linha_fina: "A startup de Uberlândia ganha 12 meses de mídia do grupo dono da afiliada da Globo. Não recebe dinheiro nem cede participação na primeira fase."
 editoria: rodadas
 setor: Software

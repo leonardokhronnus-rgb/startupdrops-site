@@ -1,5 +1,6 @@
 ---
 titulo: CNC, CNA e CNT vão ao STF pedir adiamento da CBS a um mês de começar a valer
+titulo_seo: "CBS no STF: CNC, CNA e CNT pedem adiamento"
 linha_fina: As confederações dizem que cobrar o novo tributo sem regras prontas pode travar R$ 42,7 bilhões por mês no caixa de comércio e serviços. O Senado tem só até 15 de dezembro para fechar a alíquota oficial - 17 dias antes da cobrança começar.
 editoria: economia
 data: 2026-11-30 11:30

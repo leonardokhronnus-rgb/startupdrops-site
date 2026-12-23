@@ -1,5 +1,6 @@
 ---
 titulo: O "unicórnio solo": fundadores sozinhos já constroem empresas de bilhão com IA
+titulo_seo: "Unicórnio de uma pessoa só: fundadores solo com IA"
 linha_fina: Nos EUA, a fatia de startups fundadas por uma única pessoa saltou de 23,7% em 2019 para 36,3% em 2025. Um fundador vendeu sua empresa, feita em 4 meses sozinho, por US$ 80 milhões.
 editoria: modelos
 data: 2026-11-26 08:10

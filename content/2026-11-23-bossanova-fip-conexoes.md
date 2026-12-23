@@ -1,5 +1,6 @@
 ---
 titulo: Bossanova vai gerir o fundo de R$ 250 milhões do BNDES e da Finep para startups
+titulo_seo: "FIP Conexões Startups: Bossanova vai gerir R$ 250 milhões"
 linha_fina: A gestora foi escolhida entre 19 propostas para comandar o FIP Conexões Startups, que vai investir em empresas com receita de até R$ 20 milhões por ano que já passaram por programas públicos de inovação.
 editoria: rodadas
 data: 2026-11-23 18:50

@@ -2,6 +2,7 @@
 imagem: /static/img/drops/2026-11-16-nubank-porto-real.jpg
 credito_imagem: "Sede do Nubank em São Paulo. Foto: Divulgação/Nubank"
 titulo: Nubank recebe aval do Banco Central para comprar o Banco Porto Real e vira banco de verdade
+titulo_seo: "Nubank pode comprar o Banco Porto Real: aval do Banco Central"
 linha_fina: A compra de um banco pequeno do interior do Rio garante a licença bancária que o Nubank precisava para continuar usando a palavra "banco" no nome.
 editoria: rodadas
 data: 2026-11-16 11:45

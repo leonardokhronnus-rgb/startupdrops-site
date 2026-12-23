@@ -1,5 +1,6 @@
 ---
 titulo: CSN vende a CSN Cimentos para a chinesa Huaxin por R$ 12,74 bilhões, abaixo do que queria
+titulo_seo: "CSN Cimentos vendida à chinesa Huaxin por R$ 12,74 bilhões"
 linha_fina: A siderúrgica de Benjamin Steinbruch pediu R$ 15 bilhões, levou menos e mesmo assim fechou. Quando a dívida aperta, quem dita o preço é o comprador.
 editoria: rodadas
 data: 2026-11-08 12:00

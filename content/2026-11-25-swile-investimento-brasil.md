@@ -1,5 +1,6 @@
 ---
 titulo: Swile investe R$ 600 milhões no Brasil e quer que a operação local ultrapasse a França
+titulo_seo: "Swile investe R$ 600 milhões no Brasil em benefícios"
 linha_fina: A fintech francesa de benefícios bancará o aporte com caixa de casa matriz ao longo de cinco anos. O Brasil já responde por cerca de 25% da operação global da empresa — bem acima da média de 6% a 7% que o mercado latino-americano costuma representar para techs globais.
 editoria: rodadas
 data: 2026-11-25 16:05

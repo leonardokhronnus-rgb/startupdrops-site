@@ -1,5 +1,6 @@
 ---
 titulo: "O Google tentou acabar com os chefes. Deu errado"
+titulo_seo: "Project Oxygen: o que o Google descobriu sobre chefes"
 linha_fina: "Em 2001, Larry Page demitiu todos os gerentes. A experiência foi revertida, e anos depois o Google estudou os próprios dados para descobrir o que separa um bom gestor de um ruim. A resposta tem pouco a ver com competência técnica."
 editoria: artigos
 formato: coluna

@@ -1,5 +1,6 @@
 ---
 titulo: Heineken compra o controle da Better Drinks, dona da Praya e da Mamba Water, por R$ 500 milhões
+titulo_seo: "Heineken compra Better Drinks, da Praya e da Mamba Water"
 linha_fina: A cervejaria entrou como sócia minoritária em 2024, assumiu distribuição e fábrica, cobrou metas e só depois comprou. É o roteiro clássico do comprador que quer reduzir risco.
 editoria: rodadas
 data: 2026-11-05 18:00

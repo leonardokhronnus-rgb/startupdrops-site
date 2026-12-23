@@ -1,5 +1,6 @@
 ---
 titulo: ACE e Valetec lançam fundo de R$ 500 milhões para comprar fatia de sócio de startup
+titulo_seo: "ACE e Valetec: fundo de R$ 500 milhões compra ações de sócios"
 linha_fina: O ACE EDGE I compra diretamente dos sócios — fundadores, anjos, ex-funcionários com ações e fundos que precisam devolver capital — numa aposta de que o mercado secundário brasileiro de participações em startups, ainda sem padrão de preço, está maduro o suficiente para virar tese de fundo.
 editoria: rodadas
 data: 2026-11-30 09:30

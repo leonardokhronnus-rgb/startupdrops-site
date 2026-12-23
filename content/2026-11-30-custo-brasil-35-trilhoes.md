@@ -1,5 +1,6 @@
 ---
 titulo: 'Custo Brasil chega a R$ 3,5 trilhões por ano — 27,5% de todo o PIB do país'
+titulo_seo: "Custo Brasil: quanto é e como chega a R$ 3,5 trilhões"
 linha_fina: Um estudo do Movimento Brasil Competitivo com a Deloitte colocou pela primeira vez juros reais e segurança na conta dos entraves que empresas enfrentam para produzir, contratar e investir no Brasil — e o número mais que dobrou desde 2021.
 editoria: economia
 data: 2026-11-30 09:20

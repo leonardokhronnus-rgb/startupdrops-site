@@ -1,6 +1,7 @@
 ---
 imagem: /static/img/drops/2026-11-27-coluna-mckinsey-lucro-ia.jpg
 titulo: A própria McKinsey admite: só 37% das empresas dizem que a IA aumentou o lucro
+titulo_seo: "IA aumenta o lucro? Só para 37% das empresas, diz McKinsey"
 hrefs_antigos: ["/artigos/a-propria-mckinsey-admite-a-ia-ainda-nao-esta-aumentando-o-lucro-de-quase-ningue/"]
 linha_fina: Pesquisa citada pela Fortune mostra que só 37% das empresas reportam impacto positivo da IA no resultado financeiro, e a maioria dos ganhos é pequeno. O erro não é usar IA, é confundir produtividade com lucro.
 imagem: /static/img/drops/2026-11-27-coluna-mckinsey-lucro-ia.jpg

@@ -1,6 +1,6 @@
 ---
 titulo: "Dívida do MEI com o INSS some em janeiro"
-titulo_seo: "Perdão de dívidas do MEI começa em 1º de janeiro de 2027: quem tem direito e como não perder"
+titulo_seo: "Perdão de dívidas do MEI em 2027: quem tem direito"
 linha_fina: "O perdão é automático e vale para contribuições vencidas até 13 de outubro de 2026. Mas quem atrasar uma guia entre janeiro e junho de 2027 volta a dever tudo."
 editoria: economia
 setor: Pequenas empresas

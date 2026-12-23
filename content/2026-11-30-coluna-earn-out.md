@@ -1,6 +1,7 @@
 ---
 imagem: /static/img/drops/2026-11-30-coluna-earn-out.jpg
 titulo: 'Earn-out: o dinheiro que quase nunca chega'
+titulo_seo: "Earn-out: o que é e por que quase nunca é pago"
 linha_fina: Fundos de private equity nunca usaram tanto o pagamento condicionado para fechar a venda de empresas. Para quem está do lado vendedor, o valor de manchete da proposta e o dinheiro que realmente cai na conta estão ficando cada vez mais distantes.
 credito_imagem: "Foto: Reprodução"
 editoria: artigos

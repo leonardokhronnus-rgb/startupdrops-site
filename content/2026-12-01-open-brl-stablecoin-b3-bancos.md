@@ -1,5 +1,6 @@
 ---
 titulo: "B3 e seis grandes bancos vão lançar o Open BRL, stablecoin de real para liquidar ativos tokenizados"
+titulo_seo: "Open BRL: a stablecoin de real da B3 e de seis bancos"
 linha_fina: "Itaú, Bradesco, Santander, BTG, Safra e XP entram no projeto, que deve começar a operar no primeiro trimestre de 2027. Cada token terá lastro de um real mantido pelo Banco B3."
 editoria: modelos
 data: 2026-12-01 08:00

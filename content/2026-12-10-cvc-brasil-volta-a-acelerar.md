@@ -1,5 +1,6 @@
 ---
 titulo: "Corporações voltam a investir em startups"
+titulo_seo: "Corporate venture capital no Brasil: CVCs voltam a investir"
 linha_fina: "CVCs brasileiros participaram de 82 rodadas em 12 meses, alta de 24%, e investiram US$ 812 milhões. A fatia de Série A subiu de 21% para 33% dos negócios."
 editoria: modelos
 data: 2026-12-10 10:30

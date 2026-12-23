@@ -2,6 +2,7 @@
 imagem: /static/img/drops/2026-11-17-spectra-secundarias.jpg
 credito_imagem: "Equipe da Spectra. Foto: Divulgação"
 titulo: Com o mercado travado, gestora passa a comprar parte das ações de fundadores de startups
+titulo_seo: "Spectra compra ações de fundadores de startups"
 linha_fina: A Spectra, com R$ 7 bilhões sob gestão, quer comprar de 10% a 20% da fatia de fundadores de startups a partir da Série A, com cheques de R$ 3 a R$ 5 milhões e desconto sobre a última rodada.
 editoria: modelos
 data: 2026-11-17 10:50

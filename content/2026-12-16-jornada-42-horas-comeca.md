@@ -1,5 +1,6 @@
 ---
 titulo: "Jornada de 42 horas começa hoje"
+titulo_seo: "Jornada de 42 horas: o que muda com o fim da escala 6x1"
 linha_fina: "Com o fim da escala 6x1, o limite semanal cai de 44 para 42 horas, com duas folgas remuneradas e sem corte de salário. A hora extra fica cerca de 4,8% mais cara."
 editoria: economia
 data: 2026-12-16 07:00

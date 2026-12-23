@@ -1,5 +1,6 @@
 ---
 titulo: "Nomad demite cerca de 100 funcionários, 20% do time, três dias depois de captar R$ 172 milhões"
+titulo_seo: "Demissão na Nomad: 20% do time após captar R$ 172 milhões"
 linha_fina: "A fintech de conta internacional diz que a reestruturação é para priorizar investimentos e blockchain. Os cortes atingiram tecnologia, segurança e produto, e uma funcionária foi demitida com quatro dias de casa."
 editoria: rodadas
 data: 2026-12-01 09:45

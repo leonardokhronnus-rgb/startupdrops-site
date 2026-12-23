@@ -2,6 +2,7 @@
 imagem: /static/img/drops/2026-11-17-nova-pix-cartao.jpg
 credito_imagem: "Foto: Divulgação"
 titulo: Nova capta US$ 24 milhões para deixar pagar Pix e boleto com o cartão de crédito em até 12 vezes
+titulo_seo: "Nova: Pix e boleto no cartão de crédito em até 12 vezes"
 linha_fina: A Série A foi liderada pela americana Canaan. Do total, US$ 4 milhões foram para comprar ações de funcionários, que puderam vender parte das suas opções.
 editoria: rodadas
 data: 2026-11-17 12:35

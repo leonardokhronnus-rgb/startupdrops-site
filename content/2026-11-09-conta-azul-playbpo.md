@@ -1,5 +1,6 @@
 ---
 titulo: Conta Azul compra a PlayBPO, startup em que já tinha investido em 2021
+titulo_seo: "Conta Azul compra a PlayBPO, de BPO financeiro"
 linha_fina: A plataforma de gestão para PMEs, que pertence ao grupo europeu Visma, transforma uma participação minoritária em aquisição e reforça a aposta nos escritórios de BPO financeiro.
 editoria: rodadas
 data: 2026-11-09 17:30

@@ -1,5 +1,6 @@
 ---
 titulo: O papel do CFO em uma startup
+titulo_seo: "O que faz um CFO em uma startup"
 linha_fina: Em uma startup, o CFO não pode ser visto apenas como a pessoa que “cuida do financeiro”. Esse é um erro comum.
 editoria: artigos
 formato: coluna

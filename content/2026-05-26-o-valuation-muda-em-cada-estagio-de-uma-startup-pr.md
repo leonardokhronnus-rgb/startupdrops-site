@@ -1,5 +1,6 @@
 ---
 titulo: O valuation muda em cada estágio de uma startup (pre-seed, seed, série A, série B)
+titulo_seo: "Valuation de startup por estágio: pré-seed, seed, série A e B"
 linha_fina: Valuation não é um número fixo, ele é uma fotografia do momento. E cada momento de uma startup tem uma lógica diferente de precificação.
 editoria: artigos
 formato: coluna

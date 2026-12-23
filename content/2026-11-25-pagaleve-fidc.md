@@ -1,5 +1,6 @@
 ---
 titulo: Pagaleve estrutura novo FIDC de R$ 250 milhões com Itaú Asset e BV para bancar o parcelado no Pix
+titulo_seo: "Pagaleve: FIDC de R$ 250 milhões para o Pix parcelado"
 linha_fina: A fintech de "compre agora, pague depois" via Pix multiplicou por 8 o volume transacionado no último ano. O fundo de recebíveis dá fôlego de caixa para sustentar esse ritmo de crescimento.
 editoria: rodadas
 data: 2026-11-25 16:40

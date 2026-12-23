@@ -1,5 +1,6 @@
 ---
 titulo: Inflação de outubro fica em 0,14%, bem abaixo do esperado, e reabre a porta para corte de juros
+titulo_seo: "IPCA de outubro de 2026: inflação fica em 0,14%"
 linha_fina: Energia e gasolina caíram, e o número ficou abaixo até da projeção mais otimista do mercado. Em 12 meses, porém, a inflação ainda está acima do teto da meta.
 imagem: /static/img/drops/2026-11-11-ipca-outubro.jpg
 credito_imagem: Foto: Reprodução

@@ -1,6 +1,7 @@
 ---
 imagem: /static/img/drops/2026-11-30-coluna-demora-trocar-lideranca.jpg
 titulo: 'Você está demorando para trocar alguém'
+titulo_seo: "Quando trocar um líder na empresa: sinais de demora"
 linha_fina: A Netflix tirou a executiva por trás de Round 6 e Bridgerton, e o ex-reitor de Harvard Nitin Nohria diz que acertou. O difícil não é demitir quem falhou. É trocar alguém competente que deixou de servir para a fase da empresa.
 credito_imagem: "Foto: Reprodução"
 editoria: artigos

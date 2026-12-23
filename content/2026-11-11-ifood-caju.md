@@ -1,5 +1,6 @@
 ---
 titulo: iFood compra a Caju por cerca de R$ 1 bilhão e dobra de tamanho em benefícios
+titulo_seo: "iFood compra a Caju por cerca de R$ 1 bilhão"
 linha_fina: A maior aquisição da história do iFood junta duas empresas que nasceram em 2020 e vão disputar vale-refeição com Alelo, Ticket e Pluxee.
 editoria: rodadas
 data: 2026-10-20 18:00

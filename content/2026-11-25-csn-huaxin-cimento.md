@@ -1,5 +1,6 @@
 ---
 titulo: CSN vende a CSN Cimentos para a chinesa Huaxin por R$ 12,7 bilhões, o maior negócio da história do cimento no Brasil
+titulo_seo: "Huaxin compra CSN Cimentos: valor, Cade e o que muda"
 linha_fina: É a primeira vez que uma cimenteira chinesa entra no país. A CSN, com dívida acima de R$ 40 bilhões, queria R$ 15 bilhões e aceitou menos. O caso mostra quanto pesa vender um ativo quando o vendedor precisa de caixa.
 editoria: rodadas
 data: 2026-11-25 08:20

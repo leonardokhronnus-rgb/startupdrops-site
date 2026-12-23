@@ -1,5 +1,6 @@
 ---
 titulo: Itaú compra a NeoSpace por R$ 2,9 bilhões e paga parte do valor ao longo de cinco anos
+titulo_seo: "Itaú compra NeoSpace por R$ 2,9 bilhões: como será pago"
 linha_fina: O banco já era sócio e cliente da startup de inteligência artificial. Os fundadores já tinham vendido outra empresa para o próprio Itaú.
 editoria: rodadas
 data: 2026-10-26 18:00

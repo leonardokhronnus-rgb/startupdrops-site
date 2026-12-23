@@ -1,5 +1,6 @@
 ---
 titulo: "A nova tese do VC: comprar empresa velha e colocar IA dentro"
+titulo_seo: "AI roll-up: o que é a tese de comprar empresas e pôr IA"
 linha_fina: "A General Catalyst separou US$ 1,5 bilhão para comprar empresas de serviço (contabilidade, call center, administração de imóveis) e refazer a operação com IA. A conta é sedutora. O risco também."
 editoria: artigos
 formato: coluna

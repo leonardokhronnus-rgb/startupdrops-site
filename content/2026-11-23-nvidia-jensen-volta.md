@@ -1,5 +1,6 @@
 ---
 titulo: Jensen Huang volta a comandar a Nvidia 11 dias depois de renunciar
+titulo_seo: "Jensen Huang volta a ser CEO da Nvidia após 11 dias"
 linha_fina: O conselho voltou atrás, de forma unânime, e devolveu a ele os cargos de CEO e conselheiro. As ações dispararam. O caso mostra o risco de uma empresa depender de uma pessoa só.
 editoria: modelos
 data: 2026-11-23 19:00

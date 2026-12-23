@@ -2,6 +2,7 @@
 imagem: /static/img/drops/2026-11-17-vender-acoes-antes-do-exit.jpg
 credito_imagem: "Ilustração StartupDrops"
 titulo: "Vender parte das suas ações antes do exit: quando faz sentido?"
+titulo_seo: "Venda secundária de ações: quando o fundador deve vender"
 linha_fina: Com rodadas raras e saídas distantes, a venda secundária virou uma saída para o fundador que tem tudo preso na empresa. Mas tem preço, regras e um efeito no valuation que pouca gente calcula.
 editoria: artigos
 formato: coluna

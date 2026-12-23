@@ -1,5 +1,6 @@
 ---
 titulo: "Procura por due diligence cresce e mostra empresas se preparando para vender"
+titulo_seo: "Due diligence: procura cresce entre empresas que vão vender"
 slug: procura-por-due-diligence-cresce-e-mostra-empresas-se-preparando-para-vender
 hrefs_antigos: ["/economia/procura-due-diligence-cresce-e-mostra-empresas-preparando/"]
 linha_fina: "A RSM Brasil fez 128 projetos de apoio a fusões e aquisições em 12 meses, 11% a mais. Em agosto e setembro, os projetos vendidos quase dobraram."

@@ -1,5 +1,6 @@
 ---
 titulo: O custo invisível da complexidade
+titulo_seo: "Complexidade na empresa: o custo invisível que trava o lucro"
 linha_fina: A maioria das empresas que chega até mim acreditando ter um problema de receita, na verdade tem um problema de complexidade acumulada. Ninguém decide, num único dia, tornar a operação lenta e cara.
 editoria: artigos
 formato: coluna

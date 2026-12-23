@@ -1,5 +1,6 @@
 ---
 titulo: 'Option pool shuffle: o detalhe que tira 12% do seu valuation sem você perceber'
+titulo_seo: "Option pool: o que é e como reduz seu valuation"
 linha_fina: Quando o investidor pede que o pool de opções seja criado antes da rodada, quem paga é só o fundador. O valuation da manchete continua o mesmo, mas o valor que você recebe de fato encolhe.
 imagem: /static/img/drops/2026-12-02-coluna-option-pool-shuffle.jpg
 credito_imagem: "Foto: Reprodução"

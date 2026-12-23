@@ -1,5 +1,6 @@
 ---
 titulo: "Big Techs vão gastar até US$ 725 bilhões em infraestrutura de IA em 2026, quase o dobro do ano passado. Quem vende a pá?"
+titulo_seo: "Quanto as big techs vão gastar com IA em 2026"
 linha_fina: Amazon, Alphabet, Microsoft e Meta projetam investimentos recordes em data centers. O dinheiro não fica só com a Nvidia: energia, refrigeração, conectividade e terra viraram gargalos, e é aí que o Brasil pode entrar.
 editoria: economia
 data: 2026-11-25 06:55

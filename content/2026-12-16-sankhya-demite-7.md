@@ -1,5 +1,6 @@
 ---
 titulo: "Sankhya demite 7% após crédito para IA"
+titulo_seo: "Demissão na Sankhya: 7% do time após crédito do BNDES"
 linha_fina: "A dona do ERP cortou 140 pessoas duas semanas depois de o BNDES anunciar R$ 93,6 milhões para seu projeto de IA. A empresa fala em reestruturação para 2027."
 editoria: economia
 data: 2026-12-16 09:10

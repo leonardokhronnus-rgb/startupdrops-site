@@ -1,5 +1,6 @@
 ---
 titulo: Clara capta US$ 105 milhões juntando equity e dívida, e põe o Brasil como prioridade
+titulo_seo: "Clara capta US$ 105 milhões e põe o Brasil como prioridade"
 linha_fina: A fintech de cartões corporativos levantou US$ 65 milhões em Série C e renovou uma linha de US$ 40 milhões da General Catalyst. Cada dinheiro tem uma função.
 editoria: rodadas
 data: 2026-11-10 11:00

@@ -1,5 +1,6 @@
 ---
 titulo: O mercado de startups no Brasil não morreu. Mudou de dono
+titulo_seo: "Mercado de startups no Brasil em 2026: quem investe agora"
 linha_fina: O dinheiro de venture encolheu, mas o capital não sumiu. Ele trocou de forma: virou dívida, FIDC e comprador estratégico. Quem entender isso primeiro vai negociar melhor.
 imagem: /static/img/drops/2026-11-11-coluna-mercado-mudou-de-dono.jpg
 credito_imagem: Foto: Reprodução

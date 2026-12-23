@@ -2,6 +2,7 @@
 imagem: /static/img/drops/2026-11-13-hbr-conselho-sob-medida.jpg
 credito_imagem: "Ilustração StartupDrops"
 titulo: "O conselho da sua empresa existe para concordar com você ou para te desafiar?"
+titulo_seo: "Como montar um conselho de administração que desafia o CEO"
 linha_fina: Dois especialistas em governança mostram os dois erros mais comuns na montagem de conselhos e propõem um jeito de desenhar um que caiba na empresa.
 editoria: artigos
 formato: leitura

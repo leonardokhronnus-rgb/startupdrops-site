@@ -2,6 +2,7 @@
 imagem: /static/img/drops/2026-11-17-compras-internacionais.jpg
 credito_imagem: "Ilustração StartupDrops"
 titulo: Compras em sites estrangeiros crescem 59% em outubro, e o varejo de roupa sente a pressão
+titulo_seo: "Compras internacionais crescem 59% em outubro de 2026"
 linha_fina: Foram R$ 2,7 bilhões em encomendas internacionais no mês, cerca de R$ 1 bilhão a mais que um ano antes. O volume está alto há quatro meses, desde o fim da taxa de 20% sobre compras de até US$ 50.
 editoria: economia
 data: 2026-11-17 13:00

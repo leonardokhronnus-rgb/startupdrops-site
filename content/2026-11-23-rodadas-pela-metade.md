@@ -1,5 +1,6 @@
 ---
 titulo: As startups brasileiras captaram mais em 2026, mas o número de rodadas caiu pela metade
+titulo_seo: "Startups brasileiras captam mais com metade das rodadas"
 linha_fina: O volume de dinheiro de janeiro a setembro superou o de 2024. Só que as rodadas de equity caíram de 436 para 202, e boa parte do capital passou a chegar como crédito.
 editoria: modelos
 data: 2026-11-23 11:45

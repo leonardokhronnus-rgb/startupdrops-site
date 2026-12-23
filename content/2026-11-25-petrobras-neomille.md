@@ -1,5 +1,6 @@
 ---
 titulo: Petrobras volta ao etanol e compra 42% da Neomille, do Grupo Cerradinho, por R$ 2,8 bilhões
+titulo_seo: "Petrobras compra 42% da Neomille e volta ao etanol"
 linha_fina: A estatal entra numa produtora de etanol de milho com duas usinas, em Goiás e no Mato Grosso do Sul, e capacidade de 800 milhões de litros por ano. Do total, R$ 1,8 bilhão é dinheiro novo para a empresa crescer.
 editoria: rodadas
 data: 2026-11-25 08:40

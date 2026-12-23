@@ -1,5 +1,6 @@
 ---
 titulo: "Vender por US$ 1 bi é melhor que IPO de US$ 10 bi"
+titulo_seo: "Vender a startup ou fazer IPO: o que compensa mais"
 linha_fina: "Empresas listadas gastaram um recorde de US$ 224 bilhões comprando startups em 2026. Para uma gestora americana, a aquisição virou a saída mais racional, e o fundador deveria captar menos."
 editoria: artigos
 data: 2026-12-14 13:00

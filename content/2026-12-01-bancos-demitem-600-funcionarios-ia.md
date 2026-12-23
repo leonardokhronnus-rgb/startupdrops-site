@@ -1,5 +1,6 @@
 ---
 titulo: "Itaú, Inter e BV demitem cerca de 600 funcionários e citam automação e IA entre os motivos"
+titulo_seo: "Demissões no Itaú, Inter e BV: cerca de 600 cortes e IA"
 linha_fina: "Segundo os sindicatos, o Inter cortou mais de 200 pessoas, o BV 275 e o Itaú ao menos 123, depois de trocar a área de atendimento a pequenas empresas por uma plataforma com IA generativa."
 editoria: modelos
 data: 2026-12-01 10:15

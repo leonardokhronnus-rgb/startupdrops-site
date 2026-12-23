@@ -1,5 +1,6 @@
 ---
 titulo: "Next Fit, de Criciúma, é vendida para a americana ABC Fitness"
+titulo_seo: "Next Fit é vendida para a americana ABC Fitness"
 linha_fina: "A ABC, controlada pela Thoma Bravo, compra 100% da líder brasileira em software para academias, com 20 mil clientes e margem EBITDA de quase 40%. A venda dá saída aos fundos Cloud9, DOMO.VC e Parceiro Ventures."
 slug: next-fit-software-academias-criciuma-e-vendida-a-americana
 editoria: rodadas

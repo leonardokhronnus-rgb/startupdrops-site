@@ -1,5 +1,6 @@
 ---
 titulo: "O venture capital mudou drasticamente. O que o fundador faz agora?"
+titulo_seo: "Como captar venture capital fora da IA em 2026"
 linha_fina: Nunca houve tanto dinheiro em venture, e nunca foi tão difícil captar fora de IA. Um ensaio sobre as saídas para quem ficou no meio do caminho.
 imagem: /static/img/drops/2026-11-11-leitura-vc-mudou.jpg
 credito_imagem: Ilustração StartupDrops

@@ -2,6 +2,7 @@
 imagem: /static/img/drops/2026-11-11-btg-recompra.jpg
 credito_imagem: "Prédio do BTG Pactual. Foto: Reprodução"
 titulo: BTG lucra R$ 5,3 bilhões no trimestre e aprova recompra de até R$ 2 bilhões em ações
+titulo_seo: "BTG lucra R$ 5,3 bilhões e aprova recompra de ações"
 linha_fina: Quando uma empresa usa o caixa para comprar as próprias ações, ela está dizendo que acha que as ações estão baratas e que não tem destino melhor para o dinheiro.
 editoria: economia
 data: 2026-11-11 20:14

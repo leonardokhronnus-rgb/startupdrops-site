@@ -2,6 +2,7 @@
 imagem: /static/img/drops/2026-11-13-hbr-matar-projetos.jpg
 credito_imagem: Ilustração StartupDrops
 titulo: "Quando é hora de matar um projeto que parecia promissor?"
+titulo_seo: "Quando encerrar um projeto: lições da Harvard e da Tesla"
 linha_fina: A Harvard Business Review reuniu sete artigos sobre o tema a partir de um caso fresco: a Tesla vai parar de fabricar a Cybertruck para usar a fábrica no robotáxi.
 editoria: artigos
 formato: leitura

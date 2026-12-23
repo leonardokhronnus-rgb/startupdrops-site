@@ -1,5 +1,6 @@
 ---
 titulo: "Cade pode transformar veto de investidor em controle"
+titulo_seo: "Cade e venture capital: veto de investidor pode ser controle"
 linha_fina: "A revisão da regra de notificação de fusões reacendeu o temor de que direitos de veto comuns em rodadas de venture capital obriguem as operações a passar pelo Cade antes de fechar."
 editoria: economia
 data: 2026-12-11 14:00

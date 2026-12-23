@@ -1,5 +1,6 @@
 ---
 titulo: Dívida atrasada de empresas bate recorde de R$ 90,5 bilhões, e bancos cortam previsão de crédito para PJ
+titulo_seo: "Inadimplência de empresas bate recorde de R$ 90,5 bilhões"
 linha_fina: O atraso acima de 90 dias das empresas subiu 11,6% em um só trimestre e passou o pico de 2016. Ao mesmo tempo, os bancos reduziram de 3,5% para 2,5% a expectativa de crescimento do crédito livre para pessoa jurídica em 2026.
 editoria: economia
 data: 2026-11-30 10:40

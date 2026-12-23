@@ -1,5 +1,6 @@
 ---
 titulo: Nova lei faz marketplace responder por vendedor irregular - e isso muda como você cadastra produto
+titulo_seo: "Lei 15.502: marketplace responde por vendedor irregular"
 linha_fina: A Lei 15.502 já está valendo desde setembro e obriga Mercado Livre, Amazon, Shopee e AliExpress a verificar vendedor, tirar anúncio irregular do ar e abrir dados para a Receita e o CNCP. Quem vende ou fabrica para marketplace vai sentir a triagem ficar mais dura.
 editoria: economia
 data: 2026-11-30 12:00

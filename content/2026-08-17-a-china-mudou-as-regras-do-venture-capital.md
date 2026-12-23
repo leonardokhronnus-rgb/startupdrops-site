@@ -1,5 +1,6 @@
 ---
 titulo: A China mudou as regras do Venture Capital
+titulo_seo: "Venture capital na China: o que mudou nas regras"
 linha_fina: O Venture Capital chinês voltou a crescer, mas o dinheiro está indo para outro tipo de empresa e com outro tipo de investidor por trás.
 imagem: /static/img/drops/2026-08-17-a-china-mudou-as-regras-do-venture-capital.jpg
 credito_imagem: Foto: Reprodução

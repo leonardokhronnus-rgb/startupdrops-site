@@ -1,6 +1,6 @@
 ---
 titulo: "LastWish capta para financiar inventários"
-titulo_seo: "LastWish recebe investimento do GVAngels para crédito de inventário e planejamento de herança"
+titulo_seo: "Crédito para inventário: LastWish recebe aporte do GVAngels"
 linha_fina: "A startup mineira adianta o dinheiro do imposto, do cartório e do advogado, e a família paga no fim do processo. O valor do aporte do GVAngels não foi divulgado."
 editoria: rodadas
 setor: Fintech

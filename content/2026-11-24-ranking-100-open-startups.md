@@ -1,5 +1,6 @@
 ---
 titulo: "Ranking 100 Open Startups: contratos entre startups e grandes empresas chegam a R$ 18,5 bilhões"
+titulo_seo: "Ranking 100 Open Startups 2026: contratos somam R$ 18,5 bi"
 linha_fina: A 11ª edição validou cerca de 17 mil negócios entre 3.994 startups e 5.632 corporações. O valor médio dos contratos subiu 65% em um ano, e a inteligência artificial já aparece em 30% dos projetos.
 editoria: modelos
 data: 2026-11-24 15:40

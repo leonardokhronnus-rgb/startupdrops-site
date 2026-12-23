@@ -2,6 +2,7 @@
 imagem: /static/img/drops/2026-11-17-dolar-pacote-fiscal.jpg
 credito_imagem: "Ilustração StartupDrops"
 titulo: Dólar vai a R$ 5,78, o maior valor desde abril de 2025, com o mercado desconfiado do pacote fiscal
+titulo_seo: "Dólar a R$ 5,78 em novembro de 2026: por que subiu"
 linha_fina: Cinco dias depois de comemorar o pacote, o mercado mudou de ideia. A moeda subiu mais de 2% num dia e a bolsa caiu na mesma medida.
 editoria: economia
 data: 2026-11-17 08:30

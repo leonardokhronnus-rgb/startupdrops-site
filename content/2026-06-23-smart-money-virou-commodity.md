@@ -1,5 +1,6 @@
 ---
 titulo: Smart money virou commodity
+titulo_seo: "Smart money: o que é e por que virou commodity"
 linha_fina: Por anos, o termo Smart Money funcionou como diferencial real. O investidor que trazia além do cheque: acesso a clientes, abertura de portas em rodadas subsequentes, senioridade para navegar crises operacionais.
 editoria: artigos
 formato: coluna

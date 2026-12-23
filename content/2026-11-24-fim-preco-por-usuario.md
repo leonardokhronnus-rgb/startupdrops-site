@@ -1,5 +1,6 @@
 ---
 titulo: "O fim do preço por usuário: como a IA está mudando a forma de cobrar por software e serviço"
+titulo_seo: "Como precificar software com IA: o fim do preço por usuário"
 linha_fina: Quando o agente de IA faz o trabalho, o cliente precisa de menos licenças, e a empresa que cobra por usuário passa a ganhar menos quanto melhor o produto fica. Os modelos que estão substituindo o velho jeito de cobrar, com números e cuidados.
 editoria: artigos
 formato: leitura

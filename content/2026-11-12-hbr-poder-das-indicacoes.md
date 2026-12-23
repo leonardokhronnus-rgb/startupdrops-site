@@ -2,6 +2,7 @@
 imagem: /static/img/drops/2026-11-12-hbr-poder-das-indicacoes.jpg
 credito_imagem: "Ilustração StartupDrops"
 titulo: "Indicação de cliente vale mais do que a sua planilha mostra"
+titulo_seo: "Indicação de clientes: como medir quanto ela vale"
 linha_fina: Pesquisa publicada na Harvard Business Review mostra que a maioria das empresas não mede as indicações direito e, por isso, acha que mídia paga funciona melhor do que funciona.
 editoria: artigos
 formato: leitura

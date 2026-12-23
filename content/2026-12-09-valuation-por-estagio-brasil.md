@@ -1,5 +1,6 @@
 ---
 titulo: "Quanto vale uma startup brasileira em cada estágio: o que as rodadas de 2026 mostram"
+titulo_seo: "Quanto vale uma startup no Brasil: valuation por estágio"
 linha_fina: "Reunimos as rodadas brasileiras deste ano que divulgaram valor e valuation. O pré-seed sai por algo entre R$ 10 milhões e R$ 35 milhões, a Série A já passa de meio bilhão, e o custo em participação muda menos do que o fundador imagina."
 editoria: artigos
 formato: leitura

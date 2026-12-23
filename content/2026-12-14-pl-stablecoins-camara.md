@@ -1,5 +1,6 @@
 ---
 titulo: "Câmara recebe novo texto da lei das stablecoins"
+titulo_seo: "PL 4.308/2024: o que muda na lei das stablecoins"
 linha_fina: "O substitutivo do PL 4.308/2024 tira as stablecoins da categoria de ativos virtuais e cria regras próprias para emissão, reserva e resgate, sob supervisão do Banco Central."
 editoria: economia
 data: 2026-12-14 15:00

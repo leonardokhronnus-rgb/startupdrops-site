@@ -2,6 +2,7 @@
 imagem: /static/img/drops/2026-11-13-hbr-robinhood-refundar.jpg
 credito_imagem: "Imagem: Reprodução"
 titulo: "O CEO da Robinhood conta como refundou a empresa depois do IPO"
+titulo_seo: "Robinhood: como o CEO refundou a empresa depois do IPO"
 linha_fina: Vlad Tenev viu o crescimento da pandemia virar queda logo depois de abrir capital. A resposta foi tratar a empresa como se estivesse começando de novo.
 editoria: artigos
 formato: leitura

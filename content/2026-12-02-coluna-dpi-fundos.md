@@ -1,5 +1,6 @@
 ---
 titulo: 'DPI: a métrica que explica por que os fundos estão sem dinheiro para você'
+titulo_seo: "DPI e TVPI: o que são e como medem um fundo"
 linha_fina: Um fundo pode ter triplicado o capital no papel e quase não ter devolvido nada aos investidores. Entender a diferença entre TVPI e DPI ajuda a explicar a pressão por vendas, o crescimento do mercado secundário e a dificuldade de captar.
 imagem: /static/img/drops/2026-12-02-coluna-dpi-fundos.jpg
 credito_imagem: "Foto: Reprodução"

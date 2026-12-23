@@ -1,5 +1,6 @@
 ---
 titulo: O CEO precisa aprender a alocar capital
+titulo_seo: "Alocação de capital: a habilidade que todo CEO precisa ter"
 linha_fina: Quando falamos da posição mais importante de uma empresa, sempre pensamos em tomada de decisões, naquela pessoa que manda.
 editoria: artigos
 formato: coluna

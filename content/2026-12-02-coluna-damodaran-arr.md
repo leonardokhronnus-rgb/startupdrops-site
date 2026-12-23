@@ -1,5 +1,6 @@
 ---
 titulo: 'ARR virou o "eyeballs" da era da IA, diz Damodaran'
+titulo_seo: "ARR: o que é e por que Damodaran critica a métrica"
 slug: arr-virou-o-eyeballs-da-era-da-ia-diz-damodaran
 hrefs_antigos: ["/artigos/arr-virou-o-eyeballs-era-ia-diz-damodaran/"]
 linha_fina: O professor de valuation explica por que startups são precificadas por métricas frágeis e mostra como o ARR pode ser montado de formas diferentes. A OpenAI viu o dela cair de US$ 70 bilhões para US$ 50 bilhões só mudando o critério.

@@ -2,6 +2,7 @@
 imagem: /static/img/drops/2026-11-16-first-answer.jpg
 credito_imagem: "Equipe da First Answer. Foto: Divulgação"
 titulo: First Answer capta R$ 650 mil para fazer marcas aparecerem nas respostas do ChatGPT
+titulo_seo: "GEO: como fazer sua marca aparecer no ChatGPT"
 linha_fina: A startup catarinense de um ano e meio trabalha com o chamado GEO, a nova versão do SEO para a era da IA, e já atende clientes em cinco países.
 editoria: rodadas
 data: 2026-11-16 11:30

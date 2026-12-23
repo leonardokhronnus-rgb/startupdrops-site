@@ -2,6 +2,7 @@
 imagem: /static/img/drops/2026-11-17-nomad-serie-c.jpg
 credito_imagem: "Foto: Divulgação/Nomad"
 titulo: Nomad capta R$ 172 milhões com a Tether e passa a valer R$ 4 bilhões já dando lucro operacional
+titulo_seo: "Nomad capta R$ 172 milhões com a Tether e vale R$ 4 bilhões"
 linha_fina: A conta global para brasileiros tem 5 milhões de clientes, receita anualizada acima de R$ 880 milhões e atingiu o equilíbrio no Ebitda em 2025. O dinheiro vai para IA, investimentos e pagamentos internacionais.
 editoria: rodadas
 data: 2026-11-17 09:30

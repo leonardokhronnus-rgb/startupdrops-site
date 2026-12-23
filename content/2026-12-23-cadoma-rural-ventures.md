@@ -1,6 +1,6 @@
 ---
 titulo: "Cadoma capta R$ 1 mi e mira a China"
-titulo_seo: "Cadoma, de IA para criação de peixes, capta R$ 1 milhão com a Rural Ventures"
+titulo_seo: "Cadoma, de IA para piscicultura, capta R$ 1 milhão"
 linha_fina: "A startup paulista usa câmera e sensores para dar ração na medida certa aos peixes. A Rural Ventures fez nela o primeiro investimento do seu novo fundo."
 editoria: rodadas
 setor: Agtech

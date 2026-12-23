@@ -1,5 +1,6 @@
 ---
 titulo: Unicórnio é uma métrica de vaidade, não uma prova de qualidade da empresa
+titulo_seo: "Startup unicórnio: o que é e por que é métrica de vaidade"
 linha_fina: Quando uma startup atinge um valuation de US$ 1 bilhão, a notícia costuma ser apresentada como se a empresa tivesse recebido uma espécie de certificado definitivo de sucesso.
 editoria: artigos
 formato: coluna

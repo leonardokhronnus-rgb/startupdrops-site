@@ -1,6 +1,6 @@
 ---
 titulo: "O mundo comprou US$ 5,1 tri em empresas"
-titulo_seo: "Fusões e aquisições no mundo somam US$ 5,1 trilhões em 2026, alta de 16%"
+titulo_seo: "Fusões e aquisições no mundo somam US$ 5,1 trilhões em 2026"
 linha_fina: "O valor das fusões e aquisições subiu 16% em 2026, puxado por negócios gigantes de tecnologia. No Brasil, o número de operações caiu 30%."
 editoria: modelos
 setor: M&A

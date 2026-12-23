@@ -1,5 +1,6 @@
 ---
 titulo: Tractian capta US$ 130 milhões, vale US$ 1,4 bilhão e vira a maior startup de IA da América Latina
+titulo_seo: "Tractian vira unicórnio: US$ 130 milhões e valor de US$ 1,4 bi"
 linha_fina: A empresa de sensores para máquinas industriais passou de US$ 40 milhões para cerca de US$ 100 milhões em receita recorrente anual em dois anos. Metade já vem dos Estados Unidos.
 editoria: rodadas
 data: 2026-10-22 12:00

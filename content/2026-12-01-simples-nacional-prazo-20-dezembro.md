@@ -1,5 +1,6 @@
 ---
 titulo: "Quem quer sair do Simples Nacional em 2027 tem até 20 de dezembro, e a decisão não tem volta"
+titulo_seo: "Simples Nacional 2027: IBS e CBS dentro ou fora do DAS"
 linha_fina: "Com a reforma tributária, pequenas empresas podem escolher entre recolher IBS e CBS dentro do Simples ou no regime regular. O pedido de cancelamento precisa ser feito até 20/12 e vale a partir de 1º de janeiro."
 editoria: economia
 data: 2026-12-01 09:00

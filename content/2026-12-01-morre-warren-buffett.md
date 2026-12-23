@@ -1,5 +1,6 @@
 ---
 titulo: "Morre Warren Buffett, o investidor que ensinou o mundo a comprar empresas"
+titulo_seo: "Warren Buffett morre aos 96 anos: a história do investidor"
 linha_fina: "O Oráculo de Omaha morreu nesta terça, aos 96 anos, em casa. Transformou uma tecelagem falida na Berkshire Hathaway, um conglomerado de US$ 1 trilhão, e prometeu doar quase toda a fortuna."
 editoria: economia
 data: 2026-12-01 21:30

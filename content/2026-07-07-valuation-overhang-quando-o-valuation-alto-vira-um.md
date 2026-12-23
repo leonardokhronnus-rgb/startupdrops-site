@@ -1,5 +1,6 @@
 ---
 titulo: Valuation Overhang - Quando o valuation alto vira um problema
+titulo_seo: "Valuation overhang: quando o valuation alto vira problema"
 linha_fina: É muito comum que os fundadores de startups sempre queiram o valuation mais alto. Eles pensam algo do tipo:quanto maior o valuation da rodada, melhor para mim.
 editoria: artigos
 formato: coluna

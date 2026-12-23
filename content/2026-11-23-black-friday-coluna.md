@@ -1,5 +1,6 @@
 ---
 titulo: "Black Friday: o que o fundador deve olhar além das vendas"
+titulo_seo: "Black Friday: os números que o dono deve olhar além da venda"
 linha_fina: Faturamento recorde pode esconder prejuízo. Margem por produto, custo de aquisição, caixa e a concorrência com os importados dizem mais sobre o seu resultado do que o número de pedidos.
 editoria: artigos
 formato: coluna

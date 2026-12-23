@@ -1,5 +1,6 @@
 ---
 titulo: "Cinco números para olhar antes de captar em 2027"
+titulo_seo: "Como captar investimento em 2027: 5 números para olhar"
 linha_fina: "Com juro alto, menos cheques e investidores mais exigentes, a rodada se decide antes da primeira reunião. Estes são os números que o fundo vai pedir, e que você precisa saber de cor."
 editoria: artigos
 formato: leitura

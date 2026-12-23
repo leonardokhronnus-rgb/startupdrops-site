@@ -1,5 +1,6 @@
 ---
 titulo: "Por que ninguém divulga o valor das aquisições"
+titulo_seo: "Valor de aquisição não divulgado: por que e como estimar"
 linha_fina: "Seis em cada dez compras de empresas no Brasil saem sem preço. O silêncio quase sempre tem uma razão, e dá para estimar o valor mesmo assim."
 editoria: artigos
 formato: leitura

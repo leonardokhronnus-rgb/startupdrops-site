@@ -2,6 +2,7 @@
 imagem: /static/img/drops/2026-11-05-totvs-trimestre.jpg
 credito_imagem: "Sede da Totvs. Foto: Divulgação"
 titulo: Totvs fatura R$ 2 bilhões no trimestre e passa de meio bilhão de Ebitda pela primeira vez
+titulo_seo: "Resultado da Totvs no 3º trimestre de 2026: R$ 2 bi de receita"
 linha_fina: São 31 trimestres seguidos crescendo dois dígitos. A nuvem já sobe 31% ao ano dentro da maior empresa de software do país.
 editoria: economia
 data: 2026-11-05 10:00

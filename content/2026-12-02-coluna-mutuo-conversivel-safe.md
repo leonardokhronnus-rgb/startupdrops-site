@@ -1,5 +1,6 @@
 ---
 titulo: 'Mútuo conversível e SAFE: como o cap e o desconto decidem quanto o investidor leva'
+titulo_seo: "Mútuo conversível e SAFE: diferença, cap e desconto"
 linha_fina: O instrumento mais usado nas primeiras captações parece simples porque adia a discussão do valuation. Mas o cap, o desconto e o empilhamento de vários contratos podem custar ao fundador mais do que uma rodada com preço definido.
 imagem: /static/img/drops/2026-12-02-coluna-mutuo-conversivel-safe.jpg
 credito_imagem: "Foto: Reprodução"

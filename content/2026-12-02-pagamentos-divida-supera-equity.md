@@ -1,5 +1,6 @@
 ---
 titulo: "Fintechs de pagamento no Brasil captam 5 vezes mais com FIDC do que com investidor"
+titulo_seo: "FIDC para fintechs: dívida é 5 vezes maior que equity"
 linha_fina: "Estudo da SaaSholic mostra que dívida já responde por 60% do dinheiro das empresas de pagamentos na América Latina desde 2025. No Brasil, a CloudWalk sozinha levou 84% do volume."
 editoria: economia
 data: 2026-12-02 11:00

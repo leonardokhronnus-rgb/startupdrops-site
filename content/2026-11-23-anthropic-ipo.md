@@ -1,5 +1,6 @@
 ---
 titulo: Anthropic estreia na Nasdaq com o maior IPO da história e sobe 17% no primeiro dia
+titulo_seo: "IPO da Anthropic: ação sobe 17% na estreia na Nasdaq"
 linha_fina: A dona do Claude levantou US$ 81,3 bilhões a US$ 83 por ação. A ação abriu a US$ 111,50 e fechou a US$ 97,17. É a primeira empresa de IA de ponta com ações na bolsa.
 editoria: rodadas
 data: 2026-11-23 11:00

@@ -2,6 +2,7 @@
 imagem: /static/img/drops/2026-11-12-paul-graham-startups-poderosas.jpg
 credito_imagem: "Ilustração StartupDrops"
 titulo: "A pergunta certa não é como ganhar mais dinheiro, é como ficar mais poderoso"
+titulo_seo: "Paul Graham: como tornar uma startup mais poderosa"
 linha_fina: No ensaio "Making Startups Powerful", Paul Graham, fundador da Y Combinator, lista as estratégias que mudam o tamanho de uma empresa, de dominar a relação com o cliente a ser generoso de propósito.
 editoria: artigos
 formato: leitura

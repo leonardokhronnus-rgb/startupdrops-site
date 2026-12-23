@@ -1,5 +1,6 @@
 ---
 titulo: Foxbit recebe aval do Banco Central para virar DTVM e mira o mercado de capitais
+titulo_seo: "Foxbit vira DTVM com aval do Banco Central"
 linha_fina: A aprovação permite que a corretora de criptoativos, que atua no Brasil há mais de dez anos, passe a atuar também em intermediação, custódia e distribuição de valores mobiliários.
 editoria: economia
 data: 2026-11-25 17:10

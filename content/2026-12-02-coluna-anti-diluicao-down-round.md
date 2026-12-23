@@ -1,5 +1,6 @@
 ---
 titulo: 'Cláusula anti-diluição: o que acontece com o fundador numa rodada a valuation menor'
+titulo_seo: "Cláusula anti-diluição: como funciona no down round"
 linha_fina: Quando a empresa capta abaixo do preço da rodada anterior, o investidor protegido recebe ações extras. Quem paga é o fundador, e o tipo de cláusula assinada lá atrás pode fazer essa conta ser pequena ou devastadora.
 imagem: /static/img/drops/2026-12-02-coluna-anti-diluicao-down-round.jpg
 credito_imagem: "Foto: Reprodução"

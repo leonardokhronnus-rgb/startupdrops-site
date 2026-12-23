@@ -2,6 +2,7 @@
 imagem: /static/img/drops/2026-11-13-ma-brasil-estrangeiros.jpg
 credito_imagem: "Ilustração StartupDrops"
 titulo: Fusões e aquisições somam R$ 250 bilhões no ano, e quase metade dos compradores vem de fora
+titulo_seo: "Fusões e aquisições no Brasil: estrangeiros são quase metade"
 linha_fina: O volume cresceu 22%, mesmo com menos negócios fechados. Empresas endividadas vendem ativos, e estrangeiros, principalmente chineses, compram.
 editoria: modelos
 data: 2026-11-13 10:15

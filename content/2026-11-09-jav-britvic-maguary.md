@@ -1,5 +1,6 @@
 ---
 titulo: Grupo JAV compra a dona da Maguary e do Flying Horse por cerca de R$ 500 milhões
+titulo_seo: "Quem comprou a Maguary: Grupo JAV paga cerca de R$ 500 milhões"
 linha_fina: A dinamarquesa Carlsberg decidiu sair do negócio de sucos e energéticos no Brasil. Quem levou foi um grupo brasileiro.
 editoria: rodadas
 data: 2026-11-09 16:00

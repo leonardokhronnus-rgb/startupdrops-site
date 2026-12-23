@@ -2,6 +2,7 @@
 imagem: /static/img/drops/2026-11-12-hbr-crescer-rapido-demais.jpg
 credito_imagem: "Ilustração StartupDrops"
 titulo: "O risco de crescer rápido demais antes de acertar o modelo"
+titulo_seo: "Escalar startup cedo demais: o risco de crescer rápido"
 linha_fina: Três pesquisadores de Stanford, Universidade de Washington e OpenAI mostram que a pressa para escalar costuma travar startups num modelo de negócio ruim. As que mais dão certo fazem o contrário.
 editoria: artigos
 formato: leitura

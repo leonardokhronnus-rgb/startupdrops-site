@@ -1,5 +1,6 @@
 ---
 titulo: Dá para usar PDCA em startups?
+titulo_seo: "PDCA em startups: como usar na prática"
 linha_fina: Lembro que nas minhas aulas da faculdade de administração, sempre ficava tentando entender se daria para aplicar aqueles conceitos na vida real. Taylorismo, fordismo, PDCA.
 editoria: artigos
 formato: coluna

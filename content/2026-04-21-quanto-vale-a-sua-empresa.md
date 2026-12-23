@@ -1,5 +1,6 @@
 ---
 titulo: Quanto vale a sua empresa?
+titulo_seo: "Quanto vale a minha empresa? Entenda o valuation"
 linha_fina: Tenho certeza que quando você vê uma pergunta como essas, você pensa no maior valor possível. Eu construí essa empresa, dediquei muito tempo, dinheiro e suor, é claro que ela vale muito.
 editoria: artigos
 formato: coluna

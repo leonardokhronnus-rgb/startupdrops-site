@@ -1,5 +1,6 @@
 ---
 titulo: IA deixa de cobrar por usuário e passa a cobrar por uso. O próximo passo é cobrar por resultado
+titulo_seo: "Preço de IA: da cobrança por usuário à cobrança por uso"
 linha_fina: Em um único dia, cinco empresas mexeram nos preços de IA, e todas cobram pelo consumo. Uma investidora de peso diz que o destino final é o preço por resultado entregue.
 editoria: modelos
 data: 2026-11-10 08:00

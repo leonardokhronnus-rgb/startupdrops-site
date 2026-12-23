@@ -1,5 +1,6 @@
 ---
 titulo: "Cortar gerentes com IA: como achatar a empresa sem quebrar a coordenação"
+titulo_seo: "Cortar gerentes com IA: como achatar a hierarquia"
 linha_fina: "Muitas empresas estão eliminando camadas de gestão porque a IA assumiu parte do trabalho dos chefes. Pesquisadores de Stanford e Harvard mostram onde isso dá errado e como fazer direito."
 editoria: artigos
 formato: leitura

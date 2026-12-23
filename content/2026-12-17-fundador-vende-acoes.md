@@ -1,5 +1,6 @@
 ---
 titulo: "Como o fundador vende ações antes do IPO"
+titulo_seo: "Tender offer e secundária: como o fundador vende ações"
 linha_fina: "Tender offers e vendas secundárias viraram a forma mais comum de o fundador ter liquidez antes da saída. Veja como funcionam, quanto se vende e o que observar."
 editoria: artigos
 formato: leitura

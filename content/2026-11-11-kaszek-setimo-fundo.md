@@ -1,5 +1,6 @@
 ---
 titulo: Kaszek fecha sétimo fundo de US$ 600 milhões e traz ex-CFO do Nubank como sócio
+titulo_seo: "Kaszek: sétimo fundo e ex-CFO do Nubank como sócio"
 linha_fina: A maior gestora de venture da América Latina aumenta o fundo em plena seca de capital e reforça o time com quem passou anos cuidando do caixa de um banco digital.
 editoria: rodadas
 data: 2026-11-11 10:00

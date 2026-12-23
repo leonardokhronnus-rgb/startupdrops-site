@@ -1,5 +1,6 @@
 ---
 titulo: A bolha das academias é um alerta pra qualquer negócio físico
+titulo_seo: "Vale a pena abrir academia? O alerta do setor em 2026"
 linha_fina: Oferta triplicou, demanda não acompanhou, e o setor caiu em duas armadilhas clássicas, se canibalizar abrindo unidade demais e terceirizar a relação com o cliente para um agregador que também compete com ele.
 imagem: /static/img/drops/2026-11-26-bolha-academias-estourou.jpg
 credito_imagem: "Foto: Reprodução"

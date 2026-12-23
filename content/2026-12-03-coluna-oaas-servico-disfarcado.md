@@ -1,5 +1,6 @@
 ---
 titulo: 'OaaS: muitas vezes, é prestação de serviço disfarçada de software'
+titulo_seo: "OaaS (outcome as a service): o que é e quando funciona"
 slug: oaas-muitas-vezes-e-prestacao-de-servico-disfarcada-de-software
 hrefs_antigos: ["/artigos/oaas-muitas-vezes-e-prestacao-servico-disfarcada-software/"]
 linha_fina: Vender resultado em vez de licença virou a moda das startups de IA. O modelo pode ser ótimo, mas quando o resultado é entregue por gente, a empresa é uma prestadora de serviços, e precisa ser avaliada como tal.

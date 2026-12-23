@@ -1,5 +1,6 @@
 ---
 titulo: "TIM compra a parte do sócio e incorpora sua rede de fibra por R$ 947 milhões"
+titulo_seo: "TIM compra 51% da I-Systems por R$ 947 milhões"
 linha_fina: "A operadora já tinha 49% da I-Systems e pagou pelos 51% restantes. A empresa deixa de existir e a TIM passa a decidir sozinha sobre a fibra que sustenta sua rede."
 editoria: rodadas
 data: 2026-12-02 09:30

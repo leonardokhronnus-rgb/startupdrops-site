@@ -1,5 +1,6 @@
 ---
 titulo: O que faz um investidor perder interesse rápido em uma empresa
+titulo_seo: "O que faz um investidor desistir de investir em uma startup"
 linha_fina: Um investidor raramente perde interesse por um motivo único. Na maioria das vezes, ele vai se desligando aos poucos, porque percebe sinais de risco ou baixa qualidade de execução.
 editoria: artigos
 formato: coluna

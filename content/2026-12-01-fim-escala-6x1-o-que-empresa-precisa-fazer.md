@@ -1,5 +1,6 @@
 ---
 titulo: "Fim da escala 6x1 começa em 16 de dezembro: o que sua empresa precisa fazer em duas semanas"
+titulo_seo: "Fim da escala 6x1: o que a empresa precisa fazer"
 linha_fina: "A jornada cai para 42 horas semanais com duas folgas, sem redução de salário. O STF ainda vai julgar o mérito, sem data marcada, mas a liminar que vale até lá dá às empresas uma saída se não houver acordo com o sindicato até 15/12."
 editoria: economia
 data: 2026-12-01 08:15

@@ -1,5 +1,6 @@
 ---
 titulo: 'Quanto da sua empresa sobra depois de quatro rodadas'
+titulo_seo: "Diluição de sócios: quanto sobra após quatro rodadas"
 linha_fina: Do pre-seed à Série C, um fundador que começa com 100% costuma terminar com algo entre 30% e 40%, dividido com os sócios. Entender essa conta antes de captar muda o quanto você pede e quando.
 imagem: /static/img/drops/2026-12-04-coluna-diluicao-quatro-rodadas.jpg
 credito_imagem: "Ilustração StartupDrops"

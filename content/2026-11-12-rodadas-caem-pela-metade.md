@@ -2,6 +2,7 @@
 imagem: /static/img/drops/2026-11-12-rodadas-caem-pela-metade.jpg
 credito_imagem: "Ilustração StartupDrops"
 titulo: O dinheiro para startups não sumiu, mas está indo para metade das empresas
+titulo_seo: "Rodadas de investimento em startups no Brasil caem em 2026"
 linha_fina: O número de rodadas de equity no Brasil caiu de 161 para 60 por trimestre desde 2024. O volume se manteve porque poucos cheques gigantes e o crédito ocuparam o espaço.
 editoria: modelos
 data: 2026-11-12 08:00

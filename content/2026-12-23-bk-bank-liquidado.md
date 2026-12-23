@@ -1,6 +1,6 @@
 ---
 titulo: "Banco Central fecha o BK Bank"
-titulo_seo: "Banco Central decreta liquidação do BK Bank por violações graves; o que muda para clientes"
+titulo_seo: "BK Bank liquidado pelo Banco Central: o que muda"
 linha_fina: "A instituição de pagamento foi liquidada em 17 de dezembro por violações graves e repetidas das regras do setor. Os bens dos controladores estão bloqueados."
 editoria: economia
 setor: Fintech

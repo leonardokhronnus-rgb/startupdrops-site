@@ -1,5 +1,6 @@
 ---
 titulo: "M&A cai 30%, mas 2027 pode virar"
+titulo_seo: "Fusões e aquisições em 2027: UBS BB prevê alta no Brasil"
 linha_fina: "O Brasil fechou 1.294 operações até novembro, e só os negócios acima de R$ 500 milhões cresceram. O UBS BB prevê alta de 15% a 20% no ano que vem, puxada por estrangeiros comprando barato."
 editoria: economia
 data: 2026-12-16 09:00

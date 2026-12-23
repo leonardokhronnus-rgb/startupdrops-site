@@ -1,5 +1,6 @@
 ---
 titulo: "Quem compra startup no Brasil hoje"
+titulo_seo: "Quem compra startups no Brasil: os principais compradores"
 linha_fina: "Com menos rodadas, a venda virou saída real para muitos fundadores. Mas os compradores são poucos, procuram coisas diferentes e pagam de formas diferentes. Conhecer cada perfil muda a negociação."
 editoria: artigos
 formato: leitura

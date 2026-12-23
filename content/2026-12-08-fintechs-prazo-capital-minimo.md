@@ -1,5 +1,6 @@
 ---
 titulo: "Fintechs têm até 31 de dezembro para cumprir a primeira etapa do novo capital mínimo"
+titulo_seo: "Capital mínimo de fintechs: prazo vai até 31 de dezembro"
 linha_fina: "Até o fim do ano, cada fintech precisa cobrir um quarto do aumento de capital exigido pelo Banco Central. No mesmo prazo vencem as novas regras para quem oferece serviços financeiros com a licença de outra empresa."
 editoria: economia
 data: 2026-12-08 12:40

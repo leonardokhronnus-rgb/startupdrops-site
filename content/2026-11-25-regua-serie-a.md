@@ -1,5 +1,6 @@
 ---
 titulo: "A régua real da série A em 2026: quanto você precisa faturar, quanto tempo tem e a decisão no seed que muda suas chances em 4,5 vezes"
+titulo_seo: "Série A em 2026: quanto a startup precisa faturar"
 linha_fina: Um levantamento com 324 rodadas mostra que a barra não são os US$ 10 milhões das manchetes, e sim US$ 2 a 4 milhões de receita anual atingidos rápido. Mostra também que o investidor que lidera o seu seed pesa mais do que parece, e traz uma conta simples para saber se o seu caixa chega lá.
 editoria: artigos
 formato: leitura

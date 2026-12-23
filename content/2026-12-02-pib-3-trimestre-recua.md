@@ -1,5 +1,6 @@
 ---
 titulo: "PIB cai 0,4% no 3º trimestre, primeira queda desde 2021"
+titulo_seo: "PIB do 3º trimestre de 2026 cai 0,4%, 1ª queda desde 2021"
 linha_fina: "Os Serviços recuaram pela primeira vez desde 2020 e o investimento das empresas caiu 0,7%. Em relação a um ano antes, a economia ainda cresce 1,1%."
 editoria: economia
 data: 2026-12-02 09:15
