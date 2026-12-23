@@ -10,7 +10,8 @@
 .ft-card em{font-style:normal;font-size:11.5px;font-weight:800;letter-spacing:.05em;text-transform:uppercase;color:var(--blue);margin:4px 0 10px}
 .ft-card p{font-size:14.5px;line-height:1.5;color:#5a6785;margin:0 0 18px;flex:1}
 .ft-go{font-size:13.5px;font-weight:800;color:var(--blue)}
-@media(max-width:900px){.ft-grid{grid-template-columns:1fr}}
+.ft-guias{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;margin:0 0 14px}.ft-guias a{display:flex;flex-direction:column;gap:8px;background:#fff;border:1px solid var(--border);border-radius:14px;padding:16px;text-decoration:none;color:var(--navy)}.ft-guias a:hover{border-color:var(--blue)}.ft-guias b{font:700 16px/1.25 var(--display)}.ft-guias span{font-size:13px;font-weight:800;color:var(--blue);margin-top:auto}
+@media(max-width:900px){.ft-grid{grid-template-columns:1fr}.ft-guias{grid-template-columns:1fr 1fr}}
 </style>{% endblock %}
 {% block intro %}<section class="intro compact"><div class="wrap"><div><div class="eyebrow"><a href="/data/" style="color:inherit;text-decoration:none">STARTUPDROPS DATA</a> · FERRAMENTAS</div><h1>Faça as contas <em>da sua empresa.</em></h1></div><p class="intro-desc">Calculadoras gratuitas para as decisões de valuation, captação e caixa.</p></div></section>{% endblock %}
 {% block main %}
@@ -19,5 +20,6 @@
  <a class="ft-card" href="/data/diluicao-e-cap-table/"><span class="dt-ico"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l9 4.5-9 4.5-9-4.5zM3 12l9 4.5 9-4.5M3 16.5L12 21l9-4.5"/></svg></span><b>Diluição e cap table</b><em>Simulador de rodada</em><p>Quanto cada sócio fica depois de um aporte, com pre-money, post-money e pool de opções.</p><span class="ft-go">Abrir a calculadora →</span></a>
  <a class="ft-card" href="/data/runway-e-burn/"><span class="dt-ico"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg></span><b>Runway e burn</b><em>Caixa</em><p>Quantos meses de caixa a empresa tem no ritmo atual e o efeito do crescimento da receita.</p><span class="ft-go">Abrir a calculadora →</span></a>
 </div>
+<section class="pf-sec"><h2>Guias gratuitos</h2><div class="ft-guias">{% for d in guias %}<a href="{{ d.href }}"><b>{{ d.titulo.split(":")[0] }}</b><span>Ler o guia →</span></a>{% endfor %}</div><p class="pf-p"><a href="/guias/">Ver todos os guias</a></p></section>
 <p class="pf-note">As calculadoras rodam no seu navegador: os valores digitados não são enviados nem guardados. Os resultados são estimativas e não substituem uma avaliação profissional.</p>
 {% endblock %}

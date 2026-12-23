@@ -3,7 +3,7 @@ titulo: "Ramp capta US$ 3 bi: as maiores rodadas da semana lá fora"
 slug: ramp-robos-e-remedios-cheques-semana
 hrefs_antigos: /rodadas/ramp-robos-e-remedios-os-cheques-da-semana/
 titulo_seo: "Ramp a US$ 78 bi, Physical Intelligence a US$ 20,6 bi e Terray: as rodadas da semana"
-linha_fina: "A Ramp captou US$ 3 bilhões, a Physical Intelligence teria fechado US$ 1,5 bilhão, a Terray levantou US$ 157 milhões e a Ribbit registrou três novos fundos."
+linha_fina: "A Ramp captou US$ 3 bilhões, a Physical Intelligence fechou US$ 1,5 bilhão, segundo Reuters e Forbes, a Terray levantou US$ 157 milhões e a Ribbit registrou três novos fundos."
 editoria: rodadas
 data: 2026-12-18 13:00
 setor: Fintech / Robótica / Biotech

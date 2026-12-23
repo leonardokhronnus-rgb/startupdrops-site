@@ -37,19 +37,33 @@ def _bloco(rs, inv_href, emp_href, perfis, emp):
 
 
 def gerar(rodadas, perfis, inv_href, emp_href, emp, n_set, render, write, radar_capa=""):
+    import json
     hoje = max(r["data"] for r in rodadas)
-    a, m = hoje[:4], hoje[:7]
+    a, mm = hoje[:4], hoje[5:7]
     d = date.fromisoformat(hoje)
-    mes_nome = f"{MESES[d.month - 1]} de {a}"
-    br = lambda rs: [r for r in rs if (r.get("pais") or "") == "Brasil"]
-    do_mes, do_ano = [r for r in rodadas if r["data"][:7] == m], [r for r in rodadas if r["data"][:4] == a]
-    blocos = [
-        dict(id="m-todos", per="m", reg="todos", nome=mes_nome, **_bloco(do_mes, inv_href, emp_href, perfis, emp)),
-        dict(id="m-br", per="m", reg="br", nome=mes_nome + " no Brasil", **_bloco(br(do_mes), inv_href, emp_href, perfis, emp)),
-        dict(id="a-todos", per="a", reg="todos", nome=a, **_bloco(do_ano, inv_href, emp_href, perfis, emp)),
-        dict(id="a-br", per="a", reg="br", nome=a + " no Brasil", **_bloco(br(do_ano), inv_href, emp_href, perfis, emp)),
-    ]
+    anos = sorted({r["data"][:4] for r in rodadas}, reverse=True)
+
+    def nome(ano, mes, reg):
+        per = f"{MESES[int(mes) - 1]} de {ano}" if ano and mes else ano or (f"{MESES[int(mes) - 1]} de todos os anos" if mes else "todo o período")
+        return per + (" no Brasil" if reg else "")
+
+    def bloco(ano, mes, reg):
+        rs = [r for r in rodadas if (not ano or r["data"][:4] == ano) and (not mes or r["data"][5:7] == mes)
+              and (not reg or (r.get("pais") or "") == "Brasil")]
+        if not rs:
+            return None
+        return dict(id=f"{ano}-{mes}-{reg}", reg=reg, nome=nome(ano, mes, reg), **_bloco(rs, inv_href, emp_href, perfis, emp))
+
+    atual = bloco(a, mm, "")
+    paineis = {}
+    for ano in [""] + anos:
+        for mes in [""] + [f"{i:02d}" for i in range(1, 13)]:
+            for reg in ("", "br"):
+                b = bloco(ano, mes, reg)
+                if b and b["id"] != atual["id"]:
+                    paineis[b["id"]] = render("data_painel_frag.html", b=b).strip()
+    write("/data/paineis.json", json.dumps(paineis, ensure_ascii=False, separators=(",", ":")))
     write("/data/", render("data.html", active="relatorios", title="StartupDrops Data: rodadas, investidores e indicadores",
-                           blocos=blocos, mes_nome=mes_nome, ano_nome=a, atualizado=f"{d.day:02d}/{d.month:02d}/{a}",
+                           bloco=atual, MESES_N=MESES, mes_atual=mm, anos=anos, ano_nome=a, atualizado=f"{d.day:02d}/{d.month:02d}/{a}",
                            n_ops=len(rodadas), n_inv=len(perfis), n_emp=sum(1 for e in emp.values() if not e.get("noindex")), n_set=n_set))
     return ["/data/"]

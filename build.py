@@ -673,7 +673,13 @@ def main():
     write("/data/diluicao-e-cap-table/", render("calc_diluicao.html", active="ferramentas", title="Calculadora de diluição e cap table"))
     write("/data/runway-e-burn/", render("calc_runway.html", active="ferramentas", title="Calculadora de runway e burn rate"))
     inv_urls += ["/data/diluicao-e-cap-table/", "/data/runway-e-burn/"]
-    write("/data/ferramentas/", render("ferramentas.html", active="ferramentas", title="Ferramentas e calculadoras para fundadores"))
+    _ordem_g = ["captacao-de-investimento-guia", "venture-capital-guia", "valuation-de-startups-guia", "term-sheet-guia",
+                "diluicao-e-cap-table-guia", "cac-ltv-e-unit-economics-guia", "runway-e-burn-rate-guia", "m-and-a-para-fundadores-guia"]
+    _pos_g = lambda d: next((i for i, sl in enumerate(_ordem_g) if d["href"].rstrip("/").endswith("/" + sl)), len(_ordem_g))
+    guias = sorted([d for d in drops if d.get("formato") == "guia"], key=_pos_g)
+    write("/guias/", render("guias.html", active="ferramentas", title="Guias gratuitos para fundadores de startups", guias=guias))
+    inv_urls.append("/guias/")
+    write("/data/ferramentas/", render("ferramentas.html", active="ferramentas", title="Ferramentas e calculadoras para fundadores", guias=guias))
     inv_urls.append("/data/ferramentas/")
     import data_hub
     inv_urls += data_hub.gerar(perfis.RODADAS, INV, inv_mapa, emp_href, EMP, len(SETORES), render, write)
