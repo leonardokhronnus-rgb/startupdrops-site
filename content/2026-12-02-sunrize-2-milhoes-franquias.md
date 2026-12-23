@@ -7,8 +7,8 @@ setor: Alimentação
 pais: Brasil
 simbolo: "R$ 2 mi"
 valor: "R$ 2 milhões"
-fonte: Startups
-link_fonte: https://startups.com.br/negocios/sunrize-mira-30-franquias-no-brasil-e-prepara-estreia-nos-eua/
+fonte: "Vegconomist e entrevista do fundador ao Startups"
+link_fonte: https://vegconomist.com/investments-finance/sunrize-shakehouse-opens-investment-round-ahead-2027-florida-launch/
 empresas: [Sunrize, Sunrize Shakehouse, Nord Investimentos, NP Wellness Capital]
 na_pratica: "Rodada pequena, com family offices e executivos que conhecem o mercado de destino, costuma sair mais rápido que rodada com fundo. E a Sunrize escolheu crescer com o dinheiro do franqueado: com investimento de R$ 137 mil a R$ 160 mil por unidade, quem abre a loja paga a expansão. Para marca de consumo, a franquia vira canal de venda e fonte de capital ao mesmo tempo."
 imagem: /static/img/drops/2026-12-02-sunrize-2-milhoes-franquias.jpg

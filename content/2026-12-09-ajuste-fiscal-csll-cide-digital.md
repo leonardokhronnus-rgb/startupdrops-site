@@ -13,7 +13,7 @@ na_pratica: "Para a maioria das startups, nada muda no imposto: os limites da Ci
 imagem: /static/img/drops/2026-12-09-ajuste-fiscal-csll-cide-digital.jpg
 credito_imagem: "Imagem: StartupDrops"
 ---
-*Atualizado em 23/12: depois desta matéria, o Senado mudou pontos do texto, e a Câmara [concluiu a votação](https://www.camara.leg.br/noticias/1328526-camara-conclui-votacao-de-projeto-do-ajuste-fiscal-que-taxa-big-techs-texto-segue-para-sancao) na madrugada de 11/12. O projeto foi para sanção. Veja [como ficou a Cide-Digital](/economia/cide-digital-aprovada-desconto-delivery/).*
+*Atualizado em 23/12: depois desta matéria, o Senado mudou pontos do texto, e a Câmara [concluiu a votação](https://www.camara.leg.br/noticias/1328526-camara-conclui-votacao-de-projeto-do-ajuste-fiscal-que-taxa-big-techs-texto-segue-para-sancao) na madrugada de 11/12. O projeto foi sancionado sem vetos e virou a [Lei nº 15.588](https://portaldalegislacao.presidencia.gov.br/ccivil_03/_ato2023-2026/2026/lei/l15588.htm). Veja [como ficou a Cide-Digital](/economia/cide-digital-aprovada-desconto-delivery/).*
 
 A Câmara aprovou na noite de quarta-feira (9), por 361 votos a 122, o projeto de lei que concentra a parte de arrecadação do novo ajuste fiscal do governo. Dali, o texto seguiu para o Senado. O PL 6.155/2026 foi apresentado pelo líder do governo, Paulo Pimenta (PT-RS), e aprovado na forma de um substitutivo do relator, Cláudio Cajado (PP-BA), que mudou pontos da proposta original ao longo do dia.
 

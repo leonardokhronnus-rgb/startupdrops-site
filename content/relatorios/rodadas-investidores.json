@@ -1246,21 +1246,6 @@
  },
  {
   "data": "2026-11-25",
-  "empresa": "Fundo Tivit",
-  "tipo": "Fundo",
-  "estagio": "",
-  "setor": "Software B2B",
-  "pais": "Brasil",
-  "valor": "R$ 1 bi",
-  "usd": 175.44,
-  "investidores": "Tivit",
-  "link": "/rodadas/tivit-estrutura-fundo-1-bilhao-comprar-techs-america-latina/",
-  "ext": false,
-  "fonte": "",
-  "gestora": "Tivit"
- },
- {
-  "data": "2026-11-25",
   "empresa": "Zscaler",
   "tipo": "M&A",
   "estagio": "",

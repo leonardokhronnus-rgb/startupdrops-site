@@ -7,8 +7,7 @@ setor: Fintech
 pais: Brasil
 simbolo: "FIDC"
 valor: "R$ 70 mi"
-fonte: Brazil Economy
-link_fonte: https://brazileconomy.com.br/financas/2026/12/tmb-estrutura-fidc-para-antecipar-ate-r-150-milhoes-a-produtores-digitais/
+fonte: "TMB"
 empresas: [TMB, Credit Saison, VERT]
 na_pratica: "Se você vende parcelado e financia o cliente com o próprio caixa, um FIDC é o caminho para crescer sem travar o capital de giro: os recebíveis viram garantia e o investidor adianta o dinheiro. Para chegar lá, o pré-requisito é histórico. O fundo só sai quando você tem dados de pagamento, inadimplência e cobrança organizados para mostrar a quem vai comprar esses recebíveis."
 imagem: /static/img/drops/2026-12-11-tmb-fidc-credit-saison.jpg

@@ -8,14 +8,14 @@ pais: Brasil
 simbolo: "R$ 33 mi"
 valor: "até R$ 2,4 milhões"
 valuation: "R$ 33 milhões"
-fonte: Exame, via Let's Money
-link_fonte: https://www.letsmoney.com.br/noticias/granto-seguro-garantia-capta-br-angels/
+fonte: "Startup Researcher"
+link_fonte: https://www.startupresearcher.com/news/granto-seguros-raises-r-2-4-million-from-br-angels
 empresas: [Granto Seguros, BR Angels, SC Ventures, Anjos do Brasil, Bossa Invest]
 na_pratica: "Faça a conta com os números abertos: R$ 33 milhões de valuation sobre uma receita que deve passar de R$ 8 milhões no ano, se o segundo semestre repetir o primeiro, dá cerca de 4 vezes a receita. É uma referência útil para quem está captando com anjos agora: empresa pequena, crescendo mais de 80% ao ano, com receita recorrente e caminho claro de distribuição, está sendo precificada nessa faixa, não em 10 ou 20 vezes."
 imagem: /static/img/drops/2026-12-01-granto-br-angels-valuation-33-milhoes.jpg
 credito_imagem: "Foto: Reprodução"
 ---
-A Granto Seguros, insurtech de Uberaba (MG) que vende seguro garantia, fechou uma rodada com o BR Angels com aporte previsto de até R$ 2,4 milhões, segundo a Exame. Com a operação, a empresa passa a ser avaliada em R$ 33 milhões. Na primeira rodada, em outubro de 2022, valia R$ 12 milhões, e em julho de 2024, R$ 20 milhões. Entre os investidores anteriores estão a SC Ventures, a Anjos do Brasil e a Bossa Invest.
+A Granto Seguros, insurtech de Uberaba (MG) que vende seguro garantia, fechou uma rodada com o BR Angels com aporte previsto de até R$ 2,4 milhões. Com a operação, a empresa passa a ser avaliada em R$ 33 milhões. Na primeira rodada, em outubro de 2022, valia R$ 12 milhões, e em julho de 2024, R$ 20 milhões. Entre os investidores anteriores estão a SC Ventures, a Anjos do Brasil e a Bossa Invest.
 
 De janeiro a junho de 2026, a receita da Granto somou R$ 4,3 milhões, alta de 83% sobre o mesmo período do ano passado, e os prêmios emitidos subiram 89%, para R$ 15 milhões. São quase 8 mil empresas na carteira, a maioria pequenas e médias que disputam licitações públicas e precisam do seguro para participar.
 
