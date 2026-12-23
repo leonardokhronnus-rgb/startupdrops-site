@@ -26,7 +26,7 @@ O dinheiro sai do Fundo 7 da gestora, que captou R$ 800 milhões no primeiro fec
 
 Porque as saídas de outros caminhos estão fechadas. Entre 2020 e 2022, era comum o fundador vender um pouco das suas ações dentro de uma rodada grande. Com o mercado seco, isso parou. Kanitz diz que, para várias empresas, não vai ter rodada nos próximos um ou dois anos, nem venda ou IPO nos próximos cinco.
 
-Uma pesquisa feita pela Spectra com a Beacon Founders em 2025, citada na reportagem do NeoFeed,, com 93 empreendedores e 28 investidores, dá uma ideia de como essas vendas costumam ser:
+Uma pesquisa feita pela Spectra com a Beacon Founders em 2025, citada na reportagem do NeoFeed, com 93 empreendedores e 28 investidores, dá uma ideia de como essas vendas costumam ser:
 
 - 66% acontecem a partir da Série A, e 34% ainda na fase seed.
 - Em 82% dos casos, o fundador vendeu menos de 10% da sua participação.

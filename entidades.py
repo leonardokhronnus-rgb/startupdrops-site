@@ -12,11 +12,11 @@ from collections import Counter, defaultdict
 
 # Setores da base agrupados em páginas (a base usa nomes livres; aqui eles viram poucos grupos estáveis)
 GRUPOS = {
-    "Fintech": ["Fintech", "Fintech e agro", "Infraestrutura financeira", "IA para finanças"],
+    "Fintech": ["Fintech", "Fintech e agro", "Infraestrutura financeira", "IA para finanças", "Serviços financeiros", "Cripto e pagamentos"],
     "Inteligência artificial": ["IA", "IA para empresas", "Inteligência artificial", "Infraestrutura de IA", "IA física", "Dados e IA", "Segurança de IA"],
-    "Software B2B": ["Software B2B", "SaaS", "Infraestrutura de dados", "Segurança", "Cibersegurança", "Ferramentas de desenvolvimento", "Martech", "Legaltech"],
+    "Software B2B": ["Software B2B", "SaaS", "Infraestrutura de dados", "Segurança", "Cibersegurança", "Ferramentas de desenvolvimento", "Martech", "Legaltech", "Software", "Software fiscal", "Jurídico"],
     "Saúde": ["Saúde", "Healthtech", "Biotecnologia", "Biotech"],
-    "Varejo e e-commerce": ["Varejo e e-commerce", "Bens de consumo"],
+    "Varejo e e-commerce": ["Varejo e e-commerce", "Bens de consumo", "E-commerce"],
     "Mobilidade e logística": ["Mobilidade", "Logística"],
     "Clima e energia": ["Clima e energia", "Climatech", "Energia"],
     "Educação": ["Educação", "Edtech"],
@@ -210,6 +210,6 @@ def gerar(emp, setores, perfis, drops, render, write):
     lista_emp = sorted([e for e in emp.values() if not e["noindex"]], key=lambda e: e["nome"].lower())
     for x in lista_emp:
         x["inicial"] = x["nome"][0].upper() if x["nome"][0].isalpha() else "0-9"
-        x["setor_filtro"] = (x["setor_pag"]["nome"] if x.get("setor_pag") else x.get("setor")) or ""
+        x["setor_filtro"] = grupo(x.get("setor") or "") or x.get("setor") or ""
     write("/empresas/", render("empresas.html", active="relatorios", title="Empresas: rodadas e investidores de cada startup", empresas=lista_emp))
     return ["/setores/", "/empresas/"] + urls

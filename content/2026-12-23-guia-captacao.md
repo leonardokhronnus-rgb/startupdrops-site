@@ -86,7 +86,7 @@ Cada fundo tem uma tese: os setores, os estágios e os valores de cheque em que 
 
 **5. Contratos e fechamento.** Os advogados redigem os documentos definitivos, as partes assinam e o dinheiro entra.
 
-Em rodadas iniciais, o instrumento mais usado no Brasil é o [mútuo conversível](/dicionario/mutuo-conversivel/), em que o investidor empresta o dinheiro e converte em participação mais tarde. O artigo sobre [mútuo conversível e SAFE](/artigos/mutuo-conversivel-e-safe-como-o-cap-e-o-desconto-decidem/) explica como o teto e o desconto definem a fatia dele.
+Em rodadas iniciais no Brasil, um instrumento muito usado é o [mútuo conversível](/dicionario/mutuo-conversivel/), em que o investidor empresta o dinheiro e converte em participação mais tarde. O artigo sobre [mútuo conversível e SAFE](/artigos/mutuo-conversivel-e-safe-como-o-cap-e-o-desconto-decidem/) explica como o teto e o desconto definem a fatia dele.
 
 ## Cinco erros frequentes
 
