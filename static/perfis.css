@@ -44,10 +44,10 @@
 .rk-tabs{display:flex;gap:8px;flex-wrap:wrap;margin:0 0 20px}
 .rk-tabs button{font:800 13px var(--font);letter-spacing:.04em;padding:10px 16px;border-radius:999px;border:1px solid var(--border);background:#fff;color:#2b3852;cursor:pointer}
 .rk-tabs button.on{background:var(--navy);border-color:var(--navy);color:var(--lime)}
-.rk-h{font-family:var(--display);font-size:22px;color:var(--navy);margin:0 0 12px}
+.rk-h{font-family:var(--display);font-size:22px;color:var(--navy);margin:0 0 6px}.rk-aviso{font-size:13.5px;line-height:1.5;color:#5a6785;margin:0 0 16px;max-width:760px}.rk-aviso b{color:var(--navy)}
 .rk-list{display:flex;flex-direction:column;gap:8px}
 .rk-row{display:grid;grid-template-columns:40px minmax(0,1fr) 110px 80px;align-items:center;gap:12px;background:#fff;border:1px solid var(--border);border-radius:14px;padding:12px 16px;text-decoration:none;color:inherit}
-.rk-row:hover{border-color:var(--blue)}
+.rk-row:hover{border-color:var(--blue)}.rk-cab{background:none;border:0;padding:4px 16px;margin-top:14px;font-size:11px;letter-spacing:.06em;text-transform:uppercase;color:#5a6785;font-weight:700}.rk-cab:hover{border:0}.rk-row.rk-cab .vol,.rk-row.rk-cab .n{letter-spacing:.06em;font-size:11px;font-weight:700;color:#5a6785}
 .rk-row .pos{width:32px;height:32px;border-radius:50%;display:grid;place-items:center;font:700 14px var(--display);background:var(--paper);color:var(--muted)}
 .rk-row.top .pos{background:var(--lime);color:var(--navy)}
 .rk-row .nm b{display:block;font:700 17px var(--display);color:var(--navy)}
@@ -56,7 +56,7 @@
 .rk-row .n{text-align:right;font-size:10px;font-weight:800;letter-spacing:.06em;text-transform:uppercase;color:var(--muted)}
 .rk-row .n b{display:block;font-size:20px;color:var(--blue);letter-spacing:0}
 .rk-more{margin-top:12px;font:800 13px var(--font);color:var(--blue);background:none;border:0;cursor:pointer;padding:6px 0}
-@media(max-width:640px){.rk-row{grid-template-columns:34px minmax(0,1fr) 62px;padding:12px}.rk-row .vol{display:none}}
+@media(max-width:640px){.rk-row{grid-template-columns:34px minmax(0,1fr) 62px;padding:12px}.rk-cab{padding:4px 12px}.rk-row .vol{display:none}}
 .rk-orig{display:inline-flex;background:#fff;border:1px solid var(--border);border-radius:999px;padding:4px;margin:0 0 14px}
 .rk-orig button{font:800 13px var(--font);padding:8px 16px;border-radius:999px;border:0;background:none;color:var(--muted);cursor:pointer}
 .rk-orig button.on{background:var(--lime);color:var(--navy)}

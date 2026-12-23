@@ -258,7 +258,8 @@ def checar(paginas, sm, r):
                 rs.sort(key=lambda r: r.get("data") or "")
                 for a, b in zip(rs, rs[1:]):
                     ligados = any(a.get(c) and a.get(c) == b.get(c) for c in ("rodada_id", "operacao"))
-                    if not ligados and metodologia.natureza(a) == metodologia.natureza(b) and a.get("data") and b.get("data") \
+                    distintas = bool(a.get("operacao") and b.get("operacao") and a["operacao"] != b["operacao"])
+                    if not ligados and not distintas and metodologia.natureza(a) == metodologia.natureza(b) and a.get("data") and b.get("data") \
                             and (date.fromisoformat(b["data"]) - date.fromisoformat(a["data"])).days <= 60:
                         alert.append(f"{nome_base}: {a['empresa']} tem duas operações em {a['data']} ({a.get('valor')}) e {b['data']} ({b.get('valor')}); "
                                      "se for a mesma transação, dê o mesmo campo operacao; se for extensão, o mesmo rodada_id")

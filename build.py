@@ -491,6 +491,10 @@ def main():
     import perfis
     INV, inv_mapa, inv_data = perfis.indice(slugify)
     env.globals["inv_href"] = inv_mapa
+    import schema_ld
+    env.globals["ld_investidor"] = lambda p, titulo: schema_ld.investidor(config.SITE["url"], p, titulo)
+    env.globals["ld_empresa"] = lambda e, titulo: schema_ld.empresa(config.SITE["url"], e, titulo)
+    env.globals["ld_setor"] = lambda s, titulo: schema_ld.setor(config.SITE["url"], s, titulo)
     # Mais lidas: content/mais-lidas.json (gerado pelo scripts/mais_lidas.py no deploy, a partir do Umami)
     _ml, _f = [], ROOT / "content" / "mais-lidas.json"
     if _f.exists():
