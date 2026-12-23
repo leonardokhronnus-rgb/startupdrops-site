@@ -363,3 +363,12 @@ section .pager-num{margin-top:22px}
 .sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}
 
 .pf-ficha{list-style:none;padding:0;margin:10px 0 14px;display:grid;gap:6px}.pf-ficha li{margin:0}
+
+.data-call{display:flex;flex-wrap:wrap;align-items:center;gap:8px 22px;background:var(--navy);color:#fff;border-radius:16px;padding:16px 22px;margin:0 0 34px;text-decoration:none}
+.data-call:hover{box-shadow:0 10px 26px #06112f33}
+.dc-tag{font-size:11px;font-weight:900;letter-spacing:.12em;color:var(--lime)}
+.dc-tag i{font-style:normal;background:var(--lime);color:var(--navy);border-radius:4px;padding:2px 5px;margin-left:6px;letter-spacing:0;font-size:9px}
+.dc-num{font:500 16px var(--display)}.dc-num b{font-size:22px;color:var(--lime);margin-right:4px}
+.dc-sub{font-size:14px;color:#b8c4e0}
+.dc-go{margin-left:auto;font-size:13.5px;font-weight:800;color:var(--lime)}
+@media(max-width:700px){.dc-go{margin-left:0;width:100%}}

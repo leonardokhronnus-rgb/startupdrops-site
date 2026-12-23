@@ -24,6 +24,8 @@
 </section>
 {% endif %}
 
+{% if data_resumo %}<a class="data-call" href="/data/" data-umami-event="home-data"><span class="dc-tag">STARTUPDROPS DATA <i>NOVO</i></span><span class="dc-num"><b>{{ data_resumo.captado }}</b> captados em {{ data_resumo.mes }}</span><span class="dc-sub">{{ data_resumo.rodadas }} rodadas, {{ data_resumo.br }} no Brasil</span><span class="dc-go">Ver os números do mercado →</span></a>{% endif %}
+
 {% if deal %}
 <section class="deal {% if deal.imagem %}has-img{% endif %}">
   {% if deal.imagem %}<a class="deal-img" href="{{ deal.href }}"><img src="{{ deal.thumb }}" loading="lazy" decoding="async" alt="{{ deal.credito_imagem }}"></a>{% endif %}

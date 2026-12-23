@@ -53,6 +53,20 @@ def captado(r):
     return max(r["usd"] - (r.get("recompra_usd") or 0), 0)
 
 
+LATAM = {"argentina", "chile", "colômbia", "colombia", "méxico", "mexico", "peru", "uruguai", "paraguai", "bolívia", "equador", "venezuela", "costa rica", "panamá", "américa latina"}
+
+
+def regiao(pais):
+    """Brasil, América Latina ou Exterior, a partir do campo pais (que pode citar mais de um país)."""
+    p = (pais or "").strip().lower()
+    partes = [x.strip() for x in re.split(r",|/| e ", p) if x.strip()]
+    if p == "brasil" or (partes and partes[0] == "brasil"):
+        return "Brasil"
+    if partes and all(x in LATAM or x == "brasil" for x in partes):
+        return "América Latina"
+    return "Exterior"
+
+
 JANELA_DIAS = 60
 
 

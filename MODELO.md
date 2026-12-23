@@ -82,6 +82,11 @@ As matérias saem assinadas por Leonardo Brasil (padrão em `config.AUTOR_PADRAO
 
 ## Base de deals (content/relatorios/rodadas-investidores.json)
 
+Base única: toda operação noticiada (rodada, dívida, M&A, IPO, fundo) é lançada só em `rodadas-investidores.json`.
+A página Base de Deals, os perfis, os setores, o ranking e o StartupDrops Data são gerados dela.
+Não lance nada em `base-de-deals.json` (aposentado em 23/12/2026). Em M&A, `investidores` é o comprador.
+Campo `operacao`: mesmo identificador em matérias diferentes sobre a mesma transação, para ela contar uma vez.
+
 Total captado = equity + dívida. Aquisições, IPOs e fundos de gestoras ficam à parte (metodologia.py).
 Campos opcionais por operação: `natureza` (equity, divida, misto, ma, ipo, fundo; sem o campo é deduzida do tipo),
 `status: estimado`, `recompra_usd`, `linha: true` (limite de crédito), `gestora` (para fundos), `rodada_id` (liga a extensão à rodada original), `nota`.

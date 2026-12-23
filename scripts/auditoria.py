@@ -242,7 +242,13 @@ def checar(paginas, sm, r):
     sys.path.insert(0, str(ROOT))
     import metodologia
     from datetime import date
-    for nome_base, arq, lista in (("base de rodadas", "rodadas-investidores.json", None), ("base de deals", "base-de-deals.json", "deals")):
+    try:
+        _ant = json.loads((ROOT / "content" / "relatorios" / "base-de-deals.json").read_text(encoding="utf-8")).get("deals", [])
+        if _ant:
+            alert.append(f"{len(_ant)} operação(ões) lançada(s) no arquivo antigo base-de-deals.json; mova para rodadas-investidores.json: {[d.get('empresa') for d in _ant][:5]}")
+    except (OSError, ValueError):
+        pass
+    for nome_base, arq, lista in (("base de operações", "rodadas-investidores.json", None),):
         try:
             dados = json.loads((ROOT / "content" / "relatorios" / arq).read_text(encoding="utf-8"))
             rows = dados[lista] if lista else dados

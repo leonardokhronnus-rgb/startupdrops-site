@@ -492,6 +492,11 @@ def main():
     import perfis
     INV, inv_mapa, inv_data = perfis.indice(slugify)
     env.globals["inv_href"] = inv_mapa
+    # resumo do mês para a chamada do StartupDrops Data na página inicial
+    _m = max(r["data"] for r in perfis.RODADAS)[:7]
+    _rm = [r for r in perfis.RODADAS if r["data"][:7] == _m and r["nat"] in metodologia.CAPTACAO]
+    env.globals["data_resumo"] = dict(captado=perfis._fmt_usd(sum(r["cap"] for r in _rm)), rodadas=len(_rm), br=sum(1 for r in _rm if (r.get("pais") or "") == "Brasil"),
+                                      mes=MESES_LONGOS[int(_m[5:7]) - 1])
     import schema_ld
     env.globals["ld_investidor"] = lambda p, titulo: schema_ld.investidor(config.SITE["url"], p, titulo)
     env.globals["ld_empresa"] = lambda e, titulo: schema_ld.empresa(config.SITE["url"], e, titulo)
@@ -638,14 +643,20 @@ def main():
     edicoes.sort(key=lambda e: e["publicado"], reverse=True)
     if edicoes:
         env.globals["rl_css_v"] = _h.md5((ROOT / "static" / "relatorios.css").read_bytes()).hexdigest()[:8]
-        base_deals = json.loads((ROOT / "content" / "relatorios" / "base-de-deals.json").read_text(encoding="utf-8"))
-        base_deals["deals"] = metodologia.unicas(base_deals["deals"])  # uma linha por transação
-        # "Rodada" genérica vira o estágio da rodada (Seed, Série A, Série D...) quando a base de rodadas o conhece
-        _est = {r["link"]: r.get("estagio", "").strip() for r in json.loads((ROOT / "content" / "relatorios" / "rodadas-investidores.json").read_text(encoding="utf-8"))}
-        for _d in base_deals["deals"]:
-            if _d.get("tipo") == "Rodada" and _est.get(_d.get("link")):
-                _d["tipo"] = _est[_d["link"]]
         write("/relatorios/", render("relatorios.html", active="relatorios", title="Relatórios", edicoes=edicoes))
+        # Base de deals: derivada da base única de operações (rodadas-investidores.json), últimos 30 dias, só matérias do portal.
+        _ops = metodologia.unicas(json.loads((ROOT / "content" / "relatorios" / "rodadas-investidores.json").read_text(encoding="utf-8")))
+        _corte = (date.fromisoformat(max(r["data"] for r in _ops)) - timedelta(days=30)).isoformat()
+        _deals = [dict(data=r["data"], empresa=r["empresa"], tipo=(r.get("estagio") or "").strip() if r["tipo"] == "Rodada" and (r.get("estagio") or "").strip() else r["tipo"],
+                       regiao=metodologia.regiao(r.get("pais")), setor=r["setor"], valor=r["valor"], link=r["link"])
+                  for r in _ops if not r.get("ext") and r["data"] >= _corte]
+        # compatibilidade: linhas ainda lançadas no arquivo antigo entram na página (a auditoria pede a migração)
+        _antigo = ROOT / "content" / "relatorios" / "base-de-deals.json"
+        if _antigo.exists():
+            _links = {r["link"] for r in _ops}
+            _deals += [d for d in json.loads(_antigo.read_text(encoding="utf-8")).get("deals", []) if d.get("link") not in _links and d.get("data", "") >= _corte]
+        _deals.sort(key=lambda d: d["data"], reverse=True)
+        base_deals = {"deals": metodologia.unicas(_deals)}
         write("/relatorios/base-de-deals/", render("base_deals.html", active="relatorios", title="Base de Deals", base=base_deals))
         ir = lambda dest: f'<!doctype html><meta charset="utf-8"><meta name="robots" content="noindex"><link rel="canonical" href="{dest}"><meta http-equiv="refresh" content="0;url={dest}"><a href="{dest}">Relatórios</a>'
         write("/relatorios/radar-de-deals/", ir("/relatorios/"))
