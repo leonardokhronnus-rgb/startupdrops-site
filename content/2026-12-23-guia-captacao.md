@@ -4,7 +4,7 @@ titulo_seo: "Como captar investimento para startup: quanto pedir, para quem e as
 linha_fina: Captar é um processo de vendas em que o produto é uma fatia da empresa. O guia mostra como definir o valor da rodada, que tipo de investidor procurar em cada estágio, o que preparar antes da primeira reunião e as etapas até o dinheiro entrar.
 imagem: /static/img/drops/guia-captacao.jpg
 credito_imagem: "Ilustração StartupDrops"
-alt_imagem: "Ilustração do guia de captação de investimento do StartupDrops"
+alt_imagem: "Mão colocando uma moeda dourada no teto de um pequeno prédio de escritórios transparente, como em um cofrinho"
 editoria: artigos
 formato: guia
 autor: Leonardo Brasil

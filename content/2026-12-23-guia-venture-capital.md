@@ -4,7 +4,7 @@ titulo_seo: "Venture capital: o que é, como um fundo funciona e o que ele esper
 linha_fina: Um fundo de venture capital investe dinheiro de terceiros, tem prazo para devolver e depende de poucos acertos muito grandes. O guia explica essa lógica e mostra, com uma conta simples, por que ela faz o fundo recusar empresas boas.
 imagem: /static/img/drops/guia-venture-capital.jpg
 credito_imagem: "Ilustração StartupDrops"
-alt_imagem: "Ilustração do guia de venture capital do StartupDrops"
+alt_imagem: "Maleta aberta com miniaturas de prédios dentro, um deles verde e mais alto do que os demais"
 editoria: artigos
 formato: guia
 autor: Leonardo Brasil

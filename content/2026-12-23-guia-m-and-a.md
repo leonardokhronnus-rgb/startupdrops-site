@@ -4,7 +4,7 @@ titulo_seo: "M&A para fundadores: como funciona a venda de uma empresa, etapa po
 linha_fina: Vender uma empresa é um processo com etapas conhecidas, e o preço anunciado raramente é o valor que chega à conta do vendedor. O guia percorre cada fase e mostra, com um exemplo, o caminho entre o preço e o dinheiro recebido no fechamento.
 imagem: /static/img/drops/guia-m-and-a.jpg
 credito_imagem: "Ilustração StartupDrops"
-alt_imagem: "Ilustração do guia de M&A para fundadores do StartupDrops"
+alt_imagem: "Duas peças de quebra-cabeça se encaixando, uma azul com um prédio de escritórios e outra verde com uma casa, empurrada por uma mão"
 editoria: artigos
 formato: guia
 autor: Leonardo Brasil

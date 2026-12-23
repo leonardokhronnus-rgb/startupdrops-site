@@ -4,7 +4,7 @@ titulo_seo: "Term sheet: o que é, principais cláusulas e o que negociar antes 
 linha_fina: O term sheet resume as condições de um investimento em poucas páginas. O guia separa as cláusulas que mexem no dinheiro das que mexem no controle e mostra, com um exemplo, por que o valuation não é o único número que importa.
 imagem: /static/img/drops/guia-term-sheet.jpg
 credito_imagem: "Ilustração StartupDrops"
-alt_imagem: "Ilustração do guia de term sheet do StartupDrops"
+alt_imagem: "Prancheta com uma lista de itens marcados, uma lupa sobre uma linha destacada em verde e uma caneta ao lado"
 editoria: artigos
 formato: guia
 autor: Leonardo Brasil

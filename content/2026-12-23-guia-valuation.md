@@ -4,7 +4,7 @@ titulo_seo: "Valuation de startups: o que é, principais métodos e como calcula
 linha_fina: Valuation é a estimativa de quanto vale uma empresa, e cada método chega a ela por um caminho diferente. O guia explica os métodos mais usados no mercado, mostra as contas com exemplos e indica qual serve melhor a cada estágio.
 imagem: /static/img/drops/guia-valuation.jpg
 credito_imagem: "Ilustração StartupDrops"
-alt_imagem: "Ilustração do guia de valuation de startups do StartupDrops"
+alt_imagem: "Balança com um prédio de escritórios em um prato e uma pequena loja no outro, ao lado de pilhas de moedas"
 editoria: artigos
 formato: guia
 autor: Leonardo Brasil
