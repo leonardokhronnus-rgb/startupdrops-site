@@ -364,11 +364,10 @@ section .pager-num{margin-top:22px}
 
 .pf-ficha{list-style:none;padding:0;margin:10px 0 14px;display:grid;gap:6px}.pf-ficha li{margin:0}
 
-.data-call{display:flex;flex-wrap:wrap;align-items:center;gap:8px 22px;background:var(--navy);color:#fff;border-radius:16px;padding:16px 22px;margin:0 0 34px;text-decoration:none}
-.data-call:hover{box-shadow:0 10px 26px #06112f33}
-.dc-tag{font-size:11px;font-weight:900;letter-spacing:.12em;color:var(--lime)}
-.dc-tag i{font-style:normal;background:var(--lime);color:var(--navy);border-radius:4px;padding:2px 5px;margin-left:6px;letter-spacing:0;font-size:9px}
-.dc-num{font:500 16px var(--display)}.dc-num b{font-size:22px;color:var(--lime);margin-right:4px}
-.dc-sub{font-size:14px;color:#b8c4e0}
-.dc-go{margin-left:auto;font-size:13.5px;font-weight:800;color:var(--lime)}
-@media(max-width:700px){.dc-go{margin-left:0;width:100%}}
+.side-data{display:block;background:var(--navy);color:#fff;border-radius:16px;padding:20px 22px;margin:14px 0 28px;text-decoration:none}
+.side-data:hover{box-shadow:0 10px 26px #06112f33}
+.sd-tag{display:block;font-size:11px;font-weight:900;letter-spacing:.12em;color:var(--lime);margin-bottom:10px}
+.sd-tag i{font-style:normal;background:var(--lime);color:var(--navy);border-radius:4px;padding:2px 5px;margin-left:6px;letter-spacing:0;font-size:9px}
+.side-data b{display:block;font:700 30px/1.1 var(--display);color:var(--lime)}
+.sd-sub{display:block;font-size:14px;line-height:1.45;color:#d5dcf0;margin:6px 0 14px}
+.sd-go{font-size:13.5px;font-weight:800;color:var(--lime)}
