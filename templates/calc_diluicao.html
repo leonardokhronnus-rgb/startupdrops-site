@@ -1,0 +1,50 @@
+{% extends "base.html" %}
+{% block desc %}Calculadora de diluição e cap table: informe o valuation pre-money, o valor da rodada e os sócios e veja quanto cada um fica depois do aporte.{% endblock %}
+{% block og %}<link rel="stylesheet" href="/static/perfis.css?v={{ pf_css_v }}">{% include "_calc_css.html" %}{% endblock %}
+{% block intro %}<section class="intro compact"><div class="wrap"><div><div class="eyebrow"><a href="/data/" style="color:inherit;text-decoration:none">STARTUPDROPS DATA</a> · FERRAMENTAS</div><h1>Diluição e <em>cap table.</em></h1></div><p class="intro-desc">Quanto cada sócio fica depois de uma rodada de investimento.</p></div></section>{% endblock %}
+{% block main %}
+<div class="cv-wrap">
+ <form class="cv-card" onsubmit="return false">
+  <h2>Dados da rodada</h2>
+  <label class="cv-f"><span>Valuation pre-money</span><div class="cv-in"><i>R$</i><input class="money" id="dPre" inputmode="numeric" autocomplete="off" placeholder="0"></div><small>Quanto a empresa vale antes de o dinheiro entrar.</small></label><label class="cv-f"><span>Valor do aporte</span><div class="cv-in"><i>R$</i><input class="money" id="dInv" inputmode="numeric" autocomplete="off" placeholder="0"></div></label><label class="cv-f"><span>Pool de opções criado na rodada (opcional)</span><div class="cv-in"><i>%</i><input class="pc" id="dPool" inputmode="decimal" autocomplete="off" placeholder="0"></div><small>Percentual da empresa, depois da rodada, reservado para o time.</small></label>
+  <span class="cv-lbl">Sócios hoje</span>
+  <div id="dSoc">
+   <div class="cv-row"><input class="tx" placeholder="Sócio 1" value="Fundador 1" aria-label="Nome do sócio 1"><input class="pc" inputmode="decimal" placeholder="%" value="60" aria-label="Participação do sócio 1"></div>
+   <div class="cv-row"><input class="tx" placeholder="Sócio 2" value="Fundador 2" aria-label="Nome do sócio 2"><input class="pc" inputmode="decimal" placeholder="%" value="40" aria-label="Participação do sócio 2"></div>
+   <div class="cv-row"><input class="tx" placeholder="Sócio 3 (opcional)" aria-label="Nome do sócio 3"><input class="pc" inputmode="decimal" placeholder="%" aria-label="Participação do sócio 3"></div>
+   <div class="cv-row"><input class="tx" placeholder="Sócio 4 (opcional)" aria-label="Nome do sócio 4"><input class="pc" inputmode="decimal" placeholder="%" aria-label="Participação do sócio 4"></div>
+  </div>
+ </form>
+ <div class="cv-card cv-res" aria-live="polite">
+  <h2>Depois da rodada</h2>
+  <p class="cv-vazio" id="dVazio">Informe o valuation pre-money e o valor do aporte para ver a diluição.</p>
+  <div id="dOut" hidden>
+   <div class="cv-kp"><div><b id="dPost"></b><span>Valuation post-money</span></div><div><b id="dInvP"></b><span>Fatia do novo investidor</span></div></div>
+   <p class="cv-aviso" id="dAviso" hidden></p>
+   <table class="cv-t"><thead><tr><th>Sócio</th><th>Antes</th><th>Depois</th><th>Valor da fatia</th></tr></thead><tbody id="dTb"></tbody></table>
+  </div>
+ </div>
+</div>
+<div class="cv-cta"><div><b>Quer um valuation completo?</b><p>A StartupHero entrega o laudo da sua empresa com a média ponderada de até 4 métodos, incluindo fluxo de caixa descontado.</p></div><a class="cv-btn" href="https://startuphero.com.br/servico-valuation/?utm_source=startupdrops&utm_medium=diluicao&utm_campaign=valuation" target="_blank" rel="noopener" data-umami-event="calc-diluicao-startuphero">FALE COM A STARTUPHERO</a></div>
+<section class="pf-sec"><h2>Como a conta é feita</h2>
+<p class="pf-p">O valuation post-money é o pre-money mais o aporte. A fatia do novo investidor é o aporte dividido pelo post-money. Cada sócio atual mantém a mesma proporção entre si, mas sobre uma parte menor da empresa: a participação de antes é multiplicada pelo que sobra depois da fatia do investidor e do pool de opções.</p>
+<p class="pf-p"><b>Exemplo.</b> Pre-money de R$ 8 milhões e aporte de R$ 2 milhões dão post-money de R$ 10 milhões. O investidor fica com 20%. Quem tinha 60% passa a ter 48%, e a fatia vale R$ 4,8 milhões.</p>
+<p class="pf-p"><b>Limites.</b> A conta trata uma rodada simples em ações ordinárias. Não considera notas conversíveis, SAFE, mútuo conversível, ações preferenciais, anti-diluição nem vesting, que mudam o resultado. Veja também <a href="/dicionario/">o dicionário</a> para os termos.</p>
+<p class="pf-note">Transparência: a StartupHero é empresa de Leonardo Brasil, editor do StartupDrops. Os valores digitados ficam só no seu navegador; nada é enviado ou guardado.</p></section>
+{% endblock %}
+{% block scripts %}<script>(function(){var $=function(i){return document.getElementById(i)};
+function num(e){var v=(typeof e==='string'?$(e):e).value.replace(/\D/g,'');return v?parseInt(v,10):0}
+function pct(e){var v=parseFloat((typeof e==='string'?$(e):e).value.replace(',','.'));return isNaN(v)?0:v}
+function brl(v){var s=v<0?'-':'';v=Math.abs(v);if(v>=1e9)return s+'R$ '+(v/1e9).toFixed(2).replace('.',',')+' bi';if(v>=1e6)return s+'R$ '+(v/1e6).toFixed(2).replace('.',',')+' mi';return s+'R$ '+Math.round(v).toLocaleString('pt-BR')}
+function p1(v){return v.toFixed(1).replace('.',',')+'%'}
+function esc(s){return String(s).replace(/[&<>"]/g,function(c){return{'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]})}
+[].forEach.call(document.querySelectorAll('input.money'),function(e){e.addEventListener('input',function(){var v=this.value.replace(/\D/g,'');this.value=v?parseInt(v,10).toLocaleString('pt-BR'):'';calc()})});
+[].forEach.call(document.querySelectorAll('input.pc,input.tx'),function(e){e.addEventListener('input',calc)});
+
+function calc(){var pre=num('dPre'),inv=num('dInv'),pool=Math.min(Math.max(pct('dPool'),0),90)/100;if(!pre||!inv){$('dOut').hidden=true;$('dVazio').hidden=false;return}
+var post=pre+inv,fi=inv/post,resto=1-fi-pool;$('dVazio').hidden=true;$('dOut').hidden=false;$('dPost').textContent=brl(post);$('dInvP').textContent=p1(fi*100);
+var rows=[].map.call($('dSoc').children,function(r){var i=r.querySelectorAll('input');return{n:i[0].value.trim(),p:pct(i[1])}}).filter(function(x){return x.p>0}),soma=rows.reduce(function(a,x){return a+x.p},0),av=$('dAviso');
+if(resto<=0){av.hidden=false;av.textContent='O aporte e o pool somam 100% ou mais da empresa. Revise os valores.'}else if(rows.length&&Math.abs(soma-100)>0.05){av.hidden=false;av.textContent='As participações dos sócios somam '+p1(soma)+'. O total deveria ser 100%.'}else av.hidden=true;
+var h=rows.map(function(x,k){var d=x.p*Math.max(resto,0);return '<tr><td><b>'+esc(x.n||('Sócio '+(k+1)))+'</b></td><td>'+p1(x.p)+'</td><td><b>'+p1(d)+'</b></td><td>'+brl(post*d/100)+'</td></tr>'}).join('');
+h+='<tr><td><b>Novo investidor</b></td><td>0,0%</td><td><b>'+p1(fi*100)+'</b></td><td>'+brl(inv)+'</td></tr>';if(pool)h+='<tr><td><b>Pool de opções</b></td><td>0,0%</td><td><b>'+p1(pool*100)+'</b></td><td>'+brl(post*pool)+'</td></tr>';$('dTb').innerHTML=h}
+calc()})();</script>{% endblock %}

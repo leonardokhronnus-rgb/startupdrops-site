@@ -657,6 +657,9 @@ def main():
             _deals += [d for d in json.loads(_antigo.read_text(encoding="utf-8")).get("deals", []) if d.get("link") not in _links and d.get("data", "") >= _corte]
         _deals.sort(key=lambda d: d["data"], reverse=True)
         base_deals = {"deals": metodologia.unicas(_deals)}
+        _csv = ["data;empresa;tipo;regiao;setor;valor;link"] + [";".join('"' + str(v).replace('"', '""') + '"' for v in (
+            d["data"], d["empresa"], d["tipo"], d["regiao"], d["setor"], d["valor"], d["link"] if d["link"].startswith("http") else config.SITE["url"] + d["link"])) for d in base_deals["deals"]]
+        write("/relatorios/base-de-deals.csv", "\ufeff" + "\n".join(_csv) + "\n")
         write("/relatorios/base-de-deals/", render("base_deals.html", active="relatorios", title="Base de Deals", base=base_deals))
         ir = lambda dest: f'<!doctype html><meta charset="utf-8"><meta name="robots" content="noindex"><link rel="canonical" href="{dest}"><meta http-equiv="refresh" content="0;url={dest}"><a href="{dest}">Relatórios</a>'
         write("/relatorios/radar-de-deals/", ir("/relatorios/"))
@@ -667,6 +670,9 @@ def main():
     _mult = json.loads((ROOT / "content" / "multiplos-startuphero.json").read_text(encoding="utf-8"))
     write("/data/calculadora-de-valuation/", render("calc_valuation.html", active="relatorios", title="Calculadora de valuation por múltiplo de receita", mult=_mult))
     inv_urls.append("/data/calculadora-de-valuation/")
+    write("/data/diluicao-e-cap-table/", render("calc_diluicao.html", active="relatorios", title="Calculadora de diluição e cap table"))
+    write("/data/runway-e-burn/", render("calc_runway.html", active="relatorios", title="Calculadora de runway e burn rate"))
+    inv_urls += ["/data/diluicao-e-cap-table/", "/data/runway-e-burn/"]
     import data_hub
     inv_urls += data_hub.gerar(perfis.RODADAS, INV, inv_mapa, emp_href, EMP, len(SETORES), render, write)
     # Fundos de gestoras deixaram de ter página de empresa: o endereço antigo leva ao perfil da gestora

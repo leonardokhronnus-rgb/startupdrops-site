@@ -1,0 +1,53 @@
+{% extends "base.html" %}
+{% block desc %}Calculadora de runway e burn rate: informe caixa, receita e despesas mensais e veja quantos meses de caixa a empresa tem.{% endblock %}
+{% block og %}<link rel="stylesheet" href="/static/perfis.css?v={{ pf_css_v }}">{% include "_calc_css.html" %}{% endblock %}
+{% block intro %}<section class="intro compact"><div class="wrap"><div><div class="eyebrow"><a href="/data/" style="color:inherit;text-decoration:none">STARTUPDROPS DATA</a> · FERRAMENTAS</div><h1>Runway <em>e burn.</em></h1></div><p class="intro-desc">Quantos meses de caixa a empresa tem no ritmo atual.</p></div></section>{% endblock %}
+{% block main %}
+<div class="cv-wrap">
+ <form class="cv-card" onsubmit="return false">
+  <h2>Dados da empresa</h2>
+  <label class="cv-f"><span>Caixa disponível hoje</span><div class="cv-in"><i>R$</i><input class="money" id="rCx" inputmode="numeric" autocomplete="off" placeholder="0"></div></label><label class="cv-f"><span>Receita mensal</span><div class="cv-in"><i>R$</i><input class="money" id="rRec" inputmode="numeric" autocomplete="off" placeholder="0"></div><small>O que entra de clientes por mês, na média recente.</small></label><label class="cv-f"><span>Despesas mensais</span><div class="cv-in"><i>R$</i><input class="money" id="rDes" inputmode="numeric" autocomplete="off" placeholder="0"></div><small>Tudo o que sai por mês: folha, fornecedores, impostos, aluguel.</small></label><label class="cv-f"><span>Crescimento mensal da receita (opcional)</span><div class="cv-in"><i>%</i><input class="pc" id="rCr" inputmode="decimal" autocomplete="off" placeholder="0"></div><small>Deixe em branco para manter a receita no nível atual.</small></label>
+ </form>
+ <div class="cv-card cv-res" aria-live="polite">
+  <h2>Seu runway</h2>
+  <p class="cv-vazio" id="rVazio">Informe o caixa e as despesas mensais para ver o runway.</p>
+  <div id="rOut" hidden>
+   <p class="cv-val" id="rVal"></p>
+   <p class="cv-fx" id="rFx"></p>
+   <div class="cv-conta">
+    <div><span>Burn bruto (despesas no mês)</span><b id="rBb"></b></div>
+    <div><span>Burn líquido (despesas menos receita)</span><b id="rBl"></b></div>
+    <div><span>Caixa disponível</span><b id="rC"></b></div>
+   </div>
+  </div>
+ </div>
+</div>
+<section class="pf-sec"><h2>Como a conta é feita</h2>
+<p class="pf-p">Burn bruto é tudo o que a empresa gasta no mês. Burn líquido é o gasto menos a receita, ou seja, quanto o caixa cai por mês. O runway é o caixa dividido pelo burn líquido.</p>
+<p class="pf-p">Se você informar o crescimento da receita, a calculadora simula mês a mês, com a receita crescendo no ritmo indicado e as despesas constantes, até o caixa acabar ou a receita cobrir as despesas. A simulação vai até 60 meses.</p>
+<p class="pf-p"><b>Exemplo.</b> Caixa de R$ 600 mil, receita de R$ 50 mil e despesas de R$ 110 mil por mês dão burn líquido de R$ 60 mil e runway de 10 meses.</p>
+<p class="pf-p"><b>Limites.</b> A conta supõe despesas constantes e não considera sazonalidade, contratações planejadas, inadimplência nem entradas extraordinárias. Leia também o guia da StartupHero sobre <a href="https://startuphero.com.br/burn-rate-para-startups-o-que-e-e-como-calcular/" target="_blank" rel="noopener">burn rate</a>.</p>
+<p class="pf-note">Transparência: a StartupHero é empresa de Leonardo Brasil, editor do StartupDrops. Os valores digitados ficam só no seu navegador; nada é enviado ou guardado.</p></section>
+{% endblock %}
+{% block scripts %}<script>(function(){var $=function(i){return document.getElementById(i)};
+function num(e){var v=(typeof e==='string'?$(e):e).value.replace(/\D/g,'');return v?parseInt(v,10):0}
+function pct(e){var v=parseFloat((typeof e==='string'?$(e):e).value.replace(',','.'));return isNaN(v)?0:v}
+function brl(v){var s=v<0?'-':'';v=Math.abs(v);if(v>=1e9)return s+'R$ '+(v/1e9).toFixed(2).replace('.',',')+' bi';if(v>=1e6)return s+'R$ '+(v/1e6).toFixed(2).replace('.',',')+' mi';return s+'R$ '+Math.round(v).toLocaleString('pt-BR')}
+function p1(v){return v.toFixed(1).replace('.',',')+'%'}
+function esc(s){return String(s).replace(/[&<>"]/g,function(c){return{'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]})}
+[].forEach.call(document.querySelectorAll('input.money'),function(e){e.addEventListener('input',function(){var v=this.value.replace(/\D/g,'');this.value=v?parseInt(v,10).toLocaleString('pt-BR'):'';calc()})});
+[].forEach.call(document.querySelectorAll('input.pc,input.tx'),function(e){e.addEventListener('input',calc)});
+
+var MES=['janeiro','fevereiro','março','abril','maio','junho','julho','agosto','setembro','outubro','novembro','dezembro'];
+function quando(n){var d=new Date();d.setDate(1);d.setMonth(d.getMonth()+Math.floor(n));return MES[d.getMonth()]+' de '+d.getFullYear()}
+function mm(n){return n===1?'1 mês':n+' meses'}
+function calc(){var cx=num('rCx'),rec=num('rRec'),des=num('rDes'),g=pct('rCr')/100;if(!des||(!cx&&!rec)){$('rOut').hidden=true;$('rVazio').hidden=false;return}
+$('rVazio').hidden=true;$('rOut').hidden=false;var bl=des-rec;$('rBb').textContent=brl(des);$('rBl').textContent=bl>0?brl(bl):'R$ 0';$('rC').textContent=brl(cx);
+if(bl<=0){$('rVal').textContent='Sem queima de caixa';$('rFx').textContent='A receita já cobre as despesas. O caixa cresce '+brl(-bl)+' por mês.';return}
+if(!cx){$('rVal').textContent='0 meses';$('rFx').textContent='Não há caixa para cobrir o burn líquido de '+brl(bl)+' por mês.';return}
+if(g<=0){var n=cx/bl;$('rVal').textContent=n>=120?'Mais de 10 anos':n.toFixed(1).replace('.',',')+' meses';$('rFx').textContent=n>=120?'No ritmo atual, o caixa dura mais de 10 anos.':'No ritmo atual, o caixa acaba em '+quando(n)+'.';return}
+var c=cx,r=rec,m=0;while(m<60){var b=des-r;if(b<=0){$('rVal').textContent='Caixa não acaba';$('rFx').textContent='Com a receita crescendo '+p1(g*100)+' ao mês, ela cobre as despesas em '+mm(m)+' ('+quando(m)+'), com '+brl(c)+' ainda em caixa.';return}
+if(c<b){var f=m+c/b;$('rVal').textContent=f.toFixed(1).replace('.',',')+' meses';$('rFx').textContent='Mesmo com a receita crescendo '+p1(g*100)+' ao mês, o caixa acaba em '+quando(f)+', antes de a receita cobrir as despesas.';return}
+c-=b;r*=1+g;m++}
+$('rVal').textContent='Mais de 5 anos';$('rFx').textContent='Nos 60 meses simulados, o caixa não acaba.'}
+})();</script>{% endblock %}
