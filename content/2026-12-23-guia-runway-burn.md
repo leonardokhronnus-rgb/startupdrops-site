@@ -2,13 +2,15 @@
 titulo: 'Runway e burn rate: o guia para saber quanto tempo de caixa a sua empresa tem'
 titulo_seo: "Runway e burn rate: o que são, como calcular e como alongar o caixa"
 linha_fina: O burn mostra quanto dinheiro a empresa consome por mês, e o runway, quantos meses ela aguenta nesse ritmo. O guia mostra as contas, o efeito do crescimento da receita e o que fazer quando o prazo é curto.
+imagem: /static/img/drops/guia-runway-burn.jpg
+credito_imagem: "Ilustração StartupDrops"
+alt_imagem: "Avião em miniatura sobre uma pista azul, com pilhas de moedas e uma mão acrescentando um trecho verde de pista"
 editoria: artigos
 formato: guia
 autor: Leonardo Brasil
-data: 2026-12-23 18:30
+data: 2026-12-23 17:45
 setor: Finanças
 simbolo: "12 meses"
-rascunho: true
 slug: runway-e-burn-rate-guia
 resumo:
   - "Burn líquido é a despesa do mês menos a receita. Runway é o caixa dividido pelo burn líquido."

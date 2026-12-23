@@ -2,13 +2,15 @@
 titulo: 'Diluição e cap table: o guia para o fundador entender quanto da empresa ainda é dele'
 titulo_seo: "Diluição e cap table: o que são, como calcular e exemplo completo"
 linha_fina: Cada rodada reduz a fatia dos sócios e, se o preço for bom, aumenta o valor dela. O guia mostra a conta, do anjo à Série A, e o que costuma mudar o resultado sem aparecer na manchete.
+imagem: /static/img/drops/guia-diluicao-cap-table.jpg
+credito_imagem: "Ilustração StartupDrops"
+alt_imagem: "Duas pizzas em blocos: uma dividida ao meio e outra com uma nova fatia verde sendo encaixada"
 editoria: artigos
 formato: guia
 autor: Leonardo Brasil
-data: 2026-12-23 18:00
+data: 2026-12-23 17:40
 setor: Venture Capital
 simbolo: "60% → 28%"
-rascunho: true
 slug: diluicao-e-cap-table-guia
 resumo:
   - "Diluição é a redução da fatia de cada sócio quando a empresa emite novas ações. O que importa é o valor da fatia, e não só o percentual."

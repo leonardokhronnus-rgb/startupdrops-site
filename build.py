@@ -673,6 +673,8 @@ def main():
     write("/data/diluicao-e-cap-table/", render("calc_diluicao.html", active="relatorios", title="Calculadora de diluição e cap table"))
     write("/data/runway-e-burn/", render("calc_runway.html", active="relatorios", title="Calculadora de runway e burn rate"))
     inv_urls += ["/data/diluicao-e-cap-table/", "/data/runway-e-burn/"]
+    write("/data/ferramentas/", render("ferramentas.html", active="relatorios", title="Ferramentas e calculadoras para fundadores"))
+    inv_urls.append("/data/ferramentas/")
     import data_hub
     inv_urls += data_hub.gerar(perfis.RODADAS, INV, inv_mapa, emp_href, EMP, len(SETORES), render, write)
     # Fundos de gestoras deixaram de ter página de empresa: o endereço antigo leva ao perfil da gestora

@@ -1,7 +1,7 @@
 {% extends "base.html" %}
 {% block desc %}Calculadora de valuation por múltiplo de receita: escolha o setor, informe a receita anual e veja uma estimativa indicativa do valor da empresa.{% endblock %}
 {% block og %}<link rel="stylesheet" href="/static/perfis.css?v={{ pf_css_v }}">{% include "_calc_css.html" %}{% endblock %}
-{% block intro %}<section class="intro compact"><div class="wrap"><div><div class="eyebrow"><a href="/data/" style="color:inherit;text-decoration:none">STARTUPDROPS DATA</a> · FERRAMENTAS</div><h1>Calculadora de <em>valuation.</em></h1></div><p class="intro-desc">Uma estimativa indicativa do valor da empresa pelo múltiplo de receita do setor.</p></div></section>{% endblock %}
+{% block intro %}<section class="intro compact"><div class="wrap"><div><div class="eyebrow"><a href="/data/" style="color:inherit;text-decoration:none">STARTUPDROPS DATA</a> · <a href="/data/ferramentas/" style="color:inherit;text-decoration:none">FERRAMENTAS</a></div><h1>Calculadora de <em>valuation.</em></h1></div><p class="intro-desc">Uma estimativa indicativa do valor da empresa pelo múltiplo de receita do setor.</p></div></section>{% endblock %}
 {% block main %}
 <div class="cv-wrap">
  <form class="cv-card" id="cvForm" onsubmit="return false">
