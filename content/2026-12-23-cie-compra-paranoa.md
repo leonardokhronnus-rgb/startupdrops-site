@@ -1,7 +1,7 @@
 ---
-titulo: "Espanhola compra a Paranoá por 4 vezes o EBITDA"
-titulo_seo: "CIE Automotive compra 82,5% da brasileira Paranoá, avaliada em 37 milhões de euros"
-linha_fina: "A CIE Automotive fica com 82,5% da fabricante de peças de borracha de Diadema (SP), avaliada em cerca de 37 milhões de euros. O pagamento é em dinheiro."
+titulo: "Fábrica de Diadema é vendida por 4 vezes o EBITDA"
+titulo_seo: "Paranoá, fábrica de autopeças de Diadema, é vendida à espanhola CIE por 4 vezes o EBITDA"
+linha_fina: "A Paranoá, que faz peças de borracha para carros e caminhões, foi avaliada em cerca de 37 milhões de euros. A espanhola CIE Automotive fica com 82,5% e paga em dinheiro."
 editoria: rodadas
 setor: Indústria
 pais: Brasil
