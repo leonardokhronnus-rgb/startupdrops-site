@@ -56,6 +56,7 @@ EDITORIAS = {
 # Formatos dentro de Artigos (campo "formato" do drop)
 FORMATOS = {
     "coluna": "Coluna",
+    "guia": "Guia",
     "leitura": "Leitura da semana",
     "playbook": "Playbook",
     "dados": "Dados",
