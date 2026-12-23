@@ -633,6 +633,11 @@ def main():
     if edicoes:
         env.globals["rl_css_v"] = _h.md5((ROOT / "static" / "relatorios.css").read_bytes()).hexdigest()[:8]
         base_deals = json.loads((ROOT / "content" / "relatorios" / "base-de-deals.json").read_text(encoding="utf-8"))
+        # "Rodada" genérica vira o estágio da rodada (Seed, Série A, Série D...) quando a base de rodadas o conhece
+        _est = {r["link"]: r.get("estagio", "").strip() for r in json.loads((ROOT / "content" / "relatorios" / "rodadas-investidores.json").read_text(encoding="utf-8"))}
+        for _d in base_deals["deals"]:
+            if _d.get("tipo") == "Rodada" and _est.get(_d.get("link")):
+                _d["tipo"] = _est[_d["link"]]
         write("/relatorios/", render("relatorios.html", active="relatorios", title="Relatórios", edicoes=edicoes))
         write("/relatorios/base-de-deals/", render("base_deals.html", active="relatorios", title="Base de Deals", base=base_deals))
         ir = lambda dest: f'<!doctype html><meta charset="utf-8"><meta name="robots" content="noindex"><link rel="canonical" href="{dest}"><meta http-equiv="refresh" content="0;url={dest}"><a href="{dest}">Relatórios</a>'

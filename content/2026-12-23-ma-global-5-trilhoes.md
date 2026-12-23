@@ -32,4 +32,4 @@ Há riscos no caminho. As ações de tecnologia caíram desde outubro, e parte d
 
 ## Por que importa?
 
-O Brasil seguiu outra direção: o número de negócios [caiu 30% até novembro](/modelos/m-a-cai-30-e-concentra-em-megadeals/). As medidas não são iguais, porque uma conta o valor e a outra, a quantidade. Mas o desenho se repete nos dois casos: os grandes compram mais, e os pequenos ficam para trás. Para o fundador brasileiro, o dado mais útil é o da linha entre países. Empresa estrangeira está comprando fora de casa, e quem tem contrato em dólar, produto em inglês ou posição forte na América Latina entra no radar dela.
+O Brasil seguiu outra direção: o número de negócios [caiu 30% até novembro](/modelos/m-a-cai-30-e-concentra-megadeals/). As medidas não são iguais, porque uma conta o valor e a outra, a quantidade. Mas o desenho se repete nos dois casos: os grandes compram mais, e os pequenos ficam para trás. Para o fundador brasileiro, o dado mais útil é o da linha entre países. Empresa estrangeira está comprando fora de casa, e quem tem contrato em dólar, produto em inglês ou posição forte na América Latina entra no radar dela.
