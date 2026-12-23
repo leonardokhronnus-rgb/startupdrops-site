@@ -668,12 +668,12 @@ def main():
     inv_urls = perfis.gerar(INV, inv_data, drops, render, write)
     inv_urls += entidades.gerar(EMP, SETORES, INV, drops, render, write)
     _mult = json.loads((ROOT / "content" / "multiplos-startuphero.json").read_text(encoding="utf-8"))
-    write("/data/calculadora-de-valuation/", render("calc_valuation.html", active="relatorios", title="Calculadora de valuation por múltiplo de receita", mult=_mult))
+    write("/data/calculadora-de-valuation/", render("calc_valuation.html", active="ferramentas", title="Calculadora de valuation por múltiplo de receita", mult=_mult))
     inv_urls.append("/data/calculadora-de-valuation/")
-    write("/data/diluicao-e-cap-table/", render("calc_diluicao.html", active="relatorios", title="Calculadora de diluição e cap table"))
-    write("/data/runway-e-burn/", render("calc_runway.html", active="relatorios", title="Calculadora de runway e burn rate"))
+    write("/data/diluicao-e-cap-table/", render("calc_diluicao.html", active="ferramentas", title="Calculadora de diluição e cap table"))
+    write("/data/runway-e-burn/", render("calc_runway.html", active="ferramentas", title="Calculadora de runway e burn rate"))
     inv_urls += ["/data/diluicao-e-cap-table/", "/data/runway-e-burn/"]
-    write("/data/ferramentas/", render("ferramentas.html", active="relatorios", title="Ferramentas e calculadoras para fundadores"))
+    write("/data/ferramentas/", render("ferramentas.html", active="ferramentas", title="Ferramentas e calculadoras para fundadores"))
     inv_urls.append("/data/ferramentas/")
     import data_hub
     inv_urls += data_hub.gerar(perfis.RODADAS, INV, inv_mapa, emp_href, EMP, len(SETORES), render, write)
