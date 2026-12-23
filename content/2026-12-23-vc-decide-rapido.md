@@ -1,5 +1,6 @@
 ---
-titulo: "Fundos decidem rápido e ajudam menos"
+titulo: "Fundos fecham com startups em 55 dias e ajudam menos, diz Stanford"
+slug: fundos-decidem-rapido-e-ajudam-menos
 titulo_seo: "Venture capital: fundos fecham em 55 dias, diz Stanford"
 linha_fina: "Estudo de Stanford repetido depois de dez anos mostra negócios fechados em 55 dias, e não mais em 83. A fatia que o fundo busca caiu de 23% para 13%."
 editoria: modelos

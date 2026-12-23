@@ -1,5 +1,7 @@
 ---
-titulo: "Prévia da inflação fecha 2026 em 5,08%"
+titulo: "IPCA-15: prévia da inflação sobe 0,67% e fecha 2026 em 5,08%"
+slug: previa-inflacao-fecha-2026-5-08
+hrefs_antigos: /economia/previa-da-inflacao-fecha-2026-em-5-08/
 titulo_seo: "IPCA-15 sobe 0,67% em dezembro e fecha 2026 em 5,08%, acima do teto da meta"
 linha_fina: "O IPCA-15 acelerou de 0,22% em novembro para 0,67% em dezembro, puxado por comida, passagem aérea e conta de luz. O resultado do ano ficou acima do teto da meta, de 4,5%."
 editoria: economia

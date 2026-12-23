@@ -1,5 +1,7 @@
 ---
-titulo: "LibertyCard monta fundo de R$ 300 mi"
+titulo: "LibertyCard monta FIDC de R$ 300 mi para consignado de servidores"
+slug: libertycard-monta-fundo-300-mi
+hrefs_antigos: /rodadas/libertycard-monta-fundo-de-r-300-mi/
 titulo_seo: "LibertyCard: FIDC de R$ 300 milhões para consignado público"
 linha_fina: "A empresa de Goiânia quer financiar crédito consignado para servidores e sair de 30 para mais de 200 convênios até o fim de 2027."
 editoria: rodadas

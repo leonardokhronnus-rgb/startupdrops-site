@@ -1,5 +1,7 @@
 ---
-titulo: "Fábrica de Diadema é vendida por 4 vezes o EBITDA"
+titulo: "Paranoá, de autopeças, é vendida à CIE por 4 vezes o EBITDA"
+slug: fabrica-diadema-e-vendida-4-vezes-o-ebitda
+hrefs_antigos: /rodadas/fabrica-de-diadema-e-vendida-por-4-vezes-o-ebitda/
 titulo_seo: "Paranoá, de Diadema, é vendida à CIE por 4 vezes o EBITDA"
 linha_fina: "A Paranoá, que faz peças de borracha para carros e caminhões, foi avaliada em cerca de 37 milhões de euros. A espanhola CIE Automotive fica com 82,5% e paga em dinheiro."
 editoria: rodadas

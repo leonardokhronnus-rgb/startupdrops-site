@@ -1,5 +1,7 @@
 ---
-titulo: "Rio terá supercomputador de R$ 1,2 bi"
+titulo: "Rio terá supercomputador de R$ 1,2 bi para criar IA em português"
+slug: rio-tera-supercomputador-1-2-bi
+hrefs_antigos: /economia/rio-tera-supercomputador-de-r-1-2-bi/
 titulo_seo: "Supercomputador no Rio: R$ 1,2 bilhão para IA em português"
 linha_fina: "A máquina deve ser instalada em 2027 para criar uma inteligência artificial em português. Ainda não há regra sobre quem poderá usar."
 editoria: economia

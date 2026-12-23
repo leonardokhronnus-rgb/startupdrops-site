@@ -1,5 +1,7 @@
 ---
-titulo: "O preço de fundar sozinho"
+titulo: "Fundador sem sócio tem até 49% menos chance de vender ou abrir capital"
+slug: o-preco-fundar-sozinho
+hrefs_antigos: /artigos/o-preco-de-fundar-sozinho/
 titulo_seo: "Fundador solo: vale a pena abrir startup sem sócio?"
 linha_fina: "Quem funda sem sócio tem até 49% menos chance de vender a empresa ou abrir capital, diz pesquisa. O segredo está menos no sócio e mais em ter quem diga não."
 editoria: artigos

@@ -1,5 +1,7 @@
 ---
-titulo: "O gravador que passou de US$ 1 bilhão"
+titulo: "Plaud, do gravador com IA, capta US$ 73 mi e vale mais de US$ 1 bi"
+slug: o-gravador-passou-1-bilhao
+hrefs_antigos: /rodadas/o-gravador-que-passou-de-us-1-bilhao/
 titulo_seo: "Plaud: gravador com IA capta US$ 73 milhões e vale US$ 1 bi"
 linha_fina: "A Plaud vende um gravador que transcreve e resume conversas. Começou com financiamento coletivo, captou US$ 73 milhões e projeta vender US$ 560 milhões em 2026."
 editoria: rodadas

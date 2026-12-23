@@ -1,5 +1,6 @@
 ---
-titulo: "Handzo ganha mídia sem ceder participação"
+titulo: "Handzo ganha 12 meses de mídia de afiliada da Globo sem ceder ações"
+slug: handzo-ganha-midia-sem-ceder-participacao
 titulo_seo: "Handzo e Integração Ventures: media for equity sem ceder ações"
 linha_fina: "A startup de Uberlândia ganha 12 meses de mídia do grupo dono da afiliada da Globo. Não recebe dinheiro nem cede participação na primeira fase."
 editoria: rodadas

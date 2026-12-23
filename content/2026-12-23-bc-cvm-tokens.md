@@ -1,5 +1,7 @@
 ---
-titulo: "BC e CVM vão cuidar juntos dos tokens"
+titulo: "Banco Central e CVM vão regular juntos tokens e criptoativos"
+slug: bc-e-cvm-vao-cuidar-juntos-tokens
+hrefs_antigos: /economia/bc-e-cvm-vao-cuidar-juntos-dos-tokens/
 titulo_seo: "Tokenização: Banco Central e CVM vão regular juntos"
 linha_fina: "O Banco Central vai acompanhar os testes da Comissão de Valores Mobiliários com ativos digitais. O Supremo deu prazo até 15 de janeiro para os dois criarem um fórum permanente."
 editoria: economia
