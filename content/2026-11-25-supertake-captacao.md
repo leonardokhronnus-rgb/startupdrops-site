@@ -1,5 +1,6 @@
 ---
 titulo: Supertake capta US$ 20 milhões para transformar previsões econômicas em carteira de ações
+titulo_seo: "Supertake capta US$ 20 milhões para montar carteiras de ações com IA"
 linha_fina: "O usuário escreve o que acha que vai acontecer no mercado, e a inteligência artificial monta e cuida de uma carteira de ações com base nessa opinião."
 editoria: rodadas
 data: 2026-11-25 18:15

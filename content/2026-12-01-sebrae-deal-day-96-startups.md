@@ -1,5 +1,6 @@
 ---
 titulo: "Sebrae coloca 96 startups de fora do eixo Rio-SP diante de mais de 50 investidores nesta terça"
+titulo_seo: "Sebrae leva 96 startups de fora do eixo Rio-SP a 50 investidores"
 linha_fina: "O Deal Day, etapa final do programa Capital Empreendedor, reúne finalistas de 12 estados em São Paulo. Cada startup tem 20 minutos por mesa para apresentar o negócio e responder perguntas."
 editoria: rodadas
 data: 2026-12-01 07:45

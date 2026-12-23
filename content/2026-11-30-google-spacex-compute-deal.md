@@ -1,5 +1,6 @@
 ---
 titulo: Google fecha acordo de US$ 920 milhões por mês para usar os data centers da SpaceX
+titulo_seo: "Google fecha acordo de US$ 920 milhões por mês com a SpaceX"
 linha_fina: O contrato dá ao Google acesso a 110 mil GPUs da Nvidia dentro da infraestrutura que Elon Musk construiu para a xAI, até meados de 2029 — e chega dias antes do IPO recorde de US$ 75 bilhões da SpaceX.
 editoria: modelos
 data: 2026-11-30 08:45

@@ -1,5 +1,6 @@
 ---
 titulo: Fintech africana cancela IPO de US$ 304 milhões horas antes de estrear na Nasdaq
+titulo_seo: "Fintech africana cancela IPO de US$ 304 milhões horas antes da estreia"
 linha_fina: A OPay, apoiada pela SoftBank, já tinha precificado as ações e seria avaliada em US$ 4 bilhões quando puxou o freio de mão, citando uma "investigação regulatória" sem detalhar qual.
 editoria: modelos
 data: 2026-11-26 08:40

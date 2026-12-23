@@ -1,5 +1,6 @@
 ---
 titulo: "Khal capta R$ 10 milhões para colocar agentes de IA no call center de grandes empresas"
+titulo_seo: "Khal capta R$ 10 milhões para levar agentes de IA a call centers"
 linha_fina: "A seed foi liderada pela Big Bets, com Vivo Ventures, Norte e Valutia. A startup tem pouco mais de um ano, atende Vivo, Hapvida e Cogna e diz que um quinto da equipe passa a fazer o trabalho do time inteiro."
 editoria: rodadas
 data: 2026-12-01 11:30

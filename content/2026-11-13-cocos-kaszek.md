@@ -2,6 +2,7 @@
 imagem: /static/img/drops/2026-11-13-cocos-kaszek.jpg
 credito_imagem: "Imagem: Divulgação"
 titulo: Cocos capta US$ 34 milhões com a Kaszek e espera o Banco Central para entrar no Brasil
+titulo_seo: "Cocos capta US$ 34 milhões com a Kaszek para entrar no Brasil"
 linha_fina: A fintech argentina, que cresceu sem investidor até agora, vale US$ 508 milhões e quer usar os ativos da Warren para disputar o investidor brasileiro.
 editoria: rodadas
 data: 2026-11-13 09:00

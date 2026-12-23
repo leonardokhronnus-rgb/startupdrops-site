@@ -2,6 +2,7 @@
 imagem: /static/img/drops/2026-11-13-sequoia-fim-scouts.jpg
 credito_imagem: "Sede da Sequoia Capital. Foto: Reprodução"
 titulo: "A Sequoia acabou com os scouts, e isso diz muito sobre o venture capital de hoje"
+titulo_seo: "A Sequoia acabou com os scouts: o que isso diz sobre o VC de hoje"
 linha_fina: O fundo que inventou o modelo de fundadores investindo em seu nome há 17 anos encerrou o programa e fechou o escritório de Londres. O motivo declarado é foco.
 editoria: artigos
 formato: leitura

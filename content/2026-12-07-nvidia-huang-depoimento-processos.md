@@ -1,5 +1,6 @@
 ---
 titulo: "Huang admite chips da Nvidia na China, e depoimento vira munição para processos"
+titulo_seo: "Huang admite chips da Nvidia na China"
 linha_fina: "Depois de anos negando, o CEO da Nvidia reconheceu sob juramento ao Congresso americano que chips da empresa chegaram à China. Advogados de investidores veem no depoimento uma base para ações contra a companhia."
 editoria: modelos
 data: 2026-12-07 14:00

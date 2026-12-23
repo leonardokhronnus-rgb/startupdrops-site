@@ -1,5 +1,6 @@
 ---
 titulo: Maior fusão de techs de capital aberto da história é sobre um problema bem específico de IA
+titulo_seo: "Marvell compra a Lumentum: a maior fusão de techs da história"
 linha_fina: A Marvell vai comprar a Lumentum por US$ 115 bilhões — não para crescer em tamanho, mas porque a infraestrutura de IA bateu num limite físico do cobre e precisa de luz pra continuar escalando.
 editoria: modelos
 destaque: true

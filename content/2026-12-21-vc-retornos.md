@@ -1,6 +1,6 @@
 ---
 titulo: "Retorno de VC perde para a bolsa"
-titulo_seo: "Dados da Universidade da Califórnia mostram fundos de VC de 2019 a 2021 rendendo abaixo do S&P 500"
+titulo_seo: "Fundos de VC de 2019 a 2021 rendem abaixo do S&P 500, mostram dados"
 linha_fina: "Os fundos de venture da Sequoia multiplicaram o dinheiro por até 5,7 vezes, mas o fundo mediano das safras de 2019 a 2021 rende de 6,3% a 9,8% ao ano, menos que o índice americano."
 editoria: modelos
 data: 2026-12-21 12:30

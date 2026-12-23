@@ -1,5 +1,6 @@
 ---
 titulo: Agentes de IA em produção nas empresas saltam de 40% para 71% em um ano — mas autonomia real ainda é rara
+titulo_seo: "Agentes de IA em produção nas empresas vão de 40% a 71% em um ano"
 linha_fina: Pesquisa da Zapier com mais de 500 líderes corporativos mostra adoção disparando em todos os departamentos, só que só 30% das empresas dizem que seus agentes completam a maioria das tarefas sem intervenção humana.
 editoria: modelos
 data: 2026-11-30 09:40

@@ -1,5 +1,6 @@
 ---
 titulo: "SpaceX aposenta a marca Cursor três meses depois de pagar US$ 60 bilhões por ela"
+titulo_seo: "SpaceX aposenta a marca Cursor três meses depois de comprá-la"
 linha_fina: "O editor de código com IA mais famoso do mercado agora se chama Grok Build. A empresa diz que nada muda para o usuário, mas a página de preços já redireciona para os planos do Grok, e a partir de 7 de dezembro os times precisam trocar @Cursor por @Build nas ferramentas."
 editoria: rodadas
 data: 2026-12-01 09:30

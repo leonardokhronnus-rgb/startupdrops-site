@@ -1,6 +1,6 @@
 ---
 titulo: "O gargalo da IA é o dono"
-titulo_seo: "O gargalo da IA é o dono: o que Apple, Haier e Bayer ensinam sobre distribuir decisões na empresa"
+titulo_seo: "O gargalo da IA é o dono: lições de Apple, Haier e Bayer"
 linha_fina: "A IA deixou a análise barata. O que continua caro é decidir. O que três empresas grandes mudaram na distribuição do poder de decisão, e como adaptar isso a um time pequeno."
 editoria: artigos
 formato: leitura

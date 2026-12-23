@@ -1,5 +1,6 @@
 ---
 titulo: "Discovery Loop, de ex-líderes do Google, faz o maior seed da história: US$ 1,2 bilhão"
+titulo_seo: "Discovery Loop faz o maior seed da história: US$ 1,2 bilhão"
 linha_fina: "Jeff Dean, Sanjay Ghemawat, Oriol Vinyals e Quoc Le querem usar IA para acelerar a descoberta científica. A rodada foi liderada pela Radical Ventures e pela Khosla."
 slug: discovery-loop-ex-lideres-google-levanta-1-2-bilhao-maior
 editoria: rodadas

@@ -1,5 +1,6 @@
 ---
 titulo: "Modelos de IA da OpenAI e da Anthropic acham falhas na criptografia que protege a internet"
+titulo_seo: "Modelos de IA da OpenAI e da Anthropic acham falhas em criptografia"
 linha_fina: "As duas empresas dizem que não há ameaça imediata, mas vão antecipar para o primeiro semestre de 2027 a migração para a criptografia pós-quântica. Big techs prometem acelerar a mesma transição."
 editoria: modelos
 data: 2026-12-08 12:20

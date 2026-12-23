@@ -2,6 +2,7 @@
 imagem: /static/img/drops/2026-11-13-alta-blockchain.jpg
 credito_imagem: "Imagem: Divulgação/Alta"
 titulo: Alta capta US$ 47,5 milhões para criar uma blockchain sob medida para bancos
+titulo_seo: "Alta capta US$ 47,5 milhões para criar blockchain para bancos"
 linha_fina: A Série A foi liderada pela Index Ventures e teve o fundo do Google. A Airwallex, gigante de pagamentos, já conectou sua rede à plataforma.
 editoria: rodadas
 data: 2026-11-13 12:00

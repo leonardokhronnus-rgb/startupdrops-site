@@ -1,5 +1,6 @@
 ---
 titulo: "DatologyAI, Viktor e Cognition: as rodadas de IA que marcaram a semana lá fora"
+titulo_seo: "DatologyAI, Viktor e Cognition: as rodadas de IA da semana"
 linha_fina: "Uma startup de dados de treino virou unicórnio, uma polonesa de agentes chegou a US$ 2 bilhões e a Cognition levantou mais de US$ 3 bilhões a US$ 78 bilhões de valuation."
 editoria: rodadas
 data: 2026-12-08 11:20

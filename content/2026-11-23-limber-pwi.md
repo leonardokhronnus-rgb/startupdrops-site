@@ -1,5 +1,6 @@
 ---
 titulo: Limber e PWI se unem e criam a maior empresa de software para parques da América Latina, com 52 milhões de ingressos por ano
+titulo_seo: "Limber e PWI se unem em software para parques da América Latina"
 linha_fina: É a sétima aquisição do Grupo Limber na estratégia de consolidar o setor. A empresa combinada atende Beto Carrero World, Hopi Hari e Thermas dos Laranjais e quer crescer 120% em três anos.
 editoria: rodadas
 data: 2026-11-23 09:05

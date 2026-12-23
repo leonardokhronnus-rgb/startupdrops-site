@@ -1,5 +1,6 @@
 ---
 titulo: Anthropic vai à Nasdaq com valuation de US$ 1,4 trilhão no maior IPO da história
+titulo_seo: "Anthropic vai à Nasdaq com valuation de US$ 1,4 trilhão"
 linha_fina: A dona do Claude quer levantar até US$ 90 bilhões. O resultado vai servir de régua para o preço de toda a cadeia de IA, inclusive das startups.
 editoria: modelos
 data: 2026-11-11 08:00

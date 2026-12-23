@@ -1,5 +1,6 @@
 ---
 titulo: "Suridata capta R$ 3 milhões para ajudar empresas a cortar o custo do plano de saúde"
+titulo_seo: "Suridata capta R$ 3 milhões para cortar custo de planos de saúde"
 linha_fina: "A healthtech organiza os dados de operadoras e seguradoras para que empresas e corretoras negociem reajustes. A rodada foi coliderada pela Triaxis Capital e pela Crescera Capital, segundo a Exame."
 editoria: rodadas
 data: 2026-12-07 14:15

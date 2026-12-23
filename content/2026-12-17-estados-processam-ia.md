@@ -2,7 +2,7 @@
 titulo: "4 estados dos EUA processam OpenAI, Google, Meta, Anthropic e SpaceX"
 slug: 4-estados-processam-gigantes-ia
 hrefs_antigos: /modelos/4-estados-processam-gigantes-da-ia/
-titulo_seo: "4 estados dos EUA processam OpenAI, Anthropic, Google e Meta para frear a IA"
+titulo_seo: "4 estados dos EUA processam OpenAI, Anthropic, Google e Meta"
 linha_fina: "Procuradores de Rhode Island, Novo México, Kentucky e New Hampshire pedem que a Justiça federal suspenda o treino de novos modelos de OpenAI, Anthropic, Google, Meta e SpaceX."
 editoria: modelos
 data: 2026-12-17 17:45

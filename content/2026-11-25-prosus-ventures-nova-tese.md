@@ -1,5 +1,6 @@
 ---
 titulo: "Prosus Ventures muda de tese: braço de venture capital prioriza IA e robótica e quer fazer 35 investimentos em 2026"
+titulo_seo: "Prosus Ventures muda de tese e prioriza IA e robótica"
 linha_fina: Sob a liderança de Fabricio Bloisi à frente da Prosus, o fundo — com cerca de US$ 2 bilhões sob gestão e 90 empresas no portfólio — passa a priorizar negócios que conversam com o ecossistema do grupo, como iFood, OLX e Despegar.
 editoria: economia
 data: 2026-11-25 17:45

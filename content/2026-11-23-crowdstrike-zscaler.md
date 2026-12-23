@@ -1,5 +1,6 @@
 ---
 titulo: CrowdStrike compra a Zscaler por US$ 43,9 bilhões e cria uma gigante de cibersegurança com mais de US$ 10 bilhões de receita recorrente
+titulo_seo: "CrowdStrike e Zscaler: fusão cria gigante de cibersegurança"
 linha_fina: O negócio é todo em ações e paga 34% acima do valor de mercado da Zscaler na sexta-feira. A ideia é juntar a proteção dos computadores com a proteção das redes.
 editoria: rodadas
 data: 2026-11-23 11:30

@@ -2,7 +2,7 @@
 titulo: "Só 6% das famílias americanas pagam assinatura de IA"
 slug: so-6-familias-pagam-ia
 hrefs_antigos: /modelos/so-6-das-familias-pagam-por-ia/
-titulo_seo: "Só 6% das famílias americanas pagam por IA, mas o gasto com assinaturas quase triplicou em 2026, mostra dado do PNC publicado pela a16z"
+titulo_seo: "Só 6% das famílias americanas pagam por IA"
 linha_fina: "A fatia de famílias americanas que pagam assinatura de IA mais que dobrou no ano. O gasto cresceu porque mais gente começou a pagar, e não porque cada um passou a pagar mais."
 editoria: modelos
 data: 2026-12-21 17:00

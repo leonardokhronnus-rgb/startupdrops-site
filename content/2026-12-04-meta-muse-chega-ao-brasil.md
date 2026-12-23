@@ -1,5 +1,6 @@
 ---
 titulo: "Muse, o agente de IA da Meta, chega ao Brasil conectado a Magalu, Shopee e VTEX"
+titulo_seo: "Muse, o agente de IA da Meta, chega ao Brasil"
 linha_fina: "O Brasil é um dos primeiros países a receber o agente, que faz compras, reservas e envia e-mails em nome do usuário. Nos EUA, ele passou de 10 milhões de downloads em 40 dias, mais que o ChatGPT no mesmo período."
 editoria: modelos
 data: 2026-12-04 12:00

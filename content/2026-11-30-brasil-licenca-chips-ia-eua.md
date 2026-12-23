@@ -1,5 +1,6 @@
 ---
 titulo: Brasil entra na lista de países que agora precisam de licença dos EUA para receber chips de IA avançados
+titulo_seo: "Brasil vai precisar de licença dos EUA para receber chips de IA"
 linha_fina: Numa nova regra ligada ao escândalo de espionagem da Nvidia, o Departamento de Comércio americano passou a exigir licença de exportação para data centers no Brasil, Cingapura, Malásia, Tailândia e Indonésia — classificados como risco "inaceitável" de desvio de chips para a China.
 editoria: modelos
 data: 2026-11-30 08:30

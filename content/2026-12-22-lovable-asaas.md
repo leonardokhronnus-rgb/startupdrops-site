@@ -2,7 +2,7 @@
 titulo: "Lovable se integra ao Asaas para cobrar clientes brasileiros em reais"
 slug: lovable-fecha-o-asaas
 hrefs_antigos: /modelos/lovable-fecha-com-o-asaas/
-titulo_seo: "Lovable fecha parceria com o Asaas e apps criados com IA passam a cobrar por Pix, boleto e cartão"
+titulo_seo: "Lovable fecha parceria com o Asaas para cobrar por Pix e boleto"
 linha_fina: "Quem cria aplicativos conversando com a IA da Lovable agora conecta a conta do Asaas e cobra clientes brasileiros em reais, com assinatura recorrente."
 editoria: modelos
 data: 2026-12-22 10:45

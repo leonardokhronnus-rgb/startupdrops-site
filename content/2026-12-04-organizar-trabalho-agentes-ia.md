@@ -1,5 +1,6 @@
 ---
 titulo: "Agentes de IA no trabalho: o que Cisco, Virgin Atlantic e Chatham fizeram diferente"
+titulo_seo: "Agentes de IA no trabalho: o que fizeram Cisco, Virgin e Chatham"
 linha_fina: "Uma pesquisa de economistas da OpenAI e de universidades mostra que o ganho com agentes depende menos da ferramenta e mais de como a empresa reorganiza o trabalho em volta dela."
 editoria: artigos
 formato: leitura

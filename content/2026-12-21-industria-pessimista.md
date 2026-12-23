@@ -1,7 +1,7 @@
 ---
 titulo: "Indústria brasileira fecha 2026 pessimista e com orçamento apertado"
 slug: industria-fecha-2026-pessimista
-titulo_seo: "Indústria fecha 2026 pessimista: Sensor da Fiesp cai a 44,3 pontos e confiança da CNI fica em 41,6"
+titulo_seo: "Indústria fecha 2026 pessimista: Sensor da Fiesp cai a 44,3 pontos"
 linha_fina: "Todos os termômetros da indústria terminam o ano abaixo de 50 pontos, a linha que separa expansão de retração. Para quem vende para fábricas, é sinal de orçamento apertado em 2027."
 editoria: economia
 data: 2026-12-21 14:00

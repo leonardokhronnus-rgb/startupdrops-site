@@ -1,5 +1,6 @@
 ---
 titulo: "Após adiar o IPO, a OpenAI negocia nova rodada de pelo menos US$ 30 bilhões a um valuation de US$ 1,4 trilhão"
+titulo_seo: "OpenAI negocia nova rodada de pelo menos US$ 30 bilhões"
 linha_fina: A captação funcionaria como uma rodada-ponte para dar à dona do ChatGPT mais caixa enquanto fica fora da bolsa. Se confirmada, a avaliação supera o último valuation privado da rival Anthropic.
 editoria: economia
 data: 2026-11-25 14:10

@@ -2,7 +2,7 @@
 titulo: "McDonald's testa parcelar lanche em 3 vezes sem juros no Brasil"
 slug: mcdonald-s-testa-lanche-3-vezes
 hrefs_antigos: /modelos/mcdonald-s-testa-lanche-em-3-vezes/
-titulo_seo: "McDonald's testa parcelamento de lanches em até 3 vezes sem juros no Brasil para pedidos a partir de R$ 85"
+titulo_seo: "McDonald's testa parcelamento de lanches em até 3 vezes no Brasil"
 linha_fina: "A rede testa o parcelamento sem juros em algumas lojas do país. Para quem vende comida, a pergunta é se vale a pena receber em três meses por um pedido maior hoje."
 editoria: modelos
 data: 2026-12-22 11:12

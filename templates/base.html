@@ -2,7 +2,7 @@
 <html lang="pt-BR">
 <head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="robots" content="{% block robots %}max-image-preview:large{% endblock %}">
-<title>{% if seo_title %}{{ seo_title }}{% elif title %}{{ title }} · {{ site.name }}{% elif active=='home' %}{{ site.home_title }}{% else %}{{ site.name }}{% endif %}</title>
+<title>{% if seo_title %}{{ seo_title }}{% elif title %}{{ title }}{% if (title ~ ' · ' ~ site.name) | length <= 70 %} · {{ site.name }}{% endif %}{% elif active=='home' %}{{ site.home_title }}{% else %}{{ site.name }}{% endif %}</title>
 <meta name="description" content="{% block desc %}{{ site.tagline }}{% endblock %}">
 <meta property="og:site_name" content="{{ site.name }}">
 <meta property="og:title" content="{% block ogtitle %}{% if title %}{{ title }}{% else %}{{ site.name }}{% endif %}{% endblock %}">

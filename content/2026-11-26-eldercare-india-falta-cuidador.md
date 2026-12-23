@@ -1,5 +1,6 @@
 ---
 titulo: Índia precisa de 2 milhões de cuidadores de idosos. O governo treinou menos de 40 mil
+titulo_seo: "Índia precisa de 2 milhões de cuidadores de idosos"
 linha_fina: O mercado de cuidados para idosos na Índia vale até US$ 15 bilhões hoje e pode triplicar em uma década — mas falta gente treinada pra trabalhar nele, e quem treina perde funcionário pra empregos mais fáceis e com o mesmo salário.
 editoria: modelos
 data: 2026-11-26 08:30

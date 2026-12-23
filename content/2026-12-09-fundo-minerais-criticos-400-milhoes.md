@@ -1,5 +1,6 @@
 ---
 titulo: "Primeiro fundo de minerais críticos do país levanta R$ 400 milhões com BNDES e Vale"
+titulo_seo: "Primeiro fundo de minerais críticos do país levanta R$ 400 milhões"
 linha_fina: "O fundo gerido por Régia Capital, BB Asset e Ore Investments mira R$ 1 bilhão e já mapeou cerca de 400 oportunidades. Pode entrar com participação, crédito estruturado ou debêntures conversíveis."
 editoria: rodadas
 data: 2026-12-09 09:40

@@ -1,5 +1,6 @@
 ---
 titulo: Jusratio, legaltech brasileira de seis meses, vira conector oficial da Harvey, a IA jurídica de US$ 15,5 bilhões
+titulo_seo: "Jusratio, legaltech brasileira, vira conector oficial da Harvey"
 linha_fina: Fundada em maio, a empresa leva mais de 51 milhões de decisões e normas brasileiras para dentro da plataforma americana. A aposta é ser o encanamento de dados que os grandes assistentes de IA precisam, em vez de competir com eles.
 editoria: modelos
 data: 2026-11-25 08:10

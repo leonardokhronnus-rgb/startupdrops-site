@@ -27,9 +27,11 @@ GRUPOS = {
     "RH": ["HR Tech", "RH"],
     "Espaço": ["Espaço e infraestrutura", "Espaço"],
     "Deep tech": ["Robótica", "Semicondutores", "Deep tech", "Hardware", "Hardware as a Service", "Defesa", "Indústria"],
+    "Mídia e marketing": ["Mídia e marketing", "Marketing", "Marketing de influência"],
 }
 # Ícone de cada setor (traço, 24x24)
 ICONES = {
+    "Mídia e marketing": '<path d="M3 11v2a1 1 0 0 0 1 1h2l5 4V6L6 10H4a1 1 0 0 0-1 1z"/><path d="M15 9a4 4 0 0 1 0 6M18 6a8 8 0 0 1 0 12"/>',
     "Fintech": '<rect x="2" y="5" width="20" height="14" rx="2"/><path d="M2 10h20M6 15h4"/>',
     "Inteligência artificial": '<rect x="6" y="6" width="12" height="12" rx="2"/><path d="M9 2v4M15 2v4M9 18v4M15 18v4M2 9h4M2 15h4M18 9h4M18 15h4"/><circle cx="12" cy="12" r="2"/>',
     "Software B2B": '<path d="M8 6l-6 6 6 6M16 6l6 6-6 6M14 4l-4 16"/>',

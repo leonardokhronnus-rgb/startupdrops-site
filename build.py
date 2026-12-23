@@ -45,8 +45,37 @@ def _so_link_principal(md, empresas):
         return md
     return re.sub(r"\[([^\]]+)\]\(([^)\s]+)\)", lambda mm: mm.group(1) if mm.group(1).strip().lower() in outros else mm.group(0), md)
 
-def titulo_seo(d, limite=100):
-    """Título do <title> no Google: o título curto do site mais o começo da linha fina, se couber."""
+_PEND = {"a","o","as","os","um","uma","de","da","do","das","dos","e","em","no","na","nos","nas","com","para","por","que","ao","à","aos","às","mas","ou","se","sua","seu","seus","suas","mais","como","até","após","sobre","entre","us$","r$","é","vai","diz","tem","quer","pode","já","não","ser","pela","pelo","contra","sem","cerca","quase","numa","num","nova","novo"}
+def encurta_titulo(t, lim=65, minimo=32):
+    t = t.strip()
+    if len(t) <= lim:
+        return t
+    melhor = ""
+    for sep in (": ", ", e ", ", mas ", ", ", "; ", " e ", " mas ", " para ", " após ", " depois de ", " enquanto ", " com ", " em ", " que "):
+        pos = [m.start() for m in re.finditer(re.escape(sep), t)]
+        cands = [t[:p] for p in pos if minimo <= p <= lim]
+        if cands:
+            c = max(cands, key=len)
+            # não corta dentro de número ("US$ 1, 5") nem deixa aspas ou parênteses abertos
+            if c.count('"') % 2 or c.count("(") != c.count(")") or c.count("“") != c.count("”"):
+                continue
+            if len(c) > len(melhor):
+                melhor = c
+            if len(melhor) >= lim - 18:
+                break
+    if not melhor:
+        pal = t[:lim + 1].rsplit(" ", 1)[0].split()
+        while pal and (pal[-1].lower().strip(",.:;") in _PEND or re.fullmatch(r"[\d.,]+", pal[-1])):
+            pal.pop()
+        melhor = " ".join(pal)
+    pal = melhor.split()
+    while pal and pal[-1].lower().strip(",.:;") in _PEND:
+        pal.pop()
+    return " ".join(pal).rstrip(",;:—- ")
+
+
+def _titulo_seo(d, limite=65):
+    """Título do <title> no Google, antes do corte: o título do site mais o começo da linha fina, se couber."""
     if d.get("titulo_seo"):
         return d["titulo_seo"]
     t = (d.get("titulo") or "").strip()
@@ -66,6 +95,14 @@ def titulo_seo(d, limite=100):
         if len(cand) <= limite:
             return cand
     return f"{t} · StartupDrops"
+
+
+def titulo_seo(d):
+    """Título do <title>: até uns 65 caracteres, para o Google não cortar no meio. O título da página não muda."""
+    t = _titulo_seo(d)
+    if len(t) > 70 and t.endswith(" · StartupDrops"):
+        t = t[: -len(" · StartupDrops")]
+    return encurta_titulo(t) if len(t) > 70 else t
 
 
 def slugify_antigo(s, maxlen=80):

@@ -1,5 +1,6 @@
 ---
 titulo: Aaru vale US$ 1 bilhão vendendo pesquisas de mercado feitas por agentes de IA, e não por pessoas
+titulo_seo: "Aaru vale US$ 1 bilhão vendendo pesquisas feitas por agentes de IA"
 linha_fina: A startup criada por três jovens simula milhares de consumidores com inteligência artificial e já atende marcas como McDonald's e consultorias como a EY.
 editoria: modelos
 data: 2026-11-10 09:00
