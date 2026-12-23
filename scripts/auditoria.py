@@ -309,6 +309,22 @@ def checar(paginas, sm, r):
     for p in paginas.values():
         if p["redireciona_para"] and p["canonical"] and p["canonical"] != p["redireciona_para"]:
             crit.append(f"redirecionamento {p['url']} com canonical ({p['canonical']}) diferente do destino ({p['redireciona_para']})")
+    # JavaScript embutido das páginas de dados precisa ser válido (um erro de sintaxe desliga os filtros)
+    import shutil, subprocess, tempfile
+    if shutil.which("node"):
+        for rel in ("relatorios/investidores", "relatorios/base-de-deals", "relatorios", "busca", "painel-macro", "empresas", "editais"):
+            f = SITE / rel / "index.html"
+            if not f.exists():
+                continue
+            for n, js in enumerate(re.findall(r"<script(?![^>]*(?:ld\+json|src=))[^>]*>(.*?)</script>", f.read_text(encoding="utf-8"), re.S)):
+                if not js.strip():
+                    continue
+                with tempfile.NamedTemporaryFile("w", suffix=".js", delete=False, encoding="utf-8") as tmp:
+                    tmp.write(js)
+                res = subprocess.run(["node", "--check", tmp.name], capture_output=True, text=True)
+                Path(tmp.name).unlink(missing_ok=True)
+                if res.returncode:
+                    crit.append(f"JavaScript com erro de sintaxe em /{rel}/ (script {n + 1}): {res.stderr.strip().splitlines()[-3] if res.stderr.strip() else ''}")
     # imagens: todas com alt; largura e altura nas que ficam no conteúdo
     if r.get("imgs_sem_alt"):
         crit.append(f"imagens sem atributo alt: {r['imgs_sem_alt'][:5]}")
