@@ -17,7 +17,7 @@ imagem: /static/img/drops/2026-12-23-plaud-1-bilhao.jpg
 credito_imagem: "Foto: Divulgação"
 rascunho: true
 ---
-A [Plaud](https://www.plaud.ai), que vende um pequeno gravador com inteligência artificial, captou US$ 73 milhões em uma rodada série A e passou a valer mais de US$ 1 bilhão. O presidente e cofundador, Nathan Xu, revelou os números em entrevista exclusiva à revista americana Inc. Entre os investidores estão a Vertex Ventures e a Carbide Ventures.
+A Plaud, que vende um pequeno gravador com inteligência artificial, captou US$ 73 milhões em uma rodada série A e passou a valer mais de US$ 1 bilhão. O presidente e cofundador, Nathan Xu, revelou os números em entrevista exclusiva à revista americana Inc. Entre os investidores estão a Vertex Ventures e a Carbide Ventures.
 
 O aparelho grava reuniões e ligações, e o aplicativo entrega a transcrição e o resumo. As vendas cresceram rápido:
 

@@ -16,7 +16,7 @@ imagem: /static/img/drops/2026-12-23-lastwish-gvangels.jpg
 credito_imagem: "Foto: Divulgação"
 rascunho: true
 ---
-A LastWish, startup de Belo Horizonte que ajuda famílias a organizar heranças e a pagar o inventário, recebeu investimento do [GVAngels](https://gvangels.com.br), grupo de investidores-anjo ligado à Fundação Getulio Vargas. O valor não foi divulgado.
+A LastWish, startup de Belo Horizonte que ajuda famílias a organizar heranças e a pagar o inventário, recebeu investimento do GVAngels, grupo de investidores-anjo ligado à Fundação Getulio Vargas. O valor não foi divulgado.
 
 A empresa foi fundada em 2024 por Fabiano Carrijo e Thiago Ribeiro e trabalha em duas frentes. A primeira é o planejamento em vida, com testamento digital e um assistente de inteligência artificial que atende pelo WhatsApp. A segunda é o crédito para inventário: a LastWish adianta o imposto sobre herança, o cartório e o advogado, e a família paga quando o processo termina.
 
