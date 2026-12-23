@@ -1,10 +1,10 @@
 {
  "fonte": "Umami, visitas do Brasil, últimos 3 dias (atualização automática)",
- "gerado": "2026-12-22",
+ "gerado": "2026-12-23",
  "paginas": [
   {
    "path": "/modelos/15-startups-norte-entram-aceleracao/",
-   "views": 11
+   "views": 12
   },
   {
    "path": "/economia/secretaria-fazenda-piaui-abre-edital-200-mil-startups-todo/",
@@ -15,27 +15,27 @@
    "views": 5
   },
   {
-   "path": "/rodadas/pragma-capta-1-75-mi/",
+   "path": "/rodadas/marex-compra-a-nova-futura/",
+   "views": 4
+  },
+  {
+   "path": "/artigos/maiores-investidores-startups-mundo/",
    "views": 2
   },
   {
-   "path": "/modelos/divida-domina-captacao-novembro/",
+   "path": "/rodadas/o-rei-porno-vendeu-o-pornhub-e-ainda-nao-recebeu/",
+   "views": 2
+  },
+  {
+   "path": "/economia/bc-aperta-regras-fintechs/",
    "views": 1
   },
   {
-   "path": "/artigos/quanto-sobra-quando-voce-vende-a-empresa/",
+   "path": "/economia/teto-simples-segue-4-8-mi/",
    "views": 1
   },
   {
    "path": "/modelos/openai-monta-o-time-ipo/",
-   "views": 1
-  },
-  {
-   "path": "/modelos/ia-brasileira-bate-recorde-captacao/",
-   "views": 1
-  },
-  {
-   "path": "/rodadas/fundadores-reserva-compram-30-pixel-ai/",
    "views": 1
   }
  ]
