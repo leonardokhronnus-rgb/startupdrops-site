@@ -480,7 +480,7 @@ def main():
     common = dict(
         site=config.SITE, editorias=config.EDITORIAS, year=now.year,
         hoje=f"{now.day} de {MESES_LONGOS[now.month - 1]} de {now.year}",
-        ticker=drops[:14],
+        ticker=[d for d in drops if d["editoria"] in ("rodadas", "modelos", "economia")][:14],  # só notícias: sem artigos, colunas, guias e patrocinados
         destaques=drops[:3],
         deals=[d for d in por_ed["rodadas"] if d["valor"]][:5] or por_ed["rodadas"][:5],
         artigos_side=por_ed["artigos"][:3],
