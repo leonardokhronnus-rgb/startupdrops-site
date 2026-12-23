@@ -299,8 +299,8 @@ def checar(paginas, sm, r):
         pg = SITE / "painel-macro" / "index.html"
         if pg.exists():
             h = pg.read_text(encoding="utf-8")
-            for rot, lin in (("Dólar fim de 2026", "dólar"), ("IPCA 2026", "ipca")):
-                m = re.search(rf"<span>{rot}</span><b>([^<]*)</b>", h)
+            for rot, lin in (("Dólar fim de 2026 (previsão)", "dólar"), ("IPCA 2026 (previsão)", "ipca")):
+                m = re.search(rf"<span>{re.escape(rot)}</span><b>([^<]*)</b>", h)
                 if m and lin in tab and abs(num(m.group(1)) - num(tab[lin][1])) > 0.005:
                     crit.append(f"painel macro publicado: destaque {rot} {m.group(1)} diverge da tabela {tab[lin][1]}")
     except (OSError, ValueError, KeyError, IndexError) as e:
