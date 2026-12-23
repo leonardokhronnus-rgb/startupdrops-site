@@ -5,8 +5,8 @@ editoria: economia
 data: 2026-11-25 17:10
 setor: Criptoativos
 pais: Brasil
-fonte: Startups.com.br
-link_fonte: https://startups.com.br/negocios/cripto/foxbit-recebe-aval-do-bc-para-virar-dtvm-e-mira-mercado-de-capitais/
+fonte: "Banco Central, Foxbit e Latam Fintech Hub"
+link_fonte: "https://www.latamfintech.co/articles/fintech-foxbit-recibe-autorizacion-del-banco-central-de-brasil-para-operar-como-distribuidora-de-valores-mobiliarios-dtvm"
 empresas: [Foxbit]
 na_pratica: "Virar DTVM é o caminho que várias fintechs de crédito e corretoras já trilharam (Stone, QI Tech, Mercado Pago) para deixar de depender só de parceiros e passar a distribuir produtos financeiros com licença própria. Se você constrói algo no cripto ou no fintech brasileiro, vale acompanhar: quem tem DTVM consegue lançar produtos de investimento, renda fixa e custódia sem precisar de intermediário regulado."
 imagem: /static/img/drops/2026-11-25-foxbit-dtvm.jpg

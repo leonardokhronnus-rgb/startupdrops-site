@@ -8,8 +8,7 @@ data: 2026-11-17 13:00
 setor: Varejo e e-commerce
 pais: Brasil
 simbolo: +59%
-fonte: Bloomberg Línea
-link_fonte: https://www.bloomberglinea.com.br/negocios/sem-taxa-das-blusinhas-compras-internacionais-crescem-59-e-somam-r-27-bi-em-outubro/
+fonte: "Receita Federal, JPMorgan e BTG Pactual"
 empresas: [Shein, Shopee, AliExpress, Renner, C&A, Riachuelo]
 na_pratica: "Se você vende produto físico online, não tente brigar só no preço com quem importa direto da China. Olhe para o que o importado não entrega bem: prazo curto, troca fácil, atendimento e produto que precisa de confiança. E acompanhe o volume de encomendas de novembro para medir a concorrência na Black Friday."
 ---
@@ -30,5 +29,3 @@ Os bancos lembram que nem todo esse dinheiro deixou de ser gasto em lojas brasil
 ## Por que importa?
 
 R$ 1 bilhão a mais por mês é pouco perto do varejo inteiro, cerca de 0,4% das vendas mensais. Mas o dinheiro está concentrado em poucas categorias, como roupa, acessórios e eletrônicos baratos. Para quem vende nessas categorias, a concorrência com o importado voltou a ser direta, e a Black Friday, daqui a duas semanas, vai mostrar o tamanho dela.
-
-Com informações de [Bloomberg Línea](https://www.bloomberglinea.com.br/negocios/sem-taxa-das-blusinhas-compras-internacionais-crescem-59-e-somam-r-27-bi-em-outubro/).

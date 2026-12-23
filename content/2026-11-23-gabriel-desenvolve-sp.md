@@ -7,8 +7,7 @@ setor: Segurança e IA
 pais: Brasil
 simbolo: R$20M
 valor: R$ 20 milhões
-fonte: Brasil Inovador e Baguete
-link_fonte: https://brasilinovador.com.br/gabriel-capta-r-20-milhoes-com-desenvolve-sp-e-finep-para-acelerar-inteligencia-artificial-em-seguranca-publica/
+fonte: "Gabriel e Desenvolve SP"
 empresas: [Gabriel, Desenvolve SP, Finep, SoftBank, Qualcomm Ventures]
 na_pratica: "Se a sua startup tem um projeto de pesquisa e desenvolvimento, procure as linhas de inovação da Finep, que chegam pelas agências estaduais como a Desenvolve SP. O dinheiro é crédito, mas com juros subsidiados e carência, e não dilui os sócios. Prepare o projeto técnico com antecedência: a análise inclui avaliação de mérito tecnológico."
 imagem: /static/img/drops/2026-11-23-gabriel-desenvolve-sp.jpg
@@ -29,5 +28,3 @@ Fundada em 2020, a Gabriel diz ter mais de 25 mil câmeras ativas em mais de 75 
 ## Por que importa?
 
 Com rodadas de equity mais difíceis, startups maduras estão buscando outras fontes de dinheiro. Crédito de inovação é uma das mais baratas do país e não exige vender participação, mas pede projeto técnico e paciência com a análise.
-
-Com informações de [Brasil Inovador](https://brasilinovador.com.br/gabriel-capta-r-20-milhoes-com-desenvolve-sp-e-finep-para-acelerar-inteligencia-artificial-em-seguranca-publica/) e [Baguete](https://www.baguete.com.br/noticias/gabriel-capta-r-20-mi-com-desenvolve-sp).

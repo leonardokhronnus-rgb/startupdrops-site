@@ -7,8 +7,8 @@ setor: Venture capital
 pais: Brasil
 simbolo: US$650M
 valor: US$ 650 milhões
-fonte: NeoFeed
-link_fonte: https://neofeed.com.br/startups/kaszek-capta-us-650-milhoes-de-olho-nas-oportunidades-abertas-pela-ia-na-america-latina/
+fonte: "Kaszek, The Next Web e entrevista de Santiago Fossatti ao NeoFeed"
+link_fonte: "https://thenextweb.com/news/kaszek-650m-fund-latin-america-ai-startups"
 empresas: [Kaszek, Nubank, QuintoAndar, Creditas, Kavak, Nuvemshop, Wellhub]
 na_pratica: "Se você está montando uma rodada pré-seed, seed ou série A, a Kaszek acabou de ganhar munição para os próximos três anos, e metade do dinheiro vai para empresas novas. Antes de chamar, veja o que ela disse que procura: aplicações de IA para empresas ou consumidores, ou infraestrutura de IA, como data center, energia e conectividade. Se a sua empresa não conversa com nenhum desses temas, a chance cai. E lembre que um bom investidor no seed muda muito a sua chance de chegar à série A, como mostra o artigo de hoje."
 imagem: /static/img/drops/2026-11-25-kaszek-fundo-vii.jpg

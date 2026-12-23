@@ -8,8 +8,7 @@ credito_imagem: Fundadores da NeoSpace. Foto: Divulgação
 setor: Inteligência artificial
 simbolo: R$2,9B
 valor: R$ 2,925 bilhões
-fonte: Money Times e Canaltech
-link_fonte: https://www.moneytimes.com.br/itau-itub4-fecha-acordo-para-comprar-startup-brasileira-ia-por-29-bilhoes-veja-detalhes-lmrs/
+fonte: "Itaú Unibanco e NeoSpace"
 empresas: [Itaú, NeoSpace, Zup]
 na_pratica: O cliente mais importante da sua empresa pode ser também o seu comprador. Se você vende para uma empresa grande e o seu produto está no centro da operação dela, meça e documente o resultado que você gera, em reais. Esse número é o que sustenta o preço numa conversa de aquisição. E espere que parte do valor venha atrelada a metas, como aqui: comprador grande gosta de pagar ao longo do tempo para manter o time engajado.
 ---

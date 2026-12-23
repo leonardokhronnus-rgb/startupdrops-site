@@ -8,8 +8,7 @@ data: 2026-11-13 10:15
 setor: M&A
 pais: Brasil
 simbolo: R$250B
-fonte: Folha de Alphaville
-link_fonte: https://folhadealphaville.com.br/economia/2026/11/10/empresas-brasileiras-vendem-ativos-estrategicos-a-estrangeiros-em-meio-ao-alto-endividamento.html
+fonte: "Dealogic, BTG Pactual e Itaú BBA"
 empresas: [CSN, Huaxin, CBA, Chinalco, Rio Tinto, CNP Assurances, Nexa, Boliden, BTG Pactual, Itaú BBA]
 na_pratica: Se você pensa em vender sua empresa nos próximos anos, não olhe só para compradores brasileiros. Com juros altos aqui, quem tem dinheiro barato lá fora paga melhor. Comece a preparar a empresa para um comprador estrangeiro: números auditados, contratos organizados e um material de apresentação em inglês.
 ---
@@ -28,5 +27,3 @@ Mas nem todo negócio é por aperto. Há reorganização de portfólio, consolid
 ## Por que importa?
 
 Para quem empreende, o dado mais útil está nas entrelinhas: menos negócios, mas maiores, e compradores de fora mais dispostos a pagar. Os bancos esperam que o ritmo continue em 2027, com procura por empresas de médio porte, e empresas que adiaram a abertura de capital devem buscar dinheiro privado de investidores nacionais e estrangeiros.
-
-Com informações de [Folha de Alphaville](https://folhadealphaville.com.br/economia/2026/11/10/empresas-brasileiras-vendem-ativos-estrategicos-a-estrangeiros-em-meio-ao-alto-endividamento.html).

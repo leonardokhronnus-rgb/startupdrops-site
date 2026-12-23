@@ -10,8 +10,8 @@ pais: Brasil
 simbolo: R$4 bi
 valor: R$ 172 milhões
 valuation: R$ 4 bilhões
-fonte: Lets Money
-link_fonte: https://www.letsmoney.com.br/noticias/nomad-serie-c-tether/
+fonte: "Nomad, Tether e entrevista da CFO ao Lets Money"
+link_fonte: "https://tether.io/news/tether-capital-invests-15-million-in-nomad-to-expand-access-to-dollar-based-financial-services-in-brazil/"
 empresas: [Nomad, Tether, Endeavor, Tiger Global, Spark Capital, Globo Ventures]
 na_pratica: "Captar quando você não precisa do dinheiro muda a conversa com o investidor. Se a sua empresa está perto do equilíbrio, use os próximos meses para chegar lá antes de abrir a rodada. Com caixa positivo, você negocia preço e condições em vez de aceitar o primeiro termo que aparecer."
 ---
@@ -30,5 +30,3 @@ A CFO, Natalia Lima, disse ao Lets Money que o dinheiro vai para crescimento, e 
 O valuation de R$ 4 bilhões equivale a cerca de 4,5 vezes a receita anualizada. É um múltiplo comportado para uma fintech que cresce e já não queima caixa, bem distante dos números de 2021.
 
 A escolha do líder também diz muito. Ter a Tether no comando mostra que stablecoins deixaram de ser assunto só de cripto e viraram infraestrutura para mover dinheiro entre países, justamente o negócio da Nomad.
-
-Com informações de [Lets Money](https://www.letsmoney.com.br/noticias/nomad-serie-c-tether/).

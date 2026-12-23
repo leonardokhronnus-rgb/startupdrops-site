@@ -6,8 +6,8 @@ data: 2026-11-23 09:05
 setor: Software de gestão
 pais: Brasil
 simbolo: 52M
-fonte: TV SIM Brasil
-link_fonte: https://tvsimbrasil.com.br/brasil/negocios/noticia/2026/11/19/limber-pwi-unem-maior-empresa-software-parques
+fonte: "Grupo Limber, PWI e Dealroom"
+link_fonte: "https://dealroom.co/news/174490-grupo-limber-merges-with-pwi-to-build-latin-america-s-biggest-park-softw/"
 empresas: [Grupo Limber, PWI Sistemas, Beto Carrero World, Hopi Hari]
 na_pratica: "Consolidadores de software de nicho estão comprando empresas pequenas e médias com clientes fiéis. Se você tem um software vertical, para um setor específico, com receita recorrente, você é um alvo. Organize contratos, churn e receita por cliente: são os números que esses compradores olham primeiro."
 imagem: /static/img/drops/2026-11-23-limber-pwi.jpg
@@ -30,5 +30,3 @@ Fernando Fiorentin, fundador da Limber, segue como CEO do grupo, e Renato Gaspar
 ## Por que importa?
 
 É um exemplo de consolidação em software vertical, aquele feito para um setor específico. Esses mercados costumam ter várias empresas pequenas, com clientes fiéis e pouco dinheiro para crescer. Quem compra ganha escala e clientes prontos; quem vende encontra uma saída que o venture capital nem sempre oferece.
-
-Com informações de [TV SIM Brasil](https://tvsimbrasil.com.br/brasil/negocios/noticia/2026/11/19/limber-pwi-unem-maior-empresa-software-parques).

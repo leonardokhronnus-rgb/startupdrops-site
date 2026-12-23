@@ -8,8 +8,7 @@ credito_imagem: "Foto: Reprodução"
 setor: Venture capital / Mercado secundário
 pais: Brasil
 simbolo: "R$ 500 milhões"
-fonte: Startups.com.br
-link_fonte: https://startups.com.br/negocios/ace-e-valetec-lancam-fundo-de-ate-r-500m-para-comprar-fatias-de-socios-de-startups/
+fonte: "ACE Ventures e Valetec Capital"
 empresas: [ACE Ventures, Valetec Capital]
 na_pratica: "Se você é sócio de uma startup há anos e nunca teve um evento de liquidez, isso é uma porta nova: hoje existe comprador institucional disposto a negociar direto com você, sem esperar a empresa ser vendida inteira. Mas vale pesquisar o preço de mercado antes — dados mostram que quase metade dessas operações no Brasil sai com desconto de 10% a 20% sobre o valuation da última rodada."
 ---

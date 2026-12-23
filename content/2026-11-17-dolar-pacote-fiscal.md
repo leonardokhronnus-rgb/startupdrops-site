@@ -8,8 +8,7 @@ data: 2026-11-17 08:30
 setor: Câmbio
 pais: Brasil
 simbolo: R$5,78
-fonte: TV Sim Brasil e Correio da Manhã
-link_fonte: https://tvsimbrasil.com.br/brasil/economia/noticia/2026/11/16/por-que-dolar-dispara-pacote-fiscal
+fonte: "Dados de mercado, Senado e Morgan Stanley"
 na_pratica: "Liste hoje tudo o que a sua empresa paga em dólar: ferramentas de software, nuvem, APIs de IA, importação. Se isso passa de 10% do custo, negocie contratos anuais em reais quando o fornecedor oferecer, ou trave parte da despesa com um banco. E não conte com juros caindo em 2027 no seu planejamento de caixa."
 ---
 O dólar fechou a segunda-feira (16) a R$ 5,78, alta de pouco mais de 2% e o maior valor desde abril de 2025. O Ibovespa caiu cerca de 2% no mesmo dia, para perto de 169 mil pontos.
@@ -24,10 +23,8 @@ O texto ainda precisa passar pela Câmara, que não tem data para votar. O presi
 
 ## Por que o mercado mudou de ideia?
 
-A avaliação que ganhou força é que o pacote é pequeno diante do tamanho do problema. O Morgan Stanley rebaixou o Brasil na sua carteira para a América Latina e projeta o Ibovespa em 160 mil pontos em 2027, citando juros altos, risco de queda nos lucros das empresas e a falta de uma regra que estabilize a dívida pública. Segundo a reportagem, a percepção dos investidores é de que o remédio ficou menor que a doença.
+A avaliação que ganhou força é que o pacote é pequeno diante do tamanho do problema. O Morgan Stanley rebaixou o Brasil na sua carteira para a América Latina e projeta o Ibovespa em 160 mil pontos em 2027, citando juros altos, risco de queda nos lucros das empresas e a falta de uma regra que estabilize a dívida pública. A percepção entre os investidores é de que o remédio ficou menor que a doença.
 
 ## Por que importa?
 
 Dólar alto pesa direto no custo de quem paga ferramentas, nuvem e IA em moeda estrangeira, o que hoje inclui quase toda startup. E a desconfiança fiscal empurra os juros futuros para cima, o que torna mais distante o corte da Selic que muita empresa espera para voltar a ter crédito mais barato e rodadas mais fáceis.
-
-Com informações de [TV Sim Brasil](https://tvsimbrasil.com.br/brasil/economia/noticia/2026/11/16/por-que-dolar-dispara-pacote-fiscal) e [Correio da Manhã](https://www.correiodamanha.com.br/economia/2026/11/335769-alckmin-diz-que-nao-ha-motivo-para-oscilacao-do-mercado-apos-pacote-fiscal.html).

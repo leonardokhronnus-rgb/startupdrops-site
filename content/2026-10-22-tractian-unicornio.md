@@ -8,8 +8,8 @@ credito_imagem: Foto: Divulgação/Tractian
 setor: Inteligência artificial
 simbolo: US$1,4B
 valor: US$ 130 milhões
-fonte: Bloomberg Línea, Brazil Journal e Startups
-link_fonte: https://www.bloomberglinea.com.br/startups/tractian-capta-us-130-milhoes-e-se-torna-o-mais-novo-unicornio-de-ia-brasileiro/
+fonte: "Tractian e Pulse 2.0"
+link_fonte: "https://pulse2.com/tractian-raises-130-million-series-d-at-1-4-billion-valuation-to-scale-physical-ai-platform/"
 empresas: [Tractian, Sapphire Ventures, M&G Catalyst, General Catalyst, Enter]
 leitura_valuation: Com receita recorrente anual perto de US$ 100 milhões, o valuation de US$ 1,4 bilhão equivale a cerca de 14 vezes a receita. É caro para padrões de software brasileiro, mas faz sentido para quem cresceu 2,5 vezes em dois anos, tem metade da receita em dólar nos Estados Unidos e está perto de gerar caixa. O detalhe que mais pesa é a Sapphire liderar de novo: quando o investidor da rodada anterior coloca mais dinheiro a um preço quase duas vezes maior, é sinal de que viu os números por dentro e gostou.
 na_pratica: Repare no que justificou o preço: receita recorrente, crescimento forte e receita em moeda forte. Se você pensa em captar nos próximos anos, a pergunta que o investidor vai fazer é quanto da sua receita se repete todo mês e quanto cresce. E se o seu produto pode ser vendido fora do Brasil, comece cedo. Receita em dólar muda a régua de valuation.

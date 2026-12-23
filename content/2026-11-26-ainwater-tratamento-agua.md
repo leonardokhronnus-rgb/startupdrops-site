@@ -7,8 +7,8 @@ setor: Climatetech
 pais: Chile / Brasil
 simbolo: US$1,3M
 valor: US$ 1,3 milhão
-fonte: Startups.com.br
-link_fonte: https://startups.com.br/negocios/ainwater-capta-us-1-3m-para-levar-ia-ao-tratamento-de-agua-no-brasil/
+fonte: "Ainwater, Dealroom e entrevista de Camilo Huneeus ao Startups"
+link_fonte: "https://dealroom.co/news/174996-ainwater-raises-1-34m-to-scale-water-treatment-ai-in-brazil/"
 empresas: [Ainwater]
 na_pratica: "O modelo 'land and expand' (entrar com um cliente piloto, provar resultado, depois expandir o contrato e replicar para novos clientes) é especialmente útil para startups que vendem para indústria ou infraestrutura, onde o ciclo de venda é longo e a prova de conceito pesa mais do que qualquer apresentação."
 imagem: /static/img/drops/2026-11-26-ainwater-tratamento-agua.jpg
@@ -23,5 +23,3 @@ Segundo o CEO Camilo Huneeus, a decisão de buscar capital veio depois de a star
 ## Por que importa?
 
 Tratamento de água é um dos setores de infraestrutura mais pressionados por custo de energia e falta de mão de obra especializada — e também um dos que mais atrasou na adoção de tecnologia. Startups de climatetech que conseguem provar ganho de eficiência operacional, em vez de só prometer sustentabilidade, têm encontrado espaço mesmo num cenário de captação mais seletivo.
-
-Com informações de [Startups.com.br](https://startups.com.br/negocios/ainwater-capta-us-1-3m-para-levar-ia-ao-tratamento-de-agua-no-brasil/).

@@ -6,8 +6,8 @@ data: 2026-11-30 12:00
 setor: E-commerce e marketplaces
 pais: Brasil
 simbolo: Lei 15.502
-fonte: Diário do Comércio (via Sincovaga Notícias)
-link_fonte: https://www.sincovaganoticias.com.br/marketplaces-terao-de-identificar-vendedores-e-retirar-produtos-irregulares-veja-o-que-mudou/
+fonte: "Lei nº 15.502/2026, Anatel, Idec e Abit"
+link_fonte: "https://www2.camara.leg.br/legin/fed/lei/2026/lei-15502-10-setembro-2026-799916-publicacaooriginal-181312-pl.html"
 empresas: [Mercado Livre, Amazon, Shopee, AliExpress, Magazine Luiza, Anatel, Senacon, Idec, CNCP]
 na_pratica: "Se você vende em marketplace ou fabrica para quem vende, revise agora a homologação e a certificação dos seus produtos (Anatel já apreendeu R$ 136,6 milhões em itens sem homologação). Lojas com histórico de denúncia ou produto sujeito a controle sanitário vão passar por checagem mais rigorosa - não deixe o cadastro completo pra depois, porque suspensão de vendedor por reincidência já é penalidade prevista em lei."
 imagem: /static/img/drops/2026-11-30-marketplaces-lei-vendedores.jpg

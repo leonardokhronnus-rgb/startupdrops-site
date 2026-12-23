@@ -7,8 +7,8 @@ setor: Fintech / BNPL
 pais: Brasil
 simbolo: R$250M
 valor: R$ 250 milhões
-fonte: Finsiders Brasil
-link_fonte: https://finsidersbrasil.com.br/
+fonte: "Pagaleve e Latam Fintech Hub"
+link_fonte: "https://www.latamfintech.co/articles/fintech-brasilena-pagaleve-capta-us-43-millones-en-un-fidc-para-impulsar-los-pagos-a-plazos-con-pix"
 empresas: [Pagaleve, Itaú Asset, BV]
 na_pratica: "Um FIDC é basicamente uma forma de vender os recebíveis futuros para ter caixa hoje — essencial para qualquer fintech de crédito que cresce rápido, porque o dinheiro do parcelamento só volta ao longo dos meses. Se você toca um negócio parecido (BNPL, parcelamento via Pix, crédito para e-commerce), vale estudar essa estrutura: ter Itaú Asset e BV como cotistas também funciona como validação para captações futuras."
 imagem: /static/img/drops/2026-11-25-pagaleve-fidc.jpg

@@ -8,8 +8,8 @@ credito_imagem: Foto: Divulgação
 setor: Software
 valor: valor não divulgado
 simbolo: M&A
-fonte: Baguete e Startups
-link_fonte: https://www.baguete.com.br/noticias/constellation-compra-penso
+fonte: "Vela LatAm, Penso e Dealroom"
+link_fonte: "https://dealroom.co/news/161363-vela-latam-lines-up-sixth-brazil-buy-of-2026-with-cybersecurity-firm-pen/"
 empresas: [Constellation Software, Vela LatAm, Penso]
 na_pratica: Se você tem uma empresa de software ou serviços de TI que dá lucro, cresce pouco e tem clientes fiéis, existe comprador para ela, mesmo sem a empresa ser uma startup que cresce rápido. Esse comprador olha geração de caixa, receita recorrente e churn baixo. Organize esses três números agora, porque são eles que definem o preço nesse tipo de venda.
 ---

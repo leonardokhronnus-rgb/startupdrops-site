@@ -7,8 +7,7 @@ editoria: rodadas
 data: 2026-11-11 17:15
 setor: Dados e IA
 simbolo: M&A
-fonte: Baguete
-link_fonte: https://www.baguete.com.br/noticias/empresa-americana-compra-upbi
+fonte: "GyanSys e UPBI"
 empresas: [GyanSys, UPBI, Microsoft, Databricks]
 na_pratica: Empresa de serviços com time qualificado, certificações e boas parcerias é alvo de compradores estrangeiros que querem entrar no Brasil sem começar do zero. Se você tem uma consultoria ou empresa de serviços, organize o que um comprador olha primeiro: receita recorrente, contratos, retenção do time e as parcerias oficiais com grandes fornecedores. E espere ficar alguns anos na operação depois da venda.
 ---

@@ -1,20 +1,22 @@
 ---
 titulo: Supertake capta US$ 20 milhões para transformar previsões econômicas em carteira de ações
-linha_fina: A startup usa inteligência artificial para traduzir previsões macroeconômicas e de mercado em estratégias automatizadas de investimento em ações.
+linha_fina: "O usuário escreve o que acha que vai acontecer no mercado, e a inteligência artificial monta e cuida de uma carteira de ações com base nessa opinião."
 editoria: rodadas
 data: 2026-11-25 18:15
 setor: Inteligência artificial / Investimentos
 pais: EUA
 simbolo: US$20M
 valor: US$ 20 milhões
-fonte: Startups.com.br
-link_fonte: https://startups.com.br/negocios/inteligencia-artificial/startup-capta-us-20m-para-transformar-previsoes-em-carteira-de-acoes/
+fonte: "TechCrunch"
+link_fonte: "https://techcrunch.com/2026/11/23/supertake-raises-20m-to-let-ai-agents-turn-your-market-predictions-into-stock-portfolios/"
 empresas: [Supertake]
-na_pratica: "O produto da Supertake é um bom exemplo de como aplicar IA em cima de uma camada de dados que já existe (previsões econômicas e de mercado) para criar uma interface de decisão automatizada — em vez de construir o dado do zero. Se você está pensando num produto de IA para o mercado financeiro, vale estudar esse modelo: pegar uma informação complexa e dispersa e transformá-la em ação direta para o usuário final."
+na_pratica: "A Supertake não criou um dado novo: pegou uma opinião que o usuário já tinha e transformou em ação com poucos passos. Se você está pensando num produto de IA para o mercado financeiro, estude esse modelo: comece por algo que o cliente já faz ou já pensa e tire o trabalho que separa a ideia da execução."
 imagem: /static/img/drops/2026-11-25-supertake-captacao.jpg
 credito_imagem: "Foto: Divulgação/Supertake"
 ---
-A Supertake captou US$ 20 milhões para desenvolver uma plataforma que usa inteligência artificial para transformar previsões econômicas e de mercado em estratégias automatizadas de carteira de ações. A proposta da startup é traduzir sinais macroeconômicos e projeções financeiras, normalmente dispersos entre relatórios e análises, em decisões de alocação prontas para o investidor.
+A Supertake, startup americana de investimentos, captou US$ 20 milhões em uma rodada seed liderada pela Adjacent, com participação da Union Square Ventures e da Coinbase Ventures. O usuário escreve em linguagem comum o que acha que vai acontecer no mercado, e a inteligência artificial transforma essa opinião em uma carteira de ações, cuidada por agentes.
+
+Por enquanto, as carteiras só têm ações, e o acesso é por lista de espera. A empresa quer incluir outros tipos de operação no futuro, como derivativos.
 
 ## Por que importa?
 

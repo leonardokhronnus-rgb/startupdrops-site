@@ -8,8 +8,7 @@ pais: Brasil
 simbolo: R$11M
 valor: R$ 11 milhões
 valuation: R$ 50 milhões
-fonte: TV SIM Brasil
-link_fonte: https://tvsimbrasil.com.br/brasil/negocios/noticia/2026/11/21/fintech-paga-fornecedor-dolar-pix-capta-11-milhoes
+fonte: "NBS e BluStone"
 empresas: [NBS, BluStone]
 na_pratica: "Se você paga fornecedores ou ferramentas lá fora, compare o custo total de uma remessa tradicional com o de uma empresa que usa stablecoin: câmbio, tarifas e prazo. Antes de trocar, confirme se a empresa já tem ou pediu autorização ao Banco Central, porque as regras para esse mercado acabaram de mudar."
 imagem: /static/img/drops/2026-11-23-nbs-blustone.jpg
@@ -30,5 +29,3 @@ A NBS ainda não tem autorização do Banco Central. Ela está no processo para 
 ## Por que importa?
 
 É o terceiro caso em poucas semanas de empresa que usa stablecoin para baratear pagamentos internacionais, depois da Avenia e da americana Codex. Para quem importa, exporta ou paga software em dólar, a tendência é de remessas mais rápidas e mais baratas, desde que a empresa escolhida esteja regularizada.
-
-Com informações de [TV SIM Brasil](https://tvsimbrasil.com.br/brasil/negocios/noticia/2026/11/21/fintech-paga-fornecedor-dolar-pix-capta-11-milhoes).

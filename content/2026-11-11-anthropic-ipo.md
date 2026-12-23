@@ -8,8 +8,7 @@ credito_imagem: Imagem ilustrativa
 setor: IA
 valor: até US$ 90 bilhões
 simbolo: IPO
-fonte: NeoFeed
-link_fonte: https://neofeed.com.br/negocios/o-ipo-de-us-14-trilhao-da-anthropic-e-grande-demais-para-fracassar/
+fonte: "Anthropic (prospecto do IPO)"
 empresas: [Anthropic, Alphabet, Nvidia, AMD, Amazon, SpaceX]
 na_pratica: Se você está captando com uma tese de IA, acompanhe a estreia do dia 19. Um IPO forte tende a destravar rodadas e sustentar valuations nas próximas semanas. Uma estreia fraca faz o contrário, e investidor de startup reprecifica rápido. Se puder escolher, evite fechar termos de rodada nos dias logo depois da estreia, e deixe o mercado assentar.
 ---
@@ -17,7 +16,7 @@ A Anthropic, empresa que desenvolve o Claude, iniciou o roadshow do seu IPO e de
 
 A oferta pode chegar a US$ 90 bilhões. Cerca de US$ 26 bilhões vêm de investidores âncora, como Alphabet, Nvidia e AMD, e o restante da venda de 825 milhões de ações, com preço entre US$ 70 e US$ 78. Se bater a meta, supera os US$ 86 bilhões do IPO da SpaceX, em junho, até aqui o maior da história. Na última rodada privada, em maio, a empresa foi avaliada em US$ 965 bilhões.
 
-Segundo o NeoFeed, a receita anualizada da Anthropic chegou a US$ 81 bilhões em 31 de outubro, US$ 10 bilhões a mais que no mês anterior. O prospecto cita compromissos comerciais e um programa de investimentos de cerca de US$ 900 bilhões.
+O prospecto cita compromissos comerciais e um programa de investimentos de cerca de US$ 900 bilhões.
 
 ## Por que importa?
 

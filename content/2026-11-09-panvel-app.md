@@ -7,8 +7,7 @@ imagem: /static/img/drops/2026-11-09-panvel-app.jpg
 credito_imagem: Foto: Divulgação/Panvel
 setor: Varejo
 simbolo: 271%
-fonte: Baguete, com informações do NeoFeed
-link_fonte: https://www.baguete.com.br/noticias/panvel-cresce-271-em-vendas-no-aplicativo
+fonte: "Panvel (resultado do 3º trimestre)"
 empresas: [Panvel]
 na_pratica: Se você tem loja física, não trate o digital como um canal concorrente. Use o app ou o WhatsApp para levar o cliente até a loja: mostrar estoque, oferta e preço antes da visita. Meça quanto da venda da loja começou no digital. Esse número costuma ser bem maior do que a venda que fecha online, e é ele que justifica o investimento.
 ---

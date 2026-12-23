@@ -8,8 +8,7 @@ credito_imagem: Imagem: Divulgação/Maguary
 setor: Bebidas
 simbolo: R$500M
 valor: cerca de R$ 500 milhões
-fonte: BP Money
-link_fonte: https://bpmoney.com.br/?p=434947
+fonte: "Carlsberg e Grupo JAV"
 empresas: [Grupo JAV, Britvic Brasil, Carlsberg, Maguary, Flying Horse]
 na_pratica: Multinacional que faz revisão de portfólio é uma das melhores fontes de compra para empresas brasileiras. Quando a matriz decide que um país ou uma linha não é prioridade, ela quer vender rápido e com pouco atrito. Se você opera no mesmo setor de uma multinacional, acompanhe os anúncios de resultado e de estratégia dela: é ali que aparecem os sinais de que um ativo vai para a venda.
 ---

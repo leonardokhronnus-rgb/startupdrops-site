@@ -9,8 +9,8 @@ setor: IA / Fintech B2B
 pais: Brasil
 simbolo: US$6M
 valor: US$ 6 milhões
-fonte: Brazil Journal
-link_fonte: https://braziljournal.com/avra-faz-rodada-para-escalar-sua-ai-para-pmes
+fonte: "Avra, Dealroom e entrevista de Viviane Meister ao Brazil Journal"
+link_fonte: "https://dealroom.co/news/176326-avra-raises-6m-seed-to-scale-its-relational-ai-model-in-brazil/"
 empresas: [Avra, NXTP, ClockTower Ventures, Credit Saison, Vivo Ventures, Endeavor, Citrino, Maya Capital, Norte Ventures]
 na_pratica: "O padrão da Avra - dois anos quase sem tração, depois virada rápida quando o produto amadurece - é comum em empresa que vende modelo proprietário pra enterprise: o ciclo de venda é longo, mas depois que convence o primeiro cliente grande (aqui foram Inter, Getnet, PicPay, Vivo, Ambev e Stone em sequência), a prova social acelera o resto. Se você está nesse tipo de venda longa, meça paciência de investidor pelo primeiro logo grande, não pelo MRR dos primeiros meses."
 ---
@@ -27,5 +27,3 @@ O modelo fundacional da Avra foi treinado com informações multimodais (texto, 
 ## Por que importa
 
 Com a rodada, a Avra vai aumentar o investimento em pesquisa. A empresa tem hoje 12 pessoas no time de research — todas com PhD ou mestrado em IA, uma delas com mais de 5 mil citações em papers internacionais — e espera pelo menos dobrar a equipe no ano que vem. A startup teve três papers aprovados recentemente na NeurIPS, uma das principais conferências globais de machine learning. A meta comercial é sextuplicar a receita em um ano, tanto com novos clientes quanto aprofundando o uso dentro da base atual.
-
-Com informações do [Brazil Journal](https://braziljournal.com/avra-faz-rodada-para-escalar-sua-ai-para-pmes).

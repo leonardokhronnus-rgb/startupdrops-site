@@ -8,8 +8,7 @@ credito_imagem: "Foto: Reprodução"
 setor: Assessoria de investimentos
 pais: Brasil
 simbolo: "R$ 20 bi"
-fonte: InfoMoney
-link_fonte: https://www.infomoney.com.br/advisor/valor-investimentos-anuncia-aquisicao-da-ville-capital-e-chega-a-r-20-bi-sob-gestao/
+fonte: "Valor Investimentos e Ville Capital"
 empresas: [Valor Investimentos, Ville Capital, XP Investimentos]
 na_pratica: "Em mercado de serviço com base de clientes recorrente, comprar uma carteira regional costuma ser mais rápido do que abrir escritório do zero. Se você tem uma operação pequena e bem posicionada numa praça que um consolidador ainda não cobre, essa é a sua maior fonte de valor numa conversa de venda."
 ---

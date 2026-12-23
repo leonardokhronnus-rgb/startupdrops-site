@@ -7,8 +7,7 @@ editoria: rodadas
 data: 2026-11-04 15:40
 setor: Infraestrutura
 simbolo: M&A
-fonte: Baguete
-link_fonte: https://www.baguete.com.br/noticias/solo-network-adquire-planeje-tecnologia
+fonte: "Solo Network e Planeje Tecnologia"
 empresas: [Solo Network, Planeje Tecnologia, Envolve]
 na_pratica: Repare no desenho do negócio: o comprador fica com o controle e coloca dinheiro para a empresa crescer depois. Para quem vende, isso é comum em M&A de PME. Parte do valor vem da expansão que o comprador financia, e não só do cheque da compra. Negocie pensando nos dois.
 ---

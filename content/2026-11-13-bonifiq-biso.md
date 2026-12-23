@@ -9,8 +9,7 @@ setor: Varejo e IA
 pais: Brasil
 simbolo: M&A
 valor: até R$ 30 milhões
-fonte: Cliente SA
-link_fonte: https://portal.clientesa.com.br/bonifiq-compra-empresa-de-dados-e-ia-por-r-30-mi/
+fonte: "BonifiQ e Biso"
 empresas: [BonifiQ, Biso]
 na_pratica: Quando o mercado do seu produto principal começa a ficar comoditizado, uma aquisição pequena pode comprar a próxima camada de valor. Antes de construir do zero, liste startups do seu setor que já resolvem o próximo problema do seu cliente e pergunte quanto tempo e dinheiro você gastaria para chegar onde elas estão.
 ---
@@ -25,5 +24,3 @@ Com a compra, a BonifiQ projeta dobrar o faturamento em 2027. Segundo Leandro Ca
 Programa de fidelidade virou produto parecido entre fornecedores. A diferença passa a estar nos dados: quem sabe o que o cliente comprou, quando volta e o que fazer para ele voltar mais. A BonifiQ está comprando essa camada em vez de construí-la.
 
 É também um exemplo do tipo de M&A que mais acontece no mercado de startups hoje: uma empresa em crescimento compra uma startup menor com tecnologia complementar, por um valor na casa das dezenas de milhões, e parte do preço costuma depender de metas.
-
-Com informações de [Cliente SA](https://portal.clientesa.com.br/bonifiq-compra-empresa-de-dados-e-ia-por-r-30-mi/).

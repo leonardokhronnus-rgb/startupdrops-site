@@ -7,8 +7,8 @@ setor: Indústria
 pais: Brasil
 simbolo: R$12,7B
 valor: R$ 12,7 bilhões
-fonte: InvestNews, Diário do Comércio, Times Brasil e Correio da Manhã
-link_fonte: https://diariodocomercio.com.br/negocios/csn-vende-csn-cimentos-huaxin/
+fonte: "CSN, Huaxin e South China Morning Post"
+link_fonte: "https://www.scmp.com/business/companies/article/3373706/china-enter-brazils-cement-market-huaxin-agrees-buy-csn-cimentos"
 empresas: [CSN, CSN Cimentos, Huaxin, Votorantim, Polimix]
 na_pratica: "Se um dia você for vender a sua empresa, evite estar na posição da CSN: com dívida alta e pressa para receber. Quem compra sabe disso e negocia o preço para baixo. O melhor momento para vender é quando você não precisa. Se a venda está nos seus planos, organize o caixa e a dívida um a dois anos antes e chame mais de um comprador, porque a concorrência entre eles é o que segura o preço."
 imagem: /static/img/drops/2026-11-25-csn-huaxin-cimento.jpg
@@ -16,7 +16,9 @@ credito_imagem: "Foto: Reprodução"
 ---
 A CSN, siderúrgica do grupo de Benjamin Steinbruch, assinou a venda da CSN Cimentos para a chinesa Huaxin Building Materials Group. O negócio avalia a cimenteira em R$ 12,7 bilhões de valor de empresa, contando a dívida que passa para o comprador. Pelas ações, a Huaxin deve pagar cerca de R$ 9,03 bilhões por 99,99% da companhia.
 
-A CSN Cimentos é a segunda maior cimenteira do país, atrás da Votorantim Cimentos, com cerca de 21% do mercado. Segundo a Huaxin, é a primeira entrada de uma cimenteira chinesa no Brasil. A conclusão ainda depende do Cade, da Aneel e de autoridades chinesas.
+A CSN Cimentos é a segunda maior cimenteira do país, atrás da Votorantim Cimentos, com cerca de 21% do mercado. Segundo a Huaxin, é a primeira entrada de uma cimenteira chinesa no Brasil. Na assinatura, a conclusão ainda dependia do Cade, da Aneel e de autoridades chinesas.
+
+*Atualizado em 23/12: o Cade [aprovou a compra sem restrições](https://www.yicaiglobal.com/news/chinese-cement-giant-huaxin-wins-antitrust-approval-to-buy-brazils-csn-cimentos-for-usd16-billion) em dezembro.*
 
 ## Vender com pressa custa caro
 

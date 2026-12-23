@@ -7,8 +7,7 @@ setor: Software e fintech
 pais: Brasil
 simbolo: R$5M
 valor: R$ 5 milhões
-fonte: Startupz, Finsiders Brasil e Let's Money
-link_fonte: https://finsidersbrasil.com.br/giro-noticias/finaya-atrai-crescera-e-gs1-brasil-para-avancar-em-embedded-finance/
+fonte: "Lysis, Digitalbot, Finaya, Crescera Capital e GS1 Brasil"
 empresas: [Lysis, Digitalbot, Finaya, Crescera Capital, GS1 Brasil]
 na_pratica: "Os dois aportes têm em comum um investidor que traz mais do que dinheiro: experiência de operação no caso da Lysis e uma rede de clientes no caso da Finaya. Na próxima captação, faça uma lista de quem poderia abrir canal de venda para você, como associações, distribuidores e grandes fornecedores do seu cliente, e trate esses nomes como investidores em potencial."
 imagem: /static/img/drops/2026-11-23-notas-captacao.jpg

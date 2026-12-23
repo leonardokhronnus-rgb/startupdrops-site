@@ -9,8 +9,7 @@ setor: Marketing e IA
 pais: Brasil
 simbolo: R$650 mil
 valor: R$ 650 mil
-fonte: TI Inside
-link_fonte: https://tiinside.com.br/13/11/2026/startup-capta-r-650-mil-e-acelera-expansao-internacional/
+fonte: "First Answer"
 empresas: [First Answer, Bossanova, Sebrae SC]
 na_pratica: "Faça o teste hoje: pergunte ao ChatGPT, ao Gemini e ao Perplexity qual a melhor empresa do seu setor na sua cidade ou no seu nicho. Se a sua não aparece, comece publicando conteúdo útil e específico sobre o que você faz, com números e casos, e incentive avaliações reais de clientes. É disso que essas ferramentas se alimentam."
 ---
@@ -27,5 +26,3 @@ O dinheiro vai para marketing, aquisição de clientes, expansão internacional 
 Cada vez mais gente pergunta à IA em vez de pesquisar no Google. Quando alguém pede "qual o melhor curso de medicina" ou "qual empresa contratar", a IA dá uma resposta curta com poucas marcas. Quem não aparece ali simplesmente não existe para aquele cliente.
 
 É um mercado novo, ainda sem líderes, e por isso cheio de espaço para startups pequenas. A rodada é modesta, mas o problema que ela resolve vai pesar no orçamento de marketing de quase toda empresa.
-
-Com informações de [TI Inside](https://tiinside.com.br/13/11/2026/startup-capta-r-650-mil-e-acelera-expansao-internacional/).

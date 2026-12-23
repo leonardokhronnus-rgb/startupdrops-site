@@ -6,8 +6,7 @@ data: 2026-11-25 08:10
 setor: Legaltech
 pais: Brasil
 simbolo: 51M
-fonte: Brasil Inovador
-link_fonte: https://brasilinovador.com.br/jusratio-integra-plataforma-norte-americana-harvey-e-amplia-presenca-de-dados-juridicos-brasileiros-em-inteligencia-artificial/
+fonte: "Jusratio"
 empresas: [Jusratio, Harvey, Jusbrasil, Anthropic, OpenAI]
 na_pratica: "Pense se a sua empresa tem algo que os assistentes de IA não têm: dados próprios, organizados e confiáveis sobre um nicho. Se tiver, talvez o melhor canal de venda não seja o seu site, e sim virar um conector dentro das ferramentas que o seu cliente já usa, como Claude, ChatGPT ou uma plataforma do setor. O protocolo MCP torna isso mais barato do que parece. O artigo de hoje explica a estratégia."
 imagem: /static/img/drops/2026-11-25-jusratio-harvey.jpg

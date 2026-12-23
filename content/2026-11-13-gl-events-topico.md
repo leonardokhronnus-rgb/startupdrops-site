@@ -9,8 +9,8 @@ setor: Serviços industriais
 pais: Brasil
 simbolo: M&A
 valor: valor não divulgado
-fonte: Hotelier News
-link_fonte: https://hoteliernews.com.br/gl-events-anuncia-aquisicao-de-empresa-brasileira/
+fonte: "GL events e Option Finance"
+link_fonte: "https://www.optionfinance.fr/info-financiere-en-continu/d/2026-11-10-gl-events-renforce-sa-presence-au-bresil-avec-lacquisition-de-topico.html"
 empresas: [GL events, Tópico]
 na_pratica: Contrato longo é ativo na hora de vender. Um dos atrativos da Tópico para o comprador foi a carteira de contratos. Se você pensa em vender a empresa um dia, troque, sempre que possível, vendas avulsas por contratos recorrentes ou de longa duração: eles aumentam a previsibilidade e o valor da empresa.
 ---
@@ -25,5 +25,3 @@ Gustavo Santos, presidente da Tópico, disse que a operação abre espaço para 
 A compra se encaixa num movimento maior de 2026: grupos estrangeiros comprando empresas brasileiras de porte médio com operação sólida. Para o comprador, é um atalho para ganhar presença e capacidade no país. Para o vendedor, é acesso a clientes e mercados que sozinho levaria anos para alcançar.
 
 Também mostra que o comprador nem sempre é do mesmo setor. A GL events é de eventos e comprou uma empresa industrial porque o ativo dela, estruturas temporárias, serve aos dois mercados.
-
-Com informações de [Hotelier News](https://hoteliernews.com.br/gl-events-anuncia-aquisicao-de-empresa-brasileira/).

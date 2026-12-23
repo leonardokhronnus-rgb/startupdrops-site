@@ -13,6 +13,8 @@ link_fonte: https://neofeed.com.br/startups/ex-cfo-do-nubank-vira-socio-da-kasze
 empresas: [Kaszek, Nubank]
 na_pratica: Quem capta com fundo grande de venture em 2027 vai encontrar mais gente de finanças do outro lado da mesa. Leve os números redondos antes da primeira reunião, com unit economics, consumo de caixa e quanto tempo o dinheiro dura. Se a Kaszek ainda tem metade do fundo anterior para follow-ons, o recado é que ela vai priorizar quem já está no portfólio, e quem chega de fora precisa de tração para competir por esse cheque.
 ---
+*Atualizado em 23/12: o fundo fechou em 24 de novembro com US$ 650 milhões, acima da meta. [Veja a matéria](/rodadas/kaszek-fecha-fundo-650-milhoes-acima-meta-e-diz-vai-investir/).*
+
 A Kaszek, gestora de venture capital fundada por Hernan Kazah e Nicolas Szekasy, ex-executivos do Mercado Livre, deve fechar em novembro o seu sétimo fundo, com meta de cerca de US$ 600 milhões. É mais que os US$ 540 milhões do fundo anterior, de 2023. O dinheiro vem de investidores institucionais de fora do país.
 
 No meio da captação, a gestora ganhou um sócio: Guilherme Lago, que foi CFO do Nubank de fevereiro de 2021 a julho de 2026. Antes do Nubank, ele passou 13 anos no Credit Suisse e teve passagens por Advent e McKinsey. A Kaszek foi uma das primeiras investidoras do banco digital.

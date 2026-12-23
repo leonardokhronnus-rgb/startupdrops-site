@@ -9,14 +9,14 @@ setor: Fintech
 pais: Brasil
 simbolo: R$230M
 valor: R$ 230 milhões
-fonte: Bloomberg Línea
-link_fonte: https://www.bloomberglinea.com.br/startups/dona-da-stablecoin-brla-avenia-capta-r-230-milhoes-e-prepara-aquisicoes-no-setor/
+fonte: "Avenia e The Block"
+link_fonte: "https://theblock.co/news/deals/2026-11-17-avenia-funding-stablecoin-crypto-infrastructure-442119"
 empresas: [Avenia, BRLA, Lightspeed Faction, Flourish Ventures, Quona Capital, Headline]
 na_pratica: "Se o seu negócio depende de uma licença regulatória, faça a conta de quanto tempo e dinheiro custa pedir a sua contra comprar quem já tem. Muitas instituições pequenas estão sendo apertadas pelas novas regras de capital do Banco Central e podem estar dispostas a vender. Antes de comprar, contrate uma diligência que olhe a fundo as pendências com o regulador."
 ---
 A Avenia, plataforma que usa blockchain para pagamentos internacionais e dona da BRLA, a maior stablecoin lastreada em real, concluiu uma extensão da sua rodada Série A liderada pela Lightspeed Faction. Somando a primeira parte, de fevereiro, a startup captou R$ 230 milhões (US$ 42 milhões) em 2026.
 
-Segundo a Bloomberg Línea, a extensão ficou cerca de 50% maior que a rodada original e não estava nos planos para este ano. A Flourish Ventures entrou como nova investidora, ao lado de Quona Capital, Big Bets, Headline, Fluent Ventures, Tomorrow Capital e Pátria High Growth, que já estavam no capital. O valuation não foi divulgado.
+A extensão ficou cerca de 50% maior que a rodada original e não estava nos planos para este ano. A Flourish Ventures entrou como nova investidora, ao lado de Quona Capital, Big Bets, Headline, Fluent Ventures, Tomorrow Capital e Pátria High Growth, que já estavam no capital. O valuation não foi divulgado.
 
 ## O que a empresa faz?
 
@@ -31,5 +31,3 @@ Cerca de R$ 150 milhões da captação vão para aquisições. Os alvos são cor
 ## Por que importa?
 
 É um movimento que deve se repetir no setor. Com o regulador mais exigente, licença virou um ativo caro, e quem tem caixa passa a comprar atalhos. Para fundadores de pequenas instituições financeiras, isso significa mais compradores na mesa. Para quem está começando, significa que entrar no mercado regulado ficou mais difícil sem um parceiro ou sem capital para comprar uma estrutura pronta.
-
-Com informações de [Bloomberg Línea](https://www.bloomberglinea.com.br/startups/dona-da-stablecoin-brla-avenia-capta-r-230-milhoes-e-prepara-aquisicoes-no-setor/).
