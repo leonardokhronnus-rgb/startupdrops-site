@@ -48,8 +48,8 @@ a.dt-row:hover b{color:var(--blue)}
 {% from "_data_painel.html" import painel %}
 {% block main %}
 <div class="rl-filters rk-filters dt-top">
- <select id="dtMes" aria-label="Mês"><option value="">Todos os meses</option>{% for m in MESES_N %}<option value="{{ '%02d' % loop.index }}"{% if '%02d' % loop.index == mes_atual %} selected{% endif %}>{{ m | capitalize }}</option>{% endfor %}</select>
- <select id="dtAno" aria-label="Ano"><option value="">Todos os anos</option>{% for a in anos %}<option value="{{ a }}"{% if a == ano_nome %} selected{% endif %}>{{ a }}</option>{% endfor %}</select>
+ <select id="dtMes" aria-label="Mês"><option value="">Todos os meses</option>{% for v, m in meses %}<option value="{{ v }}"{% if v == mes_atual %} selected{% endif %}>{{ m | capitalize }}</option>{% endfor %}</select>
+ <select id="dtAno" aria-label="Ano">{% for a in anos %}<option value="{{ a }}"{% if a == ano_nome %} selected{% endif %}>{{ a }}</option>{% endfor %}</select>
  <div class="rk-orig"><button type="button" data-o="" class="on">Todos</button><button type="button" data-o="br">Só brasileiros</button></div>
  <span class="dt-upd">Atualizado em {{ atualizado }}</span>
 </div>

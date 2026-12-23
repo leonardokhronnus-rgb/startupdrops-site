@@ -6,6 +6,7 @@ import entidades
 import metodologia
 from perfis import _fmt_usd
 
+COBERTURA_DESDE = "2026-11"  # primeiro mês com cobertura completa da base de operações
 MESES = ["janeiro", "fevereiro", "março", "abril", "maio", "junho", "julho", "agosto", "setembro", "outubro", "novembro", "dezembro"]
 
 
@@ -41,10 +42,16 @@ def gerar(rodadas, perfis, inv_href, emp_href, emp, n_set, render, write, radar_
     hoje = max(r["data"] for r in rodadas)
     a, mm = hoje[:4], hoje[5:7]
     d = date.fromisoformat(hoje)
+    # O Data só mostra meses com cobertura completa da base; antes disso o registro era parcial.
+    rodadas = [r for r in rodadas if r["data"][:7] >= COBERTURA_DESDE]
     anos = sorted({r["data"][:4] for r in rodadas}, reverse=True)
+    meses = sorted({r["data"][5:7] for r in rodadas})
 
     def nome(ano, mes, reg):
-        per = f"{MESES[int(mes) - 1]} de {ano}" if ano and mes else ano or (f"{MESES[int(mes) - 1]} de todos os anos" if mes else "todo o período")
+        if mes:
+            per = f"{MESES[int(mes) - 1]} de {ano}"
+        else:
+            per = f"{ano}, a partir de {MESES[int(COBERTURA_DESDE[5:7]) - 1]}" if ano == COBERTURA_DESDE[:4] and COBERTURA_DESDE[5:7] != "01" else ano
         return per + (" no Brasil" if reg else "")
 
     def bloco(ano, mes, reg):
@@ -56,14 +63,14 @@ def gerar(rodadas, perfis, inv_href, emp_href, emp, n_set, render, write, radar_
 
     atual = bloco(a, mm, "")
     paineis = {}
-    for ano in [""] + anos:
-        for mes in [""] + [f"{i:02d}" for i in range(1, 13)]:
+    for ano in anos:
+        for mes in [""] + meses:
             for reg in ("", "br"):
                 b = bloco(ano, mes, reg)
                 if b and b["id"] != atual["id"]:
                     paineis[b["id"]] = render("data_painel_frag.html", b=b).strip()
     write("/data/paineis.json", json.dumps(paineis, ensure_ascii=False, separators=(",", ":")))
     write("/data/", render("data.html", active="relatorios", title="StartupDrops Data: rodadas, investidores e indicadores",
-                           bloco=atual, MESES_N=MESES, mes_atual=mm, anos=anos, ano_nome=a, atualizado=f"{d.day:02d}/{d.month:02d}/{a}",
+                           bloco=atual, meses=[(m, MESES[int(m) - 1]) for m in meses], mes_atual=mm, anos=anos, ano_nome=a, atualizado=f"{d.day:02d}/{d.month:02d}/{a}",
                            n_ops=len(rodadas), n_inv=len(perfis), n_emp=sum(1 for e in emp.values() if not e.get("noindex")), n_set=n_set))
     return ["/data/"]
