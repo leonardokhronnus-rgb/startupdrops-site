@@ -13,18 +13,19 @@ from collections import Counter, defaultdict
 # Setores da base agrupados em páginas (a base usa nomes livres; aqui eles viram poucos grupos estáveis)
 GRUPOS = {
     "Fintech": ["Fintech", "Fintech e agro", "Infraestrutura financeira", "IA para finanças"],
-    "Inteligência artificial": ["IA", "IA para empresas", "Inteligência artificial", "Infraestrutura de IA", "IA física"],
-    "Software B2B": ["Software B2B", "SaaS", "Infraestrutura de dados", "Segurança"],
-    "Saúde": ["Saúde", "Healthtech", "Biotecnologia"],
+    "Inteligência artificial": ["IA", "IA para empresas", "Inteligência artificial", "Infraestrutura de IA", "IA física", "Dados e IA", "Segurança de IA"],
+    "Software B2B": ["Software B2B", "SaaS", "Infraestrutura de dados", "Segurança", "Cibersegurança", "Ferramentas de desenvolvimento", "Martech", "Legaltech"],
+    "Saúde": ["Saúde", "Healthtech", "Biotecnologia", "Biotech"],
     "Varejo e e-commerce": ["Varejo e e-commerce", "Bens de consumo"],
     "Mobilidade e logística": ["Mobilidade", "Logística"],
-    "Clima e energia": ["Clima e energia"],
+    "Clima e energia": ["Clima e energia", "Climatech", "Energia"],
     "Educação": ["Educação", "Edtech"],
     "Imobiliário": ["Imobiliário", "Proptech"],
-    "Seguros": ["Seguros"],
+    "Seguros": ["Seguros", "Insurtech"],
     "Alimentos e foodtech": ["Foodtech", "Alimentos"],
-    "Agro": ["Agro"],
-    "RH": ["HR Tech"],
+    "Agro": ["Agro", "Agtech"],
+    "RH": ["HR Tech", "RH"],
+    "Deep tech e espaço": ["Espaço e infraestrutura", "Robótica", "Semicondutores", "Deep tech", "Hardware", "Hardware as a Service", "Defesa", "Indústria"],
 }
 # Ícone de cada setor (traço, 24x24)
 ICONES = {
@@ -40,6 +41,7 @@ ICONES = {
     "Seguros": '<path d="M12 2l8 3v6c0 5-3.5 9-8 11-4.5-2-8-6-8-11V5z"/><path d="M9 12l2 2 4-4"/>',
     "Alimentos e foodtech": '<path d="M6 2v8a2 2 0 0 0 4 0V2M8 10v12M17 2c-2 2-3 5-3 8h3v12"/>',
     "Agro": '<path d="M12 22V10M12 14c-4 0-6-2-6-6 4 0 6 2 6 6zM12 10c0-4 2-6 6-6 0 4-2 6-6 6z"/>',
+    "Deep tech e espaço": '<path d="M12 2c4 3 6 7 6 11l-3 3H9l-3-3c0-4 2-8 6-11z"/><circle cx="12" cy="10" r="2"/><path d="M9 16l-2 5 5-2 5 2-2-5"/>',
     "RH": '<circle cx="9" cy="8" r="3.5"/><path d="M2 21c0-4 3-6 7-6s7 2 7 6M17 5a3.5 3.5 0 0 1 0 7M19 15c2 1 3 3 3 6"/>',
 }
 MIN_SETOR = 5  # setor com menos operações que isso não ganha página

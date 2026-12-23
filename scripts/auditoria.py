@@ -312,7 +312,7 @@ def checar(paginas, sm, r):
     # JavaScript embutido das páginas de dados precisa ser válido (um erro de sintaxe desliga os filtros)
     import shutil, subprocess, tempfile
     if shutil.which("node"):
-        for rel in ("relatorios/investidores", "relatorios/base-de-deals", "relatorios", "busca", "painel-macro", "empresas", "editais"):
+        for rel in ("relatorios/investidores", "relatorios/base-de-deals", "relatorios", "data", "busca", "painel-macro", "empresas", "editais"):
             f = SITE / rel / "index.html"
             if not f.exists():
                 continue

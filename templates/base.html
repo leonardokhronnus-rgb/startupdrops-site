@@ -28,11 +28,13 @@
   <a class="brand brand-stack" href="/" aria-label="{{ site.name }} início"><img class="brand-logo" src="/static/img/logo-410.webp" alt="StartupDrops" width="205" height="56"><span class="brand-sub">O que um fundador precisa ler hoje.</span></a>
   <nav class="mainnav" id="mainnav">
     <a href="/" {% if active=='home' %}class="selected"{% endif %}>Início</a>
-    {% for k, ed in editorias.items() %}<a href="/{{ k }}/" {% if active==k %}class="selected"{% endif %}>{{ ed.nome }}</a>{% endfor %}
+    <div class="nav-dd"><a href="/noticias/" {% if active in ('noticias','rodadas','modelos','economia') %}class="selected"{% endif %}>Notícias <span class="dd-car">▾</span></a>
+      <div class="dd-menu">{% for k, ed in editorias.items() %}{% if k != 'artigos' %}<a href="/{{ k }}/">{{ ed.nome }}</a>{% endif %}{% endfor %}<a href="/noticias/">Todas as notícias</a></div></div>
+    {% if editorias.artigos %}<a href="/artigos/" {% if active=='artigos' %}class="selected"{% endif %}>{{ editorias.artigos.nome }}</a>{% endif %}
     <a href="/educacao/" {% if active=='educacao' %}class="selected"{% endif %}>Educação</a>
-    <div class="nav-dd"><a href="/relatorios/" {% if active in ('relatorios','macro') %}class="selected"{% endif %}>Relatórios <span class="dd-car">▾</span></a>
-      <div class="dd-menu"><a href="/painel-macro/">Painel macro</a><a href="/relatorios/base-de-deals/">Base de deals</a><a href="/relatorios/investidores/">Ranking de investidores</a><a href="/setores/">Setores</a><a href="/empresas/">Empresas</a><a href="/relatorios/">Radar de Deals (PDF)</a></div></div>
-    <a href="/editais/" class="nav-new{% if active=='editais' %} selected{% endif %}">Editais <span class="nav-tag">NOVO</span></a>
+    <a href="/editais/" {% if active=='editais' %}class="selected"{% endif %}>Editais</a>
+    <div class="nav-dd"><a href="/data/" class="nav-new{% if active in ('relatorios','macro') %} selected{% endif %}">Data <span class="nav-tag">NOVO</span> <span class="dd-car">▾</span></a>
+      <div class="dd-menu"><a href="/data/">Visão geral</a><a href="/relatorios/base-de-deals/">Base de Deals</a><a href="/relatorios/investidores/">Investidores</a><a href="/empresas/">Empresas</a><a href="/setores/">Setores</a><a href="/painel-macro/">Painel Macro</a><a href="/relatorios/">Relatórios</a></div></div>
   </nav>
   <div class="nav-actions">
     <button class="icon-btn" id="searchToggle" aria-label="Abrir busca" aria-expanded="false"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="10.8" cy="10.8" r="6.8"/><path d="m16 16 5 5"/></svg></button>
@@ -54,7 +56,8 @@
   <div class="footer-content">
     <div><img class="brand-logo" src="/static/img/logo-410.webp" alt="StartupDrops" width="205" height="56"><p>{{ site.tagline }}</p></div>
     <div class="footer-cols">
-      <div class="fcol"><h4>Editorias</h4>{% for k, ed in editorias.items() %}<a href="/{{ k }}/">{{ ed.nome }}</a>{% endfor %}<a href="/educacao/">Educação</a><a href="/dicionario/">Dicionário</a><a href="/relatorios/">Relatórios</a></div>
+      <div class="fcol"><h4>Editorias</h4>{% for k, ed in editorias.items() %}<a href="/{{ k }}/">{{ ed.nome }}</a>{% endfor %}<a href="/educacao/">Educação</a><a href="/dicionario/">Dicionário</a><a href="/editais/">Editais</a></div>
+      <div class="fcol"><h4>StartupDrops Data</h4><a href="/data/">Visão geral</a><a href="/relatorios/base-de-deals/">Base de Deals</a><a href="/relatorios/investidores/">Investidores</a><a href="/empresas/">Empresas</a><a href="/setores/">Setores</a><a href="/painel-macro/">Painel Macro</a><a href="/relatorios/">Relatórios</a></div>
       <div class="fcol"><h4>Institucional</h4><a href="/anuncie/">Anuncie Aqui</a><a href="/contato/">Fale Conosco</a><a href="/sobre/">Sobre Nós</a><a href="/expediente/">Expediente</a><a href="/metodologia/">Metodologia</a><a href="/expediente/#uso-de-ia">Uso de IA</a>{% if site.linkedin %}<a href="{{ site.linkedin }}" target="_blank" rel="noopener me">LinkedIn</a>{% endif %}{% if site.instagram %}<a href="{{ site.instagram }}" target="_blank" rel="noopener me">Instagram</a>{% endif %}</div>
       <div class="fcol"><h4>Contato</h4><a href="/divulgue-sua-startup/">Divulgue sua startup</a><a href="/anuncie/#media-kit">Media Kit</a><a href="https://www.google.com/preferences/source?q={{ site.url | replace('https://','') | urlencode }}" target="_blank" rel="noopener" data-umami-event="google-fonte-preferida">Fonte preferida no Google</a><a href="/privacidade/">Privacidade</a><a href="/termos/">Termos de Uso</a><a href="/cookies/">Cookies</a></div>
     </div>

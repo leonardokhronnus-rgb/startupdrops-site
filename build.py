@@ -653,6 +653,8 @@ def main():
             write(e["href"], ir(f"/relatorios/?abrir={e['slug']}"))
     inv_urls = perfis.gerar(INV, inv_data, drops, render, write)
     inv_urls += entidades.gerar(EMP, SETORES, INV, drops, render, write)
+    import data_hub
+    inv_urls += data_hub.gerar(perfis.RODADAS, INV, inv_mapa, emp_href, EMP, len(SETORES), render, write)
     # Fundos de gestoras deixaram de ter página de empresa: o endereço antigo leva ao perfil da gestora
     for _nome, _r in entidades.INDICE_FUNDOS.items():
         _g = next((n for n in (perfis.NOMES(_r.get("gestora") or "") or []) if n in INV), None)
