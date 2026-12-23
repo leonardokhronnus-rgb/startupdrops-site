@@ -12,8 +12,7 @@ link_fonte: https://english.news.cn/20261223/d7060c0d4a2443839c2e1d9a9f56c890/c.
 empresas: [X-Humanoid]
 na_pratica: "Quando um fornecedor mostrar uma automação impressionante, faça três perguntas: quantas unidades já estão com clientes, qual é a taxa de erro e quanto custa por peça. Se não houver resposta, trate como teste. E use a mesma régua na sua empresa: automatize primeiro a etapa mais repetitiva, meça por um mês e só então passe para a seguinte."
 imagem: /static/img/drops/2026-12-23-robos-montam-robos.jpg
-credito_imagem: "Foto: Divulgação/X-Humanoid"
-rascunho: true
+credito_imagem: "Imagem: StartupDrops (gerada por IA)"
 ---
 Uma fábrica em Pequim começou a testar robôs que ajudam a montar outros robôs. A demonstração foi feita em 19 de dezembro pela X-Humanoid, centro de robótica apoiado pelo governo chinês, com imagens ao vivo da linha de produção.
 

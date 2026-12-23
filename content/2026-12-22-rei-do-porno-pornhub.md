@@ -18,7 +18,7 @@ resumo:
 na_pratica: "Antes de aceitar vender parcelado, pergunte o que acontece se o comprador parar de pagar. Garantia real, multa por atraso e direito de retomar a empresa protegem o vendedor, mas retomar um negócio que piorou nas mãos de outro raramente é uma vitória. Quanto maior a parte do preço que fica para depois, mais o vendedor continua sendo sócio do risco."
 autor: Leonardo Brasil
 imagem: /static/img/drops/2026-12-22-rei-do-porno-pornhub.jpg
-credito_imagem: "Foto: Sky News"
+credito_imagem: "Foto: Reprodução"
 ---
 O austríaco Bernd Bergmair, dono por trás da MindGeek, empresa do Pornhub que hoje se chama Aylo, vendeu o negócio há três anos e ainda não recebeu a maior parte do dinheiro, segundo reportagem da Forbes publicada nesta terça-feira (22). Bergmair, de 58 anos, nunca deu entrevista e só foi identificado como dono pelo Financial Times em 2020.
 
