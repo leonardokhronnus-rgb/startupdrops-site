@@ -29,6 +29,8 @@ O time continua no centro da decisão. Metade dos fundos diz que ele é o fator 
 
 A inteligência artificial entrou na rotina de quase todos, com 96% usando pelo menos uma ferramenta. Ela também está na carteira: 85% investem em startups do setor, embora 87% achem que essas empresas estão caras.
 
+Fatia menor também não quer dizer ganho menor. Segundo o TechCrunch, a Menlo Ventures tinha cerca de 1,5% da Anthropic quando a empresa abriu o capital, em novembro. Essa parte valia mais de US$ 20 bilhões. É por isso que os fundos aceitam menos participação nas empresas que mais disputam.
+
 ## Por que importa?
 
 Para o fundador, a notícia tem dois lados. O bom é ceder menos participação por rodada e esperar menos por uma resposta. O ruim é que o fundo chega sabendo menos do negócio e aparece menos depois. Se a decisão é tomada em menos horas, a primeira impressão pesa mais, e uma sala de documentos bagunçada custa caro. A pesquisa é global e não separa o Brasil, onde o dinheiro está mais escasso e o processo pode ser mais lento.
