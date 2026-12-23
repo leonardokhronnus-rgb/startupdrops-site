@@ -15,6 +15,10 @@ empresas: [Genesys, Anthropic, Pivot, Archive.com]
 na_pratica: "Antes de escrever prompts melhores, escreva o que a IA precisa saber sobre o seu negócio: um arquivo com perfil de cliente, concorrentes, posicionamento, mensagens e tom de voz. Guarde numa pasta que toda tarefa de IA lê antes de começar e atualize a cada trimestre com o que aparece nas calls de venda. Comece pelo perfil de cliente, que é o que mais envelhece."
 imagem: /static/img/drops/2026-12-18-sistema-ia-vendas.jpg
 credito_imagem: "Imagem: StartupDrops (gerada por IA)"
+resumo:
+  - "Usar IA comando por comando não acumula aprendizado entre uma tarefa e outra."
+  - "O consultor Matteo Tittarelli organiza o trabalho em quatro camadas, começando pelo contexto do negócio."
+  - "O ganho veio quando ele parou de buscar o comando perfeito e montou um sistema."
 ---
 Matteo Tittarelli é fundador da Genesys, consultoria de marketing de produto que atende startups de software da fase seed até empresas compradas por fundos de private equity. Ele trabalha sozinho e diz entregar no ritmo de um time de cinco pessoas. O ganho, segundo ele, só apareceu em janeiro de 2026, quando parou de buscar o prompt perfeito e passou a montar um sistema no Claude Code. Ele explicou o método no Growth Unhinged, newsletter de Kyle Poyar, em junho.
 

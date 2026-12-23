@@ -12,6 +12,10 @@ empresas: [OpenAI, Cisco, Virgin Atlantic, Chatham Financial, Harvard Business R
 na_pratica: "Escolha um processo que hoje consome muitas horas de checagem manual e redesenhe-o do zero com um agente fazendo a parte repetitiva e uma pessoa responsável pela decisão final. Rode o processo novo em paralelo ao antigo por algumas semanas, compare tempo e erros, e só então desligue o antigo. Documente o passo a passo para que outro time consiga repetir."
 imagem: /static/img/drops/2026-12-04-organizar-trabalho-agentes-ia.jpg
 credito_imagem: "Foto: Reprodução"
+resumo:
+  - "Pesquisa da OpenAI e de universidades mostra que o ganho com agentes depende de reorganizar o trabalho."
+  - "A Cisco formou grupos de três a cinco engenheiros para testar e ensinar o resto da empresa."
+  - "O trabalho costuma travar onde falta acesso a dados e sistemas."
 ---
 A maioria das empresas ainda usa IA como um assistente de conversa: alguém faz uma pergunta, recebe uma resposta e copia o resultado para o documento, a planilha ou o sistema onde o trabalho de fato acontece. Os agentes mudam essa dinâmica. Eles agem diretamente nos sistemas, montam documentos, mexem em planilhas, publicam código e acompanham tarefas longas, com menos instrução passo a passo.
 

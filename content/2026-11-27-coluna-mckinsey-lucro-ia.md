@@ -1,17 +1,21 @@
 ---
-imagem: /static/img/drops/2026-11-27-coluna-mckinsey-lucro-ia.jpg
-titulo: A própria McKinsey admite: só 37% das empresas dizem que a IA aumentou o lucro
+imagem: "/static/img/drops/2026-11-27-coluna-mckinsey-lucro-ia.jpg"
+titulo: "A própria McKinsey admite: só 37% das empresas dizem que a IA aumentou o lucro"
 titulo_seo: "IA aumenta o lucro? Só para 37% das empresas, diz McKinsey"
 hrefs_antigos: ["/artigos/a-propria-mckinsey-admite-a-ia-ainda-nao-esta-aumentando-o-lucro-de-quase-ningue/"]
-linha_fina: Pesquisa citada pela Fortune mostra que só 37% das empresas reportam impacto positivo da IA no resultado financeiro, e a maioria dos ganhos é pequeno. O erro não é usar IA, é confundir produtividade com lucro.
-imagem: /static/img/drops/2026-11-27-coluna-mckinsey-lucro-ia.jpg
+linha_fina: "Pesquisa citada pela Fortune mostra que só 37% das empresas reportam impacto positivo da IA no resultado financeiro, e a maioria dos ganhos é pequeno. O erro não é usar IA, é confundir produtividade com lucro."
+imagem: "/static/img/drops/2026-11-27-coluna-mckinsey-lucro-ia.jpg"
 credito_imagem: "Foto: Reprodução"
-editoria: artigos
-formato: coluna
-autor: Leonardo Brasil
+editoria: "artigos"
+formato: "coluna"
+autor: "Leonardo Brasil"
 data: 2026-11-27 06:00
-setor: IA / Finanças
-simbolo: 37%
+setor: "IA / Finanças"
+simbolo: "37%"
+resumo:
+  - "Só cerca de 37% das empresas dizem que a IA melhorou o resultado financeiro, segundo a McKinsey."
+  - "Ganho de produtividade só vira lucro quando reduz custo de verdade ou aumenta a receita."
+  - "Defina qual dos dois caminhos você quer antes de implementar a ferramenta."
 ---
 Uma pesquisa da McKinsey, citada num artigo recente da Fortune sobre o ritmo acelerado da IA nas empresas, traz um número que contrasta com o hype do mercado: apenas cerca de 37% das empresas dizem que a IA contribuiu positivamente pro resultado financeiro delas, e a maioria dos ganhos reportados é pequena. Isso não vem de um cético de IA — vem da própria consultoria que mais produz relatório empolgado sobre transformação digital.
 

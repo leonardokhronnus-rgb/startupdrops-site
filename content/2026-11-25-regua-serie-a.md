@@ -13,6 +13,10 @@ empresas: [Carta, Dealroom, Antler, Uncork Capital, Peak XV, Kaszek]
 na_pratica: "Faça a conta hoje: meses até a régua = ln(receita alvo ÷ receita atual) ÷ ln(1 + crescimento mensal). Numa planilha, use a função LN, ou =NPER(crescimento mensal; 0; -receita atual; receita alvo). Compare com o seu caixa dividido pela queima mensal. Se os meses até a régua passam do seu caixa menos seis meses, você tem três saídas: crescer mais rápido, gastar menos ou captar uma ponte agora, enquanto ainda tem poder de negociação. E, antes de assinar o próximo seed, pergunte ao investidor quantas das empresas dele chegaram à série A."
 imagem: /static/img/drops/2026-11-25-regua-serie-a.jpg
 credito_imagem: "Ilustração StartupDrops"
+resumo:
+  - "A régua realista para a série A é de US$ 2 milhões a US$ 4 milhões de receita anual, atingidos rápido."
+  - "Nos Estados Unidos, só 16% das empresas com seed de US$ 1 milhão ou mais em 2024 passaram dessa fase."
+  - "Startups com os melhores investidores de seed chegaram à série A 4,5 vezes mais que as do pior grupo."
 ---
 Todo fundador que fecha um seed recebe a mesma pergunta, às vezes em silêncio: quanto falta para a série A? O problema é que esse é justamente o número que o mercado menos publica. As manchetes falam de empresas que chegaram a US$ 10 milhões de receita em dez meses ou a US$ 100 milhões em quinze, e isso distorce a referência de todo mundo.
 

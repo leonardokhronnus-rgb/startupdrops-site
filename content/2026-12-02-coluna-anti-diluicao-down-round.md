@@ -10,6 +10,10 @@ autor: Leonardo Brasil
 data: 2026-12-02 13:15
 setor: Venture Capital
 simbolo: "down round"
+resumo:
+  - "A cláusula anti-diluição dá ações extras ao investidor quando a empresa capta por um preço menor que o anterior."
+  - "No exemplo da matéria, a proteção total deixa os fundadores com 58,3%, e a média ponderada, com 63,4%."
+  - "A recomendação é aceitar média ponderada e recusar a proteção total, o full ratchet."
 ---
 Durante os anos de dinheiro fácil, a cláusula anti-diluição parecia um detalhe que nunca seria usado. Os valuations só subiam. Com o mercado mais seletivo, muitas startups estão fazendo rodadas a um preço menor que o anterior, os chamados down rounds. E é nessa hora que a cláusula assinada anos antes aparece.
 

@@ -14,6 +14,10 @@ na_pratica: "Antes de dizer qual rodada você está abrindo, escreva em uma fras
 autor: Leonardo Brasil
 imagem: /static/img/drops/2026-12-15-pre-seed-seed-serie-a-diferenca.jpg
 credito_imagem: "Imagem: StartupDrops"
+resumo:
+  - "O pré-seed financia o time, o seed prova que alguém paga, e a série A prova que o crescimento se repete."
+  - "No Brasil, a mediana é de US$ 0,7 milhão no pré-seed, US$ 3 milhões no seed e US$ 11,3 milhões na série A."
+  - "O erro comum é escolher o nome da rodada pelo valor desejado, e não pelo estágio da empresa."
 ---
 Pré-seed, seed e série A são os nomes das primeiras rodadas de investimento de uma startup. A diferença entre elas não é só o tamanho do cheque. Cada uma financia uma etapa e exige uma prova diferente de quem está captando.
 

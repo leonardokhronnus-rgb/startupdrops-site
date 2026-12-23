@@ -9,6 +9,10 @@ autor: Leonardo Brasil
 data: 2026-12-02 13:45
 setor: Valuation
 simbolo: "US$ 1,5 tri"
+resumo:
+  - "Para Damodaran, o valor de um CEO é a diferença entre quanto a empresa vale com ele e sem ele."
+  - "No caso da Nvidia, ele calculou uma perda entre 5% e 10% se o efeito da saída fosse temporário."
+  - "A lição é que até um CEO excepcional precisa de contrapesos."
 ---
 Aswath Damodaran, professor da Universidade de Nova York e uma das maiores referências em valuation do mundo, aproveitou o afastamento de Jensen Huang da Nvidia para testar uma pergunta que quase nunca aparece nas planilhas: quanto vale um CEO?
 

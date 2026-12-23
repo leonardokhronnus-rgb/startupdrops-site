@@ -10,6 +10,10 @@ setor: M&A
 simbolo: "US$ 1,5 bi"
 imagem: /static/img/drops/2026-12-01-coluna-ai-rollup.jpg
 credito_imagem: "Foto: Reprodução"
+resumo:
+  - "AI roll-up é comprar empresas de serviço antigas e refazer a operação com inteligência artificial."
+  - "A General Catalyst separou US$ 1,5 bilhão para a tese, em áreas como contabilidade e call center."
+  - "O ganho vem da margem e do múltiplo maior. O risco é comprar empresas mais rápido do que consegue integrar."
 ---
 Durante vinte anos, venture capital significou financiar empresas novas que iam crescer do zero. Agora um dos maiores fundos do mundo está fazendo o contrário: comprando empresas antigas, com clientes e caixa, para refazer a operação com inteligência artificial. O nome do modelo é AI rollup, e ele mistura duas coisas que eu vejo todo dia em M&A: consolidação de mercado fragmentado e ganho de margem.
 

@@ -12,6 +12,10 @@ autor: Leonardo Brasil
 data: 2026-12-03 09:15
 setor: M&A
 simbolo: "100%"
+resumo:
+  - "Tag-along é o direito do minoritário de vender junto quando o controlador vende."
+  - "Drag-along é o direito da maioria de obrigar todos os sócios a vender."
+  - "Mal escritas, as duas cláusulas podem travar a venda ou forçar um preço que você não aceitaria."
 ---
 Quase todo comprador quer 100% da empresa. Ninguém gosta de comprar a maioria e ficar com sócios minoritários que não escolheu. Por isso, o momento da venda costuma colocar à prova duas cláusulas do acordo de sócios que passaram anos esquecidas na gaveta: o tag-along e o drag-along.
 

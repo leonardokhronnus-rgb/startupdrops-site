@@ -12,6 +12,10 @@ empresas: [INSEAD, Harvard Business School]
 na_pratica: "Desenhe numa folha o caminho completo de um processo que hoje trava a empresa, como da venda ao recebimento ou do pedido do cliente à entrega, com cada etapa e quem faz. Marque onde o trabalho espera por alguém. A pergunta não é qual etapa a IA acelera, mas quais etapas poderiam deixar de existir se a IA fizesse o trabalho de ponta a ponta. Comece por essas."
 imagem: /static/img/drops/2026-12-07-ia-processo-nao-tarefa.jpg
 credito_imagem: "Imagem: Shutterstock"
+resumo:
+  - "Um experimento com 515 startups mostrou que dar acesso à IA não basta."
+  - "Quem aprendeu a redesenhar processos achou 44% mais usos e faturou 1,9 vez mais."
+  - "O obstáculo principal é saber onde a IA cabe na empresa, e não o custo da ferramenta."
 ---
 Ferramenta de IA hoje é quase uma commodity. Qualquer startup tem acesso aos mesmos modelos, pelo mesmo preço. Se o acesso é igual para todos, de onde vem a diferença de resultado? Um experimento conduzido por pesquisadores do INSEAD e da Harvard Business School dá uma resposta com dados.
 

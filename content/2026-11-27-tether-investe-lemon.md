@@ -13,6 +13,10 @@ fonte: "Tether, Lemon e Unchained"
 link_fonte: "https://unchainedcrypto.com/argentine-app-lemon-says-tether-deal-is-worth-14-5-million-mostly-product-incentives/"
 empresas: [Tether, Lemon, Circle, Nomad, Mercado Bitcoin, Ualá, Belo, Orionx, Peso, Adecoagro]
 na_pratica: "A Lemon não está vendendo cripto pro usuário comum - está vendendo uma conta em dólar que roda em rail de stablecoin, pra gente que vive com inflação e câmbio instável. 85% do volume do app já é em moeda local, não em trade. Pra fintech brasileira, esse é o case a observar: dolarização de poupança do dia a dia, não especulação, é o produto que está escalando primeiro na América Latina."
+resumo:
+  - "A Tether investe US$ 14,5 milhões na Lemon: US$ 5 milhões em participação e US$ 9,5 milhões em incentivos."
+  - "O saldo em dólar do aplicativo passa a ser em USDT, no lugar da USDC, da rival Circle."
+  - "O aporte veio dias depois do investimento da Tether na brasileira Nomad."
 ---
 Nove dias depois de anunciar um aporte na brasileira Nomad, a Tether volta a abrir o cheque na América Latina. A emissora da USDT investe US$ 14,5 milhões na Lemon, fintech argentina que reúne cripto, pagamentos e investimentos num só app: US$ 5 milhões em participação na empresa e US$ 9,5 milhões num plano de incentivos para desenvolver produtos em conjunto. Valuation e fatia da Tether não foram divulgados.
 

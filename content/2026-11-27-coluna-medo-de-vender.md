@@ -11,6 +11,10 @@ autor: Leonardo Brasil
 data: 2026-11-27 06:00
 setor: M&A
 simbolo: "Quem sou eu sem ela?"
+resumo:
+  - "O que mais trava o fundador na venda da empresa é emocional, e não financeiro."
+  - "A dúvida central é quem ele será quando a empresa deixar de ser dele."
+  - "Resolver essa pergunta antes de contratar um assessor evita que o processo trave no meio."
 ---
 Um artigo recente do European Business Review levanta uma pergunta que raramente aparece em conversa de M&A: o que realmente trava o fundador na hora de se preparar estrategicamente pra vender a empresa? A resposta do artigo não é número, não é múltiplo, não é medo de negociar mal. É pergunta de autoconhecimento: o que o fundador perde de propósito e identidade quando a empresa que ele construiu deixa de ser dele.
 

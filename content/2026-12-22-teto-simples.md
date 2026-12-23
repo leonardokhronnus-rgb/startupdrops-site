@@ -15,6 +15,10 @@ empresas: [Câmara dos Deputados, Ministério da Fazenda]
 na_pratica: "Some o faturamento dos últimos 12 meses e projete 2027 sem contar com teto maior. Se a conta passa de R$ 4,8 milhões, simule agora com o contador quanto você pagaria no Lucro Presumido e no Lucro Real, e já coloque a diferença no preço. Descobrir o desenquadramento no meio do ano custa margem."
 imagem: /static/img/drops/2026-12-22-teto-simples.jpg
 credito_imagem: "Imagem: StartupDrops (gerada por IA)"
+resumo:
+  - "O limite do Simples Nacional continua em R$ 4,8 milhões por ano."
+  - "A votação do projeto que levaria o teto a R$ 7 milhões ficou para 2027, por falta de acordo com o governo."
+  - "Quem está perto do limite precisa planejar a mudança de regime."
 ---
 O limite de faturamento do Simples Nacional vai continuar em R$ 4,8 milhões por ano. O presidente da Câmara, Hugo Motta (Republicanos-PB), deixou para 2027 a votação do PLP 108/2021, que atualiza os valores do regime, por falta de acordo com o governo, segundo a [Agência Câmara](https://www.camara.leg.br/noticias/1331940-projetos-sobre-simples-misoginia-e-reducao-da-maioridade-penal-ficam-para-2027-diz-motta).
 

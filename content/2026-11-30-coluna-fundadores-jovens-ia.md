@@ -9,6 +9,10 @@ autor: Leonardo Brasil
 data: 2026-11-30 09:00
 setor: Cultura de fundador
 simbolo: 23 anos
+resumo:
+  - "A First Round Review entrevistou três fundadores de IA que têm entre 23 e 26 anos."
+  - "Um deles, Yash Patil, vendeu a Applied Compute para a Palo Alto por US$ 4,5 bilhões em ações."
+  - "O que chama atenção é o quanto da própria identidade eles colocam na empresa."
 ---
 A First Round Review, uma das publicações mais respeitadas do venture capital americano, entrevistou três fundadores de startups de IA que têm entre 23 e 26 anos: Yash Patil, da Applied Compute (que passou por dois anos na OpenAI antes de fundar a empresa aos 22, levantou US$ 510 milhões em pouco mais de um ano e, no momento da entrevista, já tinha fechado a venda da companhia para a Palo Alto Networks por US$ 4,5 bilhões em ações); Max Brodeur-Urbas, da Gumloop, que começou aos 24 e já levantou US$ 70 milhões; e Adit Abraham, da Reducto, que saiu do Google aos 24 para levantar US$ 108 milhões em um ano e meio.
 

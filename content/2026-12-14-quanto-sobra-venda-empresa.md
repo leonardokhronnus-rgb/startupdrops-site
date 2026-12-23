@@ -14,6 +14,10 @@ fonte: "Ártica Clairfield, BZCP e Insper; SRS Acquiom; Seyfarth; Receita Federa
 na_pratica: "Antes de assinar a carta de intenções, peça ao comprador a ponte completa do preço anunciado até o valor das quotas e monte a sua própria cascata até o líquido no bolso. Negocie quatro pontos que mexem mais no resultado do que alguns milhões no preço: a meta de capital de giro, o tamanho e o prazo do escrow, a métrica e o controle do earn-out e a ordem de recebimento entre os sócios. Leve um tributarista para a conversa antes de fechar a estrutura, não depois."
 imagem: /static/img/drops/2026-12-19-quanto-sobra-venda-empresa.jpg
 credito_imagem: "Imagem: StartupDrops"
+resumo:
+  - "O preço anunciado de uma venda não é o que o fundador recebe."
+  - "Em uma venda típica de R$ 50 milhões, sobram cerca de R$ 30 milhões depois de dívida, custos e imposto."
+  - "Entre o melhor e o pior cenário do exemplo, a diferença é de R$ 9 milhões."
 ---
 Quando uma venda de empresa vira notícia, o número que aparece é quase sempre o *enterprise value*: quanto o comprador diz que o negócio vale. Esse número não é o que o fundador recebe. Entre o preço anunciado e o dinheiro na conta há uma sequência de descontos, retenções e condições. Cada uma foi negociada em uma cláusula que, na hora da euforia, parecia detalhe.
 

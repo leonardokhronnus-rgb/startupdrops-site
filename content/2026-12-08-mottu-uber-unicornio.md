@@ -15,6 +15,10 @@ empresas: [Mottu, Uber, Baillie Gifford, Valor Capital Group, Bicycle Capital, Q
 na_pratica: "Se a sua operação depende de entregadores ou motoristas, o custo e o acesso ao veículo viraram parte da conta, e a Mottu agora tem um parceiro do tamanho da Uber para crescer. Vale mapear quantos dos seus prestadores usam moto alugada e se existe espaço para um acordo parecido com locadoras. Para quem constrói startup, o caso mostra o que o investidor está premiando: a Mottu chegou ao valuation bilionário dando lucro desde 2024 e financiando parte da expansão com o próprio caixa."
 imagem: /static/img/drops/2026-12-08-mottu-uber-unicornio.jpg
 credito_imagem: "Foto: Divulgação/Mottu"
+resumo:
+  - "A Mottu captou US$ 125 milhões em rodada liderada pela Uber e passou a valer US$ 1,2 bilhão."
+  - "O acordo facilita o acesso de motoristas e entregadores da Uber à frota de 250 mil motos."
+  - "A empresa foi fundada em 2020 e começou com 50 motos."
 ---
 A Mottu, que aluga motos para entregadores, mototaxistas e outros trabalhadores urbanos, levantou US$ 125 milhões numa rodada liderada pela Uber. Baillie Gifford e Valor Capital Group também entraram na rodada, que avalia a empresa em US$ 1,2 bilhão, segundo o TechCrunch. É mais que o dobro do valuation de 2023, e faz da Mottu o mais novo unicórnio brasileiro.
 

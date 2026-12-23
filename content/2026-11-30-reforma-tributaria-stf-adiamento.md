@@ -14,6 +14,10 @@ empresas: [CNC, CNA, CNT, STF, TCU, Comitê Gestor do Simples Nacional]
 na_pratica: "Não espere o STF decidir para se mexer. Se você fatura pelo Lucro Real ou Presumido, simule o fluxo de caixa de janeiro e fevereiro de 2027 já considerando a CBS cheia - se vier o adiamento, foi só um exercício a mais. Se está no Simples, confira se entrou no regime híbrido em setembro: a desistência dessa opção vai só até 20 de dezembro."
 imagem: /static/img/drops/2026-11-30-reforma-tributaria-stf-adiamento.jpg
 credito_imagem: "Foto: Reprodução"
+resumo:
+  - "CNC, CNA e CNT pediram ao Supremo, em 25 de novembro, o adiamento da CBS."
+  - "As entidades diziam que cobrar sem regras prontas poderia travar R$ 42,7 bilhões por mês no caixa das empresas."
+  - "Em dezembro, um acordo homologado pelo STF passou a cobrança para 1º de março de 2027."
 ---
 **Atualização em 22/12:** o STF homologou um acordo entre governo e entidades empresariais, e a cobrança passou para 1º de março de 2027. O plenário ainda vai julgar a decisão. [Veja o que mudou](/economia/reforma-tributaria-fica-marco/). O texto abaixo é o original, de 30 de novembro.
 

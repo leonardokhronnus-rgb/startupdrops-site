@@ -11,6 +11,10 @@ data: 2026-11-17 11:00
 setor: 5 min de leitura
 simbolo: 10%
 na_pratica: "Antes de procurar comprador, leia o acordo de acionistas e marque três cláusulas: direito de preferência, restrição de venda e tag along. Depois converse com o investidor líder e diga quanto quer vender e por quê. Quem chega com o pedido claro e um número pequeno costuma ter apoio. Quem aparece com uma venda já fechada costuma criar desconfiança."
+resumo:
+  - "Na venda secundária, o fundador vende ações que já são dele, e o dinheiro vai para o bolso dele, não para a empresa."
+  - "Em 82% dos casos de uma pesquisa, o fundador vendeu menos de 10% da sua participação."
+  - "O preço costuma sair com desconto e pode virar referência para a próxima rodada."
 ---
 A maior parte dos fundadores de startup vive uma contradição: a empresa vale milhões no papel, mas a conta bancária não acompanha. Todo o patrimônio está numa participação que não pode ser vendida até um exit que, no Brasil de hoje, pode demorar cinco anos ou mais.
 

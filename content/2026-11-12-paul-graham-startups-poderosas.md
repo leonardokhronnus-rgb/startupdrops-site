@@ -12,6 +12,10 @@ fonte: Paul Graham (ensaio), com resumo da ExplainX
 link_fonte: https://paulgraham.com/powerful.html
 na_pratica: Na próxima reunião de planejamento, troque a pergunta "como aumentamos a receita?" por "o que deixaria a empresa mais difícil de substituir?". As respostas costumam ser diferentes. Liste os pontos onde você depende de alguém que fica entre você e o cliente, e escolha um para atacar no próximo trimestre.
 simbolo: PG
+resumo:
+  - "Paul Graham diz que o fundador deve perguntar o que deixaria a empresa mais poderosa, e não como ganhar mais dinheiro."
+  - "Poder, para ele, é a posição na cadeia e a dificuldade de ser substituído."
+  - "A primeira estratégia é ser dono da relação com o cliente."
 ---
 Paul Graham publicou no fim de setembro um ensaio curto e prático, tirado das conversas que ele tem com fundadores. A tese cabe numa frase: quando um fundador pergunta "como ganho mais dinheiro?", a resposta costuma gerar ganhos pequenos. A pergunta que muda o jogo é "o que deixaria esta empresa mais poderosa?". Poder, para ele, é estrutura: posição na cadeia, dependência dos outros em relação a você, dificuldade de ser substituído.
 

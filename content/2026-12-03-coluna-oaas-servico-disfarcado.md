@@ -12,6 +12,10 @@ autor: Leonardo Brasil
 data: 2026-12-03 11:30
 setor: Valuation
 simbolo: "OaaS"
+resumo:
+  - "OaaS é cobrar pelo resultado entregue, e não por licença ou por usuário."
+  - "Se a entrega depende de gente, a empresa é prestadora de serviço e deve ser avaliada assim."
+  - "No exemplo, a mesma startup valeria R$ 80 milhões como software e R$ 12 milhões como serviço."
 ---
 A sigla da vez é OaaS, de outcome as a service, ou resultado como serviço. Em vez de cobrar por usuário ou por licença, a empresa cobra pelo que entrega: por atendimento resolvido, reunião marcada, nota fiscal conciliada, cobrança recuperada. A Gartner espera que a cobrança por resultado responda por 40% da receita das empresas de agentes de IA para atendimento até 2029, e ela mesma admite que definir e medir um resultado não é simples.
 

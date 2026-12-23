@@ -10,6 +10,10 @@ autor: Leonardo Brasil
 data: 2026-12-02 12:30
 setor: Venture Capital
 simbolo: "-12,5%"
+resumo:
+  - "Quando o pool de opções é criado antes da rodada, só os sócios atuais são diluídos."
+  - "No exemplo, um valuation de R$ 20 milhões vale R$ 17,5 milhões para os fundadores, 12,5% a menos."
+  - "Negocie o tamanho do pool com base no plano de contratações, e não em um percentual padrão."
 ---
 O term sheet chega com um número bonito: R$ 20 milhões de valuation pre-money. Mais abaixo, em uma linha discreta, vem a condição de que a empresa tenha um pool de opções de 10% "em base totalmente diluída, pós-investimento", criado antes da rodada. Parece um detalhe técnico. É uma das formas mais comuns de reduzir o valuation sem mexer no número da manchete.
 

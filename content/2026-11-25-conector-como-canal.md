@@ -11,6 +11,10 @@ empresas: [Jusratio, Harvey, Anthropic, OpenAI]
 na_pratica: "Liste os dados ou serviços que só a sua empresa tem e que um assistente de IA precisaria para responder bem a uma pergunta do seu cliente. Se a lista tiver pelo menos um item forte, peça a um desenvolvedor uma estimativa para criar um conector MCP simples, só de leitura, e teste com cinco clientes que já usam Claude ou ChatGPT no trabalho. Meça quantas consultas eles fazem por semana antes de investir mais."
 imagem: /static/img/drops/2026-11-25-conector-como-canal.jpg
 credito_imagem: "Ilustração StartupDrops"
+resumo:
+  - "Conectores permitem que uma empresa pequena apareça dentro de assistentes como Claude e ChatGPT."
+  - "A brasileira Jusratio, com sete funcionários, virou conector oficial da Harvey, avaliada em US$ 15,5 bilhões."
+  - "O maior risco é depender de uma plataforma que pode mudar as regras ou copiar o serviço."
 ---
 Durante muito tempo, a pergunta de toda startup diante de um gigante de tecnologia era a mesma: como competir com ele? A inteligência artificial está criando uma alternativa mais barata e, em muitos casos, mais inteligente: em vez de competir, entrar dentro dele.
 

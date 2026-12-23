@@ -11,6 +11,10 @@ simbolo: 27/11
 na_pratica: "Até quinta-feira, faça três contas: a margem de contribuição dos 20 produtos mais vendidos já com desconto, frete, taxa e anúncio; o custo máximo que você aceita pagar por cliente novo; e quanto de caixa vai ficar preso em estoque e antecipação até o dinheiro das vendas entrar. Se alguma das três não fechar, ajuste a promoção antes de sexta."
 imagem: /static/img/drops/2026-11-23-black-friday-coluna.jpg
 credito_imagem: "Ilustração StartupDrops"
+resumo:
+  - "Recorde de vendas na Black Friday não garante lucro, porque desconto, frete, taxa e anúncio consomem a margem."
+  - "O cliente novo costuma custar mais nessa semana, e o dinheiro da venda parcelada demora a entrar."
+  - "Os quatro números para olhar são margem total, custo por cliente novo, caixa de dezembro e estoque que sobrou."
 ---
 Na segunda-feira depois da Black Friday, quase todo mundo olha o mesmo número: quanto vendeu. É o número errado para começar.
 

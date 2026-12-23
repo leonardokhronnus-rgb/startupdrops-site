@@ -10,6 +10,10 @@ autor: Leonardo Brasil
 data: 2026-11-30 10:00
 setor: M&A
 simbolo: "1 em 5"
+resumo:
+  - "Earn-out é a parte do preço de venda que só é paga se a empresa bater metas depois do negócio."
+  - "Nos Estados Unidos, o vendedor recebe em média cerca de um em cada cinco dólares prometidos."
+  - "Ao comparar propostas, dê mais peso ao valor pago no fechamento do que ao número total."
 ---
 Quando comprador e vendedor não concordam sobre quanto a empresa vale, o earn-out costuma ser a ponte: uma parte do preço é paga no fechamento e outra fica condicionada à empresa bater metas depois da venda. Em 2026 essa ponte ficou bem mais movimentada. Levantamento da S&P Global Market Intelligence publicado em outubro mostra que o número de operações com earn-out envolvendo fundos de private equity atingiu o maior nível em pelo menos cinco anos. Vendas de empresas de portfólio de PE responderam por 42,5% de todo o valor de operações com earn-out nos três primeiros trimestres do ano, a maior fatia desde 2020.
 

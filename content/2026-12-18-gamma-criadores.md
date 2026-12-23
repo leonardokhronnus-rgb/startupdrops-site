@@ -14,6 +14,10 @@ empresas: [Gamma]
 na_pratica: "Antes de pagar o primeiro criador, coloque no cadastro a pergunta obrigatória 'como você conheceu a gente?', com cada rede como opção separada, e ligue a resposta à receita. Comece com um orçamento fixo por seis meses, em uma ou duas redes, com criadores profissionais do seu nicho. Avalie por campanha e por mês, não por post. E troque os criadores com frequência, porque a audiência cansa."
 imagem: /static/img/drops/2026-12-18-gamma-criadores.jpg
 credito_imagem: "Foto: Divulgação/Gamma"
+resumo:
+  - "A Gamma chegou a US$ 100 milhões de receita recorrente com criadores de conteúdo como canal principal."
+  - "No último trimestre, eles trouxeram 32% dos cadastros e cerca de 25% dos novos assinantes."
+  - "O resultado varia muito: os 20% melhores posts trouxeram quase dois terços das visualizações."
 ---
 A Gamma, startup americana que cria apresentações e documentos com inteligência artificial, chegou a US$ 100 milhões de receita recorrente anual com um canal que muita empresa B2B ainda trata como acessório: criadores de conteúdo. O passo a passo foi contado por Kristin Fracchia, presidente da empresa, no Growth Unhinged, newsletter de Kyle Poyar, em 9 de dezembro.
 

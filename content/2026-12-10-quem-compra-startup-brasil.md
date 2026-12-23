@@ -16,6 +16,10 @@ na_pratica: "Antes de pensar em vender, monte a lista de quem poderia comprar e 
 autor: Leonardo Brasil
 imagem: /static/img/drops/2026-12-10-quem-compra-startup-brasil.jpg
 credito_imagem: "Imagem: StartupDrops"
+resumo:
+  - "O Brasil teve 87 vendas de startups no primeiro semestre de 2026, 33% menos que um ano antes."
+  - "Os compradores se dividem em cinco perfis: consolidadores, plataformas, estrangeiros, bancos e outras startups."
+  - "O mesmo negócio pode valer bem mais para um perfil do que para outro."
 ---
 Com menos dinheiro de venture capital disponível, mais fundadores estão olhando para a venda da empresa como caminho, e não como fracasso. Só que o mercado de compradores também encolheu e ficou mais seletivo. Segundo a Questum, o ecossistema brasileiro teve 87 transações de M&A no primeiro semestre de 2026, 33% menos que um ano antes, e a inteligência artificial virou o principal critério de compra.
 

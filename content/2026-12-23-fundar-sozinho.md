@@ -15,6 +15,10 @@ na_pratica: "Escreva as quatro funções de um sócio, que são competência, co
 data: 2026-12-23 11:37
 imagem: /static/img/drops/2026-12-23-fundar-sozinho.jpg
 credito_imagem: "Imagem: StartupDrops (gerada por IA)"
+resumo:
+  - "Fundadores sem sócio têm de 42% a 49% menos chance de vender a empresa ou abrir capital, em média."
+  - "O estudo mostra uma relação, e não prova que a falta de sócio é a causa."
+  - "O que mais protege é ter alguém com autoridade para discordar do fundador."
 ---
 Fundar sozinho está na moda. Com a inteligência artificial escrevendo código, atendendo clientes e montando apresentações, muita gente acha que o sócio virou opcional. Uma série de pesquisas ligadas à [Universidade do Estado do Arizona](https://news.wpcarey.asu.edu/20261218-what-founders-should-know-heading-2027-asu-research-ai-talent-ethics-and-going-solo), a ASU, ajuda a colocar número nessa conversa. A resposta é menos confortável do que a moda sugere, mas também não é uma sentença.
 

@@ -10,6 +10,10 @@ setor: Liderança
 simbolo: "10 comportamentos"
 imagem: /static/img/drops/2026-12-01-coluna-google-project-oxygen.jpg
 credito_imagem: "Foto: Reprodução"
+resumo:
+  - "Em 2001, o Google demitiu todos os gerentes e voltou atrás pouco depois."
+  - "Anos mais tarde, o Project Oxygen cruzou dados internos para descobrir o que faz um bom gestor."
+  - "Empresas pequenas podem fazer o mesmo com cinco ou seis perguntas anônimas ao time, duas vezes por ano."
 ---
 Em julho de 2001, três anos depois de fundar o Google, Larry Page decidiu demitir todos os gerentes da empresa. Era uma declaração contra a burocracia: engenheiros não precisariam de chefe. A experiência foi revertida pouco depois, e o Google concluiu que gestores eram, no mínimo, um mal necessário. Anos depois, a empresa resolveu tratar o assunto como trata qualquer outro: com dados.
 

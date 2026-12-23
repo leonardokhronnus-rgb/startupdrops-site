@@ -13,6 +13,10 @@ na_pratica: "Se a sua startup emite ou negocia tokens, faça agora um mapa simpl
 data: 2026-12-23 11:43
 imagem: /static/img/drops/2026-12-23-bc-cvm-tokens.jpg
 credito_imagem: "Imagem: StartupDrops (gerada por IA)"
+resumo:
+  - "O Banco Central vai atuar junto com a CVM na regulação de criptoativos e tokens."
+  - "Técnicos do BC acompanharão os testes da CVM, que recebeu 11 propostas."
+  - "O Supremo deu prazo até 15 de janeiro para os dois criarem um fórum permanente."
 ---
 O Banco Central informou nesta terça-feira (22) que vai trabalhar junto com a Comissão de Valores Mobiliários (CVM) na regulação e na fiscalização de criptoativos e de ativos tokenizados. Tokenizar é transformar um direito, como uma ação, um título ou uma cota de fundo, em um registro digital que pode ser negociado.
 

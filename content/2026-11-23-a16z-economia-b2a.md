@@ -12,6 +12,10 @@ empresas: [a16z, Shopify, OpenAI, Stripe, GitHub, Mercado Livre, iFood]
 na_pratica: "Pergunte a um assistente de IA qual é a melhor opção no seu mercado e veja se a sua empresa aparece. Depois, faça uma lista do que um agente precisaria para comprar de você sem ajuda humana: preço público, estoque atualizado, ficha técnica completa, política de troca clara e um jeito de pagar que não dependa de alguém clicar em botões. O que faltar é o seu plano para 2027."
 imagem: /static/img/drops/2026-11-23-a16z-economia-b2a.jpg
 credito_imagem: "Foto: Reprodução"
+resumo:
+  - "A a16z chama de B2A a economia em que agentes de IA compram e decidem em nome das pessoas."
+  - "O tráfego vindo de IA para lojas da Shopify cresceu 8 vezes em um ano."
+  - "No Brasil, vender para agentes exige preço claro, informação organizada, boa reputação e pagamento sem intermediário."
 ---
 Durante 30 anos, as empresas gastaram dinheiro para manter robôs longe dos seus sites. Captcha, bloqueio de tráfego automatizado, regras contra raspagem de dados. A tese de um texto publicado neste mês pela a16z, uma das maiores gestoras de venture capital do mundo, é que esse jogo virou: os robôs agora são clientes, e as empresas vão ter de disputar a atenção deles.
 

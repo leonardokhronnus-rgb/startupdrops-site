@@ -10,6 +10,10 @@ autor: Leonardo Brasil
 data: 2026-12-04 06:50
 setor: Venture Capital
 simbolo: "dívida"
+resumo:
+  - "Venture debt é um empréstimo para startups, em geral feito logo depois de uma rodada."
+  - "No exemplo, R$ 6 milhões em ações custam cerca de 7,5% da empresa. Em dívida, muitas vezes menos de 1%, mais os juros."
+  - "Faz sentido para chegar a um marco claro, e não para cobrir prejuízo sem plano."
 ---
 Para a maioria dos fundadores, captar significa vender participação. Mas existe outro caminho para empresas que já receberam investimento: o venture debt, um empréstimo feito para startups, normalmente logo depois de uma rodada de equity.
 

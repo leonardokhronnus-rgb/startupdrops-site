@@ -1,15 +1,19 @@
 ---
-titulo: A China mudou as regras do Venture Capital
+titulo: "A China mudou as regras do Venture Capital"
 titulo_seo: "Venture capital na China: o que mudou nas regras"
-linha_fina: O Venture Capital chinês voltou a crescer, mas o dinheiro está indo para outro tipo de empresa e com outro tipo de investidor por trás.
-imagem: /static/img/drops/2026-08-17-a-china-mudou-as-regras-do-venture-capital.jpg
-credito_imagem: Foto: Reprodução
-editoria: artigos
-formato: coluna
-autor: Leonardo Brasil
+linha_fina: "O Venture Capital chinês voltou a crescer, mas o dinheiro está indo para outro tipo de empresa e com outro tipo de investidor por trás."
+imagem: "/static/img/drops/2026-08-17-a-china-mudou-as-regras-do-venture-capital.jpg"
+credito_imagem: "Foto: Reprodução"
+editoria: "artigos"
+formato: "coluna"
+autor: "Leonardo Brasil"
 data: 2026-08-17 10:00
-setor: 3 min de leitura
-simbolo: China
+setor: "3 min de leitura"
+simbolo: "China"
+resumo:
+  - "O venture capital na China chegou a US$ 35,1 bilhões no segundo trimestre de 2026, o maior nível desde 2021."
+  - "O dinheiro vai para IA, chips, robótica, baterias e energia, áreas que o governo considera estratégicas."
+  - "O Estado participa como investidor, com um fundo de prazo de 20 anos, e facilita a abertura de capital dessas empresas."
 ---
 O Venture Capital chinês voltou a crescer, mas o dinheiro está indo para outro tipo de empresa e com outro tipo de investidor por trás. No segundo trimestre de 2026, o investimento de Venture Capital na China chegou a US$ 35,1 bilhões, nível que não era visto desde 2021. Só que esse capital está muito concentrado em IA, deeptech, hardware, manufatura avançada, robótica, baterias e energia, áreas alinhadas às prioridades estratégicas do governo chinês.
 

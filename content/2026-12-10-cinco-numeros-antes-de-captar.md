@@ -16,6 +16,10 @@ na_pratica: "Monte uma planilha simples com os cinco números dos últimos 12 me
 autor: Leonardo Brasil
 imagem: /static/img/drops/2026-12-10-cinco-numeros-antes-de-captar.jpg
 credito_imagem: "Imagem: StartupDrops"
+resumo:
+  - "O investidor vai olhar caixa, queima para crescer, retenção, tempo de retorno do cliente e margem bruta."
+  - "Uma rodada leva de seis a nove meses, então o ideal é começar com 18 meses de caixa."
+  - "Quem começa com menos de 12 meses negocia com pressa, e o investidor percebe."
 ---
 Em 2021, uma boa história e um mercado grande bastavam para abrir uma rodada. Em 2027, não vão bastar. Com a Selic em 13,75%, a renda fixa compete com qualquer aposta de risco, e o investidor de venture capital passou a fazer mais perguntas, com mais calma, antes de assinar. A consequência para o fundador é simples: a rodada é decidida pelos números que você leva para a primeira reunião.
 

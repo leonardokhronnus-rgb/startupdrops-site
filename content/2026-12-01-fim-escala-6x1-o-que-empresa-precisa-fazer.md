@@ -13,6 +13,10 @@ empresas: [STF, CNC, CNI]
 na_pratica: "Faça três coisas nesta semana: liste quem hoje trabalha seis dias ou mais de 42 horas, simule a nova escala de cada área e procure o sindicato da sua categoria para negociar a distribuição das folgas. Se não houver acordo até 15/12, a regra provisória permite cinco dias de até 8h24, sem pagar esses 24 minutos como hora extra. Não espere o STF: o julgamento final não tem data e a mudança começa de qualquer jeito."
 imagem: /static/img/drops/2026-12-01-fim-escala-6x1-o-que-empresa-precisa-fazer.jpg
 credito_imagem: "Foto: Reprodução"
+resumo:
+  - "Desde 16 de dezembro de 2026, a jornada máxima é de 42 horas semanais, com duas folgas e sem corte de salário."
+  - "O limite cai para 40 horas em dezembro de 2027."
+  - "O Supremo ainda vai julgar as ações contra a mudança, mas a regra está valendo."
 ---
 A partir de 16 de dezembro, a jornada máxima dos trabalhadores com carteira assinada cai de 44 para 42 horas semanais, com dois dias de descanso remunerado e sem redução de salário. É a primeira etapa da Emenda Constitucional 141/2026, que acaba com a escala 6x1. A jornada chega a 40 horas em dezembro de 2027.
 

@@ -10,6 +10,10 @@ autor: Leonardo Brasil
 data: 2026-11-30 11:00
 setor: Liderança
 simbolo: "40%"
+resumo:
+  - "Demitir quem falha é fácil. O difícil é trocar alguém competente que não serve mais para a fase da empresa."
+  - "A saída da chefe de conteúdo da Netflix, que comandou sucessos como Round 6, é o exemplo usado por Nitin Nohria."
+  - "Em empresas brasileiras, o caso costuma ser o sócio ou o primeiro funcionário que cresceu junto."
 ---
 Em outubro, a Netflix anunciou a saída de Bela Bajaria, chefe global de conteúdo. Ela estava na empresa desde 2016, comandava o conteúdo desde janeiro de 2023 e tem no currículo Round 6, Bridgerton, Stranger Things e Wandinha. Foi substituída por Peter Rice, ex-Disney e ex-Fox, que assumiu em 26 de outubro. O anúncio saiu um dia depois de a Netflix cortar cerca de mil pessoas, 6% do quadro, a maior demissão da história da empresa.
 

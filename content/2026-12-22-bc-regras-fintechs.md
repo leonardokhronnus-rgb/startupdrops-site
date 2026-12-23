@@ -15,6 +15,10 @@ empresas: [Banco Central, Conselho Monetário Nacional]
 na_pratica: "Se você pretende pedir licença, coloque no orçamento uma sede de uso exclusivo e o capital inteiro em dinheiro desde o início. E só peça a autorização quando o produto estiver perto de rodar, porque o relógio de 12 meses começa na publicação. Se ainda está validando a ideia, operar com a licença de um parceiro pode sair bem mais barato."
 imagem: /static/img/drops/2026-12-22-bc-regras-fintechs.jpg
 credito_imagem: "Imagem: StartupDrops (gerada por IA)"
+resumo:
+  - "Sete resoluções mudam a autorização de bancos, instituições de pagamento, consórcios e corretoras de cripto."
+  - "As exigências incluem sede própria, capital pago à vista e início da operação em até 12 meses."
+  - "As principais regras passam a valer em 15 de fevereiro de 2027."
 ---
 Abrir e manter uma fintech regulada vai ficar mais caro. O Conselho Monetário Nacional (CMN) e o Banco Central publicaram no Diário Oficial desta segunda-feira (21) sete resoluções que mudam as regras de autorização de bancos, instituições de pagamento, administradoras de consórcio e corretoras de cripto. As principais para o setor são a [Resolução CMN nº 5.359](https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20CMN&numero=5359), que trata dos bancos, e as Resoluções BCB [nº 633](https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20BCB&numero=633) e [nº 634](https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20BCB&numero=634), das instituições de pagamento. Todas passam a valer em 15 de fevereiro de 2027.
 

@@ -14,6 +14,10 @@ empresas: [Carta]
 na_pratica: "Use o mercado americano como termômetro, não como régua de preço: os valuations de lá não se aplicam a uma startup brasileira com Selic a 13,75%. O que vale importar é a lógica. O dinheiro está indo para quem prova eficiência e tração, e a rodada-ponte virou rotina na Série A. Se você está entre o seed e a Série A, planeje caixa para pelo menos dois anos e trate uma ponte com os investidores atuais como plano B normal, não como sinal de fracasso. E leia os termos com atenção: valuation alto com preferência participativa pode valer menos do que parece."
 imagem: /static/img/drops/2026-12-11-carta-mercado-privado-eua.jpg
 credito_imagem: "Foto: Reprodução"
+resumo:
+  - "Startups dos Estados Unidos captaram US$ 49,3 bilhões no terceiro trimestre, com 21% menos rodadas."
+  - "O valuation mediano chegou a US$ 19,7 milhões no seed e US$ 63,3 milhões na série A."
+  - "Uma em cada três séries A foi uma ponte paga pelos investidores atuais."
 ---
 O mercado de venture capital dos Estados Unidos vive dois momentos ao mesmo tempo. Nunca se colocou tanto dinheiro em startups desde o pico de 2021, e nunca foi tão difícil ser uma das escolhidas. É o retrato do relatório trimestral da Carta, plataforma que administra a lista de sócios de dezenas de milhares de startups americanas, com dados do terceiro trimestre de 2026.
 

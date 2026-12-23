@@ -1,15 +1,19 @@
 ---
-titulo: Unicórnio é uma métrica de vaidade, não uma prova de qualidade da empresa
+titulo: "Unicórnio é uma métrica de vaidade, não uma prova de qualidade da empresa"
 titulo_seo: "Startup unicórnio: o que é e por que é métrica de vaidade"
-linha_fina: Quando uma startup atinge um valuation de US$ 1 bilhão, a notícia costuma ser apresentada como se a empresa tivesse recebido uma espécie de certificado definitivo de sucesso.
-editoria: artigos
-formato: coluna
-autor: Leonardo Brasil
+linha_fina: "Quando uma startup atinge um valuation de US$ 1 bilhão, a notícia costuma ser apresentada como se a empresa tivesse recebido uma espécie de certificado definitivo de sucesso."
+editoria: "artigos"
+formato: "coluna"
+autor: "Leonardo Brasil"
 data: 2026-07-21 10:00
-imagem: /static/img/drops/2026-07-21-unicornio-e-uma-metrica-de-vaidade-nao-uma-prova-d.jpg
-credito_imagem: Imagem: StartupDrops
-setor: 3 min de leitura
-simbolo: US$1B
+imagem: "/static/img/drops/2026-07-21-unicornio-e-uma-metrica-de-vaidade-nao-uma-prova-d.jpg"
+credito_imagem: "Imagem: StartupDrops"
+setor: "3 min de leitura"
+simbolo: "US$1B"
+resumo:
+  - "Unicórnio é a startup avaliada em US$ 1 bilhão, mas esse número vem do preço de uma fatia pequena, e não da empresa inteira."
+  - "Duas startups com o mesmo valuation podem ter qualidades muito diferentes de receita, margem e retenção."
+  - "O título vira problema quando a empresa passa a decidir para sustentar a história, e não o negócio."
 ---
 Quando uma startup atinge um valuation de US$ 1 bilhão, a notícia costuma ser apresentada como se a empresa tivesse recebido uma espécie de certificado definitivo de sucesso. O título de unicórnio vira manchete, fortalece a imagem dos fundadores, atrai profissionais, abre portas comerciais e transmite ao mercado a sensação de que existe ali uma companhia excepcional.
 

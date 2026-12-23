@@ -11,6 +11,10 @@ link_fonte: https://hbr.org/2026/12/companies-cant-just-adopt-ai-they-need-to-re
 empresas: [Apple, Haier, Bayer, McKinsey]
 imagem: /static/img/drops/2026-12-22-quem-decide-ia.jpg
 credito_imagem: "Imagem: StartupDrops (gerada por IA)"
+resumo:
+  - "A IA deixou a análise rápida e barata, mas a decisão continua lenta quando tudo depende do dono."
+  - "Artigo da Harvard Business Review mostra como três grandes empresas distribuíram o poder de decidir."
+  - "Para começar, anote por duas semanas tudo o que chega para você aprovar."
 ---
 Imagine que a sua IA avisa, na terça de manhã, que um cliente grande está prestes a cancelar. Ela mostra os sinais, calcula o risco e sugere um desconto. E aí? Quem pode dar esse desconto? Se a resposta for "preciso falar com o fundador", a análise levou segundos e a decisão vai levar dias.
 

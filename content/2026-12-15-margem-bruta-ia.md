@@ -16,6 +16,10 @@ empresas: [ICONIQ, OpenRouter, Bessemer Venture Partners, Theory Ventures, Lovab
 na_pratica: "Coloque o custo de inferência no custo do produto vendido, não em despesa de tecnologia, e calcule a margem bruta por cliente e por funcionalidade. Descubra quais clientes e quais usos consomem mais modelo do que pagam. Depois ataque pela engenharia: mande as tarefas simples para modelos menores, use cache e processe em lote o que não precisa de resposta imediata. Só então mexa no preço, cobrando por uso nas partes que mais custam."
 imagem: /static/img/drops/2026-12-15-margem-bruta-ia.jpg
 credito_imagem: "Imagem: Reprodução"
+resumo:
+  - "Produtos de IA têm margem bruta de 45% a 53%, contra 75% a 80% do software tradicional."
+  - "A diferença vem do custo de processar cada pergunta e cada tarefa."
+  - "Mandar cada tarefa para o modelo mais barato que dá conta dela é uma das formas de recuperar margem."
 ---
 Durante duas décadas, quem investia em software se acostumou a uma regra simples: cada real de receita deixava de 75 a 80 centavos de lucro bruto. Era o que justificava múltiplos altos. A inteligência artificial quebrou essa regra, e muito fundador ainda não fez a conta.
 

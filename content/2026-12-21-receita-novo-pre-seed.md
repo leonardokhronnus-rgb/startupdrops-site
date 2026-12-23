@@ -12,6 +12,10 @@ link_fonte: https://a16z.com/newsletter/big-ideas-2027-part-2/
 empresas: [Andreessen Horowitz]
 imagem: /static/img/drops/2026-12-21-receita-novo-pre-seed.jpg
 credito_imagem: "Imagem: StartupDrops (gerada por IA)"
+resumo:
+  - "A Andreessen Horowitz prevê que a rodada seed sem receita vai desaparecer, com virada em 2027."
+  - "O motivo é que construir a primeira versão de um produto ficou mais barato com IA."
+  - "Empresas de tecnologia profunda, biotecnologia e hardware seguem precisando de capital antes de vender."
 ---
 Todo fim de ano, a [Andreessen Horowitz](https://a16z.com), uma das maiores gestoras de venture capital do mundo, publica as "grandes ideias" dos seus sócios para o ano seguinte. Na segunda parte da edição de 2027, publicada no dia 16, um dos capítulos é dedicado ao que a gestora chama de nova classe de fundadores, e uma frase resume a tese: receita é o novo pré-seed. Vale lembrar que a a16z investe nesses estágios e é, portanto, parte interessada no que prevê.
 

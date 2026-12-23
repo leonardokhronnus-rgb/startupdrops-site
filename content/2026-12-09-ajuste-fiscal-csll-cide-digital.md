@@ -13,6 +13,10 @@ empresas: [Câmara dos Deputados, Ministério da Fazenda, Receita Federal, Banco
 na_pratica: "Para a maioria das startups, nada muda no imposto: os limites da Cide-Digital deixam de fora praticamente todo o ecossistema brasileiro. Se você opera marketplace, publicidade digital ou dados e tem um grande parceiro de distribuição, como loja de aplicativos ou rede de anúncios, vale acompanhar se ele vai repassar o novo custo nas taxas. Se você tem uma fintech com licença de instituição de pagamento, sua alíquota de CSLL segue a regra já aprovada em 2025: 12% até o fim de 2027 e 15% a partir de 2028."
 imagem: /static/img/drops/2026-12-09-ajuste-fiscal-csll-cide-digital.jpg
 credito_imagem: "Imagem: StartupDrops"
+resumo:
+  - "A CSLL dos bancos sobe de 20% para 25%, sem mudança automática para fintechs."
+  - "A Cide-Digital cobra 5% de empresas com receita acima de € 750 milhões no mundo e R$ 100 milhões em serviços digitais no Brasil."
+  - "O projeto foi sancionado e virou a Lei nº 15.588, de dezembro de 2026."
 ---
 *Atualizado em 23/12: depois desta matéria, o Senado mudou pontos do texto, e a Câmara [concluiu a votação](https://www.camara.leg.br/noticias/1328526-camara-conclui-votacao-de-projeto-do-ajuste-fiscal-que-taxa-big-techs-texto-segue-para-sancao) na madrugada de 11/12. O projeto foi sancionado sem vetos e virou a [Lei nº 15.588](https://portaldalegislacao.presidencia.gov.br/ccivil_03/_ato2023-2026/2026/lei/l15588.htm). Veja [como ficou a Cide-Digital](/economia/cide-digital-aprovada-desconto-delivery/).*
 

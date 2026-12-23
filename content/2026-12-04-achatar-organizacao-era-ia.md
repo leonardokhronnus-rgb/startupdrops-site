@@ -13,6 +13,10 @@ empresas: [Harvard Business Review, Stanford]
 na_pratica: "Antes de cortar uma camada, liste o que os gerentes dela realmente fazem numa semana: quais decisões tomam, quais conflitos resolvem, que informação levam de um time para outro. Marque o que a IA consegue fazer, o que pode ir para o próprio time e o que ninguém vai cobrir. Se sobrar coisa na terceira coluna, a camada não está pronta para sair."
 imagem: /static/img/drops/2026-12-04-achatar-organizacao-era-ia.jpg
 credito_imagem: "Foto: Reprodução"
+resumo:
+  - "Empresas estão cortando gerentes porque a IA assumiu parte do trabalho de coordenação."
+  - "Professores de Stanford dizem que a meta é o número certo de níveis, e não o menor possível."
+  - "Em startups, o risco cresce entre 50 e 200 pessoas."
 ---
 Achatar a empresa virou a reestruturação da moda. A lógica parece simples: se a IA resume reuniões, consolida relatórios, acompanha metas e responde dúvidas operacionais, boa parte do trabalho de um gerente intermediário deixa de existir. Menos camadas, decisões mais rápidas, folha menor. Grandes empresas de tecnologia já anunciaram cortes de gestão com esse argumento, e startups em busca de eficiência seguem o mesmo caminho.
 

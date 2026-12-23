@@ -13,6 +13,10 @@ empresas: [Harvard Business Review, INSEAD, S&P 500]
 na_pratica: "Antes da próxima reunião de conselho, pergunte: qual informação o board recebeu nos últimos seis meses que não passou pelo CEO? Se a resposta for nenhuma, combine que um conselheiro converse a cada trimestre com dois executivos próximos do cliente, com o conhecimento do CEO, e traga o que ouviu para a pauta."
 imagem: /static/img/drops/2026-12-04-conselho-que-funciona.jpg
 credito_imagem: "Foto: Reprodução"
+resumo:
+  - "Quase toda informação que chega ao conselho passa antes pelo CEO, o que cria um ponto cego."
+  - "Um erro comum é montar um conselho parecido com o fundador, que não o contraria."
+  - "A avaliação do conselho também deve ouvir quem está fora da sala de reunião."
 ---
 Todo conselho de administração depende de informação, e quase toda a informação que chega ao conselho passa pelo CEO. É ele quem monta a pauta, escolhe os números do material e decide quais executivos apresentam. Não há nada de errado nisso, mas cria um ponto cego: o board avalia a empresa pela janela que o CEO abre.
 

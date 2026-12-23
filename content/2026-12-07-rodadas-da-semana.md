@@ -13,6 +13,10 @@ empresas: [Fly Media, KonaSense, Ozav, Agent.Shop, Khal, FX55, Granto, Sunrize, 
 na_pratica: "Se você está captando para uma startup de IA, a concorrência por atenção dos fundos é alta, mas o apetite também. Se não é de IA, o dinheiro existe, mas os cheques da semana foram menores: o maior fora de IA foi de R$ 18 milhões. Nos dois casos, olhe quem está repetindo cheques. Valutia, Big Bets e Norte Ventures apareceram em mais de uma rodada da semana, sinal de que estão ativas agora."
 imagem: /static/img/drops/2026-12-07-rodadas-da-semana.jpg
 credito_imagem: "Gráfico: StartupDrops"
+resumo:
+  - "Oito startups brasileiras divulgaram rodadas de cerca de R$ 137 milhões entre 30 de novembro e 6 de dezembro."
+  - "Quatro empresas de IA ficaram com 78% do total, cerca de R$ 106 milhões."
+  - "A maior rodada foi a da Fly Media, de US$ 10 milhões, liderada pela LiveMode."
 ---
 Toda segunda-feira, a partir de hoje, o StartupDrops resume as rodadas de startups brasileiras da semana anterior com base na nossa [base de deals](/relatorios/base-de-deals/). Entre 30 de novembro e 6 de dezembro, oito startups divulgaram valores. Somadas, as rodadas chegam a cerca de R$ 137 milhões, convertendo os valores em dólar a R$ 5,68.
 

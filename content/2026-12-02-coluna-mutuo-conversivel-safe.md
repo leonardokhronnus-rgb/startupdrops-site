@@ -10,6 +10,10 @@ autor: Leonardo Brasil
 data: 2026-12-02 13:00
 setor: Venture Capital
 simbolo: "cap"
+resumo:
+  - "No mútuo conversível, o investidor empresta dinheiro que vira participação na próxima rodada."
+  - "O cap define o preço máximo da conversão e funciona, na prática, como o valuation da captação."
+  - "Somar vários contratos pequenos pode custar de 21% a 27% da empresa antes da rodada."
 ---
 Na primeira captação, poucas startups fazem uma rodada com valuation fechado. O caminho mais comum no Brasil é o mútuo conversível: o investidor empresta o dinheiro, e esse empréstimo vira participação na próxima rodada. Nos Estados Unidos, o equivalente mais popular é o SAFE, que não é dívida, mas funciona com a mesma lógica de conversão futura. O Marco Legal das Startups, de 2021, reconheceu o mútuo conversível como forma de investimento.
 

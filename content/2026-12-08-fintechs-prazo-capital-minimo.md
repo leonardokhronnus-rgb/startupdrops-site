@@ -13,6 +13,10 @@ empresas: [Banco Central, CMN]
 na_pratica: "Se você tem uma fintech regulada, confirme com o jurídico quanto falta para cumprir a etapa atual e a de janeiro de 2027, e inclua a diferença no plano de captação: capital regulatório não pode ser gasto, então precisa ser somado ao dinheiro de crescimento. Se você oferece serviço financeiro dentro do seu produto usando a licença de outra empresa, peça ao seu parceiro a confirmação de que os contratos estão adequados às regras de Banking as a Service antes do fim do ano."
 imagem: /static/img/drops/2026-12-08-fintechs-prazo-capital-minimo.jpg
 credito_imagem: "Imagem: Reprodução"
+resumo:
+  - "Até 31 de dezembro, as fintechs reguladas precisam cobrir 25% do aumento de capital exigido."
+  - "A parcela sobe para 50% em janeiro de 2027, 75% em julho e 100% em janeiro de 2028."
+  - "A regra atinge cerca de 500 instituições, que juntas passarão de R$ 5,2 bilhões para R$ 9,1 bilhões de capital."
 ---
 As fintechs reguladas pelo Banco Central entram na reta final para cumprir a primeira etapa das novas regras de capital mínimo, publicadas em 3 de novembro de 2025 na Resolução Conjunta nº 14 e na Resolução BCB nº 517. Desde 1º de julho, as instituições precisam incorporar 25% da diferença entre o capital antigo e o novo, etapa que vale até 31 de dezembro de 2026. Depois vêm 50% a partir de janeiro de 2027, 75% a partir de julho de 2027 e a regra integral a partir de janeiro de 2028.
 

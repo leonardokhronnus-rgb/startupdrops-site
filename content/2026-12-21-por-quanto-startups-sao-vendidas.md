@@ -13,6 +13,10 @@ link_fonte: https://dealroom.co/wrapped-2026
 empresas: [Dealroom]
 imagem: /static/img/drops/2026-12-21-por-quanto-startups-sao-vendidas.jpg
 credito_imagem: "Imagem: StartupDrops (gerada por IA)"
+resumo:
+  - "A mediana de 583 vendas de empresas com venture capital foi de 3,9 vezes a receita, segundo a Dealroom."
+  - "IA chega a 13 vezes, cibersegurança a 8,1 e fintech a 4,5."
+  - "A amostra é quase toda de Estados Unidos e Europa, então não serve como régua direta para o Brasil."
 ---
 Toda conversa sobre venda de empresa chega, cedo ou tarde, à mesma pergunta: quanto vale? O relatório anual da [Dealroom](https://dealroom.co), plataforma de dados sobre startups e venture capital, publicado no dia 9, traz uma das respostas mais objetivas que existem para empresas que receberam investimento de risco. A gestora de dados olhou para as vendas dessas empresas com preço e receita divulgados e calculou por quantas vezes a receita elas foram compradas.
 

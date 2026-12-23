@@ -14,6 +14,10 @@ empresas: [Samax, Ailum, Passabot, Granto, Zippy, NBS, Maggu AI, Mova Protocol, 
 na_pratica: "Antes de negociar, compare a sua proposta com três números deste estudo. O valuation: no pré-seed, as rodadas que divulgaram ficaram entre R$ 10 milhões e R$ 35 milhões. A diluição: quase todas as rodadas cederam entre 5% e 18% da empresa, e uma proposta que peça muito mais que 20% merece uma boa justificativa. O múltiplo: crescimento comprovado vale mais que lucro no estágio inicial, então leve para a mesa a curva de receita dos últimos 12 meses, não só o resultado do mês."
 imagem: /static/img/drops/2026-12-09-valuation-por-estagio-brasil.jpg
 credito_imagem: "Imagem: StartupDrops"
+resumo:
+  - "No pré-seed e com anjos, os valuations divulgados em 2026 ficaram entre R$ 10 milhões e R$ 35 milhões."
+  - "A captação mediana foi de US$ 0,9 milhão no pré-seed, US$ 3,1 milhões no seed e US$ 14,9 milhões na série A."
+  - "Nas séries A com dados públicos, os fundadores cederam entre 16% e 18% da empresa."
 ---
 "Quanto vale a minha startup?" é a pergunta que mais ouço de fundadores, e a resposta honesta quase sempre começa com "depende". Mas existe uma forma de sair do "depende": olhar o que o mercado efetivamente pagou. Fizemos esse exercício com as rodadas brasileiras de 2026.
 

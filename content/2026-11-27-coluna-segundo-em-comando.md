@@ -10,6 +10,10 @@ autor: Leonardo Brasil
 data: 2026-11-27 06:00
 setor: Governança
 simbolo: 2x
+resumo:
+  - "Empresas lideradas pelo fundador tiveram cerca do dobro de problemas éticos, em estudo com 504 companhias americanas."
+  - "A diferença diminui quando existe um segundo nome forte, capaz de barrar uma decisão ruim."
+  - "A pergunta para o conselho é: quem aqui pode dizer não ao fundador e continuar no emprego?"
 ---
 Uma pesquisa publicada na Harvard Business Review, assinada por pesquisadores das universidades de Iowa, Washington State e UNC, analisou 504 empresas do S&P 1500 entre 2008 e 2020 e encontrou um padrão incômodo: empresas lideradas pelo fundador tiveram aproximadamente o dobro de incidentes de conduta antiética do que empresas com CEO contratado. O motivo não é que fundador seja pior pessoa — é que o "modo sobrevivência" dos primeiros anos de startup, quando toda decisão parece questão de vida ou morte da empresa, tende a persistir muito depois da empresa já estar segura.
 

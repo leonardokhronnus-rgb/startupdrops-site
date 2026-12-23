@@ -1,15 +1,19 @@
 ---
-titulo: Valuation Overhang - Quando o valuation alto vira um problema
+titulo: "Valuation Overhang - Quando o valuation alto vira um problema"
 titulo_seo: "Valuation overhang: quando o valuation alto vira problema"
-linha_fina: É muito comum que os fundadores de startups sempre queiram o valuation mais alto. Eles pensam algo do tipo:quanto maior o valuation da rodada, melhor para mim.
-editoria: artigos
-formato: coluna
-autor: Leonardo Brasil
+linha_fina: "É muito comum que os fundadores de startups sempre queiram o valuation mais alto. Eles pensam algo do tipo:quanto maior o valuation da rodada, melhor para mim."
+editoria: "artigos"
+formato: "coluna"
+autor: "Leonardo Brasil"
 data: 2026-07-07 10:00
-imagem: /static/img/drops/2026-07-07-valuation-overhang-quando-o-valuation-alto-vira-um.jpg
-credito_imagem: Imagem: StartupDrops
-setor: 3 min de leitura
-simbolo: Over
+imagem: "/static/img/drops/2026-07-07-valuation-overhang-quando-o-valuation-alto-vira-um.jpg"
+credito_imagem: "Imagem: StartupDrops"
+setor: "3 min de leitura"
+simbolo: "Over"
+resumo:
+  - "Captar com valuation alto demais cria uma expectativa que a empresa precisa cumprir até a próxima rodada."
+  - "Se a receita e a margem não acompanham, sobram três caminhos ruins: insistir no preço, repetir o valuation anterior ou captar por menos."
+  - "Um valuation que evita diluição hoje pode causar uma diluição maior depois."
 ---
 É muito comum que os fundadores de startups sempre queiram o valuation mais alto. Eles pensam algo do tipo:quanto maior o valuation da rodada, melhor para mim. Em teoria, parece verdade. Um valuation mais alto reduz a diluição no curto prazo, melhora a percepção externa da empresa e pode funcionar como sinal de validação para mercado, time e investidores.
 

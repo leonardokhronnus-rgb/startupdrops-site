@@ -15,6 +15,10 @@ empresas: [iFood, Mercado Livre, Keeta, 99Food]
 na_pratica: "Se a sua startup vende por marketplace ou depende de app de delivery, conte com taxas maiores e menos promoções a partir de abril: as plataformas já avisaram que vão repassar parte do custo. Revise a margem por canal agora e veja quanto do seu faturamento depende de um único intermediário. Se você é a plataforma, a regra da mão de obra com carteira assinada passa a valer dinheiro, e o desenho da sua equipe pode mudar a alíquota que você paga."
 imagem: /static/img/drops/2026-12-15-cide-digital-aprovada.jpg
 credito_imagem: "Imagem: Reprodução"
+resumo:
+  - "A Cide-Digital cobra 5% da receita de grandes plataformas digitais no Brasil, a partir de 1º de abril de 2027."
+  - "Atividade essencial ou uso intensivo de mão de obra com carteira pode reduzir a taxa para 1,25%."
+  - "Quem vende nas plataformas pode sentir o custo em comissões maiores e menos promoções."
 ---
 *Atualizado em 23/12: o projeto foi sancionado sem vetos e virou a [Lei nº 15.588](https://portaldalegislacao.presidencia.gov.br/ccivil_03/_ato2023-2026/2026/lei/l15588.htm), de 15 de dezembro. A cobrança da Cide-Digital começa em 1º de abril de 2027.*
 

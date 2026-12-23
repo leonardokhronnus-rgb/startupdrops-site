@@ -10,6 +10,10 @@ autor: Leonardo Brasil
 data: 2026-12-02 13:30
 setor: Venture Capital
 simbolo: "DPI"
+resumo:
+  - "TVPI soma o que o fundo já devolveu com o valor das empresas no papel. DPI conta só o dinheiro devolvido."
+  - "Um fundo pode mostrar TVPI de 2,5 vezes e ter devolvido só 20 centavos por real investido."
+  - "Sem receber de volta, os cotistas evitam fundos novos, e sobram menos cheques para startups."
 ---
 Fundador costuma ver o fundo de venture capital como a ponta final da cadeia: quem tem o dinheiro. Mas o fundo também tem investidores, os cotistas ou LPs, como fundos de pensão, family offices, bancos e grandes empresas. E esses investidores estão fazendo uma pergunta simples aos gestores: cadê o meu dinheiro?
 

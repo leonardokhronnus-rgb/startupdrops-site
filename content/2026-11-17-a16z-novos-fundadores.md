@@ -11,6 +11,10 @@ fonte: Andreessen Horowitz
 link_fonte: https://a16z.com/new-founder-archetypes-in-the-ai-age/
 na_pratica: "Se você é um dos perfis que os investidores costumavam descartar, não espere o preconceito mudar sozinho. Mostre o que a IA permitiu que você fizesse: um produto funcionando, clientes pagando, vendas fechadas por você. Construir ficou mais fácil para todo mundo, então o que diferencia agora é vender, contratar e persistir."
 simbolo: 5
+resumo:
+  - "Andrew Chen, do a16z, revisou cinco perfis de fundador que os investidores costumavam recusar."
+  - "Para o fundador solo, a IA amplia o alcance de uma pessoa, mas não faz as reuniões com clientes."
+  - "O alerta dele é não trocar uma lista de preconceitos por outra."
 ---
 Andrew Chen, sócio do Andreessen Horowitz e responsável pelo Speedrun, o programa do fundo que faz cheques de até US$ 1 milhão em empresas recém-criadas, publicou no fim de outubro um texto sobre uma pergunta que todo investidor de estágio inicial faz: que tipo de fundador vale a aposta?
 

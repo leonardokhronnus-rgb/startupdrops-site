@@ -1,15 +1,19 @@
 ---
-titulo: Pricing power: como construir uma empresa que consegue aumentar preço sem perder cliente
+titulo: "Pricing power: como construir uma empresa que consegue aumentar preço sem perder cliente"
 titulo_seo: "Pricing power: como aumentar o preço sem perder clientes"
-linha_fina: Existe uma pergunta simples que revela muito sobre a saúde de um negócio. Se você aumentar o preço do seu produto ou serviço em 20% amanhã, o que acontece? A maioria dos empresários hesita antes de responder.
-editoria: artigos
-formato: coluna
-autor: Leonardo Brasil
+linha_fina: "Existe uma pergunta simples que revela muito sobre a saúde de um negócio. Se você aumentar o preço do seu produto ou serviço em 20% amanhã, o que acontece? A maioria dos empresários hesita antes de responder."
+editoria: "artigos"
+formato: "coluna"
+autor: "Leonardo Brasil"
 data: 2026-06-02 14:00
-imagem: /static/img/drops/2026-06-02-pricing-power-como-construir-uma-empresa-que-conse.jpg
-credito_imagem: Imagem: StartupDrops
-setor: 3 min de leitura
-simbolo: Preço
+imagem: "/static/img/drops/2026-06-02-pricing-power-como-construir-uma-empresa-que-conse.jpg"
+credito_imagem: "Imagem: StartupDrops"
+setor: "3 min de leitura"
+simbolo: "Preço"
+resumo:
+  - "Pricing power é a capacidade de aumentar o preço sem perder clientes relevantes."
+  - "Ele vem de diferenciação real, custo de troca alto, efeito de rede, retorno claro para o cliente e posicionamento consistente."
+  - "Quem atrai cliente pelo preço o perde pelo preço. Quem atrai pelo valor tem espaço para reajustar."
 ---
 Existe uma pergunta simples que revela muito sobre a saúde de um negócio. Se você aumentar o preço do seu produto ou serviço em 20% amanhã, o que acontece? A maioria dos empresários hesita antes de responder. Alguns sabem que perderiam clientes imediatamente. Outros acreditam que conseguiriam manter a base, mas não têm certeza.
 

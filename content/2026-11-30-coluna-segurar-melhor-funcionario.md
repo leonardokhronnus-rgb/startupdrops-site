@@ -9,6 +9,10 @@ autor: Leonardo Brasil
 data: 2026-11-30 11:20
 setor: Gestão de pessoas
 simbolo: "100 mil"
+resumo:
+  - "Um estudo com quase 100 mil candidaturas internas analisou gestores que liberam seus talentos para outras áreas."
+  - "Eles recebem mais candidatos quando abrem uma vaga, porque ganham boa reputação."
+  - "Em empresa pequena, o talento bloqueado costuma ir embora, porque não há outra área para onde ir."
 ---
 Todo gestor tem aquela pessoa. Não perde prazo, resolve o problema antes de ele virar crise, ajuda os colegas, segura o cliente difícil. E quando surge uma vaga melhor em outra área da empresa, a tentação é dizer que "ainda não é a hora", que ela "precisa amadurecer mais um pouco". Os pesquisadores JR Keller, da Cornell University, e Kathryn Dlugos chamam isso de acumular talento, e mostram que o hábito sai caro para todo mundo, inclusive para o próprio gestor.
 

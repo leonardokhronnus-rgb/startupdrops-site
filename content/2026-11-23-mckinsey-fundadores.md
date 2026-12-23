@@ -13,6 +13,10 @@ empresas: [McKinsey, Amazon, Salesforce, Google, Spotify, Tesla, Nvidia]
 na_pratica: "Pegue as últimas 20 decisões que você tomou na semana e marque quais o seu time poderia ter tomado sozinho. Se passar de dez, escolha três tipos de decisão para delegar de vez, com um limite claro de valor ou de risco. E faça o teste das férias: veja quantos dias a empresa funciona sem precisar de você. Esse número é um bom termômetro de quanto ela vale sem o fundador."
 imagem: /static/img/drops/2026-11-23-mckinsey-fundadores.jpg
 credito_imagem: "Foto: Reprodução"
+resumo:
+  - "A McKinsey analisou mais de 2.700 empresas lideradas por fundadores, e só cerca de 10% chegaram a US$ 10 bilhões."
+  - "Na maioria dos casos, o que trava é gente e organização, e não o produto."
+  - "Um teste simples: das suas últimas 20 decisões, quantas o time poderia ter tomado?"
 ---
 Empresas lideradas por fundadores têm fama de crescer mais rápido e de entregar mais retorno ao acionista. Mas um estudo da McKinsey publicado neste ano mostra o outro lado: a maioria delas para no meio do caminho.
 

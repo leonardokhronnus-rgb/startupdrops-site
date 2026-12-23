@@ -12,6 +12,10 @@ autor: Leonardo Brasil
 data: 2026-12-02 14:00
 setor: Valuation
 simbolo: "ARR"
+resumo:
+  - "ARR é a receita recorrente anualizada, a métrica mais usada para dar preço a startups de IA."
+  - "Damodaran alerta que ela não tem padrão: a da OpenAI foi de US$ 70 bilhões para US$ 50 bilhões só com a troca de critério."
+  - "O fundador deve escrever como calcula o ARR antes de mostrar o número ao investidor."
 ---
 No fim dos anos 1990, as empresas pontocom eram precificadas pelos "eyeballs", o tempo que os visitantes passavam nos sites. Na década das redes sociais, a métrica virou número de usuários. Na era da inteligência artificial, é o ARR, a receita recorrente anualizada. Essa é a comparação que Aswath Damodaran, professor da Universidade de Nova York, fez em outubro, às vésperas do IPO da Anthropic.
 

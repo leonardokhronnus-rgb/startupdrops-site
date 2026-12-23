@@ -15,6 +15,10 @@ empresas: [Fin, Intercom, Anthropic]
 na_pratica: "Para levar IA a um time que não é técnico, uma aula de duas horas com mais prática do que teoria resolve o começo. Libere o uso sem cota no início, crie um canal para dúvidas e marque plantões depois. Meça quem constrói, não quem faz login. E comece por uma tarefa repetitiva que alguém do time odeia, como o relatório de toda segunda."
 imagem: /static/img/drops/2026-12-18-fin-claude-code.jpg
 credito_imagem: "Imagem: StartupDrops (gerada por IA)"
+resumo:
+  - "A Fin liberou o Claude Code sem cota para áreas não técnicas."
+  - "Em seis meses, o time de sucesso do cliente publicou milhares de ferramentas próprias."
+  - "O começo foi uma aula de duas horas, com pré-requisitos simples."
 ---
 No começo de 2026, o time de engenharia de dados da Fin, empresa de atendimento ao cliente com IA, entregou a toda a empresa uma versão simplificada do Claude Code, ferramenta da Anthropic usada para programar. Sem cota de uso e sem ordem de cima. Seis meses depois, segundo Dee Kapila, diretora sênior de sucesso do cliente da Fin, o time dela publicou milhares de ferramentas próprias. Ela contou como foi no Growth Unhinged, newsletter de Kyle Poyar, em agosto.
 

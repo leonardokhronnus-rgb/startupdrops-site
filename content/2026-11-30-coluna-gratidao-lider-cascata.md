@@ -9,6 +9,10 @@ autor: Leonardo Brasil
 data: 2026-11-30 11:10
 setor: Gestão de pessoas
 simbolo: "3 níveis"
+resumo:
+  - "Três estudos mostram que a gratidão do líder passa para o gerente e, dele, para a equipe."
+  - "O efeito melhora até a relação entre colegas que nunca falaram com o chefe."
+  - "Para funcionar, o agradecimento precisa ser rápido, específico e sincero."
 ---
 Gestão de pessoas costuma ser tratada como assunto "soft", aquele que a gente deixa para depois do comercial e do financeiro. Uma pesquisa que a Harvard Business Review destacou em 24 de novembro mostra que um dos comportamentos mais baratos de um líder tem um efeito que se espalha pela empresa inteira: agradecer.
 

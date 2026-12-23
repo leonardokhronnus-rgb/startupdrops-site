@@ -12,6 +12,10 @@ autor: Leonardo Brasil
 data: 2026-12-03 09:45
 setor: M&A
 simbolo: "peg"
+resumo:
+  - "O ajuste de capital de giro pode reduzir o valor da venda entre a assinatura e o pagamento."
+  - "Se a meta é R$ 4 milhões e a empresa fecha com R$ 3 milhões, o preço cai R$ 1 milhão."
+  - "Defina a meta pela média de 12 meses e escreva no contrato quais contas entram."
 ---
 O vendedor negocia meses pelo valor da empresa, assina a proposta de R$ 30 milhões e conta para a família. No fechamento, recebe R$ 28,7 milhões. Ninguém mentiu. A diferença está em uma cláusula que muita gente lê por cima: o ajuste de capital de giro.
 

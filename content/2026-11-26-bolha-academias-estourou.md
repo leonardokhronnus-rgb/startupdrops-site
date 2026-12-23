@@ -10,6 +10,10 @@ autor: Leonardo Brasil
 data: 2026-11-26 06:00
 setor: Franquias/Capital Intensivo
 simbolo: "22mil→62mil"
+resumo:
+  - "O número de academias no Brasil foi de cerca de 22 mil em 2015 para mais de 62 mil em 2025, sem alta igual de alunos."
+  - "Muitas unidades novas tiram alunos das que já existem, em vez de criar demanda."
+  - "Depender de aplicativos agregadores também pesa, porque um deles pertence à maior rede do país."
 ---
 O mercado de academias no Brasil está passando por uma correção forte, e os dois motivos por trás dela são os mesmos que eu vejo se repetir, com roupagem diferente, em praticamente todo negócio físico que avalio: autocanibalização por excesso de oferta e dependência de um canal que também é seu concorrente.
 

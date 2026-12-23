@@ -12,6 +12,10 @@ autor: Leonardo Brasil
 data: 2026-12-03 08:15
 setor: Valuation
 simbolo: "4x a 10x"
+resumo:
+  - "O múltiplo de EBITDA mede o risco de o lucro continuar existindo, e não só o setor."
+  - "Com o mesmo EBITDA de R$ 5 milhões, uma empresa pode valer R$ 20 milhões, e outra, até R$ 50 milhões."
+  - "Receita recorrente, clientes diversificados e independência do dono elevam o múltiplo."
 ---
 Toda conversa sobre venda de empresa chega ao mesmo ponto: "quantas vezes o EBITDA paga o mercado no meu setor?". A pergunta é razoável, mas a resposta costuma enganar. Setor ajuda a definir uma faixa. O que coloca a sua empresa no topo ou no fundo dessa faixa é outra coisa: a qualidade do lucro.
 

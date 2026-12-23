@@ -9,6 +9,10 @@ autor: Leonardo Brasil
 data: 2026-11-26 06:00
 setor: M&A
 simbolo: Peça?
+resumo:
+  - "Meta e OpenAI compraram duas startups pequenas na mesma semana, de olho na tecnologia que faltava a elas."
+  - "Receita e base de clientes pesaram menos do que resolver um problema específico do comprador."
+  - "Para a empresa pequena, vale mais ser a única solução para um problema do que mais uma boa opção."
 ---
 No dia 4 de novembro, Meta e OpenAI compraram, cada uma, uma startup de ferramentas para agentes de codificação. A Meta levou a Conductor, que tinha pouco mais de 100 mil usuários. A OpenAI levou a Pierre Computer, uma empresa tão pequena que boa parte da imprensa nem sabia o que ela fazia até o anúncio sair. Nenhuma das duas revelou o valor do negócio.
 

@@ -11,6 +11,10 @@ autor: Leonardo Brasil
 data: 2026-11-27 06:00
 setor: Fintech / Cripto
 simbolo: 85%
+resumo:
+  - "A Tether investiu US$ 14,5 milhões na argentina Lemon para virar o saldo em dólar do aplicativo."
+  - "O uso é de conta do dia a dia: 85% do volume já é em moeda local."
+  - "No Brasil, o produto ainda é vendido como cripto, o que limita o público."
 ---
 A Tether acabou de investir US$ 14,5 milhões na Lemon, fintech argentina, e o detalhe mais importante do negócio não é o valor do cheque. É o que muda dentro do aplicativo: o saldo em dólar dos usuários, que antes era em USDC (stablecoin da Circle), passa a ser em USDT, a stablecoin da própria Tether. E 85% do volume que passa pelo app já é em moeda local — não é gente comprando cripto pra especular, é gente usando o app como conta.
 

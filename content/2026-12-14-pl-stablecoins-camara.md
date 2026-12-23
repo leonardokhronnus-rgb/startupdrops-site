@@ -14,6 +14,10 @@ empresas: [Banco Central]
 na_pratica: "Se a sua empresa usa stablecoin para pagar fornecedor lá fora ou receber de clientes no exterior, acompanhe esse projeto: ele pode mudar quem pode emitir, como as reservas são guardadas e quais garantias você tem de resgate. Enquanto a lei não sai, valem as regras do Banco Central, como o teto de US$ 100 mil por operação com contraparte não autorizada no câmbio. Se você pensa em lançar uma stablecoin ou um produto em cima delas, esse é o momento de conversar com advogado, antes de o texto fechar."
 imagem: /static/img/drops/2026-12-14-pl-stablecoins-camara.jpg
 credito_imagem: "Imagem: Reprodução"
+resumo:
+  - "O novo texto do PL 4.308/2024 trata as stablecoins como categoria própria, separada dos outros ativos virtuais."
+  - "Ele cria regras para emissão, reserva e resgate, com supervisão do Banco Central."
+  - "O texto é uma minuta apresentada em 11 de dezembro e ainda precisa ser votado."
 ---
 A Câmara dos Deputados recebeu em 11 de dezembro uma minuta de substitutivo ao PL 4.308/2024, o projeto que regulamenta as stablecoins no Brasil. Stablecoins são criptomoedas que mantêm o valor atrelado a uma moeda, como o dólar ou o real, e hoje são usadas principalmente para pagamentos e transferências internacionais.
 

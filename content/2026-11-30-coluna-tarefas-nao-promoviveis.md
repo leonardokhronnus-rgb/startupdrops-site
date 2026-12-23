@@ -9,6 +9,10 @@ autor: Leonardo Brasil
 data: 2026-11-30 11:30
 setor: Gestão de pessoas
 simbolo: "200 h/ano"
+resumo:
+  - "Tarefas não promovíveis são as que a empresa precisa, mas que não contam para a carreira de quem faz."
+  - "As mulheres recebem mais pedidos desse tipo e têm cerca de 50% mais chance de aceitar."
+  - "Em vez de pedir voluntários, o gestor deve fazer rodízio ou sorteio."
 ---
 Toda empresa tem um tipo de trabalho que precisa ser feito, mas que não leva ninguém a lugar nenhum: anotar a ata da reunião, organizar a confraternização, refazer a planilha do colega, atender o cliente pequeno e impossível de agradar, apagar o conflito entre duas pessoas do time. A economista Linda Babcock, de Carnegie Mellon, e as coautoras Brenda Peyser, Lise Vesterlund e Laurie Weingart chamam isso de tarefas não promovíveis. O tema virou artigo na Harvard Business Review e livro, "The No Club". Não é pesquisa nova, mas continua sendo um dos diagnósticos mais úteis sobre como o trabalho é distribuído dentro de uma empresa.
 

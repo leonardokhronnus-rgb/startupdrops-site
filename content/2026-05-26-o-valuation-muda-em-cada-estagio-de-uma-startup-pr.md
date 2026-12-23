@@ -1,15 +1,19 @@
 ---
-titulo: O valuation muda em cada estágio de uma startup (pre-seed, seed, série A, série B)
+titulo: "O valuation muda em cada estágio de uma startup (pre-seed, seed, série A, série B)"
 titulo_seo: "Valuation de startup por estágio: pré-seed, seed, série A e B"
-linha_fina: Valuation não é um número fixo, ele é uma fotografia do momento. E cada momento de uma startup tem uma lógica diferente de precificação.
-editoria: artigos
-formato: coluna
-autor: Leonardo Brasil
+linha_fina: "Valuation não é um número fixo, ele é uma fotografia do momento. E cada momento de uma startup tem uma lógica diferente de precificação."
+editoria: "artigos"
+formato: "coluna"
+autor: "Leonardo Brasil"
 data: 2026-05-26 09:30
-imagem: /static/img/drops/2026-05-26-o-valuation-muda-em-cada-estagio-de-uma-startup-pr.jpg
-credito_imagem: Imagem: StartupDrops
-setor: 3 min de leitura
-simbolo: Seed→B
+imagem: "/static/img/drops/2026-05-26-o-valuation-muda-em-cada-estagio-de-uma-startup-pr.jpg"
+credito_imagem: "Imagem: StartupDrops"
+setor: "3 min de leitura"
+simbolo: "Seed→B"
+resumo:
+  - "No pré-seed, o valuation depende da história, do time e do tamanho do mercado, porque quase não há dados."
+  - "No seed, o investidor já analisa uso, cancelamento e qualidade da receita. Na série A, os números pesam mais que a narrativa."
+  - "O erro mais comum é captar com argumentos de um estágio em que a empresa ainda não está."
 ---
 Valuation não é um número fixo, ele é uma fotografia do momento. E cada momento de uma startup tem uma lógica diferente de precificação. O que justifica um valuation no pre-seed não justifica o mesmo número na Série A. O que convence um investidor anjo não convence um fundo de venture capital. Founders que não entendem essa lógica tentam captar investimento com argumentos errados, com expectativas de valuation que não fazem sentido para aquele estágio.
 

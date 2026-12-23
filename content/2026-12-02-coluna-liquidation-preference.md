@@ -10,6 +10,10 @@ autor: Leonardo Brasil
 data: 2026-12-02 12:00
 setor: Venture Capital
 simbolo: "1x"
+resumo:
+  - "Liquidation preference é o direito do investidor de receber antes dos demais sócios na venda da empresa."
+  - "Em uma venda de R$ 50 milhões, os outros sócios ficam com R$ 37,5 milhões ou R$ 30 milhões, conforme a cláusula."
+  - "O fundador deve pedir a versão 1x não participativa, padrão nas rodadas saudáveis."
 ---
 Quando um fundo investe na sua startup, ele quase nunca compra a mesma ação que você tem. Compra uma ação preferencial, com direitos que a sua não tem. O principal deles é a liquidation preference, ou preferência na liquidação: em uma venda da empresa, o investidor recebe antes dos demais, até um certo valor. A palavra "liquidação" engana. Ela não fala só de falência: vale para venda, fusão ou qualquer evento em que o dinheiro é distribuído aos sócios.
 

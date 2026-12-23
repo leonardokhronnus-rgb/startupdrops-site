@@ -15,6 +15,10 @@ empresas: []
 na_pratica: "Se a sua empresa tem time em escala, revise hoje as escalas, os acordos de banco de horas e o custo da hora extra, que subiu. Atualize os contratos no eSocial até janeiro. Refaça a conta da folha para 2027 considerando a próxima redução, para 40 horas em dezembro de 2027, e decida desde já onde automatizar ou reorganizar turnos. Se você é pequena empresa, acompanhe o PLC 201/2026, que pode criar regras de transição próprias."
 imagem: /static/img/drops/2026-12-16-jornada-42-horas-comeca.jpg
 credito_imagem: "Foto: Reprodução"
+resumo:
+  - "Desde 16 de dezembro, o limite é de 42 horas por semana, com duas folgas remuneradas e sem corte de salário."
+  - "A hora extra fica cerca de 4,8% mais cara, porque o divisor do cálculo cai de 220 para 210."
+  - "A segunda etapa reduz a jornada para 40 horas em 16 de dezembro de 2027."
 ---
 Começa a valer nesta quarta-feira (16) a primeira etapa do fim da escala 6x1. A jornada normal máxima cai de 44 para 42 horas semanais, e todo empregado passa a ter direito a dois dias de repouso semanal remunerado, sem redução de salário. A regra está na Emenda Constitucional 141/2026, promulgada em outubro. A segunda etapa vem em 16 de dezembro de 2027, quando o limite cai para 40 horas.
 

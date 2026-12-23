@@ -13,6 +13,10 @@ empresas: [Mercado Livre, Amazon, Shopee, AliExpress, Magazine Luiza, Anatel, Se
 na_pratica: "Se você vende em marketplace ou fabrica para quem vende, revise agora a homologação e a certificação dos seus produtos (Anatel já apreendeu R$ 136,6 milhões em itens sem homologação). Lojas com histórico de denúncia ou produto sujeito a controle sanitário vão passar por checagem mais rigorosa - não deixe o cadastro completo pra depois, porque suspensão de vendedor por reincidência já é penalidade prevista em lei."
 imagem: /static/img/drops/2026-11-30-marketplaces-lei-vendedores.jpg
 credito_imagem: "Foto: Reprodução"
+resumo:
+  - "A Lei 15.502 vale desde setembro e obriga marketplaces a verificar vendedores e retirar anúncios irregulares."
+  - "As plataformas também precisam fornecer dados de cadastro e de vendas às autoridades."
+  - "Quem vende em Mercado Livre, Shopee ou Amazon deve esperar mais exigência de documentos e origem do produto."
 ---
 Desde setembro, a Lei nº 15.502 obriga marketplaces a adotar mecanismos para verificar vendedores, receber denúncias, retirar ofertas irregulares do ar e suspender usuários infratores. A lei também manda as plataformas cooperarem com autoridades, fornecendo dados cadastrais e histórico de transações - com relatórios trimestrais previstos ao Conselho Nacional de Combate à Pirataria e aos Delitos contra a Propriedade Intelectual (CNCP), ainda pendentes de regulamentação.
 

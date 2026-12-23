@@ -1,17 +1,21 @@
 ---
 titulo: "O venture capital mudou drasticamente. O que o fundador faz agora?"
 titulo_seo: "Como captar venture capital fora da IA em 2026"
-linha_fina: Nunca houve tanto dinheiro em venture, e nunca foi tão difícil captar fora de IA. Um ensaio sobre as saídas para quem ficou no meio do caminho.
-imagem: /static/img/drops/2026-11-11-leitura-vc-mudou.jpg
-credito_imagem: Ilustração StartupDrops
-editoria: artigos
-formato: leitura
+linha_fina: "Nunca houve tanto dinheiro em venture, e nunca foi tão difícil captar fora de IA. Um ensaio sobre as saídas para quem ficou no meio do caminho."
+imagem: "/static/img/drops/2026-11-11-leitura-vc-mudou.jpg"
+credito_imagem: "Ilustração StartupDrops"
+editoria: "artigos"
+formato: "leitura"
 data: 2026-11-11 07:00
-setor: Captação
-simbolo: VC?
-fonte: GeekWire, artigo de Nikesh Parekh
-link_fonte: https://www.geekwire.com/2026/vc-is-changing-dramatically-whats-a-founder-to-do/
-na_pratica: No Brasil, isso vale em dobro. Antes de montar o deck, responda com honestidade se a sua empresa cabe no que o venture procura. Se não couber, isso não é fracasso: anjos, dívida e crescimento com o próprio caixa podem construir uma empresa melhor e uma venda mais valiosa lá na frente.
+setor: "Captação"
+simbolo: "VC?"
+fonte: "GeekWire, artigo de Nikesh Parekh"
+link_fonte: "https://www.geekwire.com/2026/vc-is-changing-dramatically-whats-a-founder-to-do/"
+na_pratica: "No Brasil, isso vale em dobro. Antes de montar o deck, responda com honestidade se a sua empresa cabe no que o venture procura. Se não couber, isso não é fracasso: anjos, dívida e crescimento com o próprio caixa podem construir uma empresa melhor e uma venda mais valiosa lá na frente."
+resumo:
+  - "Os fundos americanos investiram US$ 412,7 bilhões no primeiro semestre de 2026, mais que em todo o ano de 2025."
+  - "O dinheiro está concentrado em poucas empresas, e captar fora de IA ficou mais difícil."
+  - "Para o autor, muitos fundadores precisam de outro tipo de financiamento, e não de venture capital."
 ---
 Neste artigo de opinião no GeekWire, Nikesh Parekh, investidor de Seattle que está no venture capital desde 2000, compara o mercado de quando começou com o de hoje. Antes, o fundo assinava cheques pequenos, comprava uma fatia relevante e trabalhava lado a lado com o fundador. Hoje sobra dinheiro, mas ele está concentrado em poucas empresas, e a maioria dos fundadores nunca teve tanta dificuldade para captar.
 

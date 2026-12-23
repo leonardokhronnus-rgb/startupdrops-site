@@ -15,6 +15,10 @@ data: 2026-12-23 11:46
 posicao: lateral-1
 imagem: /static/img/drops/2026-12-23-mei-perdao-dividas.jpg
 credito_imagem: "Imagem: StartupDrops (gerada por IA)"
+resumo:
+  - "A partir de 1º de janeiro, a Receita cancela sozinha as dívidas do MEI com o INSS vencidas até 13 de outubro de 2026."
+  - "Não é preciso pedir nem pagar taxa, e a regra vale também para dívida parcelada."
+  - "Quem continuar como MEI precisa pagar em dia as guias de janeiro a junho de 2027 para não perder o perdão."
 ---
 Quem é microempreendedor individual e deve ao INSS vai começar 2027 com essa conta zerada. A partir de 1º de janeiro, a [Receita Federal](https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/novembro/perdao-das-dividas-do-mei-sera-automatico-nao-e-preciso-fazer-pedido) cancela sozinha as contribuições previdenciárias do MEI vencidas até 13 de outubro de 2026, com juros e multas. Cerca de 4 milhões de pessoas devem ser beneficiadas.
 

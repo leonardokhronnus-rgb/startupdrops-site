@@ -16,6 +16,10 @@ na_pratica: "Se você vai vender, decida antes da assinatura o que será divulga
 autor: Leonardo Brasil
 imagem: /static/img/drops/2026-12-10-valor-aquisicao-nao-divulgado.jpg
 credito_imagem: "Imagem: StartupDrops"
+resumo:
+  - "Em 17 de 29 compras de empresas registradas em seis semanas, o valor não foi divulgado."
+  - "A razão mais comum, e menos admitida, é o preço ter ficado abaixo do que os investidores colocaram."
+  - "Dá para estimar o valor a partir de múltiplos públicos de negócios parecidos."
 ---
 Nas últimas seis semanas, a base de deals do StartupDrops registrou 29 fusões e aquisições envolvendo empresas brasileiras. Em 17 delas, o valor não foi divulgado. A Thomson Reuters comprou a Qive, a VTEX comprou a Troquecommerce, a Constellation comprou a Penso, a Conta Azul comprou a PlayBPO: nenhuma informou o preço. Entre as startups, a regra é ainda mais forte. Dos 12 negócios com preço aberto, 9 tiveram como comprador ou alvo uma empresa listada em bolsa, obrigada a informar o mercado quando o negócio é relevante.
 

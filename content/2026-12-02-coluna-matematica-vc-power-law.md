@@ -10,6 +10,10 @@ autor: Leonardo Brasil
 data: 2026-12-02 12:15
 setor: Venture Capital
 simbolo: "1 empresa"
+resumo:
+  - "Em um fundo de venture capital, uma ou duas empresas costumam gerar quase todo o retorno."
+  - "Para devolver sozinha um fundo de R$ 200 milhões, com 10% de participação, a empresa precisa ser vendida por R$ 2 bilhões."
+  - "Por isso o fundo recusa negócios lucrativos que não podem chegar a esse tamanho."
 ---
 Todo fundador que já ouviu um "não" de um fundo com a explicação "o negócio é bom, mas não é para nós" ficou com a sensação de que era desculpa. Na maior parte das vezes, não é. É matemática.
 

@@ -1,15 +1,19 @@
 ---
-titulo: O CEO precisa aprender a alocar capital
+titulo: "O CEO precisa aprender a alocar capital"
 titulo_seo: "Alocação de capital: a habilidade que todo CEO precisa ter"
-linha_fina: Quando falamos da posição mais importante de uma empresa, sempre pensamos em tomada de decisões, naquela pessoa que manda.
-editoria: artigos
-formato: coluna
-autor: Leonardo Brasil
+linha_fina: "Quando falamos da posição mais importante de uma empresa, sempre pensamos em tomada de decisões, naquela pessoa que manda."
+editoria: "artigos"
+formato: "coluna"
+autor: "Leonardo Brasil"
 data: 2026-08-11 10:00
-imagem: /static/img/drops/2026-08-11-o-ceo-precisa-aprender-a-alocar-capital.jpg
-credito_imagem: Imagem: StartupDrops
-setor: 3 min de leitura
-simbolo: Capital
+imagem: "/static/img/drops/2026-08-11-o-ceo-precisa-aprender-a-alocar-capital.jpg"
+credito_imagem: "Imagem: StartupDrops"
+setor: "3 min de leitura"
+simbolo: "Capital"
+resumo:
+  - "Conforme a empresa cresce, decidir onde colocar o dinheiro vira uma das principais funções do CEO."
+  - "A pergunta não é se um projeto é bom, e sim se ele é o melhor uso do dinheiro entre todas as opções."
+  - "Deixar dinheiro parado por medo de decidir é tão ruim quanto investir sem critério."
 ---
 Quando falamos da posição mais importante de uma empresa, sempre pensamos em tomada de decisões, naquela pessoa que manda. Um ponto muito importante que as vezes pode passar despercebido é que o CEO precisa aprender a alocar capital. Quando uma empresa ainda é pequena, boa parte das decisões do CEO está ligada à operação.
 

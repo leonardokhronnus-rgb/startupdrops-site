@@ -1,15 +1,19 @@
 ---
-titulo: O papel do CFO em uma startup
+titulo: "O papel do CFO em uma startup"
 titulo_seo: "O que faz um CFO em uma startup"
-linha_fina: Em uma startup, o CFO não pode ser visto apenas como a pessoa que “cuida do financeiro”. Esse é um erro comum.
-editoria: artigos
-formato: coluna
-autor: Leonardo Brasil
+linha_fina: "Em uma startup, o CFO não pode ser visto apenas como a pessoa que “cuida do financeiro”. Esse é um erro comum."
+editoria: "artigos"
+formato: "coluna"
+autor: "Leonardo Brasil"
 data: 2026-07-14 10:00
-imagem: /static/img/drops/2026-07-14-o-papel-do-cfo-em-uma-startup.jpg
-credito_imagem: Imagem: StartupDrops
-setor: 3 min de leitura
-simbolo: CFO
+imagem: "/static/img/drops/2026-07-14-o-papel-do-cfo-em-uma-startup.jpg"
+credito_imagem: "Imagem: StartupDrops"
+setor: "3 min de leitura"
+simbolo: "CFO"
+resumo:
+  - "Em uma startup, o CFO transforma números em decisões, e não só controla contas."
+  - "O trabalho inclui cuidar do caixa, medir se o crescimento é eficiente e ajudar a escolher onde investir."
+  - "Ele também prepara a empresa para captar, porque números que não fecham aumentam o risco aos olhos do investidor."
 ---
 Em uma startup, o CFO não pode ser visto apenas como a pessoa que “cuida do financeiro”. Esse é um erro comum. Em empresas tradicionais, o financeiro costuma estar muito associado a controle, fechamento, orçamento, conciliação, contabilidade e prestação de contas. Tudo isso continua sendo importante, mas, em uma startup, o papel do CFO vai além disso.... ele precisa transformar números em decisões.
 

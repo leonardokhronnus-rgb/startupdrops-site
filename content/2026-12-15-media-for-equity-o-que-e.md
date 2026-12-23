@@ -15,6 +15,10 @@ na_pratica: "Antes de aceitar mídia em troca de participação, calcule quanto 
 autor: Leonardo Brasil
 imagem: /static/img/drops/2026-12-15-media-for-equity-o-que-e.jpg
 credito_imagem: "Foto: Divulgação"
+resumo:
+  - "Media for equity é o acordo em que um grupo de mídia paga com publicidade e recebe participação na startup."
+  - "No Brasil, os nomes mais conhecidos são Globo Ventures, RBS Ventures e 4Equity."
+  - "Funciona para quem vende ao consumidor final e já sabe medir o retorno da mídia."
 ---
 Media for equity é um acordo em que um grupo de mídia investe em uma empresa com espaço publicitário em vez de dinheiro. A startup recebe inserções em TV, rádio, portais ou mídia externa. Em troca, o grupo de mídia fica com uma participação na empresa. Em português, é mídia por participação.
 

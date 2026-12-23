@@ -14,6 +14,10 @@ empresas: [Banco Central]
 na_pratica: "Levante quanto a sua empresa recebe das 20h às 6h, no sábado, no domingo e em feriados, e quanto precisa pagar nesses mesmos horários. Se a conta passa de R$ 30 mil, deixe saldo reservado antes do período começar, porque esse dinheiro não entra no limite. E peça já ao banco um teto maior, já que a análise depende dele."
 imagem: /static/img/drops/2026-12-22-bc-dinheiro-noite.jpg
 credito_imagem: "Imagem: StartupDrops (gerada por IA)"
+resumo:
+  - "A partir de 1º de março de 2027, empresas só poderão usar até R$ 30 mil do que receberem à noite, em fins de semana e feriados."
+  - "Para pessoas físicas e empresários individuais, o limite é de R$ 7 mil."
+  - "O restante fica parado até o dia útil seguinte, o que afeta bares, delivery e eventos."
 ---
 O dinheiro que cair na conta da empresa à noite, no fim de semana ou em feriado não vai mais estar todo disponível na hora. A [Resolução BCB nº 639](https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20BCB&numero=639), publicada pelo Banco Central na sexta-feira (18), limita o uso desses valores a partir de 1º de março de 2027. A medida faz parte das normas de prevenção a fraudes nos pagamentos.
 

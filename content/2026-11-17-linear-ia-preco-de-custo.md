@@ -10,6 +10,10 @@ data: 2026-11-17 13:15
 setor: 4 min de leitura
 simbolo: 0%
 na_pratica: "Antes de lançar um recurso de IA, calcule quanto custa o cliente que mais usa, não o cliente médio. Se esse cliente der prejuízo dentro do plano atual, separe o uso pesado em créditos, mesmo que seja a preço de custo. Assim você mantém a assinatura simples e não deixa poucos clientes comerem a sua margem."
+resumo:
+  - "Desde agosto, a Linear cobra o uso pesado de IA pelo preço do fornecedor, sem margem."
+  - "A empresa ganha dinheiro com a assinatura e evita que poucos clientes pesados consumam o lucro."
+  - "O modelo só funciona quando a assinatura já é rentável por outros motivos."
 ---
 Durante quinze anos, o software por assinatura teve uma vantagem enorme: depois de pronto, atender mais um cliente custava quase nada. Com a inteligência artificial, isso acabou. Cada pergunta, cada tarefa e cada agente rodando gera um custo com o fornecedor do modelo, e esse custo cresce junto com o uso.
 

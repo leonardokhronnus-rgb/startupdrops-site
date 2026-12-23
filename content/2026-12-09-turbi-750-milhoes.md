@@ -14,6 +14,10 @@ empresas: [Turbi, ARC Capital, Itaú BBA, Solis, Capitânia, XP, Volkswagen, Nis
 na_pratica: "Se a sua startup depende de ativos físicos, como carros, máquinas ou equipamentos, o caso mostra a combinação que destrava escala: equity para a estrutura e dívida barata, como FIDC, para os ativos. Antes de buscar crédito, organize a geração de caixa operacional, porque é ela que reduz o custo da dívida. E use o dinheiro novo de equity para quitar dívida cara, que é exatamente o que a Turbi fez."
 imagem: /static/img/drops/2026-12-09-turbi-750-milhoes.jpg
 credito_imagem: "Foto: Divulgação/Turbi"
+resumo:
+  - "A Turbi captou R$ 750 milhões: R$ 450 milhões em dívida e R$ 300 milhões em participação."
+  - "O valuation foi de R$ 900 milhões depois da rodada."
+  - "O dinheiro compra carros e troca dívida cara por mais barata. A empresa diz que entra em 2027 com lucro."
 ---
 A Turbi, locadora de carros por aplicativo, concluiu a maior captação da sua história: R$ 750 milhões, somando dívida e capital, segundo informação exclusiva do Pipeline, do Valor Econômico. A empresa levantou R$ 450 milhões em novas cotas do seu FIDC, fundo de recebíveis que chega agora a R$ 1 bilhão, e aprovou com os acionistas um aporte de R$ 300 milhões em equity, a um valuation de R$ 900 milhões pós-rodada.
 

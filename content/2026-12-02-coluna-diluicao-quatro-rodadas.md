@@ -10,6 +10,10 @@ autor: Leonardo Brasil
 data: 2026-12-04 06:55
 setor: Venture Capital
 simbolo: "35%"
+resumo:
+  - "Em quatro rodadas típicas, dois fundadores saem de 100% e terminam com cerca de 35% da empresa."
+  - "A diluição se multiplica, porque cada rodada tira uma fatia do que sobrou da anterior."
+  - "Captar por marco, e não por calendário, ajuda a vender participação mais cara."
 ---
 Diluição é a palavra que mais assusta o fundador na primeira rodada e a que ele menos acompanha nas seguintes. Cada captação parece razoável isoladamente: vender 15% ou 20% para crescer. O problema é que a diluição é multiplicativa. Você não perde 20% do total de novo a cada rodada; perde 20% do que sobrou, e depois mais uma fatia do que sobrou disso.
 

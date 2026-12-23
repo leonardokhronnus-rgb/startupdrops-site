@@ -13,6 +13,10 @@ na_pratica: "Se você vai captar seed ou Série A em 2027, planeje para um merca
 autor: Leonardo Brasil
 imagem: /static/img/drops/2026-12-08-dinheiro-seed.jpg
 credito_imagem: "Imagem: StartupDrops"
+resumo:
+  - "O total investido em startups subiu na Ásia, na África e na Europa, puxado por poucas rodadas grandes."
+  - "O número de startups que conseguem o primeiro cheque caiu."
+  - "No Brasil, nem o total voltou: foram US$ 1,37 bilhão até setembro, 45% menos que em 2025, segundo a KPMG."
 ---
 Quem lê só as manchetes de venture capital em 2026 tem a impressão de que o mercado voltou. A Europa caminha para o melhor ano desde 2022. O Sudeste Asiático mais do que dobrou a captação. A África cresce pelo segundo ano seguido. Mas, quando se olha para quantas startups conseguem o primeiro cheque, a história é outra: o dinheiro voltou para quem já é grande, e a base do funil está secando.
 
