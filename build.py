@@ -637,22 +637,8 @@ def main():
         write("/relatorios/base-de-deals/", render("base_deals.html", active="relatorios", title="Base de Deals", base=base_deals))
         ir = lambda dest: f'<!doctype html><meta charset="utf-8"><meta name="robots" content="noindex"><link rel="canonical" href="{dest}"><meta http-equiv="refresh" content="0;url={dest}"><a href="{dest}">Relatórios</a>'
         write("/relatorios/radar-de-deals/", ir("/relatorios/"))
-        # Cada edição tem página própria em HTML (resumo, números, tabelas, metodologia, como citar);
-        # o PDF completo continua pedindo e-mail
-        import calendar as _cal
-        _MES = {"janeiro": 1, "fevereiro": 2, "março": 3, "abril": 4, "maio": 5, "junho": 6, "julho": 7, "agosto": 8,
-                "setembro": 9, "outubro": 10, "novembro": 11, "dezembro": 12}
         for e in edicoes:
-            _m, _a = e["slug"].rsplit("-", 1)
-            _mn = _MES.get(_m.replace("marco", "março"))
-            if _mn:
-                _ult = _cal.monthrange(int(_a), _mn)[1]
-                e["periodo_txt"] = f"1º a {_ult} de {_m.replace('marco', 'março')} de {_a}"
-                e["periodo_iso"] = f"{_a}-{_mn:02d}-01/{_a}-{_mn:02d}-{_ult:02d}"
-            e["publicado_br"] = f"{e['publicado'][8:10]}/{e['publicado'][5:7]}/{e['publicado'][:4]}"
-            write(e["href"], render("radar_edicao.html", active="relatorios", title=f"{e['serie_nome']} {e['mes']}",
-                                    seo_title=f"{e['serie_nome']} {e['mes']}: {e['titulo']}", e=e,
-                                    outras=[o for o in edicoes if o is not e]))
+            write(e["href"], ir(f"/relatorios/?abrir={e['slug']}"))
     inv_urls = perfis.gerar(INV, inv_data, drops, render, write)
     inv_urls += entidades.gerar(EMP, SETORES, INV, drops, render, write)
     # Fundos de gestoras deixaram de ter página de empresa: o endereço antigo leva ao perfil da gestora
