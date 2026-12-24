@@ -2,9 +2,11 @@
 {% block desc %}Rodadas de investimento por setor: fintech, inteligência artificial, saúde, software B2B e outros. Volume, mediana, investidores mais ativos e empresas de cada mercado.{% endblock %}
 {% block og %}<link rel="stylesheet" href="/static/perfis.css?v={{ pf_css_v }}"><link rel="stylesheet" href="/static/relatorios.css">{% endblock %}
 {% block intro %}
-<section class="intro compact"><div class="wrap"><div><div class="eyebrow">RELATÓRIOS</div><h1>Setores<em>.</em></h1></div><p class="intro-desc">Rodadas, investidores e empresas de cada mercado, a partir da base de deals do StartupDrops.</p></div></section>
+<section class="intro compact"><div class="wrap"><div><div class="eyebrow"><a href="/data/" style="color:inherit;text-decoration:none">STARTUPDROPS DATA</a></div><h1>Setores <em>e mapas.</em></h1></div><p class="intro-desc">Rodadas, investidores e empresas de cada mercado, a partir da base de deals do StartupDrops.</p></div></section>
 {% endblock %}
 {% block main %}
+<section class="pf-sec" style="margin-bottom:22px"><h2>Mapas de mercado</h2><p class="pf-p">As empresas brasileiras da base, organizadas por segmento.</p><div class="pf-tags"><a href="/data/mapas/fintechs-brasileiras/">Fintechs brasileiras</a><a href="/data/mapas/ia-brasileira/">Startups brasileiras de IA</a></div></section>
+<h2 style="font:700 22px var(--display);margin:0 0 14px">Setores</h2>
 <div class="st-grid">{% for s in setores %}<a class="st-card" href="{{ s.href }}"><span class="st-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">{{ s.icone | safe }}</svg></span><b>{{ s.nome }}</b><small>{{ s.n }} operações · {{ s.total }}</small>{% if s.top_inv %}<em>{{ s.top_inv[:2] | map(attribute="nome") | join(", ") }}</em>{% endif %}</a>{% endfor %}</div>
 <div class="pf-cta"><div><b>Procurando uma empresa ou um fundo?</b><p>Veja a página de cada empresa e o ranking de investidores.</p></div><a href="/empresas/">VER EMPRESAS</a></div>
 {% endblock %}

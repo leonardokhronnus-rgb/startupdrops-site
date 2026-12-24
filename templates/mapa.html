@@ -1,39 +1,87 @@
 {% extends "base.html" %}
 {% block desc %}{{ desc }}{% endblock %}
-{% block og %}<link rel="stylesheet" href="/static/perfis.css?v={{ pf_css_v }}"><link rel="stylesheet" href="/static/relatorios.css?v={{ rl_css_v }}">
-{% include "_data_css.html" %}
+{% block og %}<link rel="stylesheet" href="/static/perfis.css?v={{ pf_css_v }}">
 <style>
-.mp-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:14px;margin:0 0 20px}
-.mp-seg{background:#fff;border:1px solid var(--border);border-radius:16px;padding:16px 16px 14px;break-inside:avoid}
-.mp-seg.w{grid-column:1/-1}
-.mp-seg h2{font:700 17px/1.2 var(--display);margin:0;display:flex;align-items:baseline;gap:8px;flex-wrap:wrap}
-.mp-seg h2 small{font:600 12px/1 var(--sans,inherit);color:var(--muted,#5a6478);letter-spacing:.02em}
-.mp-seg h2 i{flex:none;width:8px;height:8px;border-radius:2px;background:var(--lime,#B9FC01);outline:1px solid var(--navy);align-self:center}
-.mp-tiles{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px}
-.mp-t{display:flex;align-items:center;gap:8px;border:1px solid var(--border);border-radius:10px;padding:6px 10px 6px 6px;text-decoration:none;color:var(--navy);background:#fafbfd;min-height:44px}
-.mp-t:hover{border-color:var(--blue);background:#fff}
-.mp-t .av{width:30px;height:30px;border-radius:7px;flex:none}
-.mp-t b{font-size:13.5px;font-weight:700;line-height:1.15;display:block}
-.mp-t small{font-size:11px;color:var(--muted,#5a6478);display:block;margin-top:1px}
-.mp-out{display:flex;flex-wrap:wrap;gap:6px}
-.mp-out a{font-size:13px;font-weight:600;text-decoration:none;color:var(--navy);border:1px solid var(--border);border-radius:999px;padding:5px 11px;background:#fff}
-.mp-out a:hover{border-color:var(--blue)}
-@media(max-width:900px){.mp-grid{grid-template-columns:1fr}}
+.mp-ey{font:700 11px/1 var(--font);letter-spacing:.14em;color:var(--blue);text-transform:uppercase;margin:6px 0 8px}.mp-ey a{color:inherit;text-decoration:none}
+.mp-h1{font:800 clamp(24px,3.2vw,32px)/1.1 var(--display);letter-spacing:-.02em;color:var(--navy);margin:0 0 14px}
+.mp-strip{display:grid;grid-template-columns:repeat(4,1fr);margin:0 0 16px}
+.mp-strip div{padding:2px 22px;border-left:1px solid var(--border)}.mp-strip div:first-child{padding-left:0;border-left:0}
+.mp-strip b{display:block;font:800 26px/1.1 var(--display);letter-spacing:-.02em;color:var(--navy)}.mp-strip span{font-size:12.5px;color:#5a6785}
+.mp-bar{display:flex;align-items:center;gap:12px;margin:0 0 12px;flex-wrap:wrap}
+.mp-tog{display:inline-flex;border:1px solid #cfd6e4;border-radius:9px;overflow:hidden;background:#fff}
+.mp-tog button{font:700 13.5px var(--font);padding:9px 17px;border:0;background:none;color:#5a6785;cursor:pointer}.mp-tog button[aria-pressed="true"]{background:var(--navy);color:#fff}
+.mp-bus{flex:1;min-width:160px;max-width:300px;border:1px solid #cfd6e4;border-radius:9px;padding:9px 12px;font:500 14px var(--font);background:#fff;color:var(--navy)}
+.mp-cnt{font-size:12.5px;color:#5a6785;margin-left:auto}
+.mp-map{background:#fff;border:1px solid var(--border);border-radius:14px;display:grid;grid-template-columns:repeat(12,1fr);overflow:hidden}
+.mp-sg{grid-column:span 12;padding:18px 22px 16px;border-top:1px solid #edf0f7;border-left:1px solid #edf0f7;margin:-1px 0 0 -1px;min-width:0}
+.mp-sg.s6{grid-column:span 6}.mp-sg.s4{grid-column:span 4}
+.mp-sg h2{font:800 11.5px/1 var(--font);letter-spacing:.1em;text-transform:uppercase;margin:0 0 12px;display:flex;align-items:center;gap:8px;color:var(--navy)}
+.mp-sg h2 i{font-style:normal;font-weight:700;letter-spacing:0;background:var(--lime,#B9FC01);border-radius:20px;padding:3px 7px;font-size:11px}
+.mp-cos{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:4px 14px}.s6 .mp-cos{grid-template-columns:repeat(3,minmax(0,1fr))}.s4 .mp-cos{grid-template-columns:repeat(2,minmax(0,1fr))}
+.mp-co{display:flex;align-items:center;gap:9px;text-decoration:none;color:var(--navy);font-weight:600;font-size:14px;min-width:0;padding:4px 6px;margin:0 -6px;border-radius:8px}
+.mp-co:hover,.mp-co:focus-visible,.mp-co.on{background:#eef2fb;outline:0}.mp-co span:last-child{white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.mp-lg{flex:none;width:26px;height:26px;border-radius:7px;display:grid;place-items:center}.mp-lg img{width:26px;height:26px;border-radius:7px;object-fit:contain;background:#fff;border:1px solid var(--border)}
+.mp-lg.no:before{content:"";width:6px;height:6px;border-radius:50%;background:#c5ccdb}
+.mp-minis{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:14px 28px}.mp-minis .mp-cos{grid-template-columns:1fr}
+.mp-out{background:#fafbfd}.mp-out .mp-cos{grid-template-columns:repeat(auto-fill,minmax(150px,1fr))}
+.mp-co[hidden]{display:none}.mp-vazio{padding:26px 22px;color:#5a6785;grid-column:span 12}
+.mp-tab{background:#fff;border:1px solid var(--border);border-radius:14px;overflow:auto}
+.mp-tab table{width:100%;border-collapse:collapse;font-size:13.5px;min-width:860px}
+.mp-tab th{text-align:left;font:800 11px var(--font);letter-spacing:.08em;text-transform:uppercase;color:#5a6785;padding:0;border-bottom:1px solid var(--border);white-space:nowrap}
+.mp-tab th button{font:inherit;letter-spacing:inherit;text-transform:inherit;color:inherit;background:none;border:0;padding:12px 14px;cursor:pointer;width:100%;text-align:inherit}.mp-tab th button:hover{color:var(--navy)}
+.mp-tab th[aria-sort="ascending"] button:after{content:" ↑"}.mp-tab th[aria-sort="descending"] button:after{content:" ↓"}
+.mp-tab td{padding:9px 14px;border-bottom:1px solid #edf0f7;vertical-align:middle;color:var(--navy)}.mp-tab tr:last-child td{border-bottom:0}
+.mp-tab td.e a{display:flex;align-items:center;gap:9px;font-weight:700;color:var(--navy);text-decoration:none}.mp-tab td.e a:hover{color:var(--blue)}
+.mp-tab .n{text-align:right;font-variant-numeric:tabular-nums;font-weight:700}.mp-tab td.iv{color:#3d4963;max-width:300px}.mp-tab td.go a{color:var(--blue);font-weight:700;white-space:nowrap;text-decoration:none}
+.mp-card{position:absolute;z-index:40;width:290px;background:#fff;border-radius:12px;box-shadow:0 14px 40px rgba(11,21,48,.22),0 0 0 1px #dce2ee;padding:16px}
+.mp-card[hidden]{display:none}.mp-card .t{display:flex;gap:10px;align-items:center;margin-bottom:10px}.mp-card .t .mp-lg,.mp-card .t .mp-lg img{width:38px;height:38px}
+.mp-card b.nm{font:800 17px var(--display);display:block;color:var(--navy)}.mp-card small{color:#5a6785;font-size:12.5px}
+.mp-card dl{display:grid;grid-template-columns:auto 1fr;gap:5px 12px;margin:0 0 12px;font-size:13px}.mp-card dt{color:#5a6785}.mp-card dd{margin:0;font-weight:600;text-align:right;color:var(--navy)}
+.mp-card a.go{font-weight:700;color:var(--blue);font-size:13.5px;text-decoration:none}.mp-card .x{display:none}
+.mp-nota{font-size:12.5px;color:#5a6785;margin:12px 2px 30px;line-height:1.6}.mp-nota a{color:inherit}
+@media(max-width:900px){.mp-sg.s6,.mp-sg.s4{grid-column:span 12}.s6 .mp-cos,.s4 .mp-cos{grid-template-columns:repeat(auto-fill,minmax(150px,1fr))}}
+@media(max-width:640px){.mp-strip{grid-template-columns:1fr 1fr;gap:12px 0}.mp-strip div:nth-child(3){padding-left:0;border-left:0}.mp-strip b{font-size:21px}.mp-sg{padding:15px 16px 13px}
+.mp-cos,.s6 .mp-cos,.s4 .mp-cos,.mp-out .mp-cos{grid-template-columns:1fr 1fr}.mp-minis{grid-template-columns:1fr 1fr;gap:16px 18px}.mp-cnt{display:none}.mp-bus{max-width:none}
+.mp-card{position:fixed;left:0;right:0;bottom:0;top:auto!important;width:auto;border-radius:16px 16px 0 0;padding:20px 18px 26px;box-shadow:0 -10px 40px rgba(11,21,48,.3)}.mp-card .x{display:block;position:absolute;right:12px;top:10px;border:0;background:none;font-size:22px;color:#5a6785;padding:6px 10px;cursor:pointer}}
 </style>{% endblock %}
-{% block intro %}<section class="intro compact"><div class="wrap"><div><div class="eyebrow"><a href="/data/" style="color:inherit;text-decoration:none">STARTUPDROPS DATA</a> · <a href="/data/mapas/" style="color:inherit;text-decoration:none">MAPAS</a></div><h1>{{ m.h1a }} <em>{{ m.h1b }}</em></h1></div><p class="intro-desc">As {{ m.nome }} que captaram ou foram negociadas, organizadas por segmento.</p></div></section>{% endblock %}
+{% macro logo(i) %}{% if i.logo %}<span class="mp-lg"><img src="{{ i.logo }}" alt="" width="26" height="26" loading="lazy" onerror="this.parentNode.className='mp-lg no';this.remove()"></span>{% else %}<span class="mp-lg no"></span>{% endif %}{% endmacro %}
+{% macro co(i) %}<a class="mp-co" href="{{ i.href }}" data-n="{{ i.nome }}" data-s="{{ i.sub or 'Sem segmento definido' }}" data-l="{{ i.local }}" data-c="{{ i.cap_fmt }}" data-o="{{ i.n }}" data-u="{{ i.ult }}"{% if i.logo %} data-g="{{ i.logo }}"{% endif %}>{{ logo(i) }}<span>{{ i.nome }}</span></a>{% endmacro %}
+{% block intro %}{% endblock %}
 {% block main %}
-<nav class="dt-nav" aria-label="Mapas de mercado"><a href="/data/">Visão geral</a><a href="/data/mapas/">Todos os mapas</a>{% for x in mapas %}<a href="/data/mapas/{{ x.slug }}/"{% if x.slug == m.slug %} class="on" aria-current="page"{% endif %}>{{ x.rotulo }}</a>{% endfor %}<a href="/data/rankings/">Rankings</a></nav>
-<div class="dt-kpis">
- <div class="pf-stat lime"><b>{{ m.n }}</b><span>Empresas no mapa</span></div>
- <div class="pf-stat"><b>{{ m.n_seg }}</b><span>Segmentos</span></div>
- <div class="pf-stat"><b>{{ m.total }}</b><span>Captado em rodadas e dívida</span></div>
- <div class="pf-stat"><b>{{ m.n_inv }}</b><span>Investidores identificados</span></div>
+<p class="mp-ey"><a href="/data/">StartupDrops Data</a> · <a href="/setores/">Setores e mapas</a></p>
+<h1 class="mp-h1">{{ m.h1 }}</h1>
+{% set sn_atual = m.grupo %}{% set sn_aba = "mapa" %}{% set sn_setor_href = m.setor_href %}{% set sn_mapa_href = m.href %}{% include "_setor_nav.html" %}
+<div class="mp-strip"><div><b>{{ m.n }}</b><span>empresas no mapa</span></div><div><b>{{ m.n_seg }}</b><span>segmentos</span></div><div><b>{{ m.total }}</b><span>captados em rodadas e dívida</span></div><div><b>{{ m.n_inv }}</b><span>investidores identificados</span></div></div>
+<div class="mp-bar"><div class="mp-tog" role="group" aria-label="Visualização"><button type="button" id="mpVm" aria-pressed="true">Mapa</button><button type="button" id="mpVt" aria-pressed="false">Tabela</button></div>
+<input class="mp-bus" id="mpBus" type="search" placeholder="Buscar empresa" aria-label="Buscar empresa"><span class="mp-cnt" id="mpCnt" aria-live="polite"></span></div>
+<div class="mp-map" id="mpMap">
+{% for g in blocos %}<section class="mp-sg{% if g.span == 6 %} s6{% elif g.span == 4 %} s4{% endif %}"><h2>{{ g.nome }}<i>{{ g.itens | length }}</i></h2><div class="mp-cos">{% for i in g.itens %}{{ co(i) }}{% endfor %}</div></section>
+{% endfor %}{% if minis %}<section class="mp-sg"><div class="mp-minis">{% for g in minis %}<div><h2>{{ g.nome }}<i>{{ g.itens | length }}</i></h2><div class="mp-cos">{% for i in g.itens %}{{ co(i) }}{% endfor %}</div></div>{% endfor %}</div></section>
+{% endif %}{% if outras %}<section class="mp-sg mp-out"><h2>Sem segmento definido<i>{{ outras | length }}</i></h2><div class="mp-cos">{% for i in outras %}{{ co(i) }}{% endfor %}</div></section>{% endif %}
+<p class="mp-vazio" id="mpVazio" hidden>Nenhuma empresa encontrada com esse nome.</p>
 </div>
-<div class="mp-grid">
-{% for g in grupos %}<section class="mp-seg{% if g.itens | length > 9 %} w{% endif %}"><h2><i></i>{{ g.nome }} <small>{{ g.itens | length }} {{ "empresa" if g.itens | length == 1 else "empresas" }}{% if g.total %} · {{ g.total }}{% endif %}</small></h2>
-<div class="mp-tiles">{% for i in g.itens %}<a class="mp-t" href="{{ i.href }}"><span class="av"><i>{{ i.ini }}</i>{% if i.logo %}<img src="{{ i.logo }}" alt="" width="128" height="128" loading="lazy" onerror="this.remove()">{% endif %}</span><span><b>{{ i.nome }}</b>{% if i.cap_fmt %}<small>{{ i.cap_fmt }}</small>{% endif %}</span></a>{% endfor %}</div></section>
-{% endfor %}</div>
-{% if outras %}<section class="pf-sec"><h2>Outras {{ m.nome }} na base</h2><p class="pf-p">Empresas que ainda não classificamos em um segmento.</p><div class="mp-out">{% for i in outras %}<a href="{{ i.href }}">{{ i.nome }}</a>{% endfor %}</div></section>{% endif %}
-<p class="dt-nota">O mapa reúne as {{ m.nome }} com rodada, dívida ou aquisição registrada na base do StartupDrops desde 2025. Não é a lista de todas as empresas do setor. O valor abaixo de cada nome é a soma das captações registradas, convertida para dólar. A classificação por segmento é editorial. Atualizado em {{ atualizado }}. <a href="/metodologia/#valores">Como calculamos</a> · Faltou uma empresa ou a sua está no segmento errado? <a href="/contato/">Fale com a redação</a>.</p>
-<div class="pf-cta"><div><b>Quer ver as operações?</b><p>A base de deals reúne rodadas e M&As no Brasil e no mundo.</p></div><a href="/relatorios/base-de-deals/">VER A BASE DE DEALS</a></div>
+<div class="mp-tab" id="mpTab" hidden><table><thead><tr><th aria-sort="none"><button type="button" data-k="0">Empresa</button></th><th aria-sort="none"><button type="button" data-k="1">Segmento</button></th><th class="n" aria-sort="descending"><button type="button" data-k="2" data-num>Captado</button></th><th class="n" aria-sort="none"><button type="button" data-k="3" data-num>Operações</button></th><th>&nbsp;&nbsp;&nbsp;&nbsp;Investidores</th><th aria-sort="none"><button type="button" data-k="5" data-num>Última operação</button></th><th></th></tr></thead>
+<tbody>{% for i in tabela %}<tr data-n="{{ i.nome | lower }}"><td class="e" data-v="{{ i.nome | lower }}"><a href="{{ i.href }}">{{ logo(i) }}{{ i.nome }}</a></td><td data-v="{{ i.sub or 'zz' }}">{{ i.sub or "—" }}</td><td class="n" data-v="{{ i.cap }}">{{ i.cap_fmt or "—" }}</td><td class="n" data-v="{{ i.n }}">{{ i.n }}</td><td class="iv">{{ i.inv_fmt or "—" }}</td><td data-v="{{ i.ult_data | replace('-', '') }}">{{ i.ult }}</td><td class="go"><a href="{{ i.href }}" aria-label="Perfil de {{ i.nome }}">Ver perfil →</a></td></tr>
+{% endfor %}</tbody></table></div>
+<div class="mp-card" id="mpCard" hidden role="dialog" aria-label="Ficha da empresa"><button type="button" class="x" aria-label="Fechar">×</button><div class="t"><span class="mp-lg no" id="mpCl"></span><div><b class="nm" id="mpCn"></b><small id="mpCs"></small></div></div><dl><dt>Captado</dt><dd id="mpCc"></dd><dt>Operações</dt><dd id="mpCo"></dd><dt>Última</dt><dd id="mpCu"></dd></dl><a class="go" id="mpCa" href="#">Ver perfil completo →</a></div>
+<p class="mp-nota">O mapa reúne as {{ m.nome }} com rodada, dívida ou aquisição registrada na base do StartupDrops desde 2025. Não é a lista de todas as empresas do setor. O valor captado soma as captações registradas, convertidas para dólar. A classificação por segmento é editorial. Atualizado em {{ atualizado }}. <a href="/metodologia/#valores">Como calculamos</a> · Faltou uma empresa ou a sua está no segmento errado? <a href="/contato/">Fale com a redação</a>.</p>
 {% endblock %}
+{% block scripts %}<script>(function(){var $=function(i){return document.getElementById(i)},map=$('mpMap'),tab=$('mpTab'),card=$('mpCard'),cos=[].slice.call(map.querySelectorAll('.mp-co')),rows=[].slice.call(tab.querySelectorAll('tbody tr')),tb=tab.querySelector('tbody'),atual=null,tm;
+function nrm(s){return s.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,'')}
+function ver(t){$('mpVm').setAttribute('aria-pressed',!t);$('mpVt').setAttribute('aria-pressed',!!t);map.hidden=!!t;tab.hidden=!t;fecha();try{history.replaceState(null,'',t?'#tabela':location.pathname)}catch(e){}}
+$('mpVm').onclick=function(){ver(0)};$('mpVt').onclick=function(){ver(1)};if(location.hash==='#tabela')ver(1);
+$('mpBus').addEventListener('input',function(){var q=nrm(this.value.trim()),n=0;cos.forEach(function(a){var ok=!q||nrm(a.dataset.n).indexOf(q)>-1;a.hidden=!ok;if(ok)n++});
+[].forEach.call(map.querySelectorAll('.mp-sg,.mp-minis>div'),function(s){if(s.querySelector('.mp-minis'))return;s.style.display=s.querySelector('.mp-co:not([hidden])')?'':'none'});
+[].forEach.call(map.querySelectorAll('.mp-sg'),function(s){if(s.querySelector('.mp-minis'))s.style.display=s.querySelector('.mp-co:not([hidden])')?'':'none'});
+rows.forEach(function(r){r.hidden=!!q&&nrm(r.dataset.n).indexOf(q)<0});$('mpVazio').hidden=n>0;$('mpCnt').textContent=q?n+(n===1?' empresa':' empresas'):''});
+[].forEach.call(tab.querySelectorAll('th button'),function(b){b.onclick=function(){var th=b.parentNode,k=+b.dataset.k,num=b.hasAttribute('data-num'),d=th.getAttribute('aria-sort')==='descending'?1:-1;if(th.getAttribute('aria-sort')==='none')d=num?-1:1;
+[].forEach.call(tab.querySelectorAll('th[aria-sort]'),function(x){x.setAttribute('aria-sort','none')});th.setAttribute('aria-sort',d>0?'ascending':'descending');
+rows.sort(function(a,c){var x=a.children[k].dataset.v,y=c.children[k].dataset.v;if(num){x=parseFloat(x)||0;y=parseFloat(y)||0;return (x-y)*d}return x<y?-d:x>y?d:0});rows.forEach(function(r){tb.appendChild(r)})}});
+function fecha(){card.hidden=true;if(atual)atual.classList.remove('on');atual=null}
+function abre(a){clearTimeout(tm);if(atual)atual.classList.remove('on');atual=a;a.classList.add('on');var d=a.dataset;$('mpCn').textContent=d.n;$('mpCs').textContent=d.s+(d.l?' · '+d.l:'');$('mpCc').textContent=d.c||'Não divulgado';$('mpCo').textContent=d.o;$('mpCu').textContent=d.u;$('mpCa').href=a.href;
+var l=$('mpCl');l.className='mp-lg'+(d.g?'':' no');l.innerHTML='';if(d.g){var im=new Image();im.alt='';im.onerror=function(){l.className='mp-lg no';im.remove()};im.src=d.g;l.appendChild(im)}
+card.hidden=false;if(window.innerWidth>640){var r=a.getBoundingClientRect(),x=r.left+window.scrollX,y=r.bottom+window.scrollY+6;if(x+300>document.documentElement.clientWidth)x=document.documentElement.clientWidth-306;if(r.bottom+card.offsetHeight+12>window.innerHeight)y=r.top+window.scrollY-card.offsetHeight-6;card.style.left=Math.max(6,x)+'px';card.style.top=y+'px'}else{card.style.left='';card.style.top=''}}
+var ult='mouse';cos.forEach(function(a){a.addEventListener('pointerdown',function(e){ult=e.pointerType||'mouse'});a.addEventListener('pointerenter',function(e){if((e.pointerType||'mouse')==='mouse')abre(a)});a.addEventListener('pointerleave',function(e){if((e.pointerType||'mouse')==='mouse')tm=setTimeout(fecha,180)});a.addEventListener('focus',function(){if(ult==='mouse')abre(a)});a.addEventListener('blur',function(){if(ult==='mouse')tm=setTimeout(fecha,180)});a.addEventListener('click',function(e){if(ult!=='mouse'&&atual!==a){e.preventDefault();abre(a)}})});
+card.addEventListener('mouseenter',function(){clearTimeout(tm)});card.addEventListener('mouseleave',function(){if(ult==='mouse')tm=setTimeout(fecha,180)});card.querySelector('.x').onclick=fecha;
+document.addEventListener('keydown',function(e){if(e.key==='Escape')fecha()});document.addEventListener('click',function(e){if(ult!=='mouse'&&!card.hidden&&!card.contains(e.target)&&!e.target.closest('.mp-co'))fecha()});
+})();</script>{% endblock %}

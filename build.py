@@ -703,6 +703,9 @@ def main():
         for e in edicoes:
             write(e["href"], ir(f"/relatorios/?abrir={e['slug']}"))
     inv_urls = perfis.gerar(INV, inv_data, drops, render, write)
+    import mapas
+    env.globals["mapa_de"] = mapas.HREF
+    env.globals["setores_nav"] = sorted(SETORES.values(), key=lambda x: x["nome"])
     inv_urls += entidades.gerar(EMP, SETORES, INV, drops, render, write)
     _mult = json.loads((ROOT / "content" / "multiplos-startuphero.json").read_text(encoding="utf-8"))
     write("/data/calculadora-de-valuation/", render("calc_valuation.html", active="ferramentas", title="Calculadora de valuation por múltiplo de receita", mult=_mult))
@@ -724,7 +727,7 @@ def main():
     entidades.SETORES_HREF = {v["nome"]: v["href"] for v in SETORES.values()} if isinstance(SETORES, dict) else {v["nome"]: v["href"] for v in SETORES}
     inv_urls += data_paginas.gerar(perfis.RODADAS, INV, inv_mapa, emp_href, EMP, render, write)
     import mapas
-    _murls, _mapas = mapas.gerar(perfis.RODADAS, EMP, render, write)
+    _murls, _mapas = mapas.gerar(perfis.RODADAS, EMP, SETORES, render, write)
     inv_urls += _murls
     # Fundos de gestoras deixaram de ter página de empresa: o endereço antigo leva ao perfil da gestora
     for _nome, _r in entidades.INDICE_FUNDOS.items():
@@ -734,6 +737,11 @@ def main():
         if _slug and not (OUT / "empresas" / _slug / "index.html").exists():
             write(f"/empresas/{_slug}/", f'<!doctype html><meta charset="utf-8"><meta name="robots" content="noindex"><link rel="canonical" href="{_dest}">'
                   f'<meta http-equiv="refresh" content="0;url={_dest}"><script>location.replace("{_dest}")</script><a href="{_dest}">{_nome}</a>')
+    # Registros unificados: o endereço antigo leva ao perfil que ficou
+    for _de, _para in (("/empresas/inner-ai-squad/", "/empresas/inner-ai/"),):
+        if not (OUT / _de.strip("/") / "index.html").exists():
+            write(_de, f'<!doctype html><meta charset="utf-8"><meta name="robots" content="noindex"><link rel="canonical" href="{_para}">'
+                  f'<meta http-equiv="refresh" content="0;url={_para}"><script>location.replace("{_para}")</script><a href="{_para}">Inner AI</a>')
     inv_urls += dicionario.gerar(DIC, config.SITE["url"], render, write)
     write("/busca/", render("busca.html", active=None, title="Busca"))
     write("/busca.json", json.dumps([{"t": d["titulo"], "f": d["linha_fina"], "k": d["kicker"], "u": d["href"],
