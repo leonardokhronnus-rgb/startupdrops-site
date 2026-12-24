@@ -1,6 +1,6 @@
 {% extends "base.html" %}
 {% block desc %}{{ desc }}{% endblock %}
-{% block og %}<link rel="stylesheet" href="/static/perfis.css?v={{ pf_css_v }}">
+{% block og %}<link rel="stylesheet" href="/static/perfis.css?v={{ pf_css_v }}"><link rel="stylesheet" href="/static/relatorios.css?v={{ rl_css_v }}">
 <style>
 .mp-ey{font:700 11px/1 var(--font);letter-spacing:.14em;color:var(--blue);text-transform:uppercase;margin:6px 0 8px}.mp-ey a{color:inherit;text-decoration:none}
 .mp-h1{font:800 clamp(24px,3.2vw,32px)/1.1 var(--display);letter-spacing:-.02em;color:var(--navy);margin:0 0 14px}
@@ -53,7 +53,16 @@
 {% set sn_atual = m.grupo %}{% set sn_aba = "mapa" %}{% set sn_setor_href = m.setor_href %}{% set sn_mapa_href = m.href %}{% include "_setor_nav.html" %}
 <div class="mp-strip"><div><b>{{ m.n }}</b><span>empresas no mapa</span></div><div><b>{{ m.n_seg }}</b><span>segmentos</span></div><div><b>{{ m.total }}</b><span>captados em rodadas e dívida</span></div><div><b>{{ m.n_inv }}</b><span>investidores identificados</span></div></div>
 <div class="mp-bar"><div class="mp-tog" role="group" aria-label="Visualização"><button type="button" id="mpVm" aria-pressed="true">Mapa</button><button type="button" id="mpVt" aria-pressed="false">Tabela</button></div>
-<input class="mp-bus" id="mpBus" type="search" placeholder="Buscar empresa" aria-label="Buscar empresa"><span class="mp-cnt" id="mpCnt" aria-live="polite"></span><span class="mp-dl">Baixar o mapa: <a href="{{ m.png }}" download>PNG</a> · <a href="{{ m.pdf }}" download>PDF</a></span></div>
+<input class="mp-bus" id="mpBus" type="search" placeholder="Buscar empresa" aria-label="Buscar empresa"><span class="mp-cnt" id="mpCnt" aria-live="polite"></span><span class="mp-dl">Baixar o mapa: <a href="{{ m.png }}" data-mp-dl data-umami-event="mapa-baixar-png">PNG</a> · <a href="{{ m.pdf }}" data-mp-dl data-umami-event="mapa-baixar-pdf">PDF</a></span></div>
+<div class="rl-modal" id="mpModal" hidden><div class="rl-modal-bg" data-close></div>
+  <div class="rl-modal-box" role="dialog" aria-modal="true" aria-labelledby="mpMT" style="display:block;max-width:460px"><button type="button" class="rl-x" data-close aria-label="Fechar">×</button>
+    <div class="rl-modal-body">
+      <div id="mpF1"><span class="rl-tag dk">DOWNLOAD GRATUITO</span><h3 id="mpMT">Mapa de mercado</h3><p>Deixe seu e-mail para baixar o mapa. Você também passa a receber a newsletter do StartupDrops.</p>
+        <form id="mpForm" method="post" target="mpFrame" data-a="{{ site.newsletter_action }}"><input type="hidden" name="tag" value="mapa-de-mercado"><input type="email" name="email" aria-label="Seu e-mail" required placeholder="Seu melhor e-mail"><button type="submit">BAIXAR O MAPA</button></form>
+        <p class="fine">Ao enviar, você concorda com a <a href="/privacidade/">Política de Privacidade</a>. Cancele quando quiser.</p></div>
+      <div id="mpOk" hidden><span class="rl-tag dk">PRONTO</span><h3>O download começou.</h3><p>Se não começou, use o botão abaixo.</p><a class="rl-btn" id="mpDeNovo" href="{{ m.pdf }}" download>BAIXAR DE NOVO</a></div>
+    </div></div></div>
+<iframe name="mpFrame" title="Inscrição" hidden></iframe>
 <div class="mp-map" id="mpMap">
 {% for g in blocos %}<section class="mp-sg{% if g.span == 6 %} s6{% elif g.span == 4 %} s4{% endif %}"><h2>{{ g.nome }}<i>{{ g.itens | length }}</i></h2><div class="mp-cos">{% for i in g.itens %}{{ co(i) }}{% endfor %}</div></section>
 {% endfor %}{% if minis %}<section class="mp-sg"><div class="mp-minis">{% for g in minis %}<div><h2>{{ g.nome }}<i>{{ g.itens | length }}</i></h2><div class="mp-cos">{% for i in g.itens %}{{ co(i) }}{% endfor %}</div></div>{% endfor %}</div></section>
@@ -84,4 +93,12 @@ card.hidden=false;if(window.innerWidth>640){var r=a.getBoundingClientRect(),x=r.
 var ult='mouse';cos.forEach(function(a){a.addEventListener('pointerdown',function(e){ult=e.pointerType||'mouse'});a.addEventListener('pointerenter',function(e){if((e.pointerType||'mouse')==='mouse')abre(a)});a.addEventListener('pointerleave',function(e){if((e.pointerType||'mouse')==='mouse')tm=setTimeout(fecha,180)});a.addEventListener('focus',function(){if(ult==='mouse')abre(a)});a.addEventListener('blur',function(){if(ult==='mouse')tm=setTimeout(fecha,180)});a.addEventListener('click',function(e){if(ult!=='mouse'&&atual!==a){e.preventDefault();abre(a)}})});
 card.addEventListener('mouseenter',function(){clearTimeout(tm)});card.addEventListener('mouseleave',function(){if(ult==='mouse')tm=setTimeout(fecha,180)});card.querySelector('.x').onclick=fecha;
 document.addEventListener('keydown',function(e){if(e.key==='Escape')fecha()});document.addEventListener('click',function(e){if(ult!=='mouse'&&!card.hidden&&!card.contains(e.target)&&!e.target.closest('.mp-co'))fecha()});
-})();</script>{% endblock %}
+})();</script><script>(function(){var m=document.getElementById('mpModal'),f=document.getElementById('mpForm'),U=null;if(!m)return;
+function ok(){try{return localStorage.getItem('rl_email')}catch(e){return null}}
+function baixar(){var a=document.createElement('a');a.href=U;a.download='';document.body.appendChild(a);a.click();a.remove()}
+function fechar(){m.hidden=true;document.body.style.overflow=''}
+[].forEach.call(document.querySelectorAll('[data-mp-dl]'),function(l){l.addEventListener('click',function(e){e.preventDefault();U=l.getAttribute('href');if(ok()){baixar();return}document.getElementById('mpDeNovo').href=U;document.getElementById('mpF1').hidden=false;document.getElementById('mpOk').hidden=true;m.hidden=false;document.body.style.overflow='hidden';setTimeout(function(){f.querySelector('input[type=email]').focus()},50)})});
+[].forEach.call(m.querySelectorAll('[data-close]'),function(x){x.addEventListener('click',fechar)});
+document.addEventListener('keydown',function(e){if(e.key==='Escape'&&!m.hidden)fechar()});
+f.addEventListener('submit',function(){try{localStorage.setItem('rl_email','1')}catch(e){}baixar();document.getElementById('mpF1').hidden=true;document.getElementById('mpOk').hidden=false;if(window.umami)umami.track('mapa-email')});
+f.action=f.dataset.a})();</script>{% endblock %}
