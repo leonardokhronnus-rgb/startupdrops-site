@@ -1146,7 +1146,8 @@
   "link": "/rodadas/manifest-compra-escritorio-advocacia-e-testa-o-roll-up-ia/",
   "ext": false,
   "fonte": "",
-  "nota": "O escritório comprado não foi nomeado. A compradora é a Manifest."
+  "nota": "O escritório comprado não foi nomeado. A compradora é a Manifest.",
+  "sem_ficha": true
  },
  {
   "data": "2026-12-09",

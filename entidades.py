@@ -112,6 +112,8 @@ def indice(rodadas, slugify):
         slug = slugify(nome)
         if not slug or slug == "drop" or slug in usados:
             continue  # nome sem letras ou endereço repetido: fica sem página
+        if all(r.get("sem_ficha") for r in rs):
+            continue  # alvo sem nome divulgado: a operação fica na base, mas não ganha ficha
         usados[slug] = nome
         rs.sort(key=lambda r: r["data"], reverse=True)
         dom = DOMINIOS.get(nome, "")
