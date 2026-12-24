@@ -4,7 +4,7 @@
   "empresa": "La Braciera",
   "tipo": "Rodada",
   "estagio": "",
-  "setor": "Alimentação",
+  "setor": "Alimentos",
   "pais": "Brasil",
   "valor": "R$ 30 mi",
   "usd": 5.26,
@@ -54,7 +54,8 @@
   "investidores": "Colosseum",
   "link": "/rodadas/tres-startups-brasileiras-recebem-250-mil-cada-aceleradora/",
   "ext": false,
-  "fonte": ""
+  "fonte": "",
+  "subsetor": "Criptoativos"
  },
  {
   "data": "2026-12-24",
@@ -68,7 +69,8 @@
   "investidores": "Colosseum",
   "link": "/rodadas/tres-startups-brasileiras-recebem-250-mil-cada-aceleradora/",
   "ext": false,
-  "fonte": ""
+  "fonte": "",
+  "subsetor": "Criptoativos"
  },
  {
   "data": "2026-12-24",
