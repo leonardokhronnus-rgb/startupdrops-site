@@ -12,9 +12,9 @@ fonte: "Solana Compass"
 link_fonte: https://solanacompass.com/news/colosseum-accelerator-cohort-6-nine-startups-get-250k-each-from-its-venture-fund
 empresas: [Nora Finance, Conta, Bido, Colosseum]
 na_pratica: "Competição internacional com prêmio em investimento é um atalho para quem não conhece fundos lá fora. O que pesa na seleção é produto funcionando e um problema fácil de explicar. Escolha uma por semestre e trate como prazo de entrega: mesmo sem vencer, você sai com uma versão pronta e avaliada por gente de fora."
-imagem: /static/img/drops/2026-12-24-brasileiras-colosseum.jpg
+imagem: /static/img/drops/2026-12-24-brasileiras-colosseum-nora.jpg
 alt_imagem: "Cartão que anuncia a Nora Finance como vencedora da Crypto World’s Fair, da Colosseum"
-credito_imagem: "Imagem: Reprodução/SolBridgeNW"
+credito_imagem: "Imagem: Divulgação/Colosseum"
 autor: Leonardo Brasil
 ---
 Três startups brasileiras foram escolhidas para a nova turma da Colosseum, aceleradora de São Francisco voltada a negócios com blockchain, a tecnologia por trás das criptomoedas. Nora Finance, Conta e Bido vão receber US$ 250 mil cada, segundo o [Solana Compass](https://solanacompass.com/news/colosseum-accelerator-cohort-6-nine-startups-get-250k-each-from-its-venture-fund). O programa tem nove vagas, dura 12 semanas e começa no início de 2027.
@@ -25,7 +25,7 @@ O que faz cada uma:
 - **Conta:** oferece uma conta digital integrada ao Pix, em que o próprio cliente guarda seus ativos.
 - **Bido:** cuida de compras industriais com agentes de IA, especialistas e uma rede de fábricas na China. Tem operação no Brasil e nos Estados Unidos.
 
-A disputa teve quase 3 mil inscrições, e 0,3% foram aprovadas. A Nora também venceu a competição mundial que serviu de seletiva, a Crypto World's Fair, com 2.973 projetos, e levou o prêmio principal, de US$ 30 mil.
+A disputa teve quase 3 mil inscrições, e 0,3% foram aprovadas. A Nora também venceu a competição mundial que serviu de seletiva, a Crypto World's Fair, com 2.973 projetos, e levou o prêmio principal, de US$ 30 mil. Esse valor é separado dos US$ 250 mil que cada selecionada recebe como investimento.
 
 ## Por que importa?
 
