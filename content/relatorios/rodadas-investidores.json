@@ -202,7 +202,9 @@
   "investidores": "Canary, Norte Ventures",
   "link": "/rodadas/norma-capta-2-mi-a-reforma-tributaria/",
   "ext": false,
-  "fonte": ""
+  "fonte": "",
+  "cidade": "São Paulo",
+  "uf": "SP"
  },
  {
   "data": "2026-12-22",
@@ -727,7 +729,9 @@
   "ext": false,
   "fonte": "",
   "nota": "Operação anunciada: a Avenia pediu autorização ao Banco Central para comprar a Woovi.",
-  "subsetor": "Pagamentos"
+  "subsetor": "Pagamentos",
+  "cidade": "São Paulo",
+  "uf": "SP"
  },
  {
   "data": "2026-12-15",
@@ -741,7 +745,9 @@
   "investidores": "Citrino Ventures (Totvs), Headline, Linx Ventures",
   "link": "/rodadas/jumpad-fundador-mb-capta-2-6-mi/",
   "ext": false,
-  "fonte": ""
+  "fonte": "",
+  "cidade": "São Paulo",
+  "uf": "SP"
  },
  {
   "data": "2026-12-15",
@@ -1019,7 +1025,9 @@
   "link": "/rodadas/tmb-cria-fidc-antecipar-ate-150-milhoes-a-produtores/",
   "ext": false,
   "fonte": "",
-  "subsetor": "Crédito"
+  "subsetor": "Crédito",
+  "cidade": "São José dos Campos",
+  "uf": "SP"
  },
  {
   "data": "2026-12-11",
@@ -1034,7 +1042,9 @@
   "link": "/rodadas/bndes-aprova-200-milhoes-a-qi-tech/",
   "ext": false,
   "fonte": "",
-  "subsetor": "Infraestrutura financeira"
+  "subsetor": "Infraestrutura financeira",
+  "cidade": "São Paulo",
+  "uf": "SP"
  },
  {
   "data": "2026-12-11",
@@ -1218,7 +1228,9 @@
   "investidores": "Triaxis Capital, Crescera Capital",
   "link": "/rodadas/suridata-capta-3-milhoes-ajudar-empresas-a-cortar-o-custo/",
   "ext": false,
-  "fonte": ""
+  "fonte": "",
+  "cidade": "São Paulo",
+  "uf": "SP"
  },
  {
   "data": "2026-12-07",
@@ -1479,7 +1491,9 @@
   "link": "/rodadas/bradesco-e-volpe-lideram-serie-a-amfi-automatiza/",
   "ext": false,
   "fonte": "",
-  "subsetor": "Infraestrutura financeira"
+  "subsetor": "Infraestrutura financeira",
+  "cidade": "São Paulo",
+  "uf": "SP"
  },
  {
   "data": "2026-12-03",
@@ -1771,7 +1785,9 @@
   "investidores": "Tegma",
   "link": "/rodadas/tegma-conclui-compra-70-transcopa-99-4-milhoes-e-deixa-terco/",
   "ext": false,
-  "fonte": ""
+  "fonte": "",
+  "cidade": "São Sebastião",
+  "uf": "SP"
  },
  {
   "data": "2026-11-30",
@@ -2121,7 +2137,9 @@
   "ext": false,
   "fonte": "",
   "valuation": "R$ 50 mi",
-  "subsetor": "Pagamentos"
+  "subsetor": "Pagamentos",
+  "cidade": "São Paulo",
+  "uf": "SP"
  },
  {
   "data": "2026-11-23",
@@ -2136,7 +2154,8 @@
   "link": "/rodadas/gabriel-pega-20-milhoes-credito-publico-inovacao/",
   "ext": false,
   "fonte": "",
-  "uf": "SP"
+  "uf": "SP",
+  "cidade": "São Paulo"
  },
  {
   "data": "2026-11-23",
@@ -2312,7 +2331,9 @@
   "ext": false,
   "fonte": "",
   "valuation": "R$ 4 bi",
-  "subsetor": "Bancos digitais"
+  "subsetor": "Bancos digitais",
+  "cidade": "São Paulo",
+  "uf": "SP"
  },
  {
   "data": "2026-11-17",
@@ -2327,7 +2348,9 @@
   "link": "/rodadas/nova-capta-24-milhoes-deixar-pagar-pix-e-boleto-o-cartao/",
   "ext": false,
   "fonte": "",
-  "subsetor": "Pagamentos"
+  "subsetor": "Pagamentos",
+  "cidade": "São Paulo",
+  "uf": "SP"
  },
  {
   "data": "2026-11-17",
@@ -2355,7 +2378,9 @@
   "investidores": "Bossanova, Sebrae SC",
   "link": "/rodadas/first-answer-capta-650-mil-fazer-marcas-aparecerem-respostas/",
   "ext": false,
-  "fonte": ""
+  "fonte": "",
+  "cidade": "São Paulo",
+  "uf": "SP"
  },
  {
   "data": "2026-11-16",
@@ -2657,7 +2682,9 @@
   "investidores": "IFC",
   "link": "https://startups.com.br/negocios/rodada-de-investimento/alice-capta-us-40m-para-ser-healthtech-ai-first/",
   "ext": true,
-  "fonte": "Startups.com.br"
+  "fonte": "Startups.com.br",
+  "cidade": "São Paulo",
+  "uf": "SP"
  },
  {
   "data": "2026-10-19",
@@ -2727,7 +2754,9 @@
   "investidores": "Blockchain Capital",
   "link": "https://www.bloomberglinea.com.br/startups/rodadas-da-semana-fever-capta-us-250-milhoes-e-itau-aposta-em-startup-de-ia-dos-eua/",
   "ext": true,
-  "fonte": "Bloomberg Línea Brasil"
+  "fonte": "Bloomberg Línea Brasil",
+  "cidade": "São Paulo",
+  "uf": "SP"
  },
  {
   "data": "2026-09-25",
@@ -3007,7 +3036,9 @@
   "investidores": "Greenoaks, Benchmark, Diffusion",
   "link": "https://www.bloomberglinea.com.br/startups/rodadas-da-semana-decade-levanta-us-85-mi-na-maior-captacao-seed-da-america-latina/",
   "ext": true,
-  "fonte": "Bloomberg Línea Brasil"
+  "fonte": "Bloomberg Línea Brasil",
+  "cidade": "São Paulo",
+  "uf": "SP"
  },
  {
   "data": "2026-08-08",
@@ -3021,7 +3052,9 @@
   "investidores": "Grupo Leste, BR Angels",
   "link": "https://www.bloomberglinea.com.br/startups/rodadas-da-semana-decade-levanta-us-85-mi-na-maior-captacao-seed-da-america-latina/",
   "ext": true,
-  "fonte": "Bloomberg Línea Brasil"
+  "fonte": "Bloomberg Línea Brasil",
+  "cidade": "São Paulo",
+  "uf": "SP"
  },
  {
   "data": "2026-08-08",
@@ -3175,7 +3208,9 @@
   "investidores": "Tether, SoftBank",
   "link": "https://www.bloomberglinea.com.br/startups/rodadas-da-semana-startups-latam-captam-us-3-bi-no-trimestre-brasil-lidera-aportes/",
   "ext": true,
-  "fonte": "Bloomberg Línea Brasil"
+  "fonte": "Bloomberg Línea Brasil",
+  "cidade": "São Paulo",
+  "uf": "SP"
  },
  {
   "data": "2026-07-11",
@@ -3329,7 +3364,9 @@
   "investidores": "EXT Capital",
   "link": "https://www.bloomberglinea.com.br/startups/rodadas-da-semana-vammo-levanta-r-75-mi-para-dobrar-total-de-motos-eletricas-em-sp/",
   "ext": true,
-  "fonte": "Bloomberg Línea Brasil"
+  "fonte": "Bloomberg Línea Brasil",
+  "cidade": "São Paulo",
+  "uf": "SP"
  },
  {
   "data": "2026-05-29",
@@ -3820,7 +3857,9 @@
   "link": "https://startupi.com.br/hero-seguros-capta-r-35-milhoes/",
   "ext": true,
   "fonte": "Startupi",
-  "operacao": "hero-seguros-rodada-2026-03"
+  "operacao": "hero-seguros-rodada-2026-03",
+  "cidade": "São Paulo",
+  "uf": "SP"
  },
  {
   "data": "2026-04-01",
@@ -3905,7 +3944,9 @@
   "link": "https://braziljournal.com/a-rodada-da-hero-que-quer-transformar-o-seguro-viagem",
   "ext": true,
   "fonte": "Brazil Journal",
-  "operacao": "hero-seguros-rodada-2026-03"
+  "operacao": "hero-seguros-rodada-2026-03",
+  "cidade": "São Paulo",
+  "uf": "SP"
  },
  {
   "data": "2026-03-23",
@@ -4017,7 +4058,9 @@
   "investidores": "Kaszek, Kevin Efrusy, Endeavor Catalyst",
   "link": "https://braziljournal.com/azos-levanta-r-125-mi-com-kaszek-e-efrusy-para-crescer-seu-seguro-de-vida",
   "ext": true,
-  "fonte": "Brazil Journal"
+  "fonte": "Brazil Journal",
+  "cidade": "São Paulo",
+  "uf": "SP"
  },
  {
   "data": "2026-03-11",
@@ -4695,7 +4738,9 @@
   "investidores": "Andbank",
   "link": "https://www.bloomberglinea.com.br/startups/rodadas-da-semana-creditas-conclui-serie-g-de-us-108-milhoes-com-andbank-group/",
   "ext": true,
-  "fonte": "Bloomberg Línea Brasil"
+  "fonte": "Bloomberg Línea Brasil",
+  "cidade": "São Paulo",
+  "uf": "SP"
  },
  {
   "data": "2025-12-06",
@@ -4975,7 +5020,9 @@
   "investidores": "Ecosystem Integrity Fund, 2150, Qualcomm Ventures, Construct Capital, Monashees, Maniv Mobility, Endeavor Catalyst",
   "link": "https://www.bloomberglinea.com.br/startups/rodadas-da-semana-vammo-levanta-us-45-mi-e-isa-saude-capta-us-30-mi/",
   "ext": true,
-  "fonte": "Bloomberg Línea Brasil"
+  "fonte": "Bloomberg Línea Brasil",
+  "cidade": "São Paulo",
+  "uf": "SP"
  },
  {
   "data": "2025-11-01",
@@ -5676,7 +5723,9 @@
   "investidores": "Valor Capital Group, Big Bets, Alter Global, Actyus, Norte Ventures",
   "link": "https://www.bloomberglinea.com.br/startups/rodadas-da-semana-asaas-levanta-r-100-mi-e-firecrawl-capta-r-81-mi/",
   "ext": true,
-  "fonte": "Bloomberg Línea Brasil"
+  "fonte": "Bloomberg Línea Brasil",
+  "cidade": "São Paulo",
+  "uf": "SP"
  },
  {
   "data": "2025-08-23",
@@ -5873,7 +5922,9 @@
   "link": "https://www.bloomberglinea.com.br/startups/rodadas-da-semana-qi-tech-e-tako-recebem-investimentos-e-lideram-os-aportes/",
   "ext": true,
   "fonte": "Bloomberg Línea Brasil",
-  "subsetor": "Infraestrutura financeira"
+  "subsetor": "Infraestrutura financeira",
+  "cidade": "São Paulo",
+  "uf": "SP"
  },
  {
   "data": "2025-08-02",
@@ -5971,7 +6022,9 @@
   "investidores": "NEA, QuantumLight, Monashees, Andreessen Horowitz, Endeavor Catalyst, 17Sigma, Daphni",
   "link": "https://www.bloomberglinea.com.br/startups/rodadas-da-semana-canopy-levanta-us-100-mi-e-busca-consolidar-setor-de-software/",
   "ext": true,
-  "fonte": "Bloomberg Línea Brasil"
+  "fonte": "Bloomberg Línea Brasil",
+  "cidade": "São Paulo",
+  "uf": "SP"
  },
  {
   "data": "2025-07-19",
@@ -6195,7 +6248,9 @@
   "investidores": "Ribbit Capital, Kaszek, Endeavor Catalyst, Scale-Up Ventures",
   "link": "https://www.bloomberglinea.com.br/startups/rodadas-da-semana-cloudwalk-levanta-o-seu-maior-fidc-e-justos-capta-r-92-mi/",
   "ext": true,
-  "fonte": "Bloomberg Línea Brasil"
+  "fonte": "Bloomberg Línea Brasil",
+  "cidade": "Barueri",
+  "uf": "SP"
  },
  {
   "data": "2025-06-17",
@@ -7012,7 +7067,9 @@
   "investidores": "Lightrock, Kaszek, Prosus Ventures, Munich Re Ventures, Maya Capital",
   "link": "https://www.bloomberglinea.com.br/startups/rodadas-da-semana-solfacil-de-energia-solar-e-insurtech-azos-lideram-investimentos/",
   "ext": true,
-  "fonte": "Bloomberg Línea Brasil"
+  "fonte": "Bloomberg Línea Brasil",
+  "cidade": "São Paulo",
+  "uf": "SP"
  },
  {
   "data": "2025-02-22",
@@ -7082,7 +7139,9 @@
   "investidores": "Kaszek, ThornTree Capital Partners, Canary, Globo Ventures",
   "link": "https://www.bloomberglinea.com.br/startups/rodadas-da-semana-alice-capta-r-127-milhoes-e-lidera-com-o-maior-aporte/",
   "ext": true,
-  "fonte": "Bloomberg Línea Brasil"
+  "fonte": "Bloomberg Línea Brasil",
+  "cidade": "São Paulo",
+  "uf": "SP"
  },
  {
   "data": "2025-02-15",
