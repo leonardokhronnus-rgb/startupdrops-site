@@ -2855,7 +2855,7 @@
   "link": "https://www.bloomberglinea.com.br/startups/rodadas-da-semana-a5x-levanta-r-360-milhoes-para-enfrentar-a-b3/",
   "ext": true,
   "fonte": "Bloomberg Línea Brasil",
-  "subsetor": "IA para empresas"
+  "subsetor": "Indústria e operações"
  },
  {
   "data": "2026-09-12",
@@ -3366,7 +3366,7 @@
   "link": "https://startups.com.br/negocios/rodada-de-investimento/fundador-que-vendeu-turbo-ao-rappi-levanta-r-10m-para-sua-nova-startup/",
   "ext": true,
   "fonte": "Startups.com.br",
-  "subsetor": "Assistentes pessoais"
+  "subsetor": "Marketing e pesquisa"
  },
  {
   "data": "2026-06-13",
@@ -7548,7 +7548,8 @@
   "investidores": "SRM Ventures",
   "link": "https://startupi.com.br/obrabank-fintech-setor-imobiliario-aporte-20-mi/",
   "ext": true,
-  "fonte": "Startupi"
+  "fonte": "Startupi",
+  "subsetor": "Crédito"
  },
  {
   "data": "2025-01-06",
