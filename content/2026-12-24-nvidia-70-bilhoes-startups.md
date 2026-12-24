@@ -3,7 +3,7 @@ titulo: "Nvidia investe US$ 70 bilhões em 2026 e participa de 148 rodadas"
 titulo_seo: "Nvidia investe US$ 70 bilhões em 2026 e entra em 148 rodadas"
 linha_fina: "A fabricante de chips virou uma das maiores financiadoras da inteligência artificial. O rebaixamento da sua nota de crédito indica que o ritmo pode cair em 2027."
 editoria: modelos
-data: 2026-12-24 10:40
+data: 2026-12-24 09:32
 setor: Inteligência artificial
 pais: Estados Unidos
 simbolo: "US$ 70 bi"
@@ -12,9 +12,9 @@ link_fonte: https://thenextweb.com/news/nvidia-investments-70bn-148-deals-credit
 empresas: [Nvidia, OpenAI, Anthropic, xAI]
 na_pratica: "Investidor que também é seu fornecedor tem dois interesses na mesa. Antes de aceitar, pergunte se o dinheiro vem com obrigação de comprar dele e por quanto tempo. Se a resposta for sim, calcule quanto do cheque volta para ele em pedidos: esse é o valor real da rodada para você."
 imagem: /static/img/drops/2026-12-24-nvidia-70-bilhoes-startups.jpg
-alt_imagem: "Sede da Nvidia"
+alt_imagem: "Ilustração de um chip da Nvidia empurrando um carrinho com o planeta"
+credito_imagem: "Imagem: StartupDrops (gerada por IA)"
 autor: Leonardo Brasil
-rascunho: true
 ---
 A Nvidia investiu pelo menos US$ 70 bilhões em outras empresas em 2026, quase tudo em inteligência artificial, segundo a [The Next Web](https://thenextweb.com/news/nvidia-investments-70bn-148-deals-credit-rating-central-bank-of-ai), que cita um levantamento da CNBC. A fabricante de chips participou de 148 rodadas, contra 97 no ano passado.
 

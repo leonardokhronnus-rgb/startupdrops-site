@@ -3,7 +3,7 @@ titulo: "La Braciera, rede de pizza napolitana, recebe R$ 30 milhões e mira 50 
 titulo_seo: "La Braciera recebe R$ 30 milhões da Gran Capital e mira 50 lojas"
 linha_fina: "A rede paulistana vendeu uma fatia minoritária à Gran Capital Partners. Com 12 lojas e R$ 60 milhões de faturamento, quer passar de R$ 250 milhões em cinco anos."
 editoria: rodadas
-data: 2026-12-24 10:20
+data: 2026-12-24 09:40
 setor: Alimentação
 pais: Brasil
 simbolo: "R$ 30 mi"
@@ -12,9 +12,9 @@ fonte: "Entrevista da empresa ao Brazil Journal"
 empresas: [La Braciera, Gran Capital Partners]
 na_pratica: "Antes de buscar sócio para abrir novas unidades, prove que a operação se repete longe de você. Abra uma loja em outra cidade, com outro gerente e outro público, e compare a margem com a da matriz. Foi esse tipo de prova que o investidor da La Braciera acompanhou por dois anos."
 imagem: /static/img/drops/2026-12-24-la-braciera-gran-capital.jpg
-alt_imagem: "Pizza napolitana da rede La Braciera"
+alt_imagem: "Fachada de uma unidade da La Braciera"
+credito_imagem: "Foto: Divulgação/La Braciera"
 autor: Leonardo Brasil
-rascunho: true
 ---
 A La Braciera, rede de pizza napolitana de São Paulo, recebeu R$ 30 milhões da Gran Capital Partners, que ficou com uma participação minoritária. O tamanho da fatia não foi informado. O CEO, Daniel Lucco, contou os planos em entrevista ao Brazil Journal.
 

@@ -2,8 +2,9 @@
 titulo: "Dona da Ticket pede ao Cade que barre a compra da Caju pelo iFood"
 titulo_seo: "Dona da Ticket pede ao Cade que barre compra da Caju pelo iFood"
 linha_fina: "A Edenred diz que o iFood usa a força no delivery para subsidiar o vale-refeição. Se o negócio passar, ela quer que o iFood Benefícios seja separado do grupo."
+posicao: manchete
 editoria: rodadas
-data: 2026-12-24 10:00
+data: 2026-12-24 09:42
 setor: M&A
 pais: Brasil
 simbolo: "R$ 1,2 bi"
@@ -16,9 +17,9 @@ resumo:
   - "Em outubro, economistas do Cade não encontraram indícios de prática irregular do iFood nesse mercado."
 na_pratica: "Se o provável comprador da sua empresa já é líder em algum mercado, coloque o Cade no cronograma e no contrato. Defina quem paga a multa se o órgão barrar o negócio, até quando você espera e o que pode fazer sozinho enquanto isso. Uma empresa parada por meses à espera de aprovação perde cliente e equipe."
 imagem: /static/img/drops/2026-12-24-ticket-cade-ifood-caju.jpg
-alt_imagem: "Cartão de vale-refeição em máquina de pagamento"
+alt_imagem: "Ilustração de Ticket e iFood em um ringue, com a Caju ao lado"
+credito_imagem: "Imagem: StartupDrops (gerada por IA)"
 autor: Leonardo Brasil
-rascunho: true
 ---
 A francesa Edenred, dona da Ticket, pediu ao Conselho Administrativo de Defesa Econômica (Cade) que reprove a compra da Caju pelo iFood. A petição, de 34 páginas, foi apresentada na terça-feira (22) e revelada pelo NeoFeed. No mesmo dia, a ABBT, associação que reúne Ticket, Alelo, VR e Pluxee, também pediu para participar do processo.
 

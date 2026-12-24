@@ -4,7 +4,7 @@ titulo_seo: "Xendit: como vender antes de ter o produto pronto"
 linha_fina: "A empresa de pagamentos da Indonésia atendeu os primeiros clientes apertando botões à mão, depois com máquinas de Lego. A história mostra quanto do produto precisa existir para começar a vender."
 editoria: artigos
 formato: leitura
-data: 2026-12-24 11:00
+data: 2026-12-24 09:26
 setor: 5 min de leitura
 pais: Indonésia
 simbolo: "27 robôs"
@@ -17,11 +17,11 @@ resumo:
   - "A estratégia funciona quando o cliente recebe o que comprou, e tem limite em setores regulados."
 na_pratica: "Escolha a parte do seu serviço que o cliente vê e faça só ela funcionar bem. O resto, execute à mão por algumas semanas e anote quanto tempo cada pedido consome. Automatize primeiro o que mais toma tempo. Se ninguém comprar nessa fase, você economizou meses de desenvolvimento."
 imagem: /static/img/drops/2026-12-24-xendit-vender-antes-do-produto.jpg
-alt_imagem: "Peças de Lego em máquina que aperta botões"
+alt_imagem: "Fundadores da Xendit"
+credito_imagem: "Foto: Divulgação/Xendit"
 autor: Leonardo Brasil
-rascunho: true
 ---
-A Xendit processa pagamentos em sete países do Sudeste Asiático. No começo, porém, cada transferência dependia de alguém apertando os botões de um chaveiro de segurança do banco. O fundador, Moses Lo, contou essa história em uma [entrevista à Y Combinator](https://www.youtube.com/watch?v=EgWnOHcr_XQ), publicada no dia 22.
+A Xendit processou US$ 47,3 bilhões em pagamentos em 2025, em países como Indonésia, Filipinas e Tailândia. No começo, porém, cada transferência dependia de alguém apertando os botões de um chaveiro de segurança do banco. O fundador, Moses Lo, contou essa história em uma [entrevista à Y Combinator](https://www.youtube.com/watch?v=EgWnOHcr_XQ), publicada no dia 22.
 
 Convém lembrar que a aceleradora é investidora da empresa e que a versão é a do próprio fundador. Ainda assim, o caminho é útil para quem está decidindo quanto construir antes de vender.
 
@@ -64,6 +64,8 @@ Existem três limites:
 
 ## O tamanho de hoje
 
-Na entrevista, Lo fala em US$ 70 bilhões em pagamentos. Um comunicado da própria Xendit, de setembro, informa US$ 47,3 bilhões por ano. Mesmo no número menor, é uma empresa grande, com cerca de 600 funcionários.
+Em 2025, a Xendit processou 544 milhões de transações, que somaram US$ 47,3 bilhões, alta de mais de 45% em um ano, segundo o [balanço da própria empresa](https://www.xendit.co/en-id/blog/xendit-wrapped-2025/). São cerca de 15 mil clientes ativos.
 
-Ele diz ainda que o código do começo poderia ser refeito hoje em uma semana, com ajuda de IA. É um palpite, mas reforça o ponto. Se construir ficou rápido e barato, a parte difícil passou a ser descobrir o que alguém quer comprar. E isso só se descobre vendendo.
+Na entrevista, Lo fala em cerca de US$ 70 bilhões, sem dizer o período. O número pode ser o ritmo atual, já que a empresa cresce rápido, mas não há balanço publicado que o confirme. Por isso, usamos aqui o dado de 2025.
+
+O fundador diz ainda que o código do começo poderia ser refeito hoje em uma semana, com ajuda de IA. É um palpite, mas reforça o ponto. Se construir ficou rápido e barato, a parte difícil passou a ser descobrir o que alguém quer comprar. E isso só se descobre vendendo.

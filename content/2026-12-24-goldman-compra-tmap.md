@@ -3,7 +3,7 @@ titulo: "Goldman Sachs compra o app de navegação sul-coreano Tmap por US$ 449 
 titulo_seo: "Goldman Sachs compra o Tmap, app de navegação coreano, por US$ 449 mi"
 linha_fina: "O banco fica com 81,5% do aplicativo mais usado pelos motoristas da Coreia do Sul. A venda sai depois de a abertura de capital ser adiada de 2025 para 2027."
 editoria: rodadas
-data: 2026-12-24 10:50
+data: 2026-12-24 09:30
 setor: Mobilidade
 pais: Coreia do Sul
 simbolo: "US$ 449 mi"
@@ -13,9 +13,9 @@ link_fonte: https://dealroom.co/news/184690-goldman-sachs-to-buy-control-of-kore
 empresas: [Tmap Mobility, Goldman Sachs, SK Square]
 na_pratica: "Se o plano de saída é um só, você negocia mal quando ele atrasa. Mantenha duas portas abertas, como a venda e a rodada seguinte, e leia no acordo de sócios o que cada investidor pode exigir se o prazo vencer. No caso do Tmap, a abertura de capital não veio, e a venda do controle resolveu a saída dos fundos."
 imagem: /static/img/drops/2026-12-24-goldman-compra-tmap.jpg
-alt_imagem: "Aplicativo de navegação Tmap no celular"
+alt_imagem: "Ilustração de prédio com o nome Goldman Sachs"
+credito_imagem: "Imagem: StartupDrops (gerada por IA)"
 autor: Leonardo Brasil
-rascunho: true
 ---
 O Goldman Sachs fechou a compra do controle da Tmap Mobility, dona do principal aplicativo de navegação da Coreia do Sul, por cerca de 600 bilhões de wons, ou US$ 449 milhões, segundo a [Dealroom](https://dealroom.co/news/184690-goldman-sachs-to-buy-control-of-korea-s-tmap-for-449m/). O contrato foi assinado nesta quinta-feira (24), e o banco ficará com 81,5% por meio do seu braço de investimentos alternativos.
 

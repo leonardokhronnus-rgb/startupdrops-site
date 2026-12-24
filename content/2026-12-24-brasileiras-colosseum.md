@@ -3,7 +3,7 @@ titulo: "Três startups brasileiras recebem US$ 250 mil cada de aceleradora dos 
 titulo_seo: "Nora Finance, Conta e Bido recebem US$ 250 mil cada da Colosseum"
 linha_fina: "Nora Finance, Conta e Bido ficaram com três das nove vagas da Colosseum, em São Francisco. A Nora venceu a competição mundial com uma moeda digital ligada ao real."
 editoria: rodadas
-data: 2026-12-24 10:30
+data: 2026-12-24 09:34
 setor: Fintech
 pais: Brasil
 simbolo: "US$ 750 mil"
@@ -13,9 +13,9 @@ link_fonte: https://solanacompass.com/news/colosseum-accelerator-cohort-6-nine-s
 empresas: [Nora Finance, Conta, Bido, Colosseum]
 na_pratica: "Competição internacional com prêmio em investimento é um atalho para quem não conhece fundos lá fora. O que pesa na seleção é produto funcionando e um problema fácil de explicar. Escolha uma por semestre e trate como prazo de entrega: mesmo sem vencer, você sai com uma versão pronta e avaliada por gente de fora."
 imagem: /static/img/drops/2026-12-24-brasileiras-colosseum.jpg
-alt_imagem: "Fundadores das startups brasileiras escolhidas pela Colosseum"
+alt_imagem: "Cartão que anuncia a Nora Finance como vencedora da Crypto World’s Fair, da Colosseum"
+credito_imagem: "Imagem: Reprodução/SolBridgeNW"
 autor: Leonardo Brasil
-rascunho: true
 ---
 Três startups brasileiras foram escolhidas para a nova turma da Colosseum, aceleradora de São Francisco voltada a negócios com blockchain, a tecnologia por trás das criptomoedas. Nora Finance, Conta e Bido vão receber US$ 250 mil cada, segundo o [Solana Compass](https://solanacompass.com/news/colosseum-accelerator-cohort-6-nine-startups-get-250k-each-from-its-venture-fund). O programa tem nove vagas, dura 12 semanas e começa no início de 2027.
 

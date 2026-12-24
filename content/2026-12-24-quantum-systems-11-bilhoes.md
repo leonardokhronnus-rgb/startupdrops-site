@@ -3,7 +3,7 @@ titulo: "Quantum Systems, de drones militares, passa a valer US$ 11 bilhões"
 titulo_seo: "Quantum Systems, de drones, passa a valer US$ 11 bilhões"
 linha_fina: "A startup alemã valia US$ 8 bilhões em julho. A nova captação ainda não terminou, e a empresa não abriu quanto recebeu nem de quem."
 editoria: rodadas
-data: 2026-12-24 09:40
+data: 2026-12-24 09:28
 setor: Defesa
 pais: Alemanha
 simbolo: "US$ 11 bi"
@@ -14,8 +14,8 @@ empresas: [Quantum Systems, Hedosophia, Blackstone, Airbus]
 na_pratica: "Reabrir a rodada com preço maior poucos meses depois é uma boa saída quando os resultados andaram e ainda há investidor na fila. Só vale se o próximo marco sustentar o novo preço. Antes de aceitar, calcule quanto a empresa precisa faturar para a rodada seguinte não sair por menos."
 imagem: /static/img/drops/2026-12-24-quantum-systems-11-bilhoes.jpg
 alt_imagem: "Drone da alemã Quantum Systems"
+credito_imagem: "Foto: Divulgação/Quantum Systems"
 autor: Leonardo Brasil
-rascunho: true
 ---
 A Quantum Systems, fabricante alemã de drones militares, passou a valer US$ 11 bilhões, contra cerca de US$ 8 bilhões em julho, segundo a [The Next Web](https://thenextweb.com/news/quantum-systems-valuation-11bn-series-d-extension). O novo preço saiu na primeira parte de uma extensão da Série D, anunciada na terça-feira (22). A captação deve terminar no começo de 2027.
 

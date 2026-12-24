@@ -3,7 +3,7 @@ titulo: "Cyan Analytics, de dados climáticos para o agro, capta R$ 2 milhões"
 titulo_seo: "Cyan Analytics capta R$ 2 milhões com o BR Angels"
 linha_fina: "A startup transforma dados de satélite e radar em análise de risco para seguradoras, bancos e concessionárias. O dinheiro do BR Angels vai para vendas, produto e infraestrutura."
 editoria: rodadas
-data: 2026-12-24 09:30
+data: 2026-12-24 09:36
 setor: Agtech
 pais: Brasil
 simbolo: "R$ 2 mi"
@@ -13,9 +13,9 @@ link_fonte: https://dealroom.co/news/183498-brazil-s-cyan-analytics-raises-352k-
 empresas: [Cyan Analytics, BR Angels]
 na_pratica: "A Cyan vende o mesmo dado para clientes diferentes: o que ajuda o produtor também serve à seguradora e à concessionária de rodovia. Olhe para a informação que a sua empresa já produz e pergunte quem mais perde dinheiro por não ter acesso a ela. Esse segundo comprador costuma pagar melhor que o primeiro."
 imagem: /static/img/drops/2026-12-24-cyan-analytics-br-angels.jpg
-alt_imagem: "Monitoramento climático de lavoura no Brasil"
+alt_imagem: "Foto de divulgação da rodada da Cyan Analytics com o BR Angels"
+credito_imagem: "Foto: Divulgação"
 autor: Leonardo Brasil
-rascunho: true
 ---
 A Cyan Analytics, startup brasileira que usa dados do clima para medir risco, captou R$ 2 milhões com a rede de investidores-anjo BR Angels, segundo a [Dealroom](https://dealroom.co/news/183498-brazil-s-cyan-analytics-raises-352k-angel-round-for-infrastructure-push/). Com o novo cheque, a empresa soma R$ 4 milhões captados desde a fundação, em 2020.
 

@@ -3,7 +3,7 @@ titulo: "IORQ, fintech de crédito do cofundador do iFood, capta mais de US$ 1 m
 titulo_seo: "IORQ, fintech de crédito, capta mais de US$ 1 milhão em Série A-2"
 linha_fina: "A plataforma que ajuda empresas a oferecer crédito recebeu a extensão da Série A, liderada pela CV Idexo e pela Norte Citrino. O valor exato é confidencial."
 editoria: rodadas
-data: 2026-12-24 09:20
+data: 2026-12-24 09:38
 setor: Fintech
 pais: Brasil
 simbolo: "US$ 1 mi+"
@@ -14,8 +14,8 @@ empresas: [IORQ, CV Idexo, Norte Ventures, Citrino, Monashees]
 na_pratica: "Se a sua empresa já tem o cliente, o histórico de compras e o canal de cobrança, o crédito pode virar uma nova receita sem que você precise montar um banco. Antes de assinar com um fornecedor, defina por escrito quem fica com o prejuízo quando o cliente não paga. É essa cláusula, e não a taxa, que decide se o negócio vale a pena."
 imagem: /static/img/drops/2026-12-24-iorq-serie-a2.jpg
 alt_imagem: "Sócios da IORQ, fintech de crédito"
+credito_imagem: "Foto: Divulgação/IORQ"
 autor: Leonardo Brasil
-rascunho: true
 ---
 A IORQ, fintech que monta a estrutura para outras empresas oferecerem crédito, fechou uma rodada Série A-2 de mais de US$ 1 milhão, segundo a [Dealroom](https://dealroom.co/news/184252-brazil-s-iorq-raises-1m-series-a-2-for-private-credit-platform/). O valor exato não foi aberto. A CV Idexo, fundo gerido pela Citrino, liderou o aporte ao lado do Norte Citrino Fintech Fund I. Norte Ventures, Calliandra, Monashees e BFF também participaram.
 
