@@ -60,7 +60,7 @@ Existem três limites:
 
 - **Setor regulado.** Em pagamentos, crédito ou saúde, operar sem a autorização exigida é infração, e não improviso. No Brasil, as [regras do Banco Central para fintechs](/economia/bc-aperta-regras-fintechs/) ficaram mais duras neste mês.
 - **Segurança.** Guardar senha de cliente ou acessar sistema de terceiros sem permissão cria um risco que nenhum contrato pequeno compensa.
-- **Margem.** Trabalho manual custa caro. Se depois de um ano a operação ainda depende de gente para cada pedido, a empresa é uma prestadora de serviço, e [será avaliada como tal](/artigos/oaas-muitas-vezes-e-prestacao-servico-disfarcada-software/).
+- **Margem.** Trabalho manual custa caro. Se depois de um ano a operação ainda depende de gente para cada pedido, a empresa é uma prestadora de serviço, e [será avaliada como tal](/artigos/oaas-muitas-vezes-e-prestacao-de-servico-disfarcada-de-software/).
 
 ## O tamanho de hoje
 
