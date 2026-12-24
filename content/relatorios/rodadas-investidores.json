@@ -3411,7 +3411,8 @@
   "investidores": "Greenoaks, Benchmark",
   "link": "https://pax.ai/newsroom/pax-seed-round-40m",
   "ext": true,
-  "fonte": "Pax (comunicado)"
+  "fonte": "Pax (comunicado)",
+  "subsetor": "Segurança"
  },
  {
   "data": "2026-05-29",
@@ -7159,14 +7160,13 @@
   "tipo": "Rodada",
   "estagio": "Série A",
   "setor": "Fintech",
-  "pais": "Brasil",
+  "pais": "Argentina",
   "valor": "US$ 20 mi",
   "usd": 20,
   "investidores": "Alexia Ventures, Scale-Up Ventures",
   "link": "https://www.bloomberglinea.com.br/startups/rodadas-da-semana-solfacil-de-energia-solar-e-insurtech-azos-lideram-investimentos/",
   "ext": true,
-  "fonte": "Bloomberg Línea Brasil",
-  "subsetor": "Infraestrutura financeira"
+  "fonte": "Bloomberg Línea Brasil"
  },
  {
   "data": "2025-02-22",
