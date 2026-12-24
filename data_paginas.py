@@ -166,7 +166,7 @@ def gerar(rodadas, perfis, inv_href, emp_href, emp, render, write, so_rankings=F
                     if b:
                         fr[f"{ano}-{mes}-{reg}"] = render("_dp_frag.html", tipo="rkx", b=b).strip()
         return fr
-    paginas = [p for p in paginas if p["tipo"] != "rk"]
+    paginas = [p for p in paginas if p["tipo"] == "ma"]  # rankings foram para a visão geral; o painel de venture capital saiu do ar
     urls = []
     for p in paginas:
         def bloco(ano, mes, reg):

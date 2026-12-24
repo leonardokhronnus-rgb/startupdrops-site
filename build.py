@@ -719,6 +719,8 @@ def main():
     guias = sorted([d for d in drops if d.get("formato") == "guia"], key=_pos_g)
     write("/guias/", render("guias.html", active="ferramentas", title="Guias gratuitos para fundadores de startups", guias=guias))
     inv_urls.append("/guias/")
+    import investidor_ideal
+    inv_urls += investidor_ideal.gerar(perfis.RODADAS, INV, render, write)
     write("/data/ferramentas/", render("ferramentas.html", active="ferramentas", title="Ferramentas e calculadoras para fundadores", guias=guias))
     inv_urls.append("/data/ferramentas/")
     import data_hub
@@ -738,7 +740,7 @@ def main():
             write(f"/empresas/{_slug}/", f'<!doctype html><meta charset="utf-8"><meta name="robots" content="noindex"><link rel="canonical" href="{_dest}">'
                   f'<meta http-equiv="refresh" content="0;url={_dest}"><script>location.replace("{_dest}")</script><a href="{_dest}">{_nome}</a>')
     # Registros unificados: o endereço antigo leva ao perfil que ficou
-    for _de, _para in (("/empresas/inner-ai-squad/", "/empresas/inner-ai/"), ("/data/rankings/", "/data/#rankings")):
+    for _de, _para in (("/empresas/inner-ai-squad/", "/empresas/inner-ai/"), ("/data/rankings/", "/data/#rankings"), ("/data/venture-capital/", "/data/")):
         if not (OUT / _de.strip("/") / "index.html").exists():
             write(_de, f'<!doctype html><meta charset="utf-8"><meta name="robots" content="noindex"><link rel="canonical" href="{_para}">'
                   f'<meta http-equiv="refresh" content="0;url={_para}"><script>location.replace("{_para}")</script><a href="{_para}">Continuar</a>')

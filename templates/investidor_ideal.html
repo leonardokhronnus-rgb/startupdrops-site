@@ -1,0 +1,71 @@
+{% extends "base.html" %}
+{% block desc %}Responda a cinco perguntas e veja que tipo de investidor combina com o momento da sua empresa e quais já investiram em startups brasileiras do seu setor e estágio.{% endblock %}
+{% block og %}<link rel="stylesheet" href="/static/perfis.css?v={{ pf_css_v }}">{% include "_calc_css.html" %}
+<style>
+.ii-q{margin:0 0 18px}.ii-q>b{display:block;font:700 15px var(--display);color:var(--navy);margin:0 0 8px}
+.ii-ops{display:flex;flex-wrap:wrap;gap:7px}.ii-ops button{font:600 13.5px var(--font);color:var(--navy);background:#fff;border:1px solid #cfd6e4;border-radius:999px;padding:8px 14px;cursor:pointer;text-align:left}
+.ii-ops button:hover{border-color:var(--blue)}.ii-ops button[aria-pressed="true"]{background:var(--navy);border-color:var(--navy);color:#fff}
+.ii-q select{width:100%;font:600 14px var(--font);color:var(--navy);border:1px solid #cfd6e4;border-radius:10px;padding:10px 12px;background:#fff}
+.ii-tipo{background:var(--navy);color:#fff;border-radius:14px;padding:18px 20px;margin:0 0 14px}.ii-tipo small{font:800 11px var(--font);letter-spacing:.12em;text-transform:uppercase;color:var(--lime)}
+.ii-tipo h3{font:700 24px/1.15 var(--display);margin:6px 0 6px;color:#fff}.ii-tipo p{margin:0;font-size:14px;line-height:1.5;color:#dbe4ff}
+.ii-dicas{margin:0 0 18px;padding:0;list-style:none}.ii-dicas li{position:relative;padding:0 0 9px 18px;font-size:14px;line-height:1.5;color:#3d4963}.ii-dicas li:before{content:"";position:absolute;left:0;top:8px;width:7px;height:7px;border-radius:2px;background:var(--lime);outline:1px solid var(--navy)}
+.ii-dicas a{color:var(--blue);font-weight:700}
+.ii-h{font:800 11.5px var(--font);letter-spacing:.1em;text-transform:uppercase;color:var(--navy);margin:4px 0 10px}
+.ii-lista{display:grid;gap:8px}.ii-inv{display:flex;align-items:center;gap:11px;border:1px solid var(--border);border-radius:12px;padding:10px 12px;text-decoration:none;color:var(--navy);background:#fff;min-width:0}
+.ii-inv:hover{border-color:var(--blue)}.ii-inv>span:nth-child(2){min-width:0;flex:1}.ii-inv b{display:block;font-size:14.5px;font-weight:700}.ii-inv small{display:block;font-size:12.5px;color:#5a6785;line-height:1.35}
+.ii-inv em{font-style:normal;font-size:11px;font-weight:800;letter-spacing:.04em;text-transform:uppercase;color:var(--blue);white-space:nowrap}
+.ii-nota{font-size:12.5px;color:#5a6785;line-height:1.55;margin:12px 0 0}
+.cv-res .ii-tipo{background:#ffffff14;border:1px solid #ffffff26}.cv-res .ii-h{color:var(--lime)}.cv-res .ii-dicas li{color:#dbe4ff}.cv-res .ii-dicas li:before{outline:0}.cv-res .ii-dicas a,.cv-res .ii-nota a,.cv-res .cv-fx a{color:var(--lime)}.cv-res .ii-nota{color:#b8c8ff}@media(max-width:560px){.ii-inv em{display:none}}
+</style>{% endblock %}
+{% block intro %}<section class="intro compact"><div class="wrap"><div><div class="eyebrow"><a href="/data/" style="color:inherit;text-decoration:none">STARTUPDROPS DATA</a> · <a href="/data/ferramentas/" style="color:inherit;text-decoration:none">FERRAMENTAS</a></div><h1>Investidor <em>ideal.</em></h1></div><p class="intro-desc">Que tipo de investidor combina com a sua empresa e quem já investiu em negócios parecidos.</p></div></section>{% endblock %}
+{% block main %}
+<div class="cv-wrap">
+ <form class="cv-card" onsubmit="return false" id="iiForm">
+  <h2>Sobre a sua empresa</h2>
+  <div class="ii-q"><b>1. Em que momento ela está?</b><div class="ii-ops" data-k="m"><button type="button" data-v="0">Ideia ou protótipo</button><button type="button" data-v="1">Produto no ar, sem receita</button><button type="button" data-v="2">Primeiras receitas</button><button type="button" data-v="3">Receita recorrente crescendo</button><button type="button" data-v="4">Empresa em escala</button></div></div>
+  <div class="ii-q"><b>2. Qual é o setor?</b><select id="iiSet" aria-label="Setor"><option value="">Escolha o setor</option>{% for s in setores %}<option value="{{ s }}">{{ s }}</option>{% endfor %}<option value="-">Outro</option></select></div>
+  <div class="ii-q"><b>3. Quanto quer captar?</b><div class="ii-ops" data-k="v"><button type="button" data-v="0">Até R$ 1 milhão</button><button type="button" data-v="1">R$ 1 mi a R$ 5 mi</button><button type="button" data-v="2">R$ 5 mi a R$ 30 mi</button><button type="button" data-v="3">R$ 30 mi a R$ 150 mi</button><button type="button" data-v="4">Acima de R$ 150 mi</button></div></div>
+  <div class="ii-q"><b>4. A receita é previsível mês a mês?</b><div class="ii-ops" data-k="r"><button type="button" data-v="0">Ainda não</button><button type="button" data-v="1">Sim</button></div></div>
+  <div class="ii-q"><b>5. Quer falar com investidores de fora do Brasil?</b><div class="ii-ops" data-k="x"><button type="button" data-v="0">Só brasileiros</button><button type="button" data-v="1">Brasileiros e estrangeiros</button></div></div>
+ </form>
+ <div class="cv-card cv-res" aria-live="polite">
+  <h2>Seu resultado</h2>
+  <p class="cv-vazio" id="iiVazio">Responda às cinco perguntas para ver o tipo de investidor indicado e quem já investiu em empresas parecidas.</p>
+  <div id="iiOut" hidden>
+   <div class="ii-tipo"><small>Tipo de investidor indicado</small><h3 id="iiT"></h3><p id="iiTd"></p></div>
+   <p class="ii-h">Como abordar</p><ul class="ii-dicas" id="iiD"></ul>
+   <p class="ii-h" id="iiAh" hidden>Redes de anjos e aceleradoras na base</p><div class="ii-lista" id="iiA" hidden style="margin-bottom:16px"></div>
+   <p class="ii-h" id="iiLh"></p><div class="ii-lista" id="iiL"></div>
+   <p class="ii-nota" id="iiN"></p>
+  </div>
+ </div>
+</div>
+<section class="pf-sec"><h2>Como a ferramenta funciona</h2>
+<p class="pf-p">O tipo de investidor sai de três respostas: o momento da empresa, o valor que ela quer captar e a previsibilidade da receita. A lista de nomes sai da base de deals do StartupDrops: {{ n_inv }} investidores que participaram de {{ n_rod }} captações de empresas brasileiras desde 2025. A ordem considera quantas rodadas cada um fez no seu setor, no seu estágio e em tamanho parecido com o que você quer captar.</p>
+<p class="pf-p"><b>Limites.</b> A lista mostra quem já investiu em empresas parecidas, e não quem está procurando negócio agora nem quem tem interesse na sua empresa. A base cobre só as rodadas que foram noticiadas, e parte delas não informa o estágio. O tamanho considerado é o da rodada inteira, e não o cheque de cada investidor. Antes de abordar um fundo, confira a tese e o estágio no perfil dele e leia o <a href="/artigos/captacao-de-investimento-guia/">guia de captação</a>.</p>
+<p class="pf-note">As respostas ficam só no seu navegador; nada é enviado ou guardado.</p></section>
+{% endblock %}
+{% block scripts %}<script>(function(){var $=function(i){return document.getElementById(i)},R={},INV=null,pedindo=false;
+var TIPOS={anjo:['Investidores-anjo e grupos de anjos','Pessoas físicas e redes de anjos entram cedo, com cheques pequenos, e costumam trazer experiência e contatos.',['Procure anjos que já operaram ou investiram no seu setor: o que eles sabem vale tanto quanto o dinheiro.','Em rodadas pequenas, o instrumento mais comum é o <a href="/dicionario/mutuo-conversivel/">mútuo conversível</a>. Entenda o teto e o desconto antes de assinar.','Veja também os <a href="/editais/">editais abertos</a>: há recursos públicos sem participação na empresa.']],
+semente:['Fundos de pré-seed e seed, com anjos na rodada','Fundos de estágio inicial lideram a rodada e definem os termos. Anjos e redes de anjos costumam completar o valor.',['Chegue com sinais de uso: clientes, receita inicial ou lista de espera qualificada. É o que o fundo vai perguntar primeiro.','Converse com vários fundos na mesma janela de semanas. Proposta única tira o seu poder de negociação.','Simule a diluição antes de aceitar o valuation na <a href="/data/diluicao-e-cap-table/">calculadora de diluição</a>.']],
+vc:['Fundos de venture capital (Série A)','Fundos de Série A procuram receita recorrente e sinais de que o modelo de vendas se repete.',['Leve métricas mês a mês: receita, crescimento, churn, CAC e LTV. Veja o <a href="/artigos/cac-ltv-e-unit-economics-guia/">guia de unit economics</a>.','Descubra o tamanho do fundo e o cheque típico antes da reunião. O <a href="/artigos/venture-capital-guia/">guia de venture capital</a> explica por quê.','Leia o <a href="/artigos/term-sheet-guia/">guia de term sheet</a> antes da primeira proposta: preferência de liquidação e vetos pesam tanto quanto o valuation.']],
+growth:['Fundos de growth e investidores corporativos','Em rodadas grandes entram fundos de crescimento, investidores globais e braços de investimento de grandes empresas (CVC).',['O investidor vai olhar eficiência: margem, burn multiple e caminho para o lucro.','Com um CVC, combine antes o que ele espera além do retorno: exclusividade comercial e direito de preferência mudam a venda futura da empresa.','Rodadas desse tamanho costumam ter assessor financeiro. Compare propostas pelo conjunto dos termos.']]};
+var DIV='Com receita previsível, dívida pode completar ou substituir parte da rodada sem diluir os sócios. Veja quando cabe no artigo sobre <a href="/artigos/venture-debt-quando-faz-sentido-pegar-divida-vez-vender/">venture debt</a>.';
+function tipo(){var m=R.m,v=R.v;if(v>=3||m===4&&v>=2)return 'growth';if(m>=3||v===2)return m<=1&&v===2?'semente':'vc';if(m>=1&&v>=1||m===2)return 'semente';return 'anjo'}
+function esc(s){return String(s).replace(/[&<>"]/g,function(c){return{'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]})}
+function pl(n,a,b){return n+' '+(n===1?a:b)}
+function lista(t){var set=$('iiSet').value,ek=t==='anjo'||t==='semente'?'i':t==='vc'?'a':'c',fx=String(R.v),r=[];
+INV.forEach(function(i){if(R.x===0&&i.p!=='Brasil')return;var ns=set&&set!=='-'?(i.s[set]||0):0,ne=i.e[ek]||0,nf=i.f[fx]||0;if(set&&set!=='-'&&!ns)return;if(!ns&&!ne)return;
+var anjo=/anjo/i.test(i.t)?1:0;r.push({i:i,ns:ns,ne:ne,nf:nf,pt:ns*3+ne*2+nf+(t==='anjo'&&anjo?4:0)})});
+r.sort(function(a,b){return b.pt-a.pt||b.i.r-a.i.r||a.i.n.localeCompare(b.i.n)});return r.slice(0,10)}
+function mostra(){var t=tipo(),T=TIPOS[t],set=$('iiSet').value,nomeE={i:'estágio inicial',a:'Série A',c:'Série B em diante'}[t==='anjo'||t==='semente'?'i':t==='vc'?'a':'c'];
+$('iiVazio').hidden=true;$('iiOut').hidden=false;$('iiT').textContent=T[0];$('iiTd').textContent=T[1];
+$('iiD').innerHTML=T[2].concat(R.r===1&&R.m>=2?[DIV]:[]).map(function(x){return '<li>'+x+'</li>'}).join('');
+var r=lista(t);$('iiLh').textContent=r.length?(t==='anjo'?'Fundos que entram cedo em empresas parecidas':'Quem já investiu em empresas parecidas'):'Investidores na base';var aj=t==='anjo'||t==='semente'?INV.filter(function(i){return /anjo|aceleradora/i.test(i.t)&&(R.x===1||i.p==='Brasil')}).slice(0,6):[];$('iiAh').hidden=$('iiA').hidden=!aj.length;$('iiA').innerHTML=aj.map(function(i){return '<a class="ii-inv" href="'+i.h+'"><span class="av"><i>'+esc(i.a)+'</i>'+(i.l?'<img src="'+esc(i.l)+'" alt="" loading="lazy" onerror="this.remove()">':'')+'</span><span><b>'+esc(i.n)+'</b><small>'+pl(i.r,'rodada','rodadas')+' em empresas brasileiras</small></span><em>'+esc([i.t,i.p].filter(Boolean).join(' · '))+'</em></a>'}).join('');
+$('iiL').innerHTML=r.length?r.map(function(x){var i=x.i,p=[];if(x.ns)p.push(pl(x.ns,'rodada','rodadas')+' em '+set);if(x.ne)p.push(pl(x.ne,'rodada','rodadas')+' em '+nomeE);if(!p.length)p.push(pl(i.r,'rodada','rodadas')+' no Brasil');
+return '<a class="ii-inv" href="'+i.h+'"><span class="av"><i>'+esc(i.a)+'</i>'+(i.l?'<img src="'+esc(i.l)+'" alt="" loading="lazy" onerror="this.remove()">':'')+'</span><span><b>'+esc(i.n)+'</b><small>'+esc(p.join(' · '))+'</small></span><em>'+esc([i.t,i.p].filter(Boolean).join(' · '))+'</em></a>'}).join(''):'<p class="cv-fx">Não encontramos na base investidores com rodadas nesse setor e estágio'+(R.x===0?' entre os brasileiros':'')+'. Veja o <a href="/relatorios/investidores/">ranking completo de investidores</a>.</p>';
+$('iiN').innerHTML=r.length?'Rodadas em empresas brasileiras registradas pelo StartupDrops desde 2025. A lista mostra histórico, e não interesse atual. <a href="/relatorios/investidores/">Ver todos os investidores</a>':''}
+function tenta(){if(R.m==null||R.v==null||R.r==null||R.x==null||!$('iiSet').value){$('iiOut').hidden=true;$('iiVazio').hidden=false;return}
+if(INV)return mostra();if(pedindo)return;pedindo=true;fetch('/data/investidor-ideal/investidores.json').then(function(x){return x.json()}).then(function(j){INV=j;tenta()}).catch(function(){pedindo=false;$('iiVazio').textContent='Não foi possível carregar a base de investidores. Tente de novo.'})}
+[].forEach.call(document.querySelectorAll('.ii-ops'),function(g){[].forEach.call(g.children,function(b){b.setAttribute('aria-pressed','false');b.addEventListener('click',function(){[].forEach.call(g.children,function(x){x.setAttribute('aria-pressed',x===b)});R[g.dataset.k]=+b.dataset.v;tenta()})})});
+$('iiSet').addEventListener('change',tenta)})();</script>{% endblock %}
