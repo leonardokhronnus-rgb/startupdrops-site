@@ -331,12 +331,14 @@ def checar(paginas, sm, r):
                 alert.append(f"base de operações: valuation fora do formato em {quem}: {r['valuation']}")
             if r.get("subsetor") and _ent.grupo(r.get("setor") or "") == "Fintech" and r["subsetor"] not in _ent.SUB_FINTECH:
                 alert.append(f"base de operações: subsetor de fintech fora da lista em {quem}: {r['subsetor']}")
+            if r.get("subsetor") and _ent.grupo(r.get("setor") or "") == "Inteligência artificial" and r["subsetor"] not in _ent.SUB_IA:
+                alert.append(f"base de operações: subsetor de IA fora da lista em {quem}: {r['subsetor']}")
     except Exception as e:  # a checagem não pode derrubar a publicação
         alert.append(f"base de operações: não foi possível conferir os campos novos ({e})")
     # JavaScript embutido das páginas de dados precisa ser válido (um erro de sintaxe desliga os filtros)
     import shutil, subprocess, tempfile
     if shutil.which("node"):
-        for rel in ("relatorios/investidores", "relatorios/base-de-deals", "relatorios", "data", "data/calculadora-de-valuation", "data/diluicao-e-cap-table", "data/runway-e-burn", "busca", "painel-macro", "empresas", "editais", "guias", "data/ferramentas", "educacao", "artigos/term-sheet-guia", "data/rankings", "data/venture-capital", "data/m-and-a"):
+        for rel in ("relatorios/investidores", "relatorios/base-de-deals", "relatorios", "data", "data/calculadora-de-valuation", "data/diluicao-e-cap-table", "data/runway-e-burn", "busca", "painel-macro", "empresas", "editais", "guias", "data/ferramentas", "educacao", "artigos/term-sheet-guia", "data/rankings", "data/venture-capital", "data/m-and-a", "data/mapas", "data/mapas/fintechs-brasileiras", "data/mapas/ia-brasileira"):
             f = SITE / rel / "index.html"
             if not f.exists():
                 continue

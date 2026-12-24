@@ -1,0 +1,39 @@
+{% extends "base.html" %}
+{% block desc %}{{ desc }}{% endblock %}
+{% block og %}<link rel="stylesheet" href="/static/perfis.css?v={{ pf_css_v }}"><link rel="stylesheet" href="/static/relatorios.css?v={{ rl_css_v }}">
+{% include "_data_css.html" %}
+<style>
+.mp-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:14px;margin:0 0 20px}
+.mp-seg{background:#fff;border:1px solid var(--border);border-radius:16px;padding:16px 16px 14px;break-inside:avoid}
+.mp-seg.w{grid-column:1/-1}
+.mp-seg h2{font:700 17px/1.2 var(--display);margin:0;display:flex;align-items:baseline;gap:8px;flex-wrap:wrap}
+.mp-seg h2 small{font:600 12px/1 var(--sans,inherit);color:var(--muted,#5a6478);letter-spacing:.02em}
+.mp-seg h2 i{flex:none;width:8px;height:8px;border-radius:2px;background:var(--lime,#B9FC01);outline:1px solid var(--navy);align-self:center}
+.mp-tiles{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px}
+.mp-t{display:flex;align-items:center;gap:8px;border:1px solid var(--border);border-radius:10px;padding:6px 10px 6px 6px;text-decoration:none;color:var(--navy);background:#fafbfd;min-height:44px}
+.mp-t:hover{border-color:var(--blue);background:#fff}
+.mp-t .av{width:30px;height:30px;border-radius:7px;flex:none}
+.mp-t b{font-size:13.5px;font-weight:700;line-height:1.15;display:block}
+.mp-t small{font-size:11px;color:var(--muted,#5a6478);display:block;margin-top:1px}
+.mp-out{display:flex;flex-wrap:wrap;gap:6px}
+.mp-out a{font-size:13px;font-weight:600;text-decoration:none;color:var(--navy);border:1px solid var(--border);border-radius:999px;padding:5px 11px;background:#fff}
+.mp-out a:hover{border-color:var(--blue)}
+@media(max-width:900px){.mp-grid{grid-template-columns:1fr}}
+</style>{% endblock %}
+{% block intro %}<section class="intro compact"><div class="wrap"><div><div class="eyebrow"><a href="/data/" style="color:inherit;text-decoration:none">STARTUPDROPS DATA</a> · <a href="/data/mapas/" style="color:inherit;text-decoration:none">MAPAS</a></div><h1>{{ m.h1a }} <em>{{ m.h1b }}</em></h1></div><p class="intro-desc">As {{ m.nome }} que captaram ou foram negociadas, organizadas por segmento.</p></div></section>{% endblock %}
+{% block main %}
+<nav class="dt-nav" aria-label="Mapas de mercado"><a href="/data/">Visão geral</a><a href="/data/mapas/">Todos os mapas</a>{% for x in mapas %}<a href="/data/mapas/{{ x.slug }}/"{% if x.slug == m.slug %} class="on" aria-current="page"{% endif %}>{{ x.rotulo }}</a>{% endfor %}<a href="/data/rankings/">Rankings</a></nav>
+<div class="dt-kpis">
+ <div class="pf-stat lime"><b>{{ m.n }}</b><span>Empresas no mapa</span></div>
+ <div class="pf-stat"><b>{{ m.n_seg }}</b><span>Segmentos</span></div>
+ <div class="pf-stat"><b>{{ m.total }}</b><span>Captado, somando as rodadas</span></div>
+ <div class="pf-stat"><b>{{ m.n_inv }}</b><span>Investidores identificados</span></div>
+</div>
+<div class="mp-grid">
+{% for g in grupos %}<section class="mp-seg{% if g.itens | length > 9 %} w{% endif %}"><h2><i></i>{{ g.nome }} <small>{{ g.itens | length }} {{ "empresa" if g.itens | length == 1 else "empresas" }}{% if g.total %} · {{ g.total }}{% endif %}</small></h2>
+<div class="mp-tiles">{% for i in g.itens %}<a class="mp-t" href="{{ i.href }}"><span class="av"><i>{{ i.ini }}</i>{% if i.logo %}<img src="{{ i.logo }}" alt="" width="128" height="128" loading="lazy" onerror="this.remove()">{% endif %}</span><span><b>{{ i.nome }}</b>{% if i.cap_fmt %}<small>{{ i.cap_fmt }}</small>{% endif %}</span></a>{% endfor %}</div></section>
+{% endfor %}</div>
+{% if outras %}<section class="pf-sec"><h2>Outras {{ m.nome }} na base</h2><p class="pf-p">Empresas que ainda não classificamos em um segmento.</p><div class="mp-out">{% for i in outras %}<a href="{{ i.href }}">{{ i.nome }}</a>{% endfor %}</div></section>{% endif %}
+<p class="dt-nota">O mapa reúne as {{ m.nome }} com rodada, dívida ou aquisição registrada na base do StartupDrops desde 2025. Não é a lista de todas as empresas do setor. O valor abaixo de cada nome é a soma das captações registradas, convertida para dólar. A classificação por segmento é editorial. Atualizado em {{ atualizado }}. <a href="/metodologia/#valores">Como calculamos</a> · Faltou uma empresa ou a sua está no segmento errado? <a href="/contato/">Fale com a redação</a>.</p>
+<div class="pf-cta"><div><b>Quer ver as operações?</b><p>A base de deals reúne rodadas e M&As no Brasil e no mundo.</p></div><a href="/relatorios/base-de-deals/">VER A BASE DE DEALS</a></div>
+{% endblock %}

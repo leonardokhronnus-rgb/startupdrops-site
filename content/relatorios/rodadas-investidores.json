@@ -25,7 +25,8 @@
   "investidores": "CV Idexo, Norte Ventures, Citrino, Monashees",
   "link": "/rodadas/iorq-fintech-credito-cofundador-ifood-capta-mais-1-milhao/",
   "ext": false,
-  "fonte": ""
+  "fonte": "",
+  "subsetor": "Crédito"
  },
  {
   "data": "2026-12-24",
@@ -204,7 +205,8 @@
   "ext": false,
   "fonte": "",
   "cidade": "São Paulo",
-  "uf": "SP"
+  "uf": "SP",
+  "subsetor": "Jurídico e tributário"
  },
  {
   "data": "2026-12-22",
@@ -328,7 +330,8 @@
   "recompra_usd": 25,
   "rodada_id": "tractian-serie-d-2026",
   "nota": "Extensão da Série D. Valor do QIA não confirmado pelas partes; cerca de US$ 25 mi da Série D foram usados para recomprar ações de anjos e pequenos institucionais.",
-  "valuation": "US$ 1,4 bi"
+  "valuation": "US$ 1,4 bi",
+  "subsetor": "Indústria e operações"
  },
  {
   "data": "2026-12-21",
@@ -403,7 +406,8 @@
   "investidores": "Google AI Futures Fund, Monashees (Gama Fund), DGF, Mexagono, Paros Ventures, Mago Capital, Hiker, Canastra Ventures",
   "link": "/rodadas/galaxies-capta-23-mi/",
   "ext": false,
-  "fonte": ""
+  "fonte": "",
+  "subsetor": "Marketing e pesquisa"
  },
  {
   "data": "2026-12-21",
@@ -432,7 +436,8 @@
   "link": "/rodadas/pragma-capta-1-75-mi/",
   "ext": false,
   "fonte": "",
-  "uf": "SP"
+  "uf": "SP",
+  "subsetor": "IA para empresas"
  },
  {
   "data": "2026-12-18",
@@ -747,7 +752,8 @@
   "ext": false,
   "fonte": "",
   "cidade": "São Paulo",
-  "uf": "SP"
+  "uf": "SP",
+  "subsetor": "IA para empresas"
  },
  {
   "data": "2026-12-15",
@@ -877,7 +883,8 @@
   "investidores": "Rebels Ventures",
   "link": "/rodadas/fundadores-reserva-compram-30-pixel-ai/",
   "ext": false,
-  "fonte": ""
+  "fonte": "",
+  "subsetor": "IA para empresas"
  },
  {
   "data": "2026-12-14",
@@ -1346,7 +1353,8 @@
   "investidores": "14B, Google AI Future Fund, Monashees, Valutia, anjos",
   "link": "/rodadas/konasense-fundador-tempest-capta-6-3-milhoes-controlar/",
   "ext": false,
-  "fonte": ""
+  "fonte": "",
+  "subsetor": "Segurança"
  },
  {
   "data": "2026-12-04",
@@ -1682,7 +1690,8 @@
   "investidores": "Caravela Capital, MSW Capital (BB Ventures 2)",
   "link": "/rodadas/agent-shop-capta-11-milhoes-vender-whatsapp-ia-e-mira/",
   "ext": false,
-  "fonte": ""
+  "fonte": "",
+  "subsetor": "Agentes de atendimento e vendas"
  },
  {
   "data": "2026-12-01",
@@ -1714,7 +1723,8 @@
   "investidores": "Big Bets, Vivo Ventures, Norte Ventures, Valutia",
   "link": "/rodadas/khal-capta-10-milhoes-colocar-agentes-ia-call-center-grandes/",
   "ext": false,
-  "fonte": ""
+  "fonte": "",
+  "subsetor": "Agentes de atendimento e vendas"
  },
  {
   "data": "2026-12-01",
@@ -1757,7 +1767,8 @@
   "investidores": "Family offices e pessoas físicas",
   "link": "/rodadas/transferbank-capta-8-milhoes-e-vira-fx55-sem-precisar/",
   "ext": false,
-  "fonte": ""
+  "fonte": "",
+  "subsetor": "Câmbio"
  },
  {
   "data": "2026-12-01",
@@ -1904,7 +1915,8 @@
   "investidores": "NXTP, ClockTower, Credit Saison, Vivo Ventures, Endeavor",
   "link": "/rodadas/avra-capta-6-milhoes-escalar-ia-relacional-pmes/",
   "ext": false,
-  "fonte": ""
+  "fonte": "",
+  "subsetor": "Dados e modelos"
  },
  {
   "data": "2026-11-27",
@@ -2155,7 +2167,8 @@
   "ext": false,
   "fonte": "",
   "uf": "SP",
-  "cidade": "São Paulo"
+  "cidade": "São Paulo",
+  "subsetor": "Segurança"
  },
  {
   "data": "2026-11-23",
@@ -2255,7 +2268,8 @@
   "investidores": "IFC",
   "link": "https://app.dealroom.co/news/note/world-bank-s-ifc-takes-stake-in-brazil-s-csd-br-as-b3-rivals-circle",
   "ext": true,
-  "fonte": "Dealroom"
+  "fonte": "Dealroom",
+  "subsetor": "Infraestrutura financeira"
  },
  {
   "data": "2026-11-17",
@@ -2380,7 +2394,8 @@
   "ext": false,
   "fonte": "",
   "cidade": "São Paulo",
-  "uf": "SP"
+  "uf": "SP",
+  "subsetor": "Marketing e pesquisa"
  },
  {
   "data": "2026-11-16",
@@ -2611,7 +2626,8 @@
   "investidores": "Crescera Capital, Triaxis Capital, Lattice Capital",
   "link": "https://app.dealroom.co/news/note/brazil-s-bloquo-raises-3-67m-seed-for-stablecoin-payments-infrastructure",
   "ext": true,
-  "fonte": "Dealroom"
+  "fonte": "Dealroom",
+  "subsetor": "Criptoativos"
  },
  {
   "data": "2026-10-27",
@@ -2653,7 +2669,8 @@
   "investidores": "Vivo Ventures",
   "link": "https://www.bloomberglinea.com.br/startups/rodadas-da-semana-tractian-chega-a-valuation-de-us-14-bilhao-com-nova-captacao/",
   "ext": true,
-  "fonte": "Bloomberg Línea Brasil"
+  "fonte": "Bloomberg Línea Brasil",
+  "subsetor": "IA para empresas"
  },
  {
   "data": "2026-10-22",
@@ -2668,7 +2685,8 @@
   "link": "/rodadas/tractian-capta-130-milhoes-vale-1-4-bilhao-e-vira-a-maior/",
   "ext": false,
   "fonte": "",
-  "rodada_id": "tractian-serie-d-2026"
+  "rodada_id": "tractian-serie-d-2026",
+  "subsetor": "Indústria e operações"
  },
  {
   "data": "2026-10-19",
@@ -2698,7 +2716,8 @@
   "investidores": "",
   "link": "https://app.dealroom.co/news/note/brazil-s-dubpay-raises-2m-launches-global-account-for-exporters",
   "ext": true,
-  "fonte": "Dealroom"
+  "fonte": "Dealroom",
+  "subsetor": "Câmbio"
  },
  {
   "data": "2026-10-14",
@@ -2756,7 +2775,8 @@
   "ext": true,
   "fonte": "Bloomberg Línea Brasil",
   "cidade": "São Paulo",
-  "uf": "SP"
+  "uf": "SP",
+  "subsetor": "Bancos digitais"
  },
  {
   "data": "2026-09-25",
@@ -2770,7 +2790,8 @@
   "investidores": "Citrino, Norte, 17Sigma, BTV",
   "link": "https://app.dealroom.co/news/note/brazil-s-stay-raises-5-8m-series-a-to-expand-corporate-pensions",
   "ext": true,
-  "fonte": "Dealroom"
+  "fonte": "Dealroom",
+  "subsetor": "Investimentos"
  },
  {
   "data": "2026-09-21",
@@ -2798,7 +2819,8 @@
   "investidores": "Morgan Stanley, Goldman Sachs, Kaszek, XP",
   "link": "https://www.bloomberglinea.com.br/startups/rodadas-da-semana-a5x-levanta-r-360-milhoes-para-enfrentar-a-b3/",
   "ext": true,
-  "fonte": "Bloomberg Línea Brasil"
+  "fonte": "Bloomberg Línea Brasil",
+  "subsetor": "Infraestrutura financeira"
  },
  {
   "data": "2026-09-19",
@@ -2812,7 +2834,8 @@
   "investidores": "Amador Capital, Nascent, NXTP",
   "link": "https://www.bloomberglinea.com.br/startups/rodadas-da-semana-a5x-levanta-r-360-milhoes-para-enfrentar-a-b3/",
   "ext": true,
-  "fonte": "Bloomberg Línea Brasil"
+  "fonte": "Bloomberg Línea Brasil",
+  "subsetor": "Agentes de atendimento e vendas"
  },
  {
   "data": "2026-09-19",
@@ -2938,7 +2961,8 @@
   "investidores": "DGF, Y Combinator, Brazil Venture Capital",
   "link": "https://www.bloomberglinea.com.br/startups/rodadas-da-semana-pravaler-e-77sol-captam-via-divida-em-equity-primero-e-pluggy/",
   "ext": true,
-  "fonte": "Bloomberg Línea Brasil"
+  "fonte": "Bloomberg Línea Brasil",
+  "subsetor": "Open Finance"
  },
  {
   "data": "2026-08-28",
@@ -3038,7 +3062,8 @@
   "ext": true,
   "fonte": "Bloomberg Línea Brasil",
   "cidade": "São Paulo",
-  "uf": "SP"
+  "uf": "SP",
+  "subsetor": "Investimentos"
  },
  {
   "data": "2026-08-08",
@@ -3138,7 +3163,8 @@
   "investidores": "Upload Ventures",
   "link": "https://www.bloomberglinea.com.br/startups/rodadas-da-semana-latam-fica-com-1-dos-aportes-globais-em-startups-de-ia-no-trimestre/",
   "ext": true,
-  "fonte": "Bloomberg Línea Brasil"
+  "fonte": "Bloomberg Línea Brasil",
+  "subsetor": "Jurídico e tributário"
  },
  {
   "data": "2026-07-25",
@@ -3166,7 +3192,8 @@
   "investidores": "",
   "link": "https://www.bloomberglinea.com.br/startups/rodadas-da-semana-latam-fica-com-1-dos-aportes-globais-em-startups-de-ia-no-trimestre/",
   "ext": true,
-  "fonte": "Bloomberg Línea Brasil"
+  "fonte": "Bloomberg Línea Brasil",
+  "subsetor": "Agentes de atendimento e vendas"
  },
  {
   "data": "2026-07-24",
@@ -3210,7 +3237,8 @@
   "ext": true,
   "fonte": "Bloomberg Línea Brasil",
   "cidade": "São Paulo",
-  "uf": "SP"
+  "uf": "SP",
+  "subsetor": "Criptoativos"
  },
  {
   "data": "2026-07-11",
@@ -3238,7 +3266,8 @@
   "investidores": "Haun Ventures, Greyhound Capital, HOF Capital, Alter Global",
   "link": "https://www.bloomberglinea.com.br/startups/rodadas-da-semana-startups-de-ia-registram-crescimento-de-149-em-receitas-no-brasil/",
   "ext": true,
-  "fonte": "Bloomberg Línea Brasil"
+  "fonte": "Bloomberg Línea Brasil",
+  "subsetor": "Bancos digitais"
  },
  {
   "data": "2026-06-22",
@@ -3252,7 +3281,8 @@
   "investidores": "Valor Capital Group, Headline, NXTP, Actyus, BluStone, Simma Capital",
   "link": "https://startupi.com.br/vixtra-levanta-r-50-milhoes-em-serie-a/",
   "ext": true,
-  "fonte": "Startupi"
+  "fonte": "Startupi",
+  "subsetor": "Crédito"
  },
  {
   "data": "2026-06-20",
@@ -3336,7 +3366,8 @@
   "investidores": "Cloud9 Capital, Vivo Ventures",
   "link": "https://www.bloomberglinea.com.br/startups/rodadas-da-semana-investimento-em-startups-desacelera-em-maio-na-america-latina/",
   "ext": true,
-  "fonte": "Bloomberg Línea Brasil"
+  "fonte": "Bloomberg Línea Brasil",
+  "subsetor": "Jurídico e tributário"
  },
  {
   "data": "2026-06-06",
@@ -3604,7 +3635,8 @@
   "investidores": "Founders Fund, Sequoia Capital, Ribbit Capital",
   "link": "https://www.getenter.ai/en/news/enter-levanta-mais-de-us-100-milhoes-e-se-torna-o-primeiro-unicornio-de-ia-da-america-latina",
   "ext": true,
-  "fonte": "Enter (comunicado)"
+  "fonte": "Enter (comunicado)",
+  "subsetor": "Jurídico e tributário"
  },
  {
   "data": "2026-05-02",
@@ -3660,7 +3692,8 @@
   "investidores": "Koinz",
   "link": "https://startups.com.br/negocios/fintech/tamborine-capta-us-100-mil-com-koinz-para-reinventar-infra-de-pagamentos/",
   "ext": true,
-  "fonte": "Startups.com.br"
+  "fonte": "Startups.com.br",
+  "subsetor": "Pagamentos"
  },
  {
   "data": "2026-04-28",
@@ -3674,7 +3707,8 @@
   "investidores": "Sororitê, SaaSholic",
   "link": "https://exame.com/negocios/fundo-de-investidoras-aporta-r-5-milhoes-em-startup-de-cobranca-inteligente/",
   "ext": true,
-  "fonte": "Exame"
+  "fonte": "Exame",
+  "subsetor": "Gestão financeira"
  },
  {
   "data": "2026-04-27",
@@ -3800,7 +3834,8 @@
   "investidores": "OneVC, 17Sigma, Norte Ventures, Gilgamesh, Grão VC",
   "link": "https://neofeed.com.br/startups/a-tese-da-fintech-de-agente-para-credito-que-atraiu-onevc-e-17sigma/",
   "ext": true,
-  "fonte": "NeoFeed"
+  "fonte": "NeoFeed",
+  "subsetor": "Crédito"
  },
  {
   "data": "2026-04-11",
@@ -3828,7 +3863,8 @@
   "investidores": "Canary, OneVC",
   "link": "https://exame.com/negocios/startup-brasileira-capta-r-30-milhoes-para-criar-ia-que-trabalha-sozinha-e-ja-vale-r-500-milhoes/",
   "ext": true,
-  "fonte": "Exame"
+  "fonte": "Exame",
+  "subsetor": "IA para empresas"
  },
  {
   "data": "2026-04-06",
@@ -3901,7 +3937,8 @@
   "investidores": "Prelude, Plug & Pay, Wintermute, Crescera, Triaxis",
   "link": "https://neofeed.com.br/startups/gestoras-internacionais-compram-tese-de-fintech-para-avancar-em-pagamentos-via-stablecoins-no-pais/",
   "ext": true,
-  "fonte": "NeoFeed"
+  "fonte": "NeoFeed",
+  "subsetor": "Pagamentos"
  },
  {
   "data": "2026-03-25",
@@ -3974,7 +4011,8 @@
   "investidores": "SRM Ventures",
   "link": "https://exame.com/negocios/a-aposta-no-credito-nichado-fintech-recebe-r-15-milhoes-para-financiar-pmes-de-telecom/",
   "ext": true,
-  "fonte": "Exame"
+  "fonte": "Exame",
+  "subsetor": "Crédito"
  },
  {
   "data": "2026-03-21",
@@ -4016,7 +4054,8 @@
   "investidores": "14B, Big Bets, Norte Ventures, Nameless, BFF",
   "link": "https://braziljournal.com/core-ai-levanta-rodada-para-o-last-mile-do-credito-junto-com-os-baas",
   "ext": true,
-  "fonte": "Brazil Journal"
+  "fonte": "Brazil Journal",
+  "subsetor": "Crédito"
  },
  {
   "data": "2026-03-13",
@@ -4173,7 +4212,8 @@
   "investidores": "Headline, Visa",
   "link": "https://startups.com.br/negocios/rodada-de-investimento/celero-capta-r-15m-em-rodada-serie-a-com-headline-e-visa/",
   "ext": true,
-  "fonte": "Startups"
+  "fonte": "Startups",
+  "subsetor": "Gestão financeira"
  },
  {
   "data": "2026-03-03",
@@ -4201,7 +4241,8 @@
   "investidores": "Hi Ventures, DYDX Capital, Honeystone",
   "link": "https://braziljournal.com/a-tese-da-tess-ai-um-llm-ajuda-muita-gente-varios-llms-ajudam-muito-mais",
   "ext": true,
-  "fonte": "Brazil Journal"
+  "fonte": "Brazil Journal",
+  "subsetor": "IA para empresas"
  },
  {
   "data": "2026-03-02",
@@ -4341,7 +4382,8 @@
   "investidores": "Credit Saison, Itaú Asset, Itaú BBA, Bradesco BBI, Valora Investimentos",
   "link": "https://startupi.com.br/zippi-capta-r-220-milhoes/",
   "ext": true,
-  "fonte": "Startupi"
+  "fonte": "Startupi",
+  "subsetor": "Crédito"
  },
  {
   "data": "2026-02-09",
@@ -4483,7 +4525,8 @@
   "investidores": "MAYA Capital, Norte Ventures, Supera Capital, Crivo Ventures, Blustone, Kevin Efrusy",
   "link": "https://www.bloomberglinea.com.br/startups/rodadas-da-semana-captacoes-somam-quase-r-100-mi-com-foco-em-ia-e-infraestrutura/",
   "ext": true,
-  "fonte": "Bloomberg Línea Brasil"
+  "fonte": "Bloomberg Línea Brasil",
+  "subsetor": "Infraestrutura financeira"
  },
  {
   "data": "2026-01-31",
@@ -4668,7 +4711,8 @@
   "investidores": "Urca Angels",
   "link": "https://startups.com.br/negocios/fintech/startup-capta-r-17m-para-levar-gestao-sofisticada-de-portfolio-ao-varejo/",
   "ext": true,
-  "fonte": "Startups.com.br"
+  "fonte": "Startups.com.br",
+  "subsetor": "Investimentos"
  },
  {
   "data": "2025-12-13",
@@ -4724,7 +4768,8 @@
   "investidores": "Verve Capital, Norte Ventures, Patrick Sigrist",
   "link": "https://startups.com.br/negocios/fintech-levanta-r-35m-para-impulsionar-mercado-de-home-equity/",
   "ext": true,
-  "fonte": "Startups.com.br"
+  "fonte": "Startups.com.br",
+  "subsetor": "Crédito"
  },
  {
   "data": "2025-12-06",
@@ -4740,7 +4785,8 @@
   "ext": true,
   "fonte": "Bloomberg Línea Brasil",
   "cidade": "São Paulo",
-  "uf": "SP"
+  "uf": "SP",
+  "subsetor": "Crédito"
  },
  {
   "data": "2025-12-06",
@@ -4768,7 +4814,8 @@
   "investidores": "Stamina Ventures, GrowthWay",
   "link": "https://startups.com.br/negocios/hakutaku-fecha-rodada-para-acelerar-ia-de-gestao-empresarial/",
   "ext": true,
-  "fonte": "Startups.com.br"
+  "fonte": "Startups.com.br",
+  "subsetor": "IA para empresas"
  },
  {
   "data": "2025-12-02",
@@ -4964,7 +5011,8 @@
   "investidores": "Patria Investimentos, Valor Capital Group, ParaFi Capital, Polígono Capital",
   "link": "https://www.bloomberglinea.com.br/startups/rodadas-da-semana-startups-no-brasil-captam-r-21-bilhoes-no-terceiro-trimestre/",
   "ext": true,
-  "fonte": "Bloomberg Línea Brasil"
+  "fonte": "Bloomberg Línea Brasil",
+  "subsetor": "Crédito"
  },
  {
   "data": "2025-11-08",
@@ -4992,7 +5040,8 @@
   "investidores": "",
   "link": "https://startups.com.br/negocios/rastro-neural-capta-r-25m-para-ser-o-seo-da-era-da-ia/",
   "ext": true,
-  "fonte": "Startups.com.br"
+  "fonte": "Startups.com.br",
+  "subsetor": "Marketing e pesquisa"
  },
  {
   "data": "2025-11-03",
@@ -5106,7 +5155,8 @@
   "investidores": "QED Investors, Valor Capital Group, Picus Capital",
   "link": "https://www.bloomberglinea.com.br/startups/rodadas-da-semana-startups-de-financas-pessoais-e-seguros-recebem-aportes/",
   "ext": true,
-  "fonte": "Bloomberg Línea Brasil"
+  "fonte": "Bloomberg Línea Brasil",
+  "subsetor": "Gestão financeira"
  },
  {
   "data": "2025-10-25",
@@ -5190,7 +5240,8 @@
   "investidores": "Indicator Capital, CMT Digital, Escala Capital, Bitso, Nomad",
   "link": "https://www.bloomberglinea.com.br/startups/rodadas-da-semana-startups-de-ia-devem-receber-mais-de-50-dos-investimentos-em-2025/",
   "ext": true,
-  "fonte": "Bloomberg Línea Brasil"
+  "fonte": "Bloomberg Línea Brasil",
+  "subsetor": "Criptoativos"
  },
  {
   "data": "2025-10-18",
@@ -5204,7 +5255,8 @@
   "investidores": "Framework Ventures, Valor Capital Group, Coinbase Ventures, Norte Ventures, Paxos",
   "link": "https://www.bloomberglinea.com.br/startups/rodadas-da-semana-startups-de-ia-devem-receber-mais-de-50-dos-investimentos-em-2025/",
   "ext": true,
-  "fonte": "Bloomberg Línea Brasil"
+  "fonte": "Bloomberg Línea Brasil",
+  "subsetor": "Criptoativos"
  },
  {
   "data": "2025-10-18",
@@ -5261,7 +5313,8 @@
   "investidores": "Maya Capital, Caravela Capital, Mira Capital",
   "link": "https://startupi.com.br/agent-shop-capta-5-milhoes-estrear/",
   "ext": true,
-  "fonte": "Startupi"
+  "fonte": "Startupi",
+  "subsetor": "Agentes de atendimento e vendas"
  },
  {
   "data": "2025-10-08",
@@ -5289,7 +5342,8 @@
   "investidores": "F-Prime, IFC, Kaszek, Itaú Ventures, Valor Capital Group, Quona Capital",
   "link": "https://www.bloomberglinea.com.br/startups/rodadas-da-semana-kanastra-capta-r-170-milhoes-e-atrai-fidelity-em-serie-b/",
   "ext": true,
-  "fonte": "Bloomberg Línea Brasil"
+  "fonte": "Bloomberg Línea Brasil",
+  "subsetor": "Infraestrutura financeira"
  },
  {
   "data": "2025-10-04",
@@ -5345,7 +5399,8 @@
   "investidores": "Sequoia Capital, Founders Fund, OneVC, Atlântico",
   "link": "https://www.bloomberglinea.com.br/startups/rodadas-da-semana-startup-brasileira-enter-atrai-sequoia-e-capta-us-35-milhoes/",
   "ext": true,
-  "fonte": "Bloomberg Línea Brasil"
+  "fonte": "Bloomberg Línea Brasil",
+  "subsetor": "Jurídico e tributário"
  },
  {
   "data": "2025-09-27",
@@ -5457,7 +5512,8 @@
   "investidores": "Databricks Ventures",
   "link": "https://www.bloomberglinea.com.br/startups/rodadas-da-semana-arvo-acerta-uma-das-maiores-captacoes-do-ano-na-saude/",
   "ext": true,
-  "fonte": "Bloomberg Línea Brasil"
+  "fonte": "Bloomberg Línea Brasil",
+  "subsetor": "Dados e modelos"
  },
  {
   "data": "2025-09-19",
@@ -5541,7 +5597,8 @@
   "investidores": "ABN AMRO Clearing, IMC, Jump Trading, Optiver, XTX Markets",
   "link": "https://startupi.com.br/a5x-capta-r-200-milhoes-serie-c/",
   "ext": true,
-  "fonte": "Startupi"
+  "fonte": "Startupi",
+  "subsetor": "Infraestrutura financeira"
  },
  {
   "data": "2025-09-13",
@@ -5569,7 +5626,8 @@
   "investidores": "Valor Capital Group, Bewater, PayPal Ventures, NFX, Globo Ventures, Canary, Big Bets",
   "link": "https://www.bloomberglinea.com.br/startups/rodadas-da-semana-omie-atrai-us-150-milhoes-em-maior-rodada-do-ano-no-brasil/",
   "ext": true,
-  "fonte": "Bloomberg Línea Brasil"
+  "fonte": "Bloomberg Línea Brasil",
+  "subsetor": "Crédito"
  },
  {
   "data": "2025-09-13",
@@ -5583,7 +5641,8 @@
   "investidores": "Quona Capital, Flourish Ventures",
   "link": "https://www.bloomberglinea.com.br/startups/rodadas-da-semana-omie-atrai-us-150-milhoes-em-maior-rodada-do-ano-no-brasil/",
   "ext": true,
-  "fonte": "Bloomberg Línea Brasil"
+  "fonte": "Bloomberg Línea Brasil",
+  "subsetor": "Gestão financeira"
  },
  {
   "data": "2025-09-13",
@@ -5725,7 +5784,8 @@
   "ext": true,
   "fonte": "Bloomberg Línea Brasil",
   "cidade": "São Paulo",
-  "uf": "SP"
+  "uf": "SP",
+  "subsetor": "Open Finance"
  },
  {
   "data": "2025-08-23",
@@ -5823,7 +5883,8 @@
   "investidores": "Black Mamba",
   "link": "https://startups.com.br/negocios/rodada-de-investimento/alphago-capta-r-10m-para-integrar-ia-ao-marketing-corporativo/",
   "ext": true,
-  "fonte": "Startups.com.br"
+  "fonte": "Startups.com.br",
+  "subsetor": "Marketing e pesquisa"
  },
  {
   "data": "2025-08-15",
@@ -5851,7 +5912,8 @@
   "investidores": "Monashees, Upload Ventures, OneVC, Norte Ventures",
   "link": "https://www.bloomberglinea.com.br/startups/rodadas-da-semana-fintechs-dominam-captacoes-em-julho-e-ficam-com-90-dos-aportes/",
   "ext": true,
-  "fonte": "Bloomberg Línea Brasil"
+  "fonte": "Bloomberg Línea Brasil",
+  "subsetor": "Crédito"
  },
  {
   "data": "2025-08-09",
@@ -5907,7 +5969,8 @@
   "investidores": "Bitso, 468 Capital, Acacia Venture Capital Partners",
   "link": "https://startupi.com.br/blindpay-capta-r-18-milhoes-operacao-internacional/",
   "ext": true,
-  "fonte": "Startupi"
+  "fonte": "Startupi",
+  "subsetor": "Criptoativos"
  },
  {
   "data": "2025-08-02",
@@ -5952,7 +6015,8 @@
   "investidores": "",
   "link": "https://www.bloomberglinea.com.br/startups/rodadas-da-semana-qi-tech-e-tako-recebem-investimentos-e-lideram-os-aportes/",
   "ext": true,
-  "fonte": "Bloomberg Línea Brasil"
+  "fonte": "Bloomberg Línea Brasil",
+  "subsetor": "Crédito"
  },
  {
   "data": "2025-07-30",
@@ -6024,7 +6088,8 @@
   "ext": true,
   "fonte": "Bloomberg Línea Brasil",
   "cidade": "São Paulo",
-  "uf": "SP"
+  "uf": "SP",
+  "subsetor": "Bancos digitais"
  },
  {
   "data": "2025-07-19",
@@ -6066,7 +6131,8 @@
   "investidores": "IFC, DEG",
   "link": "https://www.bloomberglinea.com.br/startups/rodadas-da-semana-aportes-crescem-73-no-trimestre-com-divida-e-foco-em-fintechs/",
   "ext": true,
-  "fonte": "Bloomberg Línea Brasil"
+  "fonte": "Bloomberg Línea Brasil",
+  "subsetor": "Bancos digitais"
  },
  {
   "data": "2025-07-12",
@@ -6164,7 +6230,8 @@
   "investidores": "Urca Angels",
   "link": "https://www.bloomberglinea.com.br/startups/rodadas-da-semana-waltz-capta-us-50-mi-para-financiar-compra-de-imoveis-nos-eua/",
   "ext": true,
-  "fonte": "Bloomberg Línea Brasil"
+  "fonte": "Bloomberg Línea Brasil",
+  "subsetor": "Crédito"
  },
  {
   "data": "2025-06-27",
@@ -6234,7 +6301,8 @@
   "investidores": "",
   "link": "https://startups.com.br/negocios/fintech/depois-de-captar-r-25m-selvia-lanca-conta-pj-para-medicos/",
   "ext": true,
-  "fonte": "Startups.com.br"
+  "fonte": "Startups.com.br",
+  "subsetor": "Bancos digitais"
  },
  {
   "data": "2025-06-21",
@@ -6306,7 +6374,8 @@
   "investidores": "Alexia Ventures",
   "link": "https://www.bloomberglinea.com.br/startups/rodadas-da-semana-brasil-concentrou-73-dos-us-197-mi-investidos-em-startups-em-maio/",
   "ext": true,
-  "fonte": "Bloomberg Línea Brasil"
+  "fonte": "Bloomberg Línea Brasil",
+  "subsetor": "Dados e modelos"
  },
  {
   "data": "2025-06-12",
@@ -6334,7 +6403,8 @@
   "investidores": "Magma Partners",
   "link": "https://startupi.com.br/frente-capta-us-5-milhoes-serie-a/",
   "ext": true,
-  "fonte": "Startupi"
+  "fonte": "Startupi",
+  "subsetor": "Câmbio"
  },
  {
   "data": "2025-06-07",
@@ -6376,7 +6446,8 @@
   "investidores": "Quartzo Capital, Altitude Ventures, Honey Island by 4UM, Kaszek",
   "link": "https://www.bloomberglinea.com.br/startups/rodadas-da-semana-principia-capta-r-190-milhoes-com-plataforma-para-educacao/",
   "ext": true,
-  "fonte": "Bloomberg Línea Brasil"
+  "fonte": "Bloomberg Línea Brasil",
+  "subsetor": "Agentes de atendimento e vendas"
  },
  {
   "data": "2025-05-31",
@@ -6533,7 +6604,8 @@
   "investidores": "Hiker Ventures",
   "link": "https://www.bloomberglinea.com.br/startups/rodadas-da-semana-startups-de-auditoria-para-ia-e-de-imoveis-recebem-aportes/",
   "ext": true,
-  "fonte": "Bloomberg Línea Brasil"
+  "fonte": "Bloomberg Línea Brasil",
+  "subsetor": "Dados e modelos"
  },
  {
   "data": "2025-05-15",
@@ -6547,7 +6619,8 @@
   "investidores": "Sororitê",
   "link": "https://startups.com.br/negocios/sororite-anuncia-segundo-aporte-na-startup-silverguard/",
   "ext": true,
-  "fonte": "Startups.com.br"
+  "fonte": "Startups.com.br",
+  "subsetor": "Antifraude"
  },
  {
   "data": "2025-05-12",
@@ -6617,7 +6690,8 @@
   "investidores": "NXTP, Gilgamesh, 16|16 Ventures, LASP Capital",
   "link": "https://www.bloomberglinea.com.br/startups/rodadas-da-semana-startups-de-ia-para-vendas-e-clima-atraem-os-maiores-aportes/",
   "ext": true,
-  "fonte": "Bloomberg Línea Brasil"
+  "fonte": "Bloomberg Línea Brasil",
+  "subsetor": "Agentes de atendimento e vendas"
  },
  {
   "data": "2025-04-26",
@@ -6659,7 +6733,8 @@
   "investidores": "HiPartners",
   "link": "https://startups.com.br/negocios/rodada-de-investimento/hipartners-embarca-no-bonde-da-ia-e-investe-r-6m-na-fintalk/",
   "ext": true,
-  "fonte": "Startups.com.br"
+  "fonte": "Startups.com.br",
+  "subsetor": "Agentes de atendimento e vendas"
  },
  {
   "data": "2025-04-19",
@@ -6785,7 +6860,8 @@
   "investidores": "Better Tomorrow Ventures, Alter Global, Allievo Capital, Scale-Up Ventures, Presight, Maya Capital, Clocktower Ventures, Magma Partners, Gilgamesh, Rally Cap Ventures",
   "link": "https://www.bloomberglinea.com.br/startups/rodadas-da-semana-investimentos-em-startups-no-brasil-caem-75-no-primeiro-trimestre/",
   "ext": true,
-  "fonte": "Bloomberg Línea Brasil"
+  "fonte": "Bloomberg Línea Brasil",
+  "subsetor": "Crédito"
  },
  {
   "data": "2025-04-02",
@@ -6799,7 +6875,8 @@
   "investidores": "Maya Capital, Norte Ventures, Caravela Capital",
   "link": "https://startups.com.br/negocios/rodada-de-investimento/tempo-conclui-rodada-e-levanta-us-45m-para-seu-assistente-pessoal-no-whatsapp/",
   "ext": true,
-  "fonte": "Startups.com.br"
+  "fonte": "Startups.com.br",
+  "subsetor": "Assistentes pessoais"
  },
  {
   "data": "2025-03-29",
@@ -6855,7 +6932,8 @@
   "investidores": "Webrock Ventures, acionistas atuais",
   "link": "https://startups.com.br/negocios/rodada-de-investimento/apos-registrar-lucro-finanzero-levanta-mais-r-46m-com-webrock/",
   "ext": true,
-  "fonte": "Startups.com.br"
+  "fonte": "Startups.com.br",
+  "subsetor": "Crédito"
  },
  {
   "data": "2025-03-26",
@@ -6897,7 +6975,8 @@
   "investidores": "Investidores.vc",
   "link": "https://www.bloomberglinea.com.br/startups/rodadas-da-semana-startup-de-alimentos-e-unicornio-espanhol-lideram-os-aportes/",
   "ext": true,
-  "fonte": "Bloomberg Línea Brasil"
+  "fonte": "Bloomberg Línea Brasil",
+  "subsetor": "Pagamentos"
  },
  {
   "data": "2025-03-15",
@@ -6925,7 +7004,8 @@
   "investidores": "Sequoia Capital",
   "link": "https://www.bloomberglinea.com.br/startups/rodadas-da-semana-plata-capta-us-160-mi-e-se-torna-o-mais-novo-unicornio-de-latam/",
   "ext": true,
-  "fonte": "Bloomberg Línea Brasil"
+  "fonte": "Bloomberg Línea Brasil",
+  "subsetor": "Jurídico e tributário"
  },
  {
   "data": "2025-03-11",
@@ -6997,7 +7077,8 @@
   "investidores": "Valor Capital Group, QED Investors, Endeavor Catalyst, Credit Saison, Actyus",
   "link": "https://www.bloomberglinea.com.br/startups/rodadas-da-semana-startups-capim-e-malga-lideram-com-aportes-acima-de-r-30-mi/",
   "ext": true,
-  "fonte": "Bloomberg Línea Brasil"
+  "fonte": "Bloomberg Línea Brasil",
+  "subsetor": "Crédito"
  },
  {
   "data": "2025-03-01",
@@ -7011,7 +7092,8 @@
   "investidores": "iDEXO, Costanoa, Ignia VC, Gaingels, QED Investors, Norte Ventures, Y Combinator",
   "link": "https://www.bloomberglinea.com.br/startups/rodadas-da-semana-startups-capim-e-malga-lideram-com-aportes-acima-de-r-30-mi/",
   "ext": true,
-  "fonte": "Bloomberg Línea Brasil"
+  "fonte": "Bloomberg Línea Brasil",
+  "subsetor": "Pagamentos"
  },
  {
   "data": "2025-03-01",
@@ -7083,7 +7165,8 @@
   "investidores": "Alexia Ventures, Scale-Up Ventures",
   "link": "https://www.bloomberglinea.com.br/startups/rodadas-da-semana-solfacil-de-energia-solar-e-insurtech-azos-lideram-investimentos/",
   "ext": true,
-  "fonte": "Bloomberg Línea Brasil"
+  "fonte": "Bloomberg Línea Brasil",
+  "subsetor": "Infraestrutura financeira"
  },
  {
   "data": "2025-02-22",
@@ -7097,7 +7180,8 @@
   "investidores": "Cloud9 Capital, Honey Island by 4UM, Carpa, Allievo Capital",
   "link": "https://www.bloomberglinea.com.br/startups/rodadas-da-semana-solfacil-de-energia-solar-e-insurtech-azos-lideram-investimentos/",
   "ext": true,
-  "fonte": "Bloomberg Línea Brasil"
+  "fonte": "Bloomberg Línea Brasil",
+  "subsetor": "Gestão financeira"
  },
  {
   "data": "2025-02-21",
@@ -7125,7 +7209,8 @@
   "investidores": "Nestal",
   "link": "https://startups.com.br/negocios/rodada-de-investimento/exclusivo-monest-levanta-r-32m-com-nestal/",
   "ext": true,
-  "fonte": "Startups.com.br"
+  "fonte": "Startups.com.br",
+  "subsetor": "Gestão financeira"
  },
  {
   "data": "2025-02-15",
@@ -7183,7 +7268,8 @@
   "investidores": "Quona Capital, Upload Ventures",
   "link": "https://startupi.com.br/neofin-capta-35-milhoes/",
   "ext": true,
-  "fonte": "Startupi"
+  "fonte": "Startupi",
+  "subsetor": "Gestão financeira"
  },
  {
   "data": "2025-02-04",
@@ -7225,7 +7311,8 @@
   "investidores": "Itaú Ventures",
   "link": "https://www.bloomberglinea.com.br/startups/rodadas-da-semana-itau-reforca-investimentos-em-startups/",
   "ext": true,
-  "fonte": "Bloomberg Línea Brasil"
+  "fonte": "Bloomberg Línea Brasil",
+  "subsetor": "Infraestrutura financeira"
  },
  {
   "data": "2025-02-01",
@@ -7239,7 +7326,8 @@
   "investidores": "Itaú Ventures",
   "link": "https://www.bloomberglinea.com.br/startups/rodadas-da-semana-itau-reforca-investimentos-em-startups/",
   "ext": true,
-  "fonte": "Bloomberg Línea Brasil"
+  "fonte": "Bloomberg Línea Brasil",
+  "subsetor": "Dados e modelos"
  },
  {
   "data": "2025-02-01",

@@ -58,7 +58,10 @@ UFS = {"AC": "Acre", "AL": "Alagoas", "AP": "Amapá", "AM": "Amazonas", "BA": "B
        "RS": "Rio Grande do Sul", "RO": "Rondônia", "RR": "Roraima", "SC": "Santa Catarina", "SP": "São Paulo", "SE": "Sergipe", "TO": "Tocantins"}
 # Subsetores de fintech (lista fechada, para os mapas de mercado)
 SUB_FINTECH = ["Pagamentos", "Crédito", "Bancos digitais", "Infraestrutura financeira", "Investimentos", "Seguros",
-               "Gestão financeira", "Open Finance", "Antifraude", "Criptoativos"]
+               "Gestão financeira", "Open Finance", "Antifraude", "Criptoativos", "Câmbio"]
+# Subsetores de inteligência artificial (lista fechada)
+SUB_IA = ["Agentes de atendimento e vendas", "IA para empresas", "Dados e modelos", "Marketing e pesquisa",
+          "Jurídico e tributário", "Indústria e operações", "Segurança", "Assistentes pessoais"]
 
 
 def _local(rs):
