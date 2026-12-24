@@ -1,5 +1,5 @@
 {
- "_nota": "Domínio do site de cada empresa, usado só para mostrar a logo. Empresa sem domínio aqui aparece com as iniciais.",
+ "_nota": "Domínio do site oficial de cada empresa: mostra a logo e o link do site na página da empresa. Só cadastre domínio confirmado. Empresa sem domínio aqui aparece com as iniciais.",
  "dominios": {
   "Anthropic": "anthropic.com",
   "Blue Origin": "blueorigin.com",

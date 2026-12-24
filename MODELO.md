@@ -96,6 +96,7 @@ Campos de sede, subsetor e valuation (desde 24/12/2026). Preencha em toda opera�
 - `subsetor`: só para fintechs, por enquanto, e só da lista fechada em `entidades.SUB_FINTECH` (Pagamentos, Crédito, Bancos digitais, Infraestrutura financeira, Investimentos, Seguros, Gestão financeira, Open Finance, Antifraude, Criptoativos).
 - `valuation`: só quando divulgado, no mesmo formato do valor (ex.: `"US$ 1,2 bi"`, `"acima de R$ 1 bi"`). Nunca estime. Só em captações, não em M&A.
 - Em M&A, sempre preencha o comprador em `investidores`. Em captações, preencha `estagio` quando a fonte disser.
+- Site da empresa: cadastre o domínio oficial em `content/empresas.json` (`dominios`), só quando confirmado na matéria, na fonte ou no próprio site. Ele mostra a logo e o link na página da empresa.
 A auditoria confere estado válido, cidade com estado, formato do valuation e subsetor de fintech dentro da lista.
 
 - `vinculo: StartupHero` (ou `Elevu`): obrigatório quando a empresa principal da matéria é cliente da StartupHero ou da Elevu. Mostra o aviso de transparência no fim do texto.

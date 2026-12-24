@@ -69,6 +69,8 @@ def empresa(site, e, titulo):
     org_id = url + "#organizacao"
     org = {"@type": "Organization", "@id": org_id, "name": e["nome"]}
     f = e.get("ficha") or {}
+    if e.get("site"):
+        org["url"] = "https://" + e["site"]
     if f.get("descricao"):
         org["description"] = f["descricao"]
     if f.get("fundacao"):

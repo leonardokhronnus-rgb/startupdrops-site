@@ -114,6 +114,7 @@ def indice(rodadas, slugify):
         dom = DOMINIOS.get(nome, "")
         emp[nome] = dict(nome=nome, slug=slug, href=f"/empresas/{slug}/", rodadas=rs,
                          logo=f"https://www.google.com/s2/favicons?domain={dom}&sz=128" if dom else "",
+                         site=dom,
                          ini="".join(w[0] for w in re.findall(r"[A-Za-zÀ-ú0-9]+", nome)[:2]).upper())
     setores = {}
     por_set = defaultdict(list)
