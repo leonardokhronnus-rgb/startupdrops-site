@@ -1,14 +1,14 @@
 {
  "fonte": "Umami, visitas do Brasil, últimos 3 dias (atualização automática)",
- "gerado": "2026-12-23",
+ "gerado": "2026-12-24",
  "paginas": [
   {
    "path": "/modelos/15-startups-norte-entram-aceleracao/",
-   "views": 12
+   "views": 11
   },
   {
    "path": "/economia/secretaria-fazenda-piaui-abre-edital-200-mil-startups-todo/",
-   "views": 6
+   "views": 5
   },
   {
    "path": "/modelos/oab-rj-30-dias-a-enter-mudar/",
@@ -20,6 +20,10 @@
   },
   {
    "path": "/artigos/maiores-investidores-startups-mundo/",
+   "views": 3
+  },
+  {
+   "path": "/economia/rio-tera-supercomputador-1-2-bi/",
    "views": 2
   },
   {
@@ -27,16 +31,12 @@
    "views": 2
   },
   {
-   "path": "/economia/bc-aperta-regras-fintechs/",
-   "views": 1
+   "path": "/economia/secretaria-da-fazenda-do-piaui-abre-edital-de-r-200-mil-para-startups-de-todo-o/",
+   "views": 2
   },
   {
-   "path": "/economia/teto-simples-segue-4-8-mi/",
-   "views": 1
-  },
-  {
-   "path": "/modelos/openai-monta-o-time-ipo/",
-   "views": 1
+   "path": "/modelos/divida-domina-captacao-novembro/",
+   "views": 2
   }
  ]
 }
