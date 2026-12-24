@@ -23,5 +23,5 @@ function f(){var s=$('eSet').value,q=norm($('eBusca').value.trim()),n=0;
 cards.forEach(function(c){var ok=(!s||c.getAttribute('data-s')===s)&&(!o||c.getAttribute('data-br')==='1')&&(!q||c._n.indexOf(q)>-1);c.hidden=!ok;if(ok)n++});
 secs.forEach(function(x){if(x.querySelector('.em-card'))x.hidden=!x.querySelector('.em-card:not([hidden])')});
 $('eCount').textContent=n+(n===1?' empresa':' empresas');$('eVazio').hidden=n>0}
-$('eSet').addEventListener('change',f);$('eBusca').addEventListener('input',f);
+try{var ps=new URLSearchParams(location.search).get('setor');if(ps&&[].some.call($('eSet').options,function(o){return o.value===ps})){$('eSet').value=ps;f()}}catch(e){}$('eSet').addEventListener('change',f);$('eBusca').addEventListener('input',f);
 [].forEach.call(document.querySelectorAll('.rk-orig button'),function(b){b.addEventListener('click',function(){o=this.getAttribute('data-o');[].forEach.call(document.querySelectorAll('.rk-orig button'),function(x){x.classList.toggle('on',x===b)});f()})})})();</script>{% endblock %}

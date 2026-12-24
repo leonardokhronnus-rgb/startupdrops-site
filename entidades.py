@@ -200,7 +200,7 @@ def gerar(emp, setores, perfis, drops, render, write):
             n=len(rs), total=_fmt_usd(rz["captado"]), rz=rz, rz_fmt={k: _fmt_usd(v) for k, v in rz.items() if not isinstance(v, bool)}, mediana=_fmt_usd(statistics.median(vals)) if vals else "—", n_valor=len(vals),
             desde=_br(min(r["data"] for r in rs)), ate=_br(rs[0]["data"]),
             br=sum(1 for r in rs if r.get("pais") == "Brasil"),
-            top_inv=[{"nome": n, "vezes": c, "href": perfis[n]["href"]} for n, c in co.most_common(12) if n in perfis],
+            top_inv=[{"nome": n, "vezes": c, "href": perfis[n]["href"], "logo": perfis[n].get("logo", ""), "ini": perfis[n].get("ini", "") or n[:2].upper()} for n, c in co.most_common(12) if n in perfis],
             maiores=sorted([r for r in rs if r["cap"]], key=lambda r: r["cap"], reverse=True)[:5],
             noticias=por_setor_drop.get(g, [])[:8],
             empresas=sorted(s.get("empresas", []), key=lambda x: x["nome"].lower()),

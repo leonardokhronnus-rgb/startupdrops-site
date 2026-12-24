@@ -1,7 +1,7 @@
 {# Navegação comum a setor e mapa. Espera: setores (lista), sn_atual (nome do setor), sn_aba ("geral" ou "mapa"), sn_setor_href, sn_mapa_href #}
 <div class="sn"><div class="sn-in">
 <label class="sn-sel"><span class="vh">Mercado</span><select aria-label="Trocar de mercado" onchange="if(this.value)location.href=this.value">{% for x in setores_nav %}<option value="{% if sn_aba == 'mapa' and mapa_de.get(x.nome) %}{{ mapa_de[x.nome] }}{% else %}{{ x.href }}{% endif %}"{% if x.nome == sn_atual %} selected{% endif %}>{{ x.nome }}</option>{% endfor %}</select></label>
-<nav class="sn-tabs" aria-label="Seções do setor"><a href="{{ sn_setor_href }}"{% if sn_aba == 'geral' %} class="on" aria-current="page"{% endif %}>Visão geral</a>{% if sn_mapa_href %}<a href="{{ sn_mapa_href }}"{% if sn_aba == 'mapa' %} class="on" aria-current="page"{% endif %}>Mapa de mercado</a>{% endif %}<a href="{{ sn_setor_href }}#empresas">Empresas</a><a href="{{ sn_setor_href }}#investidores">Investidores</a></nav>
+<nav class="sn-tabs" aria-label="Seções do setor"><a href="{{ sn_setor_href }}"{% if sn_aba == 'geral' %} class="on" aria-current="page"{% endif %}>Visão geral</a>{% if sn_mapa_href %}<a href="{{ sn_mapa_href }}"{% if sn_aba == 'mapa' %} class="on" aria-current="page"{% endif %}>Mapa de mercado</a>{% endif %}<a href="/empresas/?setor={{ sn_atual | urlencode }}">Empresas</a><a href="{{ sn_setor_href }}#investidores">Investidores</a></nav>
 </div></div>
 <style>
 .sn{border-bottom:1px solid var(--border);margin:0 0 18px}.sn-in{display:flex;align-items:flex-end;gap:22px;flex-wrap:wrap}
