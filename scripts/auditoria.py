@@ -321,6 +321,12 @@ def checar(paginas, sm, r):
         import entidades as _ent
         _base = json.loads((ROOT / "content" / "relatorios" / "rodadas-investidores.json").read_text(encoding="utf-8"))
         _base = _base if isinstance(_base, list) else next(v for v in _base.values() if isinstance(v, list))
+        _set = {}
+        for r in _base:
+            _set.setdefault((r.get("empresa") or "").split(" (")[0].strip(), set()).add(r.get("setor"))
+        for _e, _ss in _set.items():
+            if len(_ss) > 1:
+                alert.append(f"base de operações: {_e} aparece com setores diferentes: {sorted(str(x) for x in _ss)}")
         for r in _base:
             quem = f'{r.get("data")} {r.get("empresa")}'
             if r.get("uf") and r["uf"] not in _ent.UFS:

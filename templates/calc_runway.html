@@ -41,9 +41,9 @@ function esc(s){return String(s).replace(/[&<>"]/g,function(c){return{'&':'&amp;
 var MES=['janeiro','fevereiro','março','abril','maio','junho','julho','agosto','setembro','outubro','novembro','dezembro'];
 function quando(n){var d=new Date();d.setDate(1);d.setMonth(d.getMonth()+Math.floor(n));return MES[d.getMonth()]+' de '+d.getFullYear()}
 function mm(n){return n===1?'1 mês':n+' meses'}
-function calc(){var cx=num('rCx'),rec=num('rRec'),des=num('rDes'),g=pct('rCr')/100;if(!des||(!cx&&!rec)){$('rOut').hidden=true;$('rVazio').hidden=false;return}
+function calc(){var cx=num('rCx'),rec=num('rRec'),des=num('rDes'),g=pct('rCr')/100;if(!rec)g=0;if(!des||(!cx&&!rec)){$('rOut').hidden=true;$('rVazio').hidden=false;return}
 $('rVazio').hidden=true;$('rOut').hidden=false;var bl=des-rec;$('rBb').textContent=brl(des);$('rBl').textContent=bl>0?brl(bl):'R$ 0';$('rC').textContent=brl(cx);
-if(bl<=0){$('rVal').textContent='Sem queima de caixa';$('rFx').textContent='A receita já cobre as despesas. O caixa cresce '+brl(-bl)+' por mês.';return}
+if(bl<=0){$('rVal').textContent='Sem queima de caixa';$('rFx').textContent=bl<0?'A receita já cobre as despesas. O caixa cresce '+brl(-bl)+' por mês.':'A receita empata com as despesas. O caixa fica estável.';return}
 if(!cx){$('rVal').textContent='0 meses';$('rFx').textContent='Não há caixa para cobrir o burn líquido de '+brl(bl)+' por mês.';return}
 if(g<=0){var n=cx/bl;$('rVal').textContent=n>=120?'Mais de 10 anos':n.toFixed(1).replace('.',',')+' meses';$('rFx').textContent=n>=120?'No ritmo atual, o caixa dura mais de 10 anos.':'No ritmo atual, o caixa acaba em '+quando(n)+'.';return}
 var c=cx,r=rec,m=0;while(m<60){var b=des-r;if(b<=0){$('rVal').textContent='Caixa não acaba';$('rFx').textContent='Com a receita crescendo '+p1(g*100)+' ao mês, ela cobre as despesas em '+mm(m)+' ('+quando(m)+'), com '+brl(c)+' ainda em caixa.';return}

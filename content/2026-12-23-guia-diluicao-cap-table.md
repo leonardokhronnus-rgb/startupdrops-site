@@ -70,7 +70,7 @@ Para simular com os números da sua empresa, use a [calculadora de diluição e 
 
 ## O que muda a conta e não aparece na manchete
 
-**Quem paga o pool de opções.** No exemplo, o pool foi criado na rodada e diluiu todo mundo, inclusive o novo fundo. É comum o investidor pedir o contrário: que o pool seja criado antes do aporte, o que faz só os sócios antigos pagarem por ele. O valuation anunciado é o mesmo, mas o preço que o fundador recebe de fato é menor. A conta completa está no artigo sobre o [option pool shuffle](/artigos/option-pool-shuffle-o-detalhe-tira-12-valuation-sem-voce/).
+**Quem paga o pool de opções.** No exemplo, o pool saiu só da fatia de quem já era sócio: o fundo do seed ficou com os 20% inteiros, e os sócios antigos, com 70% em vez de 80%. É o arranjo que os investidores costumam pedir, com o pool criado antes do aporte. Se o pool fosse criado depois, diluiria todo mundo, inclusive o novo fundo. O valuation anunciado é o mesmo nos dois casos, mas no primeiro o preço que o fundador recebe de fato é menor. A conta completa está no artigo sobre o [option pool shuffle](/artigos/option-pool-shuffle-o-detalhe-tira-12-valuation-sem-voce/).
 
 **Dinheiro que ainda vai virar participação.** O [mútuo conversível](/dicionario/mutuo-conversivel/) e o [SAFE](/dicionario/safe/) não entram no cap table como ações no dia em que o dinheiro chega. Eles se convertem em participação na rodada seguinte, normalmente com desconto ou com um teto de valuation. Quem ignora esses títulos descobre na rodada seguinte que a diluição foi maior do que a planejada.
 

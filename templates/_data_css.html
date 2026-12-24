@@ -15,8 +15,8 @@
 .dt-row:first-of-type{border-top:0}
 .dt-row .pos{width:30px;height:30px;border-radius:8px;background:var(--paper);display:grid;place-items:center;font:700 13px var(--display);color:#2b3852}
 .dt-row b{display:block;font:700 15.5px var(--display);color:var(--navy);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
-.dt-row small{display:block;font-size:12px;color:#5a6785;overflow-wrap:anywhere}
-.dt-row .v{font-weight:700;font-size:14px;color:#2b3852;white-space:nowrap;font-variant-numeric:tabular-nums}
+.dt-row small{display:block;font-size:12px;color:#5a6785}
+.dt-row .v{font-weight:700;font-size:14px;color:#2b3852;font-variant-numeric:tabular-nums;text-align:right;max-width:190px;line-height:1.25}
 a.dt-row:hover b{color:var(--blue)}
 .dt-bar{display:grid;grid-template-columns:160px 1fr 96px;align-items:center;gap:10px;padding:7px 0;font-size:14px;color:#2b3852}
 .dt-bar i{display:block;height:10px;border-radius:6px;background:var(--blue)}
@@ -40,7 +40,7 @@ a.dt-row:hover b{color:var(--blue)}
 .dt-tool svg{width:20px;height:20px;stroke:var(--navy);fill:none;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
 .dt-tool span{font-size:11px;font-weight:700;color:var(--blue);background:#e8eefc;border-radius:6px;padding:3px 7px}
 @media(max-width:900px){.dt-kpis{grid-template-columns:1fr 1fr}.dt-grid{grid-template-columns:1fr}.dt-areas{grid-template-columns:1fr}.dt-upd{margin-left:0;width:100%}}
-@media(max-width:560px){.dt-bar{grid-template-columns:118px 1fr 78px;font-size:13px}.dt-sel{flex:1}.dt-sel select{width:100%}.dt-row{grid-template-columns:26px 32px minmax(0,1fr) auto;gap:9px}.dt-kpis .pf-stat b{font-size:26px}}
+@media(max-width:560px){.dt-bar{grid-template-columns:118px 1fr 78px;font-size:13px}.dt-sel{flex:1}.dt-sel select{width:100%}.dt-row{grid-template-columns:26px 32px minmax(0,1fr) auto;gap:9px}.dt-row .v{max-width:112px;font-size:13px}.dt-kpis .pf-stat b{font-size:26px}}
 
 .dt-kpis.k6{grid-template-columns:repeat(6,1fr)}.dt-kpis.k6 .pf-stat b{font-size:22px}
 .dt-grid.g1{grid-template-columns:1fr}.dt-row .sub{display:block;font-size:12px;color:var(--muted,#5a6478);font-weight:500}
