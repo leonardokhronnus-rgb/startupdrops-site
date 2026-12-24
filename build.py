@@ -740,7 +740,7 @@ def main():
             write(f"/empresas/{_slug}/", f'<!doctype html><meta charset="utf-8"><meta name="robots" content="noindex"><link rel="canonical" href="{_dest}">'
                   f'<meta http-equiv="refresh" content="0;url={_dest}"><script>location.replace("{_dest}")</script><a href="{_dest}">{_nome}</a>')
     # Registros unificados: o endereço antigo leva ao perfil que ficou
-    for _de, _para in (("/empresas/inner-ai-squad/", "/empresas/inner-ai/"), ("/data/rankings/", "/data/#rankings"), ("/data/venture-capital/", "/data/")):
+    for _de, _para in (("/empresas/inner-ai-squad/", "/empresas/inner-ai/"), ("/data/rankings/", "/data/#rankings"), ("/data/venture-capital/", "/data/"), ("/empresas/manifest/", "/rodadas/manifest-compra-escritorio-advocacia-e-testa-o-roll-up-ia/")):
         if not (OUT / _de.strip("/") / "index.html").exists():
             write(_de, f'<!doctype html><meta charset="utf-8"><meta name="robots" content="noindex"><link rel="canonical" href="{_para}">'
                   f'<meta http-equiv="refresh" content="0;url={_para}"><script>location.replace("{_para}")</script><a href="{_para}">Continuar</a>')

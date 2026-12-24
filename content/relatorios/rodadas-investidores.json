@@ -1135,18 +1135,18 @@
  },
  {
   "data": "2026-12-09",
-  "empresa": "Manifest",
+  "empresa": "Escritório de advocacia em Nova York",
   "tipo": "M&A",
   "estagio": "",
   "setor": "Jurídico",
   "pais": "Estados Unidos",
   "valor": "US$ 5 mi",
   "usd": 5.0,
-  "investidores": "",
+  "investidores": "Manifest",
   "link": "/rodadas/manifest-compra-escritorio-advocacia-e-testa-o-roll-up-ia/",
   "ext": false,
   "fonte": "",
-  "nota": "A Manifest é a compradora. O escritório de advocacia comprado, de Nova York, não foi nomeado."
+  "nota": "O escritório comprado não foi nomeado. A compradora é a Manifest."
  },
  {
   "data": "2026-12-09",
@@ -2646,6 +2646,22 @@
   "link": "https://startups.com.br/negocios/rodada-de-investimento/g4-lidera-seed-de-r-55m-da-gaio-de-social-selling/",
   "ext": true,
   "fonte": "Startups.com.br"
+ },
+ {
+  "data": "2026-10-26",
+  "empresa": "NeoSpace",
+  "tipo": "M&A",
+  "estagio": "",
+  "setor": "IA",
+  "pais": "Brasil",
+  "valor": "R$ 2,9 bi",
+  "usd": 580,
+  "investidores": "Itaú Unibanco",
+  "link": "https://oglobo.globo.com/economia/negocios/noticia/2026/10/26/itau-compra-a-startup-de-inteligencia-artificial-neospace-por-us-580-milhoes.ghtml",
+  "ext": true,
+  "fonte": "O Globo",
+  "subsetor": "Dados e modelos",
+  "nota": "Compra de 100% da empresa, em dinheiro. O Itaú já era sócio minoritário."
  },
  {
   "data": "2026-10-26",
@@ -4940,7 +4956,7 @@
   "pais": "Brasil",
   "valor": "R$ 2,4 mi",
   "usd": 0.42,
-  "investidores": "Bossa Investdo Brasil, PoliAngels, Westwood Capital, Quintal Ventures, Moni Capital, Valora Ventures",
+  "investidores": "Bossa Invest, Anjos do Brasil, PoliAngels, Westwood Capital, Quintal Ventures, Moni Capital, Valora Ventures",
   "link": "https://startups.com.br/negocios/rodada-de-investimento/guia-da-alma-capta-r-24m-e-projeta-mil-clientes-b2b-ate-2027/",
   "ext": true,
   "fonte": "Startups.com.br"
@@ -5583,7 +5599,7 @@
   "pais": "Brasil",
   "valor": "R$ 1,1 mi",
   "usd": 0.19,
-  "investidores": "do Brasil, Inova Startups, Bossa Invest, Raja Ventures, BRDE",
+  "investidores": "Anjos do Brasil, Inova Startups, Bossa Invest, Raja Ventures, BRDE",
   "link": "https://startups.com.br/negocios/rodada-de-investimento/box-24x7-levanta-r-11m-para-acelerar-aluguel-de-produtos-via-delivery/",
   "ext": true,
   "fonte": "Startups.com.br"
@@ -5597,7 +5613,7 @@
   "pais": "Brasil",
   "valor": "R$ 1 mi",
   "usd": 0.18,
-  "investidores": "Investidores.vcdo Brasil",
+  "investidores": "Investidores.vc, Anjos do Brasil",
   "link": "https://startupi.com.br/chefia-capta-r-1-milhao-solucoes-financeiras/",
   "ext": true,
   "fonte": "Startupi"
@@ -6379,10 +6395,11 @@
   "pais": "Brasil",
   "valor": "R$ 4,86 mi",
   "usd": 0.85,
-  "investidores": "do Brasil, FEA Angels",
+  "investidores": "Anjos do Brasil, FEA Angels, Captable, FAPESP, Embrapii",
   "link": "https://startups.com.br/negocios/rodada-de-investimento/future-cow-supera-meta-e-fecha-rodada-com-r-486m-levantados/",
   "ext": true,
-  "fonte": "Startups.com.br"
+  "fonte": "Startups.com.br",
+  "nota": "Soma R$ 1,26 mi captados na Captable com R$ 1,5 mi da FAPESP e R$ 2,2 mi da Embrapii."
  },
  {
   "data": "2025-06-16",
@@ -6867,7 +6884,7 @@
   "pais": "Brasil",
   "valor": "R$ 2 mi",
   "usd": 0.35,
-  "investidores": "do Brasil, Curitiba Angels, Westwood Capital, Valora Ventures, Quintal Ventures, WOW Aceleradora",
+  "investidores": "Anjos do Brasil, Curitiba Angels, Westwood Capital, Valora Ventures, Quintal Ventures, WOW Aceleradora",
   "link": "https://startups.com.br/negocios/rodada-de-investimento/beeviral-capta-r-2m-para-expandir-member-get-member/",
   "ext": true,
   "fonte": "Startups.com.br"

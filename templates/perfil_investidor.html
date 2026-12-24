@@ -20,7 +20,7 @@
 {% if p.ticket %}<p class="pf-p"><b>Faixa de cheque:</b> {{ p.ticket }}</p>{% endif %}
 {% if p.tamanho_fundo %}<p class="pf-p"><b>Tamanho do fundo:</b> {{ p.tamanho_fundo }}</p>{% endif %}
 {% if p.capital_gestao %}<p class="pf-p"><b>Capital sob gestão:</b> {{ p.capital_gestao }}</p>{% endif %}
-{% if p.fontes %}<p class="pf-p pf-fontes"><b>Fontes:</b> {% for f in p.fontes %}<a href="{{ f }}" target="_blank" rel="noopener">{{ f.split('/')[2] | replace('www.', '') }}</a>{% if not loop.last %}, {% endif %}{% endfor %}</p>{% endif %}</section>{% endif %}
+</section>{% endif %}
 {% if p.site or p.pitch or p.email or p.linkedin or p.contato %}<section class="pf-sec"><h2>Como falar com o fundo</h2><div class="pf-contact">
 {% if p.pitch %}<a class="main" href="{{ p.pitch }}" target="_blank" rel="noopener" data-umami-event="investidor-pitch">Enviar pitch →</a>{% endif %}
 {% if p.email %}<a href="mailto:{{ p.email }}" data-umami-event="investidor-email">{{ p.email }}</a>{% endif %}
