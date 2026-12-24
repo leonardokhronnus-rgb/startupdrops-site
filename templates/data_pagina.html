@@ -1,0 +1,21 @@
+{% extends "base.html" %}
+{% block desc %}{{ desc }}{% endblock %}
+{% block og %}<link rel="stylesheet" href="/static/perfis.css?v={{ pf_css_v }}"><link rel="stylesheet" href="/static/relatorios.css?v={{ rl_css_v }}">
+{% include "_data_css.html" %}{% endblock %}
+{% block intro %}<section class="intro compact"><div class="wrap"><div><div class="eyebrow"><a href="/data/" style="color:inherit;text-decoration:none">STARTUPDROPS DATA</a> · {{ rotulo | upper }}</div><h1>{{ h1a }} <em>{{ h1b }}</em></h1></div><p class="intro-desc">{{ intro }}</p></div></section>{% endblock %}
+{% block main %}
+<nav class="dt-nav" aria-label="Painéis do StartupDrops Data"><a href="/data/">Visão geral</a><a href="/data/rankings/"{% if slug == "rankings" %} class="on" aria-current="page"{% endif %}>Rankings</a><a href="/data/venture-capital/"{% if slug == "venture-capital" %} class="on" aria-current="page"{% endif %}>Venture capital</a><a href="/data/m-and-a/"{% if slug == "m-and-a" %} class="on" aria-current="page"{% endif %}>M&amp;A</a><a href="/relatorios/investidores/">Investidores</a><a href="/relatorios/base-de-deals/">Base de Deals</a></nav>
+<div class="rl-filters rk-filters dt-top">
+ <select id="dtMes" aria-label="Mês"><option value="">Todos os meses</option>{% for v, m in meses %}<option value="{{ v }}"{% if v == mes_atual %} selected{% endif %}>{{ m | capitalize }}</option>{% endfor %}</select>
+ <select id="dtAno" aria-label="Ano">{% for a in anos %}<option value="{{ a }}"{% if a == ano_nome %} selected{% endif %}>{{ a }}</option>{% endfor %}</select>
+ <div class="rk-orig"><button type="button" data-o="" class="on">Todos</button><button type="button" data-o="br">Só brasileiros</button></div>
+ <span class="dt-upd">Atualizado em {{ atualizado }}</span>
+</div>
+<div id="dtBox">{{ inicial | safe }}</div>
+<script>(function(){var $=function(i){return document.getElementById(i)},o='',P=null,box=$('dtBox'),ini=box.innerHTML,iniId='{{ ini_id }}';
+function show(){var id=$('dtAno').value+'-'+$('dtMes').value+'-'+o;if(id===iniId){box.innerHTML=ini;return}
+if(!P){fetch('/data/{{ slug }}/paineis.json').then(function(r){return r.json()}).then(function(j){P=j;show()}).catch(function(){box.innerHTML='<p class="dt-nota">Não foi possível carregar os dados. Tente de novo.</p>'});return}
+box.innerHTML=P[id]||'<p class="dt-nota">Sem operações registradas nesse período.</p>'}
+$('dtMes').addEventListener('change',show);$('dtAno').addEventListener('change',show);
+[].forEach.call(document.querySelectorAll('.dt-top .rk-orig button'),function(b){b.addEventListener('click',function(){o=this.getAttribute('data-o');[].forEach.call(document.querySelectorAll('.dt-top .rk-orig button'),function(x){x.classList.toggle('on',x===b)});show()})})})();</script>
+{% endblock %}

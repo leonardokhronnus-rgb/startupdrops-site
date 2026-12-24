@@ -720,6 +720,9 @@ def main():
     inv_urls.append("/data/ferramentas/")
     import data_hub
     inv_urls += data_hub.gerar(perfis.RODADAS, INV, inv_mapa, emp_href, EMP, len(SETORES), render, write)
+    import data_paginas
+    entidades.SETORES_HREF = {v["nome"]: v["href"] for v in SETORES.values()} if isinstance(SETORES, dict) else {v["nome"]: v["href"] for v in SETORES}
+    inv_urls += data_paginas.gerar(perfis.RODADAS, INV, inv_mapa, emp_href, EMP, render, write)
     # Fundos de gestoras deixaram de ter página de empresa: o endereço antigo leva ao perfil da gestora
     for _nome, _r in entidades.INDICE_FUNDOS.items():
         _g = next((n for n in (perfis.NOMES(_r.get("gestora") or "") or []) if n in INV), None)

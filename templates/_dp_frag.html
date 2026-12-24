@@ -1,0 +1,50 @@
+{% macro av(logo, ini) %}<span class="av"><i>{{ ini }}</i>{% if logo %}<img src="{{ logo }}" alt="" width="128" height="128" loading="lazy" onerror="this.remove()">{% endif %}</span>{% endmacro %}
+{% macro linhas(itens, vazio) %}{% for r in itens %}<{{ "a" if r.href else "div" }} class="dt-row"{% if r.href %} href="{{ r.href }}"{% endif %}><span class="pos">{{ loop.index }}</span>{{ av(r.logo, r.ini) }}<span><b>{{ r.nome }}</b>{% if r.sub %}<small>{{ r.sub }}</small>{% endif %}</span><span class="v">{{ r.v }}</span></{{ "a" if r.href else "div" }}>{% else %}<p class="dt-nota">{{ vazio }}</p>{% endfor %}{% endmacro %}
+{% macro barras(itens, vazio, cls="") %}{% for s in itens %}<div class="dt-bar {{ cls }}"><span>{{ s.nome }}</span><span><i style="width:{{ s.pct }}%"></i></span><span>{{ s.v }}</span></div>{% else %}<p class="dt-nota">{{ vazio }}</p>{% endfor %}{% endmacro %}
+{% if tipo == "vc" %}
+<div class="dt-kpis k6">
+ <div class="pf-stat lime"><b>{{ b.captado }}</b><span>Volume captado</span></div>
+ <div class="pf-stat"><b>{{ b.n }}</b><span>Rodadas</span></div>
+ <div class="pf-stat"><b>{{ b.medio }}</b><span>Ticket médio</span></div>
+ <div class="pf-stat"><b>{{ b.mediano }}</b><span>Ticket mediano</span></div>
+ <div class="pf-stat"><b>{{ b.maior }}</b><span>Maior rodada</span></div>
+ <div class="pf-stat"><b>{{ b.pct_valor }}%</b><span>Com valor divulgado</span></div>
+</div>
+<div class="dt-grid">
+ <div class="dt-card"><h3>Rodadas por estágio</h3>{{ barras(b.estagios, "Sem rodadas com estágio informado no período.", "e") }}{% if b.sem_estagio %}<p class="dt-nota">{{ b.sem_estagio }} {{ "rodada sem" if b.sem_estagio == 1 else "rodadas sem" }} estágio informado pela fonte.</p>{% endif %}</div>
+ <div class="dt-card"><h3>Volume por setor</h3>{{ barras(b.setores, "Sem captações com valor divulgado no período.") }}</div>
+ <div class="dt-card"><h3>Volume por região da empresa</h3>{{ barras(b.regioes, "Sem captações com valor divulgado no período.") }}</div>
+ <div class="dt-card"><h3>Equity e dívida</h3>{{ barras(b.naturezas, "Sem captações com valor divulgado no período.") }}</div>
+ <div class="dt-card"><h3>Maiores rodadas</h3>{{ linhas(b.maiores, "Sem rodadas com valor divulgado no período.") }}<a class="dt-more" href="/relatorios/base-de-deals/">Ver a base de deals →</a></div>
+ <div class="dt-card"><h3>Investidores mais ativos</h3>{{ linhas(b.ativos, "Sem investidores identificados no período.") }}<a class="dt-more" href="/relatorios/investidores/">Ver o ranking completo →</a></div>
+</div>
+<p class="dt-nota">Captações registradas pelo StartupDrops em {{ b.nome }}: equity e dívida. Ticket médio e mediano consideram só as {{ b.n_valor }} rodadas com valor divulgado. Investidor mais ativo é quem participou de mais rodadas, e não quem investiu mais.{% if b.tem_estimado %} Inclui valores estimados.{% endif %} <a href="/metodologia/#valores">Como calculamos</a></p>
+{% elif tipo == "ma" %}
+<div class="dt-kpis">
+ <div class="pf-stat lime"><b>{{ b.n }}</b><span>Aquisições</span></div>
+ <div class="pf-stat"><b>{{ b.total }}</b><span>Valor divulgado</span></div>
+ <div class="pf-stat"><b>{{ b.pct_valor }}%</b><span>Com valor divulgado</span></div>
+ <div class="pf-stat"><b>{{ b.maior }}</b><span>Maior aquisição</span></div>
+</div>
+<div class="dt-grid">
+ <div class="dt-card"><h3>Aquisições por setor</h3>{{ barras(b.setores, "Sem aquisições no período.", "e") }}</div>
+ <div class="dt-card"><h3>Região da empresa comprada</h3>{{ barras(b.regioes, "Sem aquisições no período.", "e") }}</div>
+ <div class="dt-card"><h3>Maiores aquisições</h3>{{ linhas(b.maiores, "Sem aquisições com valor divulgado no período.") }}</div>
+ <div class="dt-card"><h3>Compradores</h3>{{ linhas(b.compradores, "Sem compradores identificados no período.") }}</div>
+</div>
+<h2 class="dt-sec">Aquisições mais recentes</h2>
+<div class="dt-grid g1"><div class="dt-card">{{ linhas(b.recentes, "Sem aquisições no período.") }}<a class="dt-more" href="/relatorios/base-de-deals/">Ver a base de deals →</a></div></div>
+<p class="dt-nota">Aquisições e fusões registradas pelo StartupDrops em {{ b.nome }}. O valor divulgado soma só as {{ b.n_valor }} operações que informaram preço; as demais não entram como zero. Aquisições não fazem parte do volume captado.{% if b.tem_estimado %} Inclui valores estimados.{% endif %} Os compradores estão ordenados pelo número de aquisições e, depois, pelo valor divulgado. <a href="/metodologia/#valores">Como calculamos</a></p>
+{% else %}
+<div class="dt-grid">
+ <div class="dt-card"><h3>Maiores rodadas</h3>{{ linhas(b.rodadas, "Sem rodadas com valor divulgado no período.") }}</div>
+{% if b.brasil %} <div class="dt-card"><h3>Maiores rodadas no Brasil</h3>{{ linhas(b.brasil, "") }}</div>
+{% endif %}{% if b.empresas %} <div class="dt-card"><h3>Empresas que mais captaram</h3>{{ linhas(b.empresas, "") }}</div>
+{% endif %} <div class="dt-card"><h3>Maiores rodadas iniciais</h3>{{ linhas(b.iniciais, "Sem rodadas anjo, pré-seed ou seed com valor divulgado no período.") }}<p class="dt-nota" style="margin:10px 0 0">Anjo, pré-seed e seed.</p></div>
+ <div class="dt-card"><h3>Setores que mais captaram</h3>{{ linhas(b.setores, "Sem captações com valor divulgado no período.") }}</div>
+ <div class="dt-card"><h3>Setores com mais rodadas</h3>{{ linhas(b.setores_n, "Sem rodadas no período.") }}</div>
+ <div class="dt-card"><h3>Maiores aquisições</h3>{{ linhas(b.aquisicoes, "Sem aquisições com valor divulgado no período.") }}</div>
+ <div class="dt-card"><h3>Investidores mais ativos</h3>{{ linhas(b.ativos, "Sem investidores identificados no período.") }}<a class="dt-more" href="/relatorios/investidores/">Ver o ranking completo →</a></div>
+</div>
+<p class="dt-nota">Rankings calculados com as operações registradas pelo StartupDrops em {{ b.nome }}. Valores como divulgados, convertidos para dólar pela cotação da data. Investidor mais ativo é quem participou de mais rodadas: o valor da rodada não é atribuído a cada investidor. <a href="/metodologia/#valores">Como calculamos</a></p>
+{% endif %}
