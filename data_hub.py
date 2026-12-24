@@ -25,7 +25,7 @@ def _bloco(rs, inv_href, emp_href, perfis, emp):
     est = [e for e in por_estagio.most_common(7) if e[0] != "Não informado"][:6]
     mxe = est[0][1] if est else 1
     ativos = Counter(n for r in cap for n in r["inv"])
-    maiores = sorted([r for r in cap if r["cap"]], key=lambda r: -r["cap"])[:5]
+    maiores = sorted([r for r in cap if r["cap"]], key=lambda r: -r["cap"])[:10]
     return dict(
         captado=_fmt_usd(tot["captado"]), n_rod=len(cap), n_ma=len(ma), ma=_fmt_usd(tot["ma"]), n_inv=len(ativos),
         br=sum(1 for r in cap if (r.get("pais") or "") == "Brasil"), tem_estimado=tot["tem_estimado"],
@@ -33,7 +33,7 @@ def _bloco(rs, inv_href, emp_href, perfis, emp):
         estagios=[dict(nome=n, n=c, pct=max(round(c / mxe * 100), 6)) for n, c in est],
         maiores=[dict(empresa=r["empresa"], logo=(emp.get(r["empresa"].strip()) or {}).get("logo", ""), ini=(emp.get(r["empresa"].strip()) or {}).get("ini") or r["empresa"][:2].upper(), href=emp_href.get(r["empresa"].lower()) or r["link"], valor=r["valor"], estagio=r["estagio"] or r["nat_rotulo"],
                       setor=r["setor"], est=r["est"]) for r in maiores],
-        ativos=[dict(nome=n, n=c, logo=perfis[n].get("logo", ""), ini=perfis[n].get("ini", ""), href=perfis[n]["href"]) for n, c in ativos.most_common(5) if n in perfis],
+        ativos=[dict(nome=n, n=c, logo=perfis[n].get("logo", ""), ini=perfis[n].get("ini", ""), href=perfis[n]["href"]) for n, c in ativos.most_common(40) if n in perfis][:10],
     )
 
 
