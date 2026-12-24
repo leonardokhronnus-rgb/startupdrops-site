@@ -23,7 +23,8 @@ def _conta(n, um, varios):
     return f"{n} {um if n == 1 else varios}"
 
 
-def gerar(rodadas, perfis, inv_href, emp_href, emp, render, write):
+def gerar(rodadas, perfis, inv_href, emp_href, emp, render, write, so_rankings=False):
+    """Com so_rankings=True, devolve só os blocos de rankings por período (para a visão geral) e não escreve nada."""
     hoje = max(r["data"] for r in rodadas)
     a, mm = hoje[:4], hoje[5:7]
     d = date.fromisoformat(hoje)
@@ -155,6 +156,17 @@ def gerar(rodadas, perfis, inv_href, emp_href, emp, render, write):
              intro="Quantas aquisições, quanto foi divulgado, os maiores negócios e os compradores mais ativos.",
              desc="Painel de M&A do StartupDrops: número de aquisições, valor divulgado, maiores negócios, setores e compradores mais ativos, por mês."),
     ]
+    if so_rankings:
+        fr = {}
+        for ano in anos:
+            for mes in [""] + meses:
+                for reg in ("", "br"):
+                    rs = [r for r in rodadas if r["data"][:4] == ano and (not mes or r["data"][5:7] == mes) and (not reg or (r.get("pais") or "") == "Brasil")]
+                    b = rankings(rs, nome(ano, mes, reg), bool(reg)) if rs else None
+                    if b:
+                        fr[f"{ano}-{mes}-{reg}"] = render("_dp_frag.html", tipo="rkx", b=b).strip()
+        return fr
+    paginas = [p for p in paginas if p["tipo"] != "rk"]
     urls = []
     for p in paginas:
         def bloco(ano, mes, reg):

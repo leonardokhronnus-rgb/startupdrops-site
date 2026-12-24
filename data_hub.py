@@ -39,6 +39,8 @@ def _bloco(rs, inv_href, emp_href, perfis, emp):
 
 def gerar(rodadas, perfis, inv_href, emp_href, emp, n_set, render, write, radar_capa=""):
     import json
+    import data_paginas
+    rk = data_paginas.gerar(rodadas, perfis, inv_href, emp_href, emp, render, write, so_rankings=True)
     hoje = max(r["data"] for r in rodadas)
     a, mm = hoje[:4], hoje[5:7]
     d = date.fromisoformat(hoje)
@@ -68,9 +70,9 @@ def gerar(rodadas, perfis, inv_href, emp_href, emp, n_set, render, write, radar_
             for reg in ("", "br"):
                 b = bloco(ano, mes, reg)
                 if b and b["id"] != atual["id"]:
-                    paineis[b["id"]] = render("data_painel_frag.html", b=b).strip()
+                    paineis[b["id"]] = render("data_painel_frag.html", b=b).strip() + rk.get(b["id"], "")
     write("/data/paineis.json", json.dumps(paineis, ensure_ascii=False, separators=(",", ":")))
     write("/data/", render("data.html", active="relatorios", title="StartupDrops Data: rodadas, investidores e indicadores",
-                           bloco=atual, meses=[(m, MESES[int(m) - 1]) for m in meses], mes_atual=mm, anos=anos, ano_nome=a, atualizado=f"{d.day:02d}/{d.month:02d}/{a}",
+                           bloco=atual, rk_ini=rk.get(atual["id"], ""), meses=[(m, MESES[int(m) - 1]) for m in meses], mes_atual=mm, anos=anos, ano_nome=a, atualizado=f"{d.day:02d}/{d.month:02d}/{a}",
                            n_ops=len(rodadas), n_inv=len(perfis), n_emp=sum(1 for e in emp.values() if not e.get("noindex")), n_set=n_set))
     return ["/data/"]

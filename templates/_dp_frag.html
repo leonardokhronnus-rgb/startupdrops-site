@@ -35,6 +35,16 @@
 <h2 class="dt-sec">Aquisições mais recentes</h2>
 <div class="dt-grid g1"><div class="dt-card">{{ linhas(b.recentes, "Sem aquisições no período.") }}<a class="dt-more" href="/relatorios/base-de-deals/">Ver a base de deals →</a></div></div>
 <p class="dt-nota">Aquisições e fusões registradas pelo StartupDrops em {{ b.nome }}. O valor divulgado soma só as {{ b.n_valor }} operações que informaram preço; as demais não entram como zero. Aquisições não fazem parte do volume captado.{% if b.tem_estimado %} Inclui valores estimados.{% endif %} Os compradores estão ordenados pelo número de aquisições e, depois, pelo valor divulgado. <a href="/metodologia/#valores">Como calculamos</a></p>
+{% elif tipo == "rkx" %}
+<h2 class="dt-sec" id="rankings">Rankings</h2>
+<div class="dt-grid">
+{% if b.brasil %} <div class="dt-card"><h3>Maiores rodadas no Brasil</h3>{{ linhas(b.brasil, "") }}</div>
+{% endif %}{% if b.empresas %} <div class="dt-card"><h3>Empresas que mais captaram</h3>{{ linhas(b.empresas, "") }}</div>
+{% endif %} <div class="dt-card"><h3>Maiores rodadas iniciais</h3>{{ linhas(b.iniciais, "Sem rodadas anjo, pré-seed ou seed com valor divulgado no período.") }}<p class="dt-nota" style="margin:10px 0 0">Anjo, pré-seed e seed.</p></div>
+ <div class="dt-card"><h3>Setores com mais rodadas</h3>{{ linhas(b.setores_n, "Sem rodadas no período.") }}</div>
+ <div class="dt-card"><h3>Maiores aquisições</h3>{{ linhas(b.aquisicoes, "Sem aquisições com valor divulgado no período.") }}<a class="dt-more" href="/data/m-and-a/">Ver o painel de M&amp;A →</a></div>
+</div>
+<p class="dt-nota">Rankings calculados com as operações registradas pelo StartupDrops em {{ b.nome }}. Valores como divulgados, convertidos para dólar pela cotação da data. <a href="/metodologia/#valores">Como calculamos</a></p>
 {% else %}
 <div class="dt-grid">
  <div class="dt-card"><h3>Maiores rodadas</h3>{{ linhas(b.rodadas, "Sem rodadas com valor divulgado no período.") }}</div>

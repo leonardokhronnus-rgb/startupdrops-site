@@ -39,6 +39,8 @@ jobs:
         run: python build.py
       - name: Gerar o PDF dos guias
         run: python scripts/pdf_guias.py
+      - name: Gerar o PNG e o PDF dos mapas de mercado
+        run: python scripts/mapas_arquivos.py
       - name: Auditar o site gerado (erro crítico impede a publicação)
         run: python scripts/auditoria.py --checar --json _auditoria.json
       - uses: actions/configure-pages@v5

@@ -738,10 +738,10 @@ def main():
             write(f"/empresas/{_slug}/", f'<!doctype html><meta charset="utf-8"><meta name="robots" content="noindex"><link rel="canonical" href="{_dest}">'
                   f'<meta http-equiv="refresh" content="0;url={_dest}"><script>location.replace("{_dest}")</script><a href="{_dest}">{_nome}</a>')
     # Registros unificados: o endereço antigo leva ao perfil que ficou
-    for _de, _para in (("/empresas/inner-ai-squad/", "/empresas/inner-ai/"),):
+    for _de, _para in (("/empresas/inner-ai-squad/", "/empresas/inner-ai/"), ("/data/rankings/", "/data/#rankings")):
         if not (OUT / _de.strip("/") / "index.html").exists():
             write(_de, f'<!doctype html><meta charset="utf-8"><meta name="robots" content="noindex"><link rel="canonical" href="{_para}">'
-                  f'<meta http-equiv="refresh" content="0;url={_para}"><script>location.replace("{_para}")</script><a href="{_para}">Inner AI</a>')
+                  f'<meta http-equiv="refresh" content="0;url={_para}"><script>location.replace("{_para}")</script><a href="{_para}">Continuar</a>')
     inv_urls += dicionario.gerar(DIC, config.SITE["url"], render, write)
     write("/busca/", render("busca.html", active=None, title="Busca"))
     write("/busca.json", json.dumps([{"t": d["titulo"], "f": d["linha_fina"], "k": d["kicker"], "u": d["href"],

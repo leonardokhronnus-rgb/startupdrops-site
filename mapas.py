@@ -79,10 +79,12 @@ def gerar(rodadas, emp, setores, render, write):
         blocos, minis = _linhas(grupos)
         tabela = sorted(itens, key=lambda i: (-i["cap"], i["nome"].lower()))
         setor = next((s for s in lista_set if s["nome"] == m["grupo"]), None)
-        m2 = dict(m, href=HREF[m["grupo"]], n=len(itens), n_seg=len(grupos), setor_href=setor["href"] if setor else "/setores/",
+        m2 = dict(m, href=HREF[m["grupo"]], png=f"/data/mapas/{m['slug']}/mapa-{m['slug']}.png", pdf=f"/data/mapas/{m['slug']}/mapa-{m['slug']}.pdf", n=len(itens), n_seg=len(grupos), setor_href=setor["href"] if setor else "/setores/",
                   total=_fmt_usd(sum(i["cap"] for i in itens)), n_inv=len({n for i in itens for n in i["inv"]}))
         write(m2["href"], render("mapa.html", active="relatorios", title=m["title"], desc=m["desc"], m=m2, blocos=blocos, minis=minis, outras=outras,
                                  tabela=tabela, atualizado=atualizado, setores=lista_set, mapa_de=HREF))
+        # Arte para compartilhar: página sem navegação, de onde saem o PNG e o PDF (scripts/mapas_arquivos.py)
+        write(m2["href"] + "arte/", render("mapa_arte.html", m=m2, blocos=blocos, minis=minis, outras=outras, atualizado=atualizado))
         feitos.append(m2)
     write("/data/mapas/", render("mapas.html", active="relatorios", title="Mapas de mercado: fintechs e startups de IA do Brasil", mapas=feitos, atualizado=atualizado))
     return ["/data/mapas/"] + [m["href"] for m in feitos], feitos

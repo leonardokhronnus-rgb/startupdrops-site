@@ -11,7 +11,7 @@
 .mp-tog{display:inline-flex;border:1px solid #cfd6e4;border-radius:9px;overflow:hidden;background:#fff}
 .mp-tog button{font:700 13.5px var(--font);padding:9px 17px;border:0;background:none;color:#5a6785;cursor:pointer}.mp-tog button[aria-pressed="true"]{background:var(--navy);color:#fff}
 .mp-bus{flex:1;min-width:160px;max-width:300px;border:1px solid #cfd6e4;border-radius:9px;padding:9px 12px;font:500 14px var(--font);background:#fff;color:var(--navy)}
-.mp-cnt{font-size:12.5px;color:#5a6785;margin-left:auto}
+.mp-cnt{font-size:12.5px;color:#5a6785}.mp-dl{margin-left:auto;font-size:13.5px;font-weight:600;color:#5a6785}.mp-dl a{color:var(--blue);font-weight:700;text-decoration:none}.mp-dl a:hover{text-decoration:underline}
 .mp-map{background:#fff;border:1px solid var(--border);border-radius:14px;display:grid;grid-template-columns:repeat(12,1fr);overflow:hidden}
 .mp-sg{grid-column:span 12;padding:18px 22px 16px;border-top:1px solid #edf0f7;border-left:1px solid #edf0f7;margin:-1px 0 0 -1px;min-width:0}
 .mp-sg.s6{grid-column:span 6}.mp-sg.s4{grid-column:span 4}
@@ -41,19 +41,19 @@
 .mp-nota{font-size:12.5px;color:#5a6785;margin:12px 2px 30px;line-height:1.6}.mp-nota a{color:inherit}
 @media(max-width:900px){.mp-sg.s6,.mp-sg.s4{grid-column:span 12}.s6 .mp-cos,.s4 .mp-cos{grid-template-columns:repeat(auto-fill,minmax(150px,1fr))}}
 @media(max-width:640px){.mp-strip{grid-template-columns:1fr 1fr;gap:12px 0}.mp-strip div:nth-child(3){padding-left:0;border-left:0}.mp-strip b{font-size:21px}.mp-sg{padding:15px 16px 13px}
-.mp-cos,.s6 .mp-cos,.s4 .mp-cos,.mp-out .mp-cos{grid-template-columns:1fr 1fr}.mp-minis{grid-template-columns:1fr 1fr;gap:16px 18px}.mp-cnt{display:none}.mp-bus{max-width:none}
+.mp-cos,.s6 .mp-cos,.s4 .mp-cos,.mp-out .mp-cos{grid-template-columns:1fr 1fr}.mp-minis{grid-template-columns:1fr 1fr;gap:16px 18px}.mp-cnt{display:none}.mp-bus{max-width:none}.mp-dl{margin-left:0;width:100%}
 .mp-card{position:fixed;left:0;right:0;bottom:0;top:auto!important;width:auto;border-radius:16px 16px 0 0;padding:20px 18px 26px;box-shadow:0 -10px 40px rgba(11,21,48,.3)}.mp-card .x{display:block;position:absolute;right:12px;top:10px;border:0;background:none;font-size:22px;color:#5a6785;padding:6px 10px;cursor:pointer}}
 </style>{% endblock %}
 {% macro logo(i) %}{% if i.logo %}<span class="mp-lg"><img src="{{ i.logo }}" alt="" width="26" height="26" loading="lazy" onerror="this.parentNode.className='mp-lg no';this.remove()"></span>{% else %}<span class="mp-lg no"></span>{% endif %}{% endmacro %}
 {% macro co(i) %}<a class="mp-co" href="{{ i.href }}" data-n="{{ i.nome }}" data-s="{{ i.sub or 'Sem segmento definido' }}" data-l="{{ i.local }}" data-c="{{ i.cap_fmt }}" data-o="{{ i.n }}" data-u="{{ i.ult }}"{% if i.logo %} data-g="{{ i.logo }}"{% endif %}>{{ logo(i) }}<span>{{ i.nome }}</span></a>{% endmacro %}
 {% block intro %}{% endblock %}
 {% block main %}
-<p class="mp-ey"><a href="/data/">StartupDrops Data</a> · <a href="/setores/">Setores e mapas</a></p>
+<p class="mp-ey"><a href="/data/">StartupDrops Data</a> · <a href="/setores/">Setores</a> · <a href="{{ m.setor_href }}">{{ m.grupo }}</a></p>
 <h1 class="mp-h1">{{ m.h1 }}</h1>
 {% set sn_atual = m.grupo %}{% set sn_aba = "mapa" %}{% set sn_setor_href = m.setor_href %}{% set sn_mapa_href = m.href %}{% include "_setor_nav.html" %}
 <div class="mp-strip"><div><b>{{ m.n }}</b><span>empresas no mapa</span></div><div><b>{{ m.n_seg }}</b><span>segmentos</span></div><div><b>{{ m.total }}</b><span>captados em rodadas e dívida</span></div><div><b>{{ m.n_inv }}</b><span>investidores identificados</span></div></div>
 <div class="mp-bar"><div class="mp-tog" role="group" aria-label="Visualização"><button type="button" id="mpVm" aria-pressed="true">Mapa</button><button type="button" id="mpVt" aria-pressed="false">Tabela</button></div>
-<input class="mp-bus" id="mpBus" type="search" placeholder="Buscar empresa" aria-label="Buscar empresa"><span class="mp-cnt" id="mpCnt" aria-live="polite"></span></div>
+<input class="mp-bus" id="mpBus" type="search" placeholder="Buscar empresa" aria-label="Buscar empresa"><span class="mp-cnt" id="mpCnt" aria-live="polite"></span><span class="mp-dl">Baixar o mapa: <a href="{{ m.png }}" download>PNG</a> · <a href="{{ m.pdf }}" download>PDF</a></span></div>
 <div class="mp-map" id="mpMap">
 {% for g in blocos %}<section class="mp-sg{% if g.span == 6 %} s6{% elif g.span == 4 %} s4{% endif %}"><h2>{{ g.nome }}<i>{{ g.itens | length }}</i></h2><div class="mp-cos">{% for i in g.itens %}{{ co(i) }}{% endfor %}</div></section>
 {% endfor %}{% if minis %}<section class="mp-sg"><div class="mp-minis">{% for g in minis %}<div><h2>{{ g.nome }}<i>{{ g.itens | length }}</i></h2><div class="mp-cos">{% for i in g.itens %}{{ co(i) }}{% endfor %}</div></div>{% endfor %}</div></section>
@@ -64,7 +64,7 @@
 <tbody>{% for i in tabela %}<tr data-n="{{ i.nome | lower }}"><td class="e" data-v="{{ i.nome | lower }}"><a href="{{ i.href }}">{{ logo(i) }}{{ i.nome }}</a></td><td data-v="{{ i.sub or 'zz' }}">{{ i.sub or "—" }}</td><td class="n" data-v="{{ i.cap }}">{{ i.cap_fmt or "—" }}</td><td class="n" data-v="{{ i.n }}">{{ i.n }}</td><td class="iv">{{ i.inv_fmt or "—" }}</td><td data-v="{{ i.ult_data | replace('-', '') }}">{{ i.ult }}</td><td class="go"><a href="{{ i.href }}" aria-label="Perfil de {{ i.nome }}">Ver perfil →</a></td></tr>
 {% endfor %}</tbody></table></div>
 <div class="mp-card" id="mpCard" hidden role="dialog" aria-label="Ficha da empresa"><button type="button" class="x" aria-label="Fechar">×</button><div class="t"><span class="mp-lg no" id="mpCl"></span><div><b class="nm" id="mpCn"></b><small id="mpCs"></small></div></div><dl><dt>Captado</dt><dd id="mpCc"></dd><dt>Operações</dt><dd id="mpCo"></dd><dt>Última</dt><dd id="mpCu"></dd></dl><a class="go" id="mpCa" href="#">Ver perfil completo →</a></div>
-<p class="mp-nota">O mapa reúne as {{ m.nome }} com rodada, dívida ou aquisição registrada na base do StartupDrops desde 2025. Não é a lista de todas as empresas do setor. O valor captado soma as captações registradas, convertidas para dólar. A classificação por segmento é editorial. Atualizado em {{ atualizado }}. <a href="/metodologia/#valores">Como calculamos</a> · Faltou uma empresa ou a sua está no segmento errado? <a href="/contato/">Fale com a redação</a>.</p>
+<p class="mp-nota">O mapa reúne as {{ m.nome }} com rodada, dívida ou aquisição registrada na base do StartupDrops desde 2025. Não é a lista de todas as empresas do setor. O valor captado soma as captações registradas, convertidas para dólar. A classificação por segmento é editorial. Atualizado em {{ atualizado }}. <a href="/metodologia/#valores">Como calculamos</a> · <a href="/data/mapas/">Todos os mapas</a> · Faltou uma empresa ou a sua está no segmento errado? <a href="/contato/">Fale com a redação</a>.</p>
 {% endblock %}
 {% block scripts %}<script>(function(){var $=function(i){return document.getElementById(i)},map=$('mpMap'),tab=$('mpTab'),card=$('mpCard'),cos=[].slice.call(map.querySelectorAll('.mp-co')),rows=[].slice.call(tab.querySelectorAll('tbody tr')),tb=tab.querySelector('tbody'),atual=null,tm;
 function nrm(s){return s.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,'')}
