@@ -11,7 +11,9 @@
   "investidores": "CIE Automotive",
   "link": "/rodadas/fabrica-diadema-e-vendida-4-vezes-o-ebitda/",
   "ext": false,
-  "fonte": ""
+  "fonte": "",
+  "uf": "SP",
+  "cidade": "Diadema"
  },
  {
   "data": "2026-12-23",
@@ -25,7 +27,8 @@
   "investidores": "Vertex Ventures, Carbide Ventures",
   "link": "/rodadas/o-gravador-passou-1-bilhao/",
   "ext": false,
-  "fonte": ""
+  "fonte": "",
+  "valuation": "mais de US$ 1 bi"
  },
  {
   "data": "2026-12-23",
@@ -39,7 +42,10 @@
   "investidores": "GVAngels",
   "link": "/rodadas/lastwish-capta-financiar-inventarios/",
   "ext": false,
-  "fonte": ""
+  "fonte": "",
+  "uf": "MG",
+  "cidade": "Belo Horizonte",
+  "subsetor": "Crédito"
  },
  {
   "data": "2026-12-23",
@@ -53,7 +59,9 @@
   "investidores": "Rural Ventures",
   "link": "/rodadas/cadoma-capta-1-mi-e-mira-a-china/",
   "ext": false,
-  "fonte": ""
+  "fonte": "",
+  "uf": "SP",
+  "cidade": "Registro"
  },
  {
   "data": "2026-12-22",
@@ -96,7 +104,8 @@
   "investidores": "Grupo Limber",
   "link": "/rodadas/limber-compra-a-cybersul/",
   "ext": false,
-  "fonte": ""
+  "fonte": "",
+  "uf": "RS"
  },
  {
   "data": "2026-12-22",
@@ -110,7 +119,10 @@
   "investidores": "Marex",
   "link": "/rodadas/marex-compra-a-nova-futura/",
   "ext": false,
-  "fonte": ""
+  "fonte": "",
+  "uf": "SP",
+  "cidade": "São Paulo",
+  "subsetor": "Investimentos"
  },
  {
   "data": "2026-12-22",
@@ -200,7 +212,8 @@
   "status": "estimado",
   "recompra_usd": 25,
   "rodada_id": "tractian-serie-d-2026",
-  "nota": "Extensão da Série D. Valor do QIA não confirmado pelas partes; cerca de US$ 25 mi da Série D foram usados para recomprar ações de anjos e pequenos institucionais."
+  "nota": "Extensão da Série D. Valor do QIA não confirmado pelas partes; cerca de US$ 25 mi da Série D foram usados para recomprar ações de anjos e pequenos institucionais.",
+  "valuation": "US$ 1,4 bi"
  },
  {
   "data": "2026-12-21",
@@ -214,7 +227,9 @@
   "investidores": "Quartzo Capital",
   "link": "/rodadas/soutag-capta-20-mi/",
   "ext": false,
-  "fonte": ""
+  "fonte": "",
+  "uf": "ES",
+  "cidade": "Vitória"
  },
  {
   "data": "2026-12-21",
@@ -228,7 +243,10 @@
   "investidores": "Núclea",
   "link": "/rodadas/nuclea-fecha-compra-data-rudder/",
   "ext": false,
-  "fonte": ""
+  "fonte": "",
+  "uf": "SC",
+  "cidade": "Florianópolis",
+  "subsetor": "Antifraude"
  },
  {
   "data": "2026-12-21",
@@ -298,7 +316,8 @@
   "investidores": "Caravela Capital, BluStone Capital, Magma Partners",
   "link": "/rodadas/pragma-capta-1-75-mi/",
   "ext": false,
-  "fonte": ""
+  "fonte": "",
+  "uf": "SP"
  },
  {
   "data": "2026-12-18",
@@ -326,7 +345,8 @@
   "investidores": "Coatue, Thrive Capital, Founders Fund, TPG",
   "link": "/rodadas/ramp-robos-e-remedios-cheques-semana/",
   "ext": false,
-  "fonte": ""
+  "fonte": "",
+  "valuation": "US$ 78 bi"
  },
  {
   "data": "2026-12-18",
@@ -340,7 +360,8 @@
   "investidores": "Avenir, Lux Capital",
   "link": "/rodadas/ramp-robos-e-remedios-cheques-semana/",
   "ext": false,
-  "fonte": ""
+  "fonte": "",
+  "valuation": "US$ 20,6 bi"
  },
  {
   "data": "2026-12-18",
@@ -382,13 +403,14 @@
   "investidores": "TPG, Clearlake, J.P. Morgan Asset Management, T. Rowe Price",
   "link": "/rodadas/databricks-vale-236-bi/",
   "ext": false,
-  "fonte": ""
+  "fonte": "",
+  "valuation": "US$ 236 bi"
  },
  {
   "data": "2026-12-17",
   "empresa": "Cyera",
   "tipo": "Série H",
-  "estagio": "",
+  "estagio": "Série H",
   "setor": "Cibersegurança",
   "pais": "Estados Unidos",
   "valor": "US$ 1 bi",
@@ -396,13 +418,14 @@
   "investidores": "Cyberstarts, Accel, Blackstone, Coatue, Goldman Sachs, Morgan Stanley IM, Sequoia, Temasek",
   "link": "/rodadas/cyera-capta-1-bi-e-vale-20-bi/",
   "ext": false,
-  "fonte": ""
+  "fonte": "",
+  "valuation": "US$ 20 bi"
  },
  {
   "data": "2026-12-17",
   "empresa": "Zero Industries",
   "tipo": "Seed",
-  "estagio": "",
+  "estagio": "Seed",
   "setor": "Defesa",
   "pais": "França",
   "valor": "€ 3,2 mi",
@@ -410,7 +433,8 @@
   "investidores": "Expeditions",
   "link": "/rodadas/drone-sem-gps-capta-3-2-mi/",
   "ext": false,
-  "fonte": ""
+  "fonte": "",
+  "valuation": "€ 25 mi"
  },
  {
   "data": "2026-12-17",
@@ -439,7 +463,9 @@
   "investidores": "SKF",
   "link": "/rodadas/skf-compra-a-dynamox-110-mi/",
   "ext": false,
-  "fonte": ""
+  "fonte": "",
+  "uf": "SC",
+  "cidade": "Florianópolis"
  },
  {
   "data": "2026-12-17",
@@ -464,7 +490,7 @@
   "pais": "Brasil",
   "valor": "Não divulgado",
   "usd": null,
-  "investidores": "",
+  "investidores": "Bondy",
   "link": "/rodadas/bondy-compra-a-botnicks/",
   "ext": false,
   "fonte": ""
@@ -495,7 +521,8 @@
   "investidores": "Blackbird, ICONIQ, DST Global, Founders Fund, BOND",
   "link": "/rodadas/coleira-vaca-vale-5-3-bi/",
   "ext": false,
-  "fonte": ""
+  "fonte": "",
+  "valuation": "US$ 5,3 bi"
  },
  {
   "data": "2026-12-16",
@@ -509,7 +536,8 @@
   "investidores": "Greenoaks, Thrive, Sequoia, Redpoint",
   "link": "/rodadas/testar-ia-virou-negocio-unicornio/",
   "ext": false,
-  "fonte": ""
+  "fonte": "",
+  "valuation": "US$ 1,5 bi"
  },
  {
   "data": "2026-12-16",
@@ -537,7 +565,9 @@
   "investidores": "BNDES",
   "link": "/economia/sankhya-demite-7-apos-credito-ia/",
   "ext": false,
-  "fonte": ""
+  "fonte": "",
+  "uf": "MG",
+  "cidade": "Uberlândia"
  },
  {
   "data": "2026-12-16",
@@ -548,10 +578,11 @@
   "pais": "Brasil",
   "valor": "Não divulgado",
   "usd": null,
-  "investidores": "",
+  "investidores": "Cervello",
   "link": "/rodadas/cervello-compra-a-wti-sem-earn-out/",
   "ext": false,
-  "fonte": ""
+  "fonte": "",
+  "uf": "CE"
  },
  {
   "data": "2026-12-16",
@@ -562,10 +593,11 @@
   "pais": "Brasil",
   "valor": "Não divulgado",
   "usd": null,
-  "investidores": "",
+  "investidores": "Grupo ForLogic",
   "link": "/rodadas/forlogic-compra-a-qualitystorm/",
   "ext": false,
-  "fonte": ""
+  "fonte": "",
+  "uf": "PR"
  },
  {
   "data": "2026-12-16",
@@ -576,10 +608,12 @@
   "pais": "Brasil",
   "valor": "Não divulgado",
   "usd": null,
-  "investidores": "",
+  "investidores": "Avenia",
   "link": "/rodadas/avenia-quer-comprar-a-woovi/",
   "ext": false,
-  "fonte": ""
+  "fonte": "",
+  "nota": "Operação anunciada: a Avenia pediu autorização ao Banco Central para comprar a Woovi.",
+  "subsetor": "Pagamentos"
  },
  {
   "data": "2026-12-15",
@@ -607,7 +641,8 @@
   "investidores": "Interlagos, Riot Ventures, Google, Microsoft, Jane Street",
   "link": "/rodadas/karman-pivota-e-vale-1-6-bi/",
   "ext": false,
-  "fonte": ""
+  "fonte": "",
+  "valuation": "US$ 1,6 bi"
  },
  {
   "data": "2026-12-15",
@@ -635,7 +670,8 @@
   "investidores": "Steve Jurvetson, IfMagic Ventures",
   "link": "/rodadas/zainar-localizacao-robos-vale-3-5-bi/",
   "ext": false,
-  "fonte": ""
+  "fonte": "",
+  "valuation": "US$ 3,5 bi"
  },
  {
   "data": "2026-12-15",
@@ -649,7 +685,8 @@
   "investidores": "Index Ventures, Sequoia, Andreessen Horowitz",
   "link": "/rodadas/valkai-ia-farmaceuticas-vale-1-5-bi/",
   "ext": false,
-  "fonte": ""
+  "fonte": "",
+  "valuation": "US$ 1,5 bi"
  },
  {
   "data": "2026-12-15",
@@ -691,7 +728,8 @@
   "investidores": "Nvidia",
   "link": "/rodadas/perplexity-passa-a-valer-35-bi/",
   "ext": false,
-  "fonte": ""
+  "fonte": "",
+  "valuation": "US$ 35 bi"
  },
  {
   "data": "2026-12-15",
@@ -733,7 +771,8 @@
   "investidores": "Goldman Sachs Alternatives",
   "link": "/rodadas/clickhouse-passa-a-valer-25-bilhoes/",
   "ext": false,
-  "fonte": ""
+  "fonte": "",
+  "valuation": "US$ 25 bi"
  },
  {
   "data": "2026-12-14",
@@ -747,7 +786,8 @@
   "investidores": "D.E. Shaw, Amex Ventures",
   "link": "/rodadas/monzo-vale-9-4-bi-apos-recuo-nubank/",
   "ext": false,
-  "fonte": ""
+  "fonte": "",
+  "valuation": "US$ 9,4 bi"
  },
  {
   "data": "2026-12-14",
@@ -772,7 +812,7 @@
   "pais": "Alemanha",
   "valor": "Não divulgado",
   "usd": null,
-  "investidores": "",
+  "investidores": "Black Forest Labs",
   "link": "/rodadas/criadora-flux-compra-startup-robos/",
   "ext": false,
   "fonte": ""
@@ -800,7 +840,7 @@
   "pais": "Brasil",
   "valor": "R$ 30 mi",
   "usd": 5.26,
-  "investidores": "",
+  "investidores": "LocAgora",
   "link": "/rodadas/locagora-paga-30-mi-fabricar-motos/",
   "ext": false,
   "fonte": ""
@@ -817,13 +857,14 @@
   "investidores": "Bessemer Venture Partners, General Catalyst, Sapphire Ventures, Pershing Square, Hedosophia",
   "link": "/rodadas/rogo-a-ia-bancos-investimento-vale-3-75-bilhoes/",
   "ext": false,
-  "fonte": ""
+  "fonte": "",
+  "valuation": "US$ 3,75 bi"
  },
  {
   "data": "2026-12-11",
   "empresa": "Grana.ai",
   "tipo": "Pré-seed",
-  "estagio": "",
+  "estagio": "Pré-seed",
   "setor": "Fintech",
   "pais": "Brasil",
   "valor": "R$ 2,1 mi",
@@ -831,13 +872,16 @@
   "investidores": "DOMO.VC, Criatec 4, SC Angels, WOW Aceleradora",
   "link": "/rodadas/grana-ai-capta-2-1-milhoes-a-infraestrutura-recebiveis/",
   "ext": false,
-  "fonte": ""
+  "fonte": "",
+  "uf": "RS",
+  "cidade": "Porto Alegre",
+  "subsetor": "Infraestrutura financeira"
  },
  {
   "data": "2026-12-11",
   "empresa": "Conduct",
   "tipo": "Série B",
-  "estagio": "",
+  "estagio": "Série B",
   "setor": "IA",
   "pais": "Reino Unido",
   "valor": "US$ 100 mi",
@@ -845,7 +889,8 @@
   "investidores": "Iconiq, Index Ventures, Creandum",
   "link": "/rodadas/conduct-usa-ia-decifrar-o-sap-vale-1-35-bilhao/",
   "ext": false,
-  "fonte": ""
+  "fonte": "",
+  "valuation": "US$ 1,35 bi"
  },
  {
   "data": "2026-12-11",
@@ -859,7 +904,8 @@
   "investidores": "Credit Saison",
   "link": "/rodadas/tmb-cria-fidc-antecipar-ate-150-milhoes-a-produtores/",
   "ext": false,
-  "fonte": ""
+  "fonte": "",
+  "subsetor": "Crédito"
  },
  {
   "data": "2026-12-11",
@@ -873,7 +919,8 @@
   "investidores": "BNDES",
   "link": "/rodadas/bndes-aprova-200-milhoes-a-qi-tech/",
   "ext": false,
-  "fonte": ""
+  "fonte": "",
+  "subsetor": "Infraestrutura financeira"
  },
  {
   "data": "2026-12-11",
@@ -884,10 +931,13 @@
   "pais": "Brasil",
   "valor": "Não divulgado",
   "usd": null,
-  "investidores": "",
+  "investidores": "Mesh",
   "link": "/rodadas/mesh-compra-a-aurex-ligar-stablecoins-pix/",
   "ext": false,
-  "fonte": ""
+  "fonte": "",
+  "uf": "SP",
+  "cidade": "São Paulo",
+  "subsetor": "Criptoativos"
  },
  {
   "data": "2026-12-11",
@@ -898,10 +948,12 @@
   "pais": "Brasil",
   "valor": "Não divulgado",
   "usd": null,
-  "investidores": "",
+  "investidores": "Valsoft",
   "link": "/rodadas/canadense-valsoft-compra-a-eskolare-software-escolas/",
   "ext": false,
-  "fonte": ""
+  "fonte": "",
+  "uf": "SP",
+  "cidade": "São Bernardo do Campo"
  },
  {
   "data": "2026-12-10",
@@ -915,7 +967,8 @@
   "investidores": "Menlo Ventures",
   "link": "/rodadas/exa-a-busca-agentes-ia-vale-7-bilhoes/",
   "ext": false,
-  "fonte": ""
+  "fonte": "",
+  "valuation": "US$ 7 bi"
  },
  {
   "data": "2026-12-09",
@@ -929,7 +982,8 @@
   "investidores": "ARC Capital, Cláudio Halaban",
   "link": "/rodadas/turbi-levanta-750-milhoes-e-negocia-parceria-montadoras/",
   "ext": false,
-  "fonte": ""
+  "fonte": "",
+  "valuation": "R$ 900 mi"
  },
  {
   "data": "2026-12-09",
@@ -957,7 +1011,8 @@
   "investidores": "",
   "link": "/rodadas/manifest-compra-escritorio-advocacia-e-testa-o-roll-up-ia/",
   "ext": false,
-  "fonte": ""
+  "fonte": "",
+  "nota": "A Manifest é a compradora. O escritório de advocacia comprado, de Nova York, não foi nomeado."
  },
  {
   "data": "2026-12-09",
@@ -968,16 +1023,18 @@
   "pais": "Brasil",
   "valor": "Não divulgado",
   "usd": null,
-  "investidores": "",
+  "investidores": "VTEX",
   "link": "/rodadas/vtex-compra-a-troquecommerce-e-entra-mercado-trocas/",
   "ext": false,
-  "fonte": ""
+  "fonte": "",
+  "uf": "SC",
+  "cidade": "Blumenau"
  },
  {
   "data": "2026-12-08",
   "empresa": "Blue Origin",
   "tipo": "Série A",
-  "estagio": "",
+  "estagio": "Série A",
   "setor": "Espaço e infraestrutura",
   "pais": "Estados Unidos",
   "valor": "US$ 10 bi",
@@ -985,7 +1042,8 @@
   "investidores": "Coatue, Jeff Bezos, Amazon, Nvidia, OpenAI",
   "link": "/rodadas/blue-origin-capta-mais-10-bilhoes-e-passa-a-valer-140/",
   "ext": false,
-  "fonte": ""
+  "fonte": "",
+  "valuation": "mais de US$ 140 bi"
  },
  {
   "data": "2026-12-08",
@@ -999,13 +1057,16 @@
   "investidores": "Uber, Baillie Gifford, Valor Capital Group",
   "link": "/rodadas/uber-lidera-aporte-125-milhoes-e-mottu-vira-o-mais-novo/",
   "ext": false,
-  "fonte": ""
+  "fonte": "",
+  "valuation": "US$ 1,2 bi",
+  "uf": "SP",
+  "cidade": "São Paulo"
  },
  {
   "data": "2026-12-08",
   "empresa": "JusToken",
   "tipo": "Série A",
-  "estagio": "",
+  "estagio": "Série A",
   "setor": "Fintech e agro",
   "pais": "Brasil",
   "valor": "US$ 10 mi",
@@ -1013,13 +1074,14 @@
   "investidores": "Bunge Ventures, Borderless Capital, Visa, Tuesday Capital, Ripple, Vox Capital",
   "link": "/rodadas/justoken-capta-10-milhoes-ripple-e-vox-capital-tokenizar/",
   "ext": false,
-  "fonte": ""
+  "fonte": "",
+  "subsetor": "Criptoativos"
  },
  {
   "data": "2026-12-08",
   "empresa": "DatologyAI",
   "tipo": "Série B",
-  "estagio": "",
+  "estagio": "Série B",
   "setor": "Inteligência artificial",
   "pais": "Exterior",
   "valor": "US$ 100 mi",
@@ -1027,13 +1089,14 @@
   "investidores": "Bain Capital Ventures, NEA",
   "link": "/rodadas/datologyai-viktor-e-cognition-rodadas-ia-marcaram-a-semana/",
   "ext": false,
-  "fonte": ""
+  "fonte": "",
+  "valuation": "US$ 1 bi"
  },
  {
   "data": "2026-12-07",
   "empresa": "Suridata",
   "tipo": "Seed",
-  "estagio": "",
+  "estagio": "Seed",
   "setor": "Healthtech",
   "pais": "Brasil",
   "valor": "R$ 3 mi",
@@ -1067,10 +1130,12 @@
   "pais": "Brasil",
   "valor": "Não divulgado",
   "usd": null,
-  "investidores": "",
+  "investidores": "Thomson Reuters",
   "link": "/rodadas/thomson-reuters-compra-a-qive-notas-fiscais-olho-reforma/",
   "ext": false,
-  "fonte": ""
+  "fonte": "",
+  "uf": "SP",
+  "cidade": "São Carlos"
  },
  {
   "data": "2026-12-07",
@@ -1081,7 +1146,7 @@
   "pais": "Estados Unidos e Israel",
   "valor": "US$ 700 mi",
   "usd": 700.0,
-  "investidores": "",
+  "investidores": "F5",
   "link": "/rodadas/f5-compra-a-zenity-seguranca-agentes-ia-cerca-700-milhoes/",
   "ext": false,
   "fonte": ""
@@ -1095,7 +1160,7 @@
   "pais": "Brasil",
   "valor": "Não divulgado",
   "usd": null,
-  "investidores": "",
+  "investidores": "Ada",
   "link": "/rodadas/ada-e-cia-talentos-fundem-e-criam-o-grupo-ada/",
   "ext": false,
   "fonte": ""
@@ -1169,7 +1234,8 @@
   "investidores": "SaaSholic, Antler, anjos",
   "link": "/rodadas/ozav-capta-18-milhoes-a-saasholic-oferecer-stablecoins-como/",
   "ext": false,
-  "fonte": ""
+  "fonte": "",
+  "subsetor": "Criptoativos"
  },
  {
   "data": "2026-12-04",
@@ -1211,7 +1277,8 @@
   "investidores": "PSG, ADIA, Headline, Macquarie, TVG",
   "link": "/rodadas/aikido-security-capta-370-milhoes-a-4-bilhoes-numa-rodada/",
   "ext": false,
-  "fonte": ""
+  "fonte": "",
+  "valuation": "US$ 4 bi"
  },
  {
   "data": "2026-12-04",
@@ -1222,7 +1289,7 @@
   "pais": "Estados Unidos",
   "valor": "US$ 2,4 bi",
   "usd": 2400.0,
-  "investidores": "",
+  "investidores": "Visa",
   "link": "/rodadas/visa-conclui-a-compra-biocatch-antifraude-comportamento-2-4/",
   "ext": false,
   "fonte": ""
@@ -1236,10 +1303,12 @@
   "pais": "Brasil",
   "valor": "Não divulgado",
   "usd": null,
-  "investidores": "",
+  "investidores": "ABC Fitness",
   "link": "/rodadas/next-fit-software-academias-criciuma-e-vendida-a-americana/",
   "ext": false,
-  "fonte": ""
+  "fonte": "",
+  "uf": "SC",
+  "cidade": "Criciúma"
  },
  {
   "data": "2026-12-04",
@@ -1250,7 +1319,7 @@
   "pais": "Brasil",
   "valor": "Não divulgado",
   "usd": null,
-  "investidores": "",
+  "investidores": "Meros Capital",
   "link": "/rodadas/meros-capital-ex-socios-h-i-g-estreia-comprando-100-glassec/",
   "ext": false,
   "fonte": ""
@@ -1295,7 +1364,8 @@
   "investidores": "Bradesco, Volpe Capital, Maven 11, DCG, Taisu",
   "link": "/rodadas/bradesco-e-volpe-lideram-serie-a-amfi-automatiza/",
   "ext": false,
-  "fonte": ""
+  "fonte": "",
+  "subsetor": "Infraestrutura financeira"
  },
  {
   "data": "2026-12-03",
@@ -1306,7 +1376,7 @@
   "pais": "Chile e Colômbia",
   "valor": "US$ 1 bi",
   "usd": 1000.0,
-  "investidores": "",
+  "investidores": "Pátria Investimentos",
   "link": "/rodadas/patria-compra-a-operacao-saude-unitedhealth-chile-e-colombia/",
   "ext": false,
   "fonte": ""
@@ -1334,7 +1404,7 @@
   "pais": "Estados Unidos",
   "valor": "US$ 32 mi",
   "usd": 32.0,
-  "investidores": "",
+  "investidores": "Smirks and Pangs Acquisition",
   "link": "/rodadas/character-ai-que-ja-valeu-us-1-bilhao-e-vendida-em-leilao-de-falencia-por-cerca/",
   "ext": false,
   "fonte": ""
@@ -1362,10 +1432,11 @@
   "pais": "Brasil",
   "valor": "Não divulgado",
   "usd": null,
-  "investidores": "",
+  "investidores": "QI Tech",
   "link": "/rodadas/qi-tech-compra-a-finaxis-e-passa-a-administrar-219-bilhoes/",
   "ext": false,
-  "fonte": ""
+  "fonte": "",
+  "subsetor": "Investimentos"
  },
  {
   "data": "2026-12-03",
@@ -1376,7 +1447,7 @@
   "pais": "Estados Unidos",
   "valor": "US$ 74 mi",
   "usd": 74.0,
-  "investidores": "",
+  "investidores": "Stagwell",
   "link": "/rodadas/stagwell-paga-4-2-vezes-o-ebitda-pela-divisao-de-midia-b2b-da-future/",
   "ext": false,
   "fonte": ""
@@ -1407,7 +1478,8 @@
   "investidores": "Georgian, Sequoia, Lightspeed, Greenoaks",
   "link": "/rodadas/eon-capta-250-milhoes-e-quase-dobra-valor-ano/",
   "ext": false,
-  "fonte": ""
+  "fonte": "",
+  "valuation": "US$ 7 bi"
  },
  {
   "data": "2026-12-02",
@@ -1421,7 +1493,8 @@
   "investidores": "Planet First Partners, NVIDIA, AMD Ventures",
   "link": "/rodadas/riverlane-vira-unicornio-computacao-quantica-aporte-nvidia/",
   "ext": false,
-  "fonte": ""
+  "fonte": "",
+  "valuation": "acima de US$ 1,2 bi"
  },
  {
   "data": "2026-12-02",
@@ -1460,7 +1533,7 @@
   "pais": "Brasil",
   "valor": "R$ 947 mi",
   "usd": 166.14,
-  "investidores": "",
+  "investidores": "TIM",
   "link": "/rodadas/tim-compra-a-parte-socio-e-incorpora-rede-fibra-947-milhoes/",
   "ext": false,
   "fonte": ""
@@ -1491,7 +1564,11 @@
   "investidores": "BR Angels",
   "link": "/rodadas/granto-seguro-garantia-pmes-fecha-rodada-o-br-angels-e-passa/",
   "ext": false,
-  "fonte": ""
+  "fonte": "",
+  "valuation": "R$ 33 mi",
+  "uf": "MG",
+  "cidade": "Uberaba",
+  "subsetor": "Seguros"
  },
  {
   "data": "2026-12-01",
@@ -1519,7 +1596,8 @@
   "investidores": "Coatue, Sequoia",
   "link": "/rodadas/nuvacore-capta-200-milhoes-e-vale-2-2-bilhoes-oito-meses/",
   "ext": false,
-  "fonte": ""
+  "fonte": "",
+  "valuation": "US$ 2,2 bi"
  },
  {
   "data": "2026-12-01",
@@ -1572,7 +1650,7 @@
   "pais": "Brasil",
   "valor": "R$ 99,4 mi",
   "usd": 17.44,
-  "investidores": "",
+  "investidores": "Tegma",
   "link": "/rodadas/tegma-conclui-compra-70-transcopa-99-4-milhoes-e-deixa-terco/",
   "ext": false,
   "fonte": ""
@@ -1630,7 +1708,7 @@
   "pais": "Estados Unidos",
   "valor": "US$ 6 bi",
   "usd": 6000.0,
-  "investidores": "",
+  "investidores": "TPG, Corpay",
   "link": "/rodadas/tpg-e-corpay-compram-a-bill-6-bilhoes-e-tiram-a-fintech/",
   "ext": false,
   "fonte": ""
@@ -1644,7 +1722,7 @@
   "pais": "Canadá, Reino Unido, República Tcheca",
   "valor": "Não divulgado",
   "usd": null,
-  "investidores": "",
+  "investidores": "Cohere",
   "link": "/rodadas/cohere-compra-duas-startups-seguranca-mesmo-dia-e-fecha/",
   "ext": false,
   "fonte": ""
@@ -1658,7 +1736,7 @@
   "pais": "Estados Unidos",
   "valor": "Não divulgado",
   "usd": null,
-  "investidores": "",
+  "investidores": "Payward",
   "link": "/rodadas/dona-kraken-compra-a-gestora-venture-capital-tribe-capital-2/",
   "ext": false,
   "fonte": ""
@@ -1672,10 +1750,13 @@
   "pais": "Brasil",
   "valor": "Não divulgado",
   "usd": null,
-  "investidores": "",
+  "investidores": "Valor Investimentos",
   "link": "/rodadas/valor-investimentos-compra-a-ville-capital-e-chega-a-20/",
   "ext": false,
-  "fonte": ""
+  "fonte": "",
+  "uf": "SP",
+  "cidade": "São Paulo",
+  "subsetor": "Investimentos"
  },
  {
   "data": "2026-11-27",
@@ -1728,10 +1809,11 @@
   "pais": "Estados Unidos",
   "valor": "Não divulgado",
   "usd": null,
-  "investidores": "",
+  "investidores": "Meta, OpenAI",
   "link": "/modelos/meta-e-openai-compram-startups-agentes-codificacao-mesma/",
   "ext": false,
-  "fonte": ""
+  "fonte": "",
+  "nota": "A Meta comprou a Conductor e a OpenAI comprou a Pierre Computer Company."
  },
  {
   "data": "2026-11-25",
@@ -1759,7 +1841,8 @@
   "investidores": "Itaú Asset, BV",
   "link": "/rodadas/pagaleve-estrutura-novo-fidc-250-milhoes-itau-asset-e-bv/",
   "ext": false,
-  "fonte": ""
+  "fonte": "",
+  "subsetor": "Crédito"
  },
  {
   "data": "2026-11-25",
@@ -1814,7 +1897,7 @@
   "pais": "Brasil",
   "valor": "R$ 2,8 bi",
   "usd": 491.23,
-  "investidores": "",
+  "investidores": "Petrobras",
   "link": "/rodadas/petrobras-volta-etanol-e-compra-42-neomille-grupo-cerradinho/",
   "ext": false,
   "fonte": ""
@@ -1831,7 +1914,8 @@
   "investidores": "Greenoaks, Lightspeed, Benchmark, Sequoia, GV",
   "link": "/rodadas/sierra-agentes-atendimento-ia-capta-1-75-bilhao-e-dobra/",
   "ext": false,
-  "fonte": ""
+  "fonte": "",
+  "valuation": "US$ 30 bi"
  },
  {
   "data": "2026-11-24",
@@ -1859,7 +1943,8 @@
   "investidores": "Northzone, Lux Capital, Lakestar, UK Sovereign AI Fund",
   "link": "/rodadas/agon-capta-70-milhoes-ser-o-laboratorio-ia-defesa-europeia/",
   "ext": false,
-  "fonte": ""
+  "fonte": "",
+  "valuation": "US$ 450 mi"
  },
  {
   "data": "2026-11-23",
@@ -1901,7 +1986,8 @@
   "investidores": "Accel, Microsoft",
   "link": "/rodadas/marlowe-vale-1-15-bilhao-seis-meses-e-startup-ex-chefe-ia/",
   "ext": false,
-  "fonte": ""
+  "fonte": "",
+  "valuation": "US$ 1,15 bi"
  },
  {
   "data": "2026-11-23",
@@ -1915,7 +2001,9 @@
   "investidores": "BluStone",
   "link": "/rodadas/nbs-capta-11-milhoes-empresas-pagarem-fornecedores-exterior/",
   "ext": false,
-  "fonte": ""
+  "fonte": "",
+  "valuation": "R$ 50 mi",
+  "subsetor": "Pagamentos"
  },
  {
   "data": "2026-11-23",
@@ -1929,7 +2017,8 @@
   "investidores": "Desenvolve SP, Finep",
   "link": "/rodadas/gabriel-pega-20-milhoes-credito-publico-inovacao/",
   "ext": false,
-  "fonte": ""
+  "fonte": "",
+  "uf": "SP"
  },
  {
   "data": "2026-11-23",
@@ -1969,7 +2058,7 @@
   "pais": "EUA",
   "valor": "US$ 7,5 bi",
   "usd": 7500.0,
-  "investidores": "",
+  "investidores": "Amazon",
   "link": "/rodadas/amazon-leva-a-tecnologia-e-fundadores-decart-negocio/",
   "ext": false,
   "fonte": ""
@@ -1998,7 +2087,7 @@
   "pais": "Brasil",
   "valor": "Não divulgado",
   "usd": null,
-  "investidores": "",
+  "investidores": "Grupo Limber",
   "link": "/rodadas/limber-e-pwi-unem-e-criam-a-maior-empresa-software-parques/",
   "ext": false,
   "fonte": ""
@@ -2012,7 +2101,7 @@
   "pais": "EUA",
   "valor": "US$ 4,5 bi",
   "usd": 4500.0,
-  "investidores": "",
+  "investidores": "Palo Alto Networks",
   "link": "/rodadas/palo-alto-compra-a-applied-compute-4-5-bilhoes-16-dias/",
   "ext": false,
   "fonte": ""
@@ -2043,7 +2132,8 @@
   "investidores": "Lightspeed Faction, Flourish Ventures, Quona, Headline",
   "link": "/rodadas/avenia-dona-stablecoin-brla-capta-230-milhoes-e-separa-150/",
   "ext": false,
-  "fonte": ""
+  "fonte": "",
+  "subsetor": "Criptoativos"
  },
  {
   "data": "2026-11-17",
@@ -2057,7 +2147,8 @@
   "investidores": "Pantera Capital, Dragonfly, Coinbase Ventures",
   "link": "/rodadas/codex-capta-30-milhoes-mandar-dinheiro-entre-paises/",
   "ext": false,
-  "fonte": ""
+  "fonte": "",
+  "valuation": "US$ 130 mi"
  },
  {
   "data": "2026-11-17",
@@ -2071,7 +2162,8 @@
   "investidores": "NEA, Sequoia, Khosla Ventures, Coatue",
   "link": "/rodadas/corma-vira-unicornio-tres-meses-depois-lancar-produto/",
   "ext": false,
-  "fonte": ""
+  "fonte": "",
+  "valuation": "US$ 1 bi"
  },
  {
   "data": "2026-11-17",
@@ -2085,7 +2177,8 @@
   "investidores": "Khosla Ventures, Premji Invest, Eclipse, Nvidia, Bpifrance",
   "link": "/rodadas/genesis-ai-capta-500-milhoes-e-passa-a-valer-3-5-bilhoes/",
   "ext": false,
-  "fonte": ""
+  "fonte": "",
+  "valuation": "US$ 3,5 bi"
  },
  {
   "data": "2026-11-17",
@@ -2099,7 +2192,9 @@
   "investidores": "Tether",
   "link": "/rodadas/nomad-capta-172-milhoes-a-tether-e-passa-a-valer-4-bilhoes/",
   "ext": false,
-  "fonte": ""
+  "fonte": "",
+  "valuation": "R$ 4 bi",
+  "subsetor": "Bancos digitais"
  },
  {
   "data": "2026-11-17",
@@ -2113,7 +2208,8 @@
   "investidores": "Canaan, Propel, Canary, Monashees",
   "link": "/rodadas/nova-capta-24-milhoes-deixar-pagar-pix-e-boleto-o-cartao/",
   "ext": false,
-  "fonte": ""
+  "fonte": "",
+  "subsetor": "Pagamentos"
  },
  {
   "data": "2026-11-17",
@@ -2124,7 +2220,7 @@
   "pais": "Brasil",
   "valor": "Não divulgado",
   "usd": null,
-  "investidores": "",
+  "investidores": "São Pedro Capital",
   "link": "/rodadas/gestora-ex-presidente-google-brasil-compra-fatia-agencia-rp/",
   "ext": false,
   "fonte": ""
@@ -2169,7 +2265,8 @@
   "investidores": "CapitalG, GIC, IVP, Sapphire Ventures",
   "link": "/rodadas/langchain-capta-300-milhoes-e-passa-a-valer-3-bilhoes/",
   "ext": false,
-  "fonte": ""
+  "fonte": "",
+  "valuation": "US$ 3 bi"
  },
  {
   "data": "2026-11-16",
@@ -2197,7 +2294,8 @@
   "investidores": "SoftBank, Nvidia",
   "link": "/rodadas/agile-robots-capta-500-milhoes-softbank-e-nvidia-e-passa/",
   "ext": false,
-  "fonte": ""
+  "fonte": "",
+  "valuation": "US$ 8,5 bi"
  },
  {
   "data": "2026-11-13",
@@ -2239,7 +2337,8 @@
   "investidores": "Khosla Ventures",
   "link": "/rodadas/imprint-capta-130-milhoes-e-passa-a-valer-1-9-bilhao-cartoes/",
   "ext": false,
-  "fonte": ""
+  "fonte": "",
+  "valuation": "US$ 1,9 bi"
  },
  {
   "data": "2026-11-13",
@@ -2253,7 +2352,8 @@
   "investidores": "General Catalyst, March Capital, Sequoia, GV",
   "link": "/rodadas/rox-capta-100-milhoes-e-passa-a-valer-1-3-bilhao-enfrentar/",
   "ext": false,
-  "fonte": ""
+  "fonte": "",
+  "valuation": "US$ 1,3 bi"
  },
  {
   "data": "2026-11-10",
@@ -2267,7 +2367,8 @@
   "investidores": "Redpoint Ventures",
   "link": "/modelos/aaru-vale-1-bilhao-vendendo-pesquisas-mercado-feitas-agentes/",
   "ext": false,
-  "fonte": ""
+  "fonte": "",
+  "valuation": "US$ 1 bi"
  },
  {
   "data": "2026-11-10",
@@ -2309,7 +2410,8 @@
   "investidores": "Coatue, T. Rowe Price",
   "link": "/rodadas/revolut-passa-a-valer-115-bilhoes-quase-o-dobro-nubank/",
   "ext": false,
-  "fonte": ""
+  "fonte": "",
+  "valuation": "US$ 115 bi"
  },
  {
   "data": "2026-11-04",
@@ -2323,7 +2425,8 @@
   "investidores": "",
   "link": "/rodadas/rivio-fecha-serie-a-180-milhoes-e-passa-1-bilhao-ano-vida/",
   "ext": false,
-  "fonte": ""
+  "fonte": "",
+  "valuation": "acima de R$ 1 bi"
  },
  {
   "data": "2026-11-03",
@@ -4106,7 +4209,8 @@
   "investidores": "Quona, Big Bets, Headline, Fluent Ventures, Tomorrow Capital, Palm Drive Capital, Scale Up by Endeavor, Kazea, Pátria High Growth",
   "link": "https://braziljournal.com/swift-killer-a-rodada-da-avenia-a-emissora-da-maior-stablecoin-em-real",
   "ext": true,
-  "fonte": "Brazil Journal"
+  "fonte": "Brazil Journal",
+  "subsetor": "Criptoativos"
  },
  {
   "data": "2026-02-06",
@@ -4386,7 +4490,10 @@
   "investidores": "SRM Ventures",
   "link": "https://startupi.com.br/srm-ventures-investe-r-10-milhoes-na-lastwish/",
   "ext": true,
-  "fonte": "Startupi"
+  "fonte": "Startupi",
+  "uf": "MG",
+  "cidade": "Belo Horizonte",
+  "subsetor": "Crédito"
  },
  {
   "data": "2025-12-17",
@@ -4974,7 +5081,8 @@
   "investidores": "OIF Ventures, Sun Hung Kai & Co, Credit Saison, Endeavor Catalyst, Salesforce Ventures, BB Ventures, Founder Collective",
   "link": "https://www.bloomberglinea.com.br/startups/rodadas-da-semana-aportes-em-startups-de-ia-dobram-no-3-trimestre-na-america-latina/",
   "ext": true,
-  "fonte": "Bloomberg Línea Brasil"
+  "fonte": "Bloomberg Línea Brasil",
+  "subsetor": "Crédito"
  },
  {
   "data": "2025-10-08",
@@ -5646,7 +5754,8 @@
   "investidores": "General Atlantic",
   "link": "https://www.bloomberglinea.com.br/startups/rodadas-da-semana-qi-tech-e-tako-recebem-investimentos-e-lideram-os-aportes/",
   "ext": true,
-  "fonte": "Bloomberg Línea Brasil"
+  "fonte": "Bloomberg Línea Brasil",
+  "subsetor": "Infraestrutura financeira"
  },
  {
   "data": "2025-08-02",
@@ -6178,7 +6287,9 @@
   "investidores": "Cloud9 Capital, Parceiro Ventures, DOMO.VC",
   "link": "https://www.bloomberglinea.com.br/startups/rodadas-da-semana-startups-de-vigilancia-e-de-gestao-de-academias-recebem-aportes/",
   "ext": true,
-  "fonte": "Bloomberg Línea Brasil"
+  "fonte": "Bloomberg Línea Brasil",
+  "uf": "SC",
+  "cidade": "Criciúma"
  },
  {
   "data": "2025-05-24",
@@ -6192,7 +6303,8 @@
   "investidores": "Big Bets, Fluent Ventures, Grão VC",
   "link": "https://www.bloomberglinea.com.br/startups/rodadas-da-semana-startups-de-vigilancia-e-de-gestao-de-academias-recebem-aportes/",
   "ext": true,
-  "fonte": "Bloomberg Línea Brasil"
+  "fonte": "Bloomberg Línea Brasil",
+  "subsetor": "Criptoativos"
  },
  {
   "data": "2025-05-24",

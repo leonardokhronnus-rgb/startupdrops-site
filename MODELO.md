@@ -90,5 +90,13 @@ Campo `operacao`: mesmo identificador em matérias diferentes sobre a mesma tran
 Total captado = equity + dívida. Aquisições, IPOs e fundos de gestoras ficam à parte (metodologia.py).
 Campos opcionais por operação: `natureza` (equity, divida, misto, ma, ipo, fundo; sem o campo é deduzida do tipo),
 `status: estimado`, `recompra_usd`, `linha: true` (limite de crédito), `gestora` (para fundos), `rodada_id` (liga a extensão à rodada original), `nota`.
+
+Campos de sede, subsetor e valuation (desde 24/12/2026). Preencha em toda operação nova, sempre que a matéria ou a fonte disser:
+- `cidade` e `uf`: sede da empresa no Brasil (ex.: `"cidade": "Criciúma", "uf": "SC"`). Se a fonte só disser o estado ("startup paranaense"), preencha só `uf`. Não deduza a cidade.
+- `subsetor`: só para fintechs, por enquanto, e só da lista fechada em `entidades.SUB_FINTECH` (Pagamentos, Crédito, Bancos digitais, Infraestrutura financeira, Investimentos, Seguros, Gestão financeira, Open Finance, Antifraude, Criptoativos).
+- `valuation`: só quando divulgado, no mesmo formato do valor (ex.: `"US$ 1,2 bi"`, `"acima de R$ 1 bi"`). Nunca estime. Só em captações, não em M&A.
+- Em M&A, sempre preencha o comprador em `investidores`. Em captações, preencha `estagio` quando a fonte disser.
+A auditoria confere estado válido, cidade com estado, formato do valuation e subsetor de fintech dentro da lista.
+
 - `vinculo: StartupHero` (ou `Elevu`): obrigatório quando a empresa principal da matéria é cliente da StartupHero ou da Elevu. Mostra o aviso de transparência no fim do texto.
 - Imagens com crédito "Ilustração StartupDrops", "Imagem: StartupDrops" ou "gerada por IA" mostram automaticamente "Imagem ilustrativa gerada por inteligência artificial."

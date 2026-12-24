@@ -52,6 +52,23 @@ MIN_SETOR = 5  # setor com menos operações que isso não ganha página
 _DE = {s: g for g, ss in GRUPOS.items() for s in ss}
 
 
+UFS = {"AC": "Acre", "AL": "Alagoas", "AP": "Amapá", "AM": "Amazonas", "BA": "Bahia", "CE": "Ceará", "DF": "Distrito Federal",
+       "ES": "Espírito Santo", "GO": "Goiás", "MA": "Maranhão", "MT": "Mato Grosso", "MS": "Mato Grosso do Sul", "MG": "Minas Gerais",
+       "PA": "Pará", "PB": "Paraíba", "PR": "Paraná", "PE": "Pernambuco", "PI": "Piauí", "RJ": "Rio de Janeiro", "RN": "Rio Grande do Norte",
+       "RS": "Rio Grande do Sul", "RO": "Rondônia", "RR": "Roraima", "SC": "Santa Catarina", "SP": "São Paulo", "SE": "Sergipe", "TO": "Tocantins"}
+# Subsetores de fintech (lista fechada, para os mapas de mercado)
+SUB_FINTECH = ["Pagamentos", "Crédito", "Bancos digitais", "Infraestrutura financeira", "Investimentos", "Seguros",
+               "Gestão financeira", "Open Finance", "Antifraude", "Criptoativos"]
+
+
+def _local(rs):
+    """Sede da empresa como a matéria informou: "Cidade, UF", ou só o estado quando a cidade não foi dita."""
+    r = next((x for x in rs if x.get("uf")), None)
+    if not r:
+        return ""
+    return f'{r["cidade"]}, {r["uf"]}' if r.get("cidade") else UFS.get(r["uf"], r["uf"])
+
+
 def grupo(setor):
     return _DE.get((setor or "").strip())
 
@@ -148,7 +165,7 @@ def gerar(emp, setores, perfis, drops, render, write):
         inv = list(dict.fromkeys(n for r in rs for n in r["inv"]))
         rz = metodologia.resumo(rs)
         e.update(
-            n=len(rs), total=_fmt_usd(rz["captado"]), rz=rz, rz_fmt={k: _fmt_usd(v) for k, v in rz.items() if not isinstance(v, bool)}, setor=rs[0]["setor"], pais=rs[0].get("pais") or "",
+            n=len(rs), total=_fmt_usd(rz["captado"]), rz=rz, rz_fmt={k: _fmt_usd(v) for k, v in rz.items() if not isinstance(v, bool)}, setor=rs[0]["setor"], pais=rs[0].get("pais") or "", local=_local(rs), subsetor=next((r["subsetor"] for r in rs if r.get("subsetor")), ""),
             setor_pag=setores.get(g), ultima=_br(rs[0]["data"]),
             investidores=[{"nome": n, "href": perfis[n]["href"] if n in perfis else None} for n in inv],
             noticias=noticias[:8],

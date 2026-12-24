@@ -233,9 +233,10 @@ def checar(paginas, sm, r):
                 alert.append(f"matéria de Deals, Tendências ou Economia sem fonte visível: {p['url']}")
     # perfis de investidor duplicados (mesmo nome com e sem Capital/Ventures/...)
     slugs = {u.split("/")[2] for u in paginas if u.startswith("/investidores/") and u.count("/") == 3 and not paginas[u]["redireciona_para"]}
+    distintos = {"thomson-reuters"}  # empresa (compradora em M&A) e seu braço de venture capital são entidades diferentes
     for s in sorted(slugs):
         for suf in ("-capital", "-ventures", "-vc", "-partners", "-investimentos", "-invest", "-fund"):
-            if s + suf in slugs:
+            if s + suf in slugs and s not in distintos:
                 alert.append(f"perfis de investidor possivelmente duplicados: /investidores/{s}/ e /investidores/{s}{suf}/")
     # operações financeiras: cada transação aparece uma vez (metodologia.unicas junta matérias da mesma operação)
     import copy
@@ -315,6 +316,23 @@ def checar(paginas, sm, r):
     for p in paginas.values():
         if p["redireciona_para"] and p["canonical"] and p["canonical"] != p["redireciona_para"]:
             crit.append(f"redirecionamento {p['url']} com canonical ({p['canonical']}) diferente do destino ({p['redireciona_para']})")
+    # Campos novos da base de operações: estado válido, cidade só com estado, valuation no formato do valor, subsetor de fintech na lista
+    try:
+        import entidades as _ent
+        _base = json.loads((ROOT / "content" / "relatorios" / "rodadas-investidores.json").read_text(encoding="utf-8"))
+        _base = _base if isinstance(_base, list) else next(v for v in _base.values() if isinstance(v, list))
+        for r in _base:
+            quem = f'{r.get("data")} {r.get("empresa")}'
+            if r.get("uf") and r["uf"] not in _ent.UFS:
+                crit.append(f"base de operações: estado inválido em {quem}: {r['uf']}")
+            if r.get("cidade") and not r.get("uf"):
+                crit.append(f"base de operações: cidade sem estado em {quem}")
+            if r.get("valuation") and not re.search(r"(US\$|R\$|€|£) ?[\d.,]+ (mil|mi|bi|tri)$", r["valuation"]):
+                alert.append(f"base de operações: valuation fora do formato em {quem}: {r['valuation']}")
+            if r.get("subsetor") and _ent.grupo(r.get("setor") or "") == "Fintech" and r["subsetor"] not in _ent.SUB_FINTECH:
+                alert.append(f"base de operações: subsetor de fintech fora da lista em {quem}: {r['subsetor']}")
+    except Exception as e:  # a checagem não pode derrubar a publicação
+        alert.append(f"base de operações: não foi possível conferir os campos novos ({e})")
     # JavaScript embutido das páginas de dados precisa ser válido (um erro de sintaxe desliga os filtros)
     import shutil, subprocess, tempfile
     if shutil.which("node"):
