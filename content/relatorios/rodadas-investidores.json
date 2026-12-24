@@ -217,7 +217,8 @@
   "link": "/rodadas/limber-compra-a-cybersul/",
   "ext": false,
   "fonte": "",
-  "uf": "RS"
+  "uf": "RS",
+  "cidade": "Porto Alegre"
  },
  {
   "data": "2026-12-22",
@@ -694,7 +695,8 @@
   "link": "/rodadas/cervello-compra-a-wti-sem-earn-out/",
   "ext": false,
   "fonte": "",
-  "uf": "CE"
+  "uf": "CE",
+  "cidade": "Fortaleza"
  },
  {
   "data": "2026-12-16",
@@ -1548,7 +1550,9 @@
   "link": "/rodadas/qi-tech-compra-a-finaxis-e-passa-a-administrar-219-bilhoes/",
   "ext": false,
   "fonte": "",
-  "subsetor": "Investimentos"
+  "subsetor": "Investimentos",
+  "cidade": "Curitiba",
+  "uf": "PR"
  },
  {
   "data": "2026-12-03",
@@ -1620,7 +1624,9 @@
   "investidores": "Family offices e executivos",
   "link": "/rodadas/sunrize-capta-2-milhoes-chegar-a-30-franquias-e-abrir-miami/",
   "ext": false,
-  "fonte": ""
+  "fonte": "",
+  "cidade": "São Paulo",
+  "uf": "SP"
  },
  {
   "data": "2026-12-02",
@@ -6892,7 +6898,9 @@
   "investidores": "Renato Breia, Nathalia Paulino, Di Ferrero",
   "link": "https://startups.com.br/negocios/rodada-de-investimento/sunrize-capta-r-25m-para-escalar-seus-suplementos-plant-based/",
   "ext": true,
-  "fonte": "Startups.com.br"
+  "fonte": "Startups.com.br",
+  "cidade": "São Paulo",
+  "uf": "SP"
  },
  {
   "data": "2025-03-08",
