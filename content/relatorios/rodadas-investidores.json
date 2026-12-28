@@ -2629,7 +2629,7 @@
  },
  {
   "data": "2026-11-03",
-  "empresa": "Omni",
+  "empresa": "Omni Saúde",
   "tipo": "Rodada",
   "estagio": "",
   "setor": "Saúde",
@@ -3017,7 +3017,8 @@
   "investidores": "",
   "link": "https://startups.com.br/ciberseguranca/com-aporte-de-r-8m-vultus-expande-da-consultoria-para-produto/",
   "ext": true,
-  "fonte": "Startups.com.br"
+  "fonte": "Startups.com.br",
+  "subsetor": "Risco, compliance e identidade"
  },
  {
   "data": "2026-08-29",
@@ -4771,7 +4772,7 @@
   "link": "https://www.bloomberglinea.com.br/startups/rodadas-da-semana-icred-levanta-mais-de-r-1-bi-com-fidcs-e-gedanken-capta-r-12-mi/",
   "ext": true,
   "fonte": "Bloomberg Línea Brasil",
-  "subsetor": "Atendimento ao cliente"
+  "subsetor": "Risco, compliance e identidade"
  },
  {
   "data": "2025-12-20",
@@ -5184,7 +5185,8 @@
   "investidores": "Bossa Invest",
   "link": "https://startupi.com.br/mastery-b2b-tech-recebe-aporte-r-350-mil/",
   "ext": true,
-  "fonte": "Startupi"
+  "fonte": "Startupi",
+  "subsetor": "Gestão e ERP"
  },
  {
   "data": "2025-11-01",
@@ -5868,7 +5870,8 @@
   "investidores": "SME The New Economy",
   "link": "https://startupi.com.br/second-mind-recebe-aporte-expandir-operacao/",
   "ext": true,
-  "fonte": "Startupi"
+  "fonte": "Startupi",
+  "subsetor": "Dados, automação e TI"
  },
  {
   "data": "2025-08-30",
@@ -7429,7 +7432,7 @@
   "link": "https://startups.com.br/negocios/rodada-de-investimento/lunatic-monkey-capta-pre-seed-de-r-350-mil/",
   "ext": true,
   "fonte": "Startups.com.br",
-  "subsetor": "Vendas e CRM"
+  "subsetor": "Atendimento ao cliente"
  },
  {
   "data": "2025-02-05",
