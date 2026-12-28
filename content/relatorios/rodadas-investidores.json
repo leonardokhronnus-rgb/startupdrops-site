@@ -6879,7 +6879,7 @@
   "empresa": "Coalize",
   "tipo": "Rodada",
   "estagio": "Seed",
-  "setor": "Software B2B",
+  "setor": "RH",
   "pais": "Brasil",
   "valor": "R$ 3,2 mi",
   "usd": 0.56,
@@ -6887,7 +6887,8 @@
   "link": "https://www.bloomberglinea.com.br/startups/rodadas-da-semana-startups-de-ia-para-vendas-e-clima-atraem-os-maiores-aportes/",
   "ext": true,
   "fonte": "Bloomberg Línea Brasil",
-  "subsetor": "Vendas e CRM"
+  "cidade": "Balneário Camboriú",
+  "uf": "SC"
  },
  {
   "data": "2025-04-22",
