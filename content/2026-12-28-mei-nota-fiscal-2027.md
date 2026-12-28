@@ -2,7 +2,6 @@
 titulo: "MEI não terá de emitir nota para pessoa física em 2027: entenda a regra"
 titulo_seo: "MEI precisa emitir nota para pessoa física em 2027? Veja a regra"
 linha_fina: "O governo previu a obrigação em agosto e recuou em outubro. A declaração anual do MEI vai valer como documento fiscal, mas a venda para empresa continua exigindo nota."
-posicao: manchete
 editoria: economia
 data: 2026-12-28 07:40
 setor: Pequenas empresas

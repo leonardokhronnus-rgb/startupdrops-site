@@ -3,6 +3,7 @@ titulo: "Vender a empresa em etapas: o que o fundador ganha e o que ele perde"
 titulo_seo: "Vender a empresa em etapas: vantagens, riscos e cláusulas"
 slug: vender-empresa-em-etapas
 linha_fina: "A venda da Avenue ao Itaú mostra como funciona o modelo: uma fatia agora, o controle depois e uma opção para o resto. A força do vendedor diminui a cada passo."
+posicao: lateral-2
 editoria: artigos
 formato: leitura
 autor: Leonardo Brasil
