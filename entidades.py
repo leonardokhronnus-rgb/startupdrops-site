@@ -70,8 +70,26 @@ SUB_SAUDE = ["Planos e benefícios de saúde", "Software e IA para médicos e cl
              "Clínicas e cuidado ao paciente", "Dispositivos e biotecnologia", "Farmácias", "Consumo e bem-estar"]
 
 
+# Subsetores de mobilidade e logística (lista fechada)
+SUB_MOB = ["Motos e mobilidade elétrica", "Transporte de passageiros", "Aluguel e assinatura de carros", "Logística e entregas"]
+# Subsetores de varejo e e-commerce (lista fechada)
+SUB_VAREJO = ["Marcas e venda direta", "Marketplaces e delivery", "Tecnologia para o varejo"]
+# Subsetores de educação (lista fechada)
+SUB_EDU = ["Educação básica", "Gestão e financiamento escolar", "Vestibular e mentoria", "Cursos e formação profissional"]
+# Subsetores de RH (lista fechada)
+SUB_RH = ["Benefícios e folha", "Recrutamento e estágios", "Gestão de pessoas"]
+# Subsetores do imobiliário (lista fechada)
+SUB_IMOB = ["Crédito e aluguel", "Software e IA para imobiliárias", "Compra e corretagem", "Construção", "Espaços flexíveis"]
+# Subsetores de alimentos e foodtech (lista fechada)
+SUB_ALIM = ["Marcas de alimentos e bebidas", "Restaurantes e franquias", "Food service", "Proteínas alternativas"]
+# Subsetores de mídia e marketing (lista fechada)
+SUB_MIDIA = ["Influência e creators", "Mídia e publicidade", "Martech e fidelização"]
+
+
 # Setores com segmentos definidos (os que têm mapa por segmento)
-SUBS_DE = {"Fintech": SUB_FINTECH, "Inteligência artificial": SUB_IA, "Software B2B": SUB_SOFT, "Saúde": SUB_SAUDE}
+SUBS_DE = {"Fintech": SUB_FINTECH, "Inteligência artificial": SUB_IA, "Software B2B": SUB_SOFT, "Saúde": SUB_SAUDE,
+           "Mobilidade e logística": SUB_MOB, "Varejo e e-commerce": SUB_VAREJO, "Educação": SUB_EDU, "RH": SUB_RH,
+           "Imobiliário": SUB_IMOB, "Alimentos e foodtech": SUB_ALIM, "Mídia e marketing": SUB_MIDIA}
 
 def _local(rs):
     """Sede da empresa como a matéria informou: "Cidade, UF", ou só o estado quando a cidade não foi dita."""

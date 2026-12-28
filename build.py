@@ -704,8 +704,7 @@ def main():
         for e in edicoes:
             write(e["href"], ir(f"/relatorios/?abrir={e['slug']}"))
     inv_urls = perfis.gerar(INV, inv_data, drops, render, write)
-    import mapas
-    env.globals["mapa_de"] = mapas.HREF
+    env.globals["mapa_de"] = {}  # mapas de mercado retirados (dez/2026)
     env.globals["setores_nav"] = sorted(SETORES.values(), key=lambda x: x["nome"])
     inv_urls += entidades.gerar(EMP, SETORES, INV, drops, render, write)
     _mult = json.loads((ROOT / "content" / "multiplos-startuphero.json").read_text(encoding="utf-8"))
@@ -729,9 +728,15 @@ def main():
     import data_paginas
     entidades.SETORES_HREF = {v["nome"]: v["href"] for v in SETORES.values()} if isinstance(SETORES, dict) else {v["nome"]: v["href"] for v in SETORES}
     inv_urls += data_paginas.gerar(perfis.RODADAS, INV, inv_mapa, emp_href, EMP, render, write)
+    # Mapas de mercado retirados (dez/2026): os endereços antigos levam à página Empresas, filtrada pelo setor
     import mapas
-    _murls, _mapas = mapas.gerar(perfis.RODADAS, EMP, SETORES, render, write)
-    inv_urls += _murls
+    from urllib.parse import quote as _q
+    _ir = lambda d: f'<!doctype html><meta charset="utf-8"><meta name="robots" content="noindex"><link rel="canonical" href="/empresas/"><meta http-equiv="refresh" content="0;url={d}"><script>location.replace("{d}")</script><a href="{d}">Empresas</a>'
+    write("/data/mapas/", _ir("/empresas/"))
+    for _m in mapas.MAPAS:
+        _d = "/empresas/?setor=" + _q(_m["grupo"])
+        for _suf in ("", "arte/", "arte/redes/"):
+            write(f"/data/mapas/{_m['slug']}/" + _suf, _ir(_d))
     # Fundos de gestoras deixaram de ter página de empresa: o endereço antigo leva ao perfil da gestora
     for _nome, _r in entidades.INDICE_FUNDOS.items():
         _g = next((n for n in (perfis.NOMES(_r.get("gestora") or "") or []) if n in INV), None)

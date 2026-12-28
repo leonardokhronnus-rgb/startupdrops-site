@@ -27,7 +27,8 @@
   "investidores": "Fundadores e Rafael Barbosa (recompra do Grupo Baumgart)",
   "link": "/rodadas/fundadores-recompram-100-construcode-startup-tecnologia/",
   "ext": false,
-  "fonte": ""
+  "fonte": "",
+  "subsetor": "Construção"
  },
  {
   "data": "2026-12-28",
@@ -55,7 +56,8 @@
   "investidores": "Gran Capital Partners",
   "link": "/rodadas/la-braciera-rede-pizza-napolitana-recebe-30-milhoes-e-mira/",
   "ext": false,
-  "fonte": ""
+  "fonte": "",
+  "subsetor": "Restaurantes e franquias"
  },
  {
   "data": "2026-12-24",
@@ -661,7 +663,8 @@
   "investidores": "Bondy",
   "link": "/rodadas/bondy-compra-a-botnicks/",
   "ext": false,
-  "fonte": ""
+  "fonte": "",
+  "subsetor": "Gestão de pessoas"
  },
  {
   "data": "2026-12-17",
@@ -675,7 +678,8 @@
   "investidores": "For People",
   "link": "/rodadas/for-people-une-a-ortep/",
   "ext": false,
-  "fonte": ""
+  "fonte": "",
+  "subsetor": "Gestão de pessoas"
  },
  {
   "data": "2026-12-16",
@@ -919,7 +923,8 @@
   "investidores": "BBVA Spark",
   "link": "/rodadas/busup-pega-21-mi-credito/",
   "ext": false,
-  "fonte": ""
+  "fonte": "",
+  "subsetor": "Transporte de passageiros"
  },
  {
   "data": "2026-12-14",
@@ -1006,7 +1011,8 @@
   "investidores": "Liga Entretenimento",
   "link": "/rodadas/private-equity-compra-o-controle-mynd/",
   "ext": false,
-  "fonte": ""
+  "fonte": "",
+  "subsetor": "Influência e creators"
  },
  {
   "data": "2026-12-14",
@@ -1020,7 +1026,8 @@
   "investidores": "LocAgora",
   "link": "/rodadas/locagora-paga-30-mi-fabricar-motos/",
   "ext": false,
-  "fonte": ""
+  "fonte": "",
+  "subsetor": "Motos e mobilidade elétrica"
  },
  {
   "data": "2026-12-12",
@@ -1134,7 +1141,8 @@
   "ext": false,
   "fonte": "",
   "uf": "SP",
-  "cidade": "São Bernardo do Campo"
+  "cidade": "São Bernardo do Campo",
+  "subsetor": "Gestão e financiamento escolar"
  },
  {
   "data": "2026-12-10",
@@ -1164,7 +1172,8 @@
   "link": "/rodadas/turbi-levanta-750-milhoes-e-negocia-parceria-montadoras/",
   "ext": false,
   "fonte": "",
-  "valuation": "R$ 900 mi"
+  "valuation": "R$ 900 mi",
+  "subsetor": "Aluguel e assinatura de carros"
  },
  {
   "data": "2026-12-09",
@@ -1210,7 +1219,8 @@
   "ext": false,
   "fonte": "",
   "uf": "SC",
-  "cidade": "Blumenau"
+  "cidade": "Blumenau",
+  "subsetor": "Tecnologia para o varejo"
  },
  {
   "data": "2026-12-08",
@@ -1242,7 +1252,8 @@
   "fonte": "",
   "valuation": "US$ 1,2 bi",
   "uf": "SP",
-  "cidade": "São Paulo"
+  "cidade": "São Paulo",
+  "subsetor": "Motos e mobilidade elétrica"
  },
  {
   "data": "2026-12-08",
@@ -1349,7 +1360,8 @@
   "investidores": "Ada",
   "link": "/rodadas/ada-e-cia-talentos-fundem-e-criam-o-grupo-ada/",
   "ext": false,
-  "fonte": ""
+  "fonte": "",
+  "subsetor": "Recrutamento e estágios"
  },
  {
   "data": "2026-12-04",
@@ -1524,7 +1536,8 @@
   "investidores": "LiveMode, FJ Labs, Daphni, Big Bets, Norte Ventures, MAYA Capital e outros",
   "link": "/rodadas/fly-media-fundadores-ng-cash-capta-10-milhoes-a-dona-cazetv/",
   "ext": false,
-  "fonte": ""
+  "fonte": "",
+  "subsetor": "Influência e creators"
  },
  {
   "data": "2026-12-03",
@@ -1612,7 +1625,8 @@
   "investidores": "nstech",
   "link": "/rodadas/nstech-compra-a-logshare-startup-que-acaba-com-caminhao-voltando-vazio/",
   "ext": false,
-  "fonte": ""
+  "fonte": "",
+  "subsetor": "Logística e entregas"
  },
  {
   "data": "2026-12-03",
@@ -1703,7 +1717,8 @@
   "ext": false,
   "fonte": "",
   "cidade": "São Paulo",
-  "uf": "SP"
+  "uf": "SP",
+  "subsetor": "Restaurantes e franquias"
  },
  {
   "data": "2026-12-02",
@@ -1853,7 +1868,8 @@
   "ext": false,
   "fonte": "",
   "cidade": "São Sebastião",
-  "uf": "SP"
+  "uf": "SP",
+  "subsetor": "Logística e entregas"
  },
  {
   "data": "2026-11-30",
@@ -2434,7 +2450,8 @@
   "investidores": "São Pedro Capital",
   "link": "/rodadas/gestora-ex-presidente-google-brasil-compra-fatia-agencia-rp/",
   "ext": false,
-  "fonte": ""
+  "fonte": "",
+  "subsetor": "Mídia e publicidade"
  },
  {
   "data": "2026-11-16",
@@ -2610,7 +2627,8 @@
   "investidores": "Mercado de capitais",
   "link": "/rodadas/grupo-lev-estreia-mercado-capitais-65-milhoes-notas/",
   "ext": false,
-  "fonte": ""
+  "fonte": "",
+  "subsetor": "Motos e mobilidade elétrica"
  },
  {
   "data": "2026-11-04",
@@ -2731,7 +2749,8 @@
   "investidores": "Potencia Ventures",
   "link": "https://startups.com.br/negocios/edtech/edtech-capta-r-12m-com-a-potencia-para-avancar-no-b2g/",
   "ext": true,
-  "fonte": "Startups.com.br"
+  "fonte": "Startups.com.br",
+  "subsetor": "Educação básica"
  },
  {
   "data": "2026-10-24",
@@ -2839,7 +2858,8 @@
   "investidores": "elea Foundation",
   "link": "https://www.bloomberglinea.com.br/startups/rodadas-da-semana-investimentos-em-startups-da-america-latina-caem-36-no-3-tri/",
   "ext": true,
-  "fonte": "Bloomberg Línea Brasil"
+  "fonte": "Bloomberg Línea Brasil",
+  "subsetor": "Cursos e formação profissional"
  },
  {
   "data": "2026-09-26",
@@ -2885,7 +2905,8 @@
   "investidores": "Triaxis, Crescera Capital",
   "link": "https://startups.com.br/negocios/rodada-de-investimento/amentoria-capta-r-1m-em-rodada-seed-com-triaxis-e-crescera/",
   "ext": true,
-  "fonte": "Startups.com.br"
+  "fonte": "Startups.com.br",
+  "subsetor": "Vestibular e mentoria"
  },
  {
   "data": "2026-09-19",
@@ -3093,7 +3114,8 @@
   "investidores": "Battery Ventures, Endeavor Catalyst",
   "link": "https://startups.com.br/negocios/hrtech/flash-fecha-serie-d-de-r-150m-para-ser-lider-em-beneficios-ate-2030/",
   "ext": true,
-  "fonte": "Startups.com.br"
+  "fonte": "Startups.com.br",
+  "subsetor": "Benefícios e folha"
  },
  {
   "data": "2026-08-18",
@@ -3107,7 +3129,8 @@
   "investidores": "Family office",
   "link": "https://startups.com.br/negocios/rodada-de-investimento/premia-capta-r-5m-e-prepara-aquisicoes-para-ampliar-portfolio/",
   "ext": true,
-  "fonte": "Startups.com.br"
+  "fonte": "Startups.com.br",
+  "subsetor": "Educação básica"
  },
  {
   "data": "2026-08-15",
@@ -3121,7 +3144,8 @@
   "investidores": "",
   "link": "https://www.bloomberglinea.com.br/startups/rodadas-da-semana-ume-capta-r-500-mi-por-fidcs-para-avancar-em-plataforma-de-credito/",
   "ext": true,
-  "fonte": "Bloomberg Línea Brasil"
+  "fonte": "Bloomberg Línea Brasil",
+  "subsetor": "Cursos e formação profissional"
  },
  {
   "data": "2026-08-15",
@@ -3227,7 +3251,8 @@
   "investidores": "Parceiro Ventures",
   "link": "https://www.bloomberglinea.com.br/startups/rodadas-da-semana-emergent-se-torna-unicornio-brasileiras-avancam-no-early-stage/",
   "ext": true,
-  "fonte": "Bloomberg Línea Brasil"
+  "fonte": "Bloomberg Línea Brasil",
+  "subsetor": "Logística e entregas"
  },
  {
   "data": "2026-07-30",
@@ -3300,7 +3325,8 @@
   "investidores": "Investidores.vc, Triaxis, Crescera Capital",
   "link": "https://startups.com.br/negocios/rodada-de-investimento/urbis-capta-r-2m-para-personalizar-programas-de-fidelidade-com-ia/",
   "ext": true,
-  "fonte": "Startups.com.br"
+  "fonte": "Startups.com.br",
+  "subsetor": "Martech e fidelização"
  },
  {
   "data": "2026-07-22",
@@ -3346,7 +3372,8 @@
   "investidores": "Gupy",
   "link": "https://www.bloomberglinea.com.br/startups/rodadas-da-semana-startups-latam-captam-us-3-bi-no-trimestre-brasil-lidera-aportes/",
   "ext": true,
-  "fonte": "Bloomberg Línea Brasil"
+  "fonte": "Bloomberg Línea Brasil",
+  "subsetor": "Gestão de pessoas"
  },
  {
   "data": "2026-07-04",
@@ -3480,7 +3507,8 @@
   "investidores": "Cloud9 Capital, ABSeed Ventures, Endeavor",
   "link": "https://www.bloomberglinea.com.br/startups/rodadas-da-semana-uncover-capta-r-80-milhoes-web-summit-rio-movimenta-agenda-de-vc/",
   "ext": true,
-  "fonte": "Bloomberg Línea Brasil"
+  "fonte": "Bloomberg Línea Brasil",
+  "subsetor": "Martech e fidelização"
  },
  {
   "data": "2026-05-30",
@@ -3496,7 +3524,8 @@
   "ext": true,
   "fonte": "Bloomberg Línea Brasil",
   "cidade": "São Paulo",
-  "uf": "SP"
+  "uf": "SP",
+  "subsetor": "Motos e mobilidade elétrica"
  },
  {
   "data": "2026-05-29",
@@ -3540,7 +3569,8 @@
   "investidores": "Entrypoint",
   "link": "https://startups.com.br/negocios/rodada-de-investimento/conty-fecha-pre-seed-para-escalar-conexao-entre-empresas-e-creators/",
   "ext": true,
-  "fonte": "Startups.com.br"
+  "fonte": "Startups.com.br",
+  "subsetor": "Influência e creators"
  },
  {
   "data": "2026-05-25",
@@ -3702,7 +3732,8 @@
   "investidores": "Bossa Invest, Raio Capital",
   "link": "https://startups.com.br/negocios/rodada-de-investimento/sandwiche-capta-r-15m-para-ser-a-brandlovers-dos-micro-creators/",
   "ext": true,
-  "fonte": "Startups.com.br"
+  "fonte": "Startups.com.br",
+  "subsetor": "Influência e creators"
  },
  {
   "data": "2026-05-11",
@@ -3716,7 +3747,8 @@
   "investidores": "Vellore Ventures",
   "link": "https://startupi.com.br/constr-up-recebe-aporte/",
   "ext": true,
-  "fonte": "Startupi"
+  "fonte": "Startupi",
+  "subsetor": "Tecnologia para o varejo"
  },
  {
   "data": "2026-05-07",
@@ -3730,7 +3762,8 @@
   "investidores": "Comunitá (Sicredi), ACATE Invest, Ventiur",
   "link": "https://startups.com.br/negocios/rodada-de-investimento/beepay-levanta-r-2m-em-rodada-liderada-por-cvc-do-sicredi/",
   "ext": true,
-  "fonte": "Startups.com.br"
+  "fonte": "Startups.com.br",
+  "subsetor": "Tecnologia para o varejo"
  },
  {
   "data": "2026-05-05",
@@ -3788,7 +3821,8 @@
   "investidores": "WOW Aceleradora, Ventiur",
   "link": "https://startups.com.br/negocios/logistica/com-aporte-da-wow-e-ventiur-logiez-quer-levar-comex-para-as-pmes/",
   "ext": true,
-  "fonte": "Startups.com.br"
+  "fonte": "Startups.com.br",
+  "subsetor": "Logística e entregas"
  },
  {
   "data": "2026-04-28",
@@ -3964,7 +3998,8 @@
   "investidores": "Banco XP, Augme Capital, Arx Investimentos, RBR",
   "link": "https://www.bloomberglinea.com.br/startups/rodadas-da-semana-inner-ai-capta-r-30-milhoes-para-avancar-em-plataforma-de-agentes/",
   "ext": true,
-  "fonte": "Bloomberg Línea Brasil"
+  "fonte": "Bloomberg Línea Brasil",
+  "subsetor": "Crédito e aluguel"
  },
  {
   "data": "2026-04-07",
@@ -3993,7 +4028,8 @@
   "investidores": "Mercurial Atlantic Investments",
   "link": "https://startupi.com.br/startup-potiguar-capta-ate-r-5-milhoes/",
   "ext": true,
-  "fonte": "Startupi"
+  "fonte": "Startupi",
+  "subsetor": "Vestibular e mentoria"
  },
  {
   "data": "2026-04-02",
@@ -4115,7 +4151,8 @@
   "investidores": "Sunna Ventures, Positive Ventures, Cathay Latam, Preface Ventures, Norte Ventures, Accion Ventures, Savia Ventures, Ignia VC, Morro Ventures",
   "link": "https://startups.com.br/negocios/backchannel-capta-r-25m-para-ajudar-marcas-a-desencalhar-estoques/",
   "ext": true,
-  "fonte": "Startups"
+  "fonte": "Startups",
+  "subsetor": "Marketplaces e delivery"
  },
  {
   "data": "2026-03-21",
@@ -4233,7 +4270,8 @@
   "investidores": "",
   "link": "https://startupi.com.br/mova-capta-us-2-milhoes/",
   "ext": true,
-  "fonte": "Startupi"
+  "fonte": "Startupi",
+  "subsetor": "Motos e mobilidade elétrica"
  },
  {
   "data": "2026-03-10",
@@ -4263,7 +4301,8 @@
   "investidores": "Fundo GovTech, DOMO.VC, Criabiz Ventures, Rosey Ventures",
   "link": "https://startups.com.br/negocios/edtech/edtech-jovens-genios-capta-r-118m-para-levar-ia-a-educacao/",
   "ext": true,
-  "fonte": "Startups"
+  "fonte": "Startups",
+  "subsetor": "Educação básica"
  },
  {
   "data": "2026-03-09",
@@ -4293,7 +4332,8 @@
   "link": "https://startups.com.br/negocios/rodada-de-investimento/mova-protocol-levanta-us-2m-para-abrir-eletropostos-proprios/",
   "ext": true,
   "fonte": "Startups",
-  "operacao": "mova-protocol-2026-03"
+  "operacao": "mova-protocol-2026-03",
+  "subsetor": "Motos e mobilidade elétrica"
  },
  {
   "data": "2026-03-05",
@@ -4322,7 +4362,8 @@
   "investidores": "",
   "link": "https://braziljournal.com/link-faz-rodada-para-criar-campi-nos-eua-europa-e-asia",
   "ext": true,
-  "fonte": "Brazil Journal"
+  "fonte": "Brazil Journal",
+  "subsetor": "Cursos e formação profissional"
  },
  {
   "data": "2026-03-04",
@@ -4411,7 +4452,8 @@
   "investidores": "Investidores.vc",
   "link": "https://startups.com.br/negocios/rodada-de-investimento/mercado-parts-capta-r-2m-para-ser-o-mercado-livre-das-autopecas/",
   "ext": true,
-  "fonte": "Startups"
+  "fonte": "Startups",
+  "subsetor": "Marketplaces e delivery"
  },
  {
   "data": "2026-02-23",
@@ -4439,7 +4481,8 @@
   "investidores": "Khosla Ventures, Abstract Ventures, Endeavor Catalyst, Kaszek, Canary",
   "link": "https://braziljournal.com/comp-levanta-r-100-milhoes-para-fazer-do-rh-uma-experiencia-magica",
   "ext": true,
-  "fonte": "Brazil Journal"
+  "fonte": "Brazil Journal",
+  "subsetor": "Gestão de pessoas"
  },
  {
   "data": "2026-02-20",
@@ -4453,7 +4496,8 @@
   "investidores": "Lince Capital, iFood, DGF, Explorer Investments, Cedrus Capital, AcNext Capital, MSW Capital",
   "link": "https://neofeed.com.br/startups/ifood-entrega-um-cheque-para-a-fabricante-de-drones-speedbird-aero/",
   "ext": true,
-  "fonte": "NeoFeed"
+  "fonte": "NeoFeed",
+  "subsetor": "Logística e entregas"
  },
  {
   "data": "2026-02-19",
@@ -4481,7 +4525,8 @@
   "investidores": "Koinz Capital",
   "link": "https://startups.com.br/negocios/rodada-de-investimento/startup-de-pai-e-filho-recebe-aporte-da-koinz-capital-e-mira-proxima-rodada/",
   "ext": true,
-  "fonte": "Startups"
+  "fonte": "Startups",
+  "subsetor": "Logística e entregas"
  },
  {
   "data": "2026-02-13",
@@ -4525,7 +4570,8 @@
   "link": "https://startups.com.br/negocios/rodada-de-investimento/mova-protocol-capta-us-3m-e-mira-escala-em-dados-de-mobilidade/",
   "ext": true,
   "fonte": "Startups",
-  "operacao": "mova-protocol-2026-02"
+  "operacao": "mova-protocol-2026-02",
+  "subsetor": "Motos e mobilidade elétrica"
  },
  {
   "data": "2026-02-09",
@@ -4584,7 +4630,8 @@
   "investidores": "Prosus, Rethink, Alexia Ventures, Endeavor",
   "link": "https://startups.com.br/negocios/rodada-de-investimento/com-a-bencao-e-r-85m-da-prosus-beconfident-quer-conquistar-o-mundo/",
   "ext": true,
-  "fonte": "Startups"
+  "fonte": "Startups",
+  "subsetor": "Cursos e formação profissional"
  },
  {
   "data": "2026-02-03",
@@ -4598,7 +4645,8 @@
   "investidores": "DOMO.VC, Bossa Invest",
   "link": "https://startups.com.br/negocios/pix-midia-levanta-r-29m-para-expandir-saas-de-comunicacao-corporativa/",
   "ext": true,
-  "fonte": "Startups"
+  "fonte": "Startups",
+  "subsetor": "Mídia e publicidade"
  },
  {
   "data": "2026-02-02",
@@ -4686,7 +4734,8 @@
   "investidores": "Quartzo Capital, Antler, JoinVC",
   "link": "https://www.bloomberglinea.com.br/startups/rodadas-da-semana-captacoes-somam-quase-r-100-mi-com-foco-em-ia-e-infraestrutura/",
   "ext": true,
-  "fonte": "Bloomberg Línea Brasil"
+  "fonte": "Bloomberg Línea Brasil",
+  "subsetor": "Tecnologia para o varejo"
  },
  {
   "data": "2026-01-31",
@@ -4729,7 +4778,8 @@
   "investidores": "Grupo Gaia",
   "link": "https://startupi.com.br/startup-do-grupo-chico-rei-capta-r-45-milhoes-em-primeira-rodada/",
   "ext": true,
-  "fonte": "Startupi"
+  "fonte": "Startupi",
+  "subsetor": "Marcas e venda direta"
  },
  {
   "data": "2026-01-17",
@@ -4758,7 +4808,8 @@
   "investidores": "Headline, Nestal",
   "link": "https://www.bloomberglinea.com.br/startups/rodadas-da-semana-captacoes-de-startups-crescem-47-e-chegam-a-us-469-bi-no-ano/",
   "ext": true,
-  "fonte": "Bloomberg Línea Brasil"
+  "fonte": "Bloomberg Línea Brasil",
+  "subsetor": "Tecnologia para o varejo"
  },
  {
   "data": "2026-01-10",
@@ -4878,7 +4929,8 @@
   "investidores": "OneVC, Big Bets, Alter Global, Norte Ventures, Hypersphere, Verve, FJ Labs",
   "link": "https://www.bloomberglinea.com.br/startups/rodadas-da-semana-investimento-em-startups-cai-77-na-america-latina-em-novembro/",
   "ext": true,
-  "fonte": "Bloomberg Línea Brasil"
+  "fonte": "Bloomberg Línea Brasil",
+  "subsetor": "Influência e creators"
  },
  {
   "data": "2025-12-13",
@@ -4892,7 +4944,8 @@
   "investidores": "Parceiro Ventures",
   "link": "https://www.bloomberglinea.com.br/startups/rodadas-da-semana-investimento-em-startups-cai-77-na-america-latina-em-novembro/",
   "ext": true,
-  "fonte": "Bloomberg Línea Brasil"
+  "fonte": "Bloomberg Línea Brasil",
+  "subsetor": "Software e IA para imobiliárias"
  },
  {
   "data": "2025-12-10",
@@ -4968,7 +5021,8 @@
   "investidores": "Kinea",
   "link": "https://startupi.com.br/the-led-capta-r-150-milhoes/",
   "ext": true,
-  "fonte": "Startupi"
+  "fonte": "Startupi",
+  "subsetor": "Mídia e publicidade"
  },
  {
   "data": "2025-11-29",
@@ -4997,7 +5051,8 @@
   "investidores": "Acrux Capital",
   "link": "https://startupi.com.br/atlantikos-capta-r-1-milhao/",
   "ext": true,
-  "fonte": "Startupi"
+  "fonte": "Startupi",
+  "subsetor": "Marketplaces e delivery"
  },
  {
   "data": "2025-11-27",
@@ -5011,7 +5066,8 @@
   "investidores": "Alerce, GVAngels, Harvard Angels",
   "link": "https://startupi.com.br/digai-recebe-aporte-de-10-milhoes/",
   "ext": true,
-  "fonte": "Startupi"
+  "fonte": "Startupi",
+  "subsetor": "Recrutamento e estágios"
  },
  {
   "data": "2025-11-27",
@@ -5070,7 +5126,8 @@
   "investidores": "DOMO.VC",
   "link": "https://startups.com.br/negocios/hrtech/ab-card-capta-r-1m-com-domo-vc-e-prepara-expansao-nacional/",
   "ext": true,
-  "fonte": "Startups.com.br"
+  "fonte": "Startups.com.br",
+  "subsetor": "Benefícios e folha"
  },
  {
   "data": "2025-11-25",
@@ -5114,7 +5171,8 @@
   "investidores": "Bicycle Capital",
   "link": "https://www.bloomberglinea.com.br/startups/rodadas-da-semana-warburg-pincus-aporta-r-700-mi-na-voll-de-viagens-corporativas/",
   "ext": true,
-  "fonte": "Bloomberg Línea Brasil"
+  "fonte": "Bloomberg Línea Brasil",
+  "subsetor": "Logística e entregas"
  },
  {
   "data": "2025-11-15",
@@ -5218,7 +5276,8 @@
   "ext": true,
   "fonte": "Bloomberg Línea Brasil",
   "cidade": "São Paulo",
-  "uf": "SP"
+  "uf": "SP",
+  "subsetor": "Motos e mobilidade elétrica"
  },
  {
   "data": "2025-11-01",
@@ -5247,7 +5306,8 @@
   "investidores": "TMT Investments, AngelsDeck",
   "link": "https://www.bloomberglinea.com.br/startups/rodadas-da-semana-vammo-levanta-us-45-mi-e-isa-saude-capta-us-30-mi/",
   "ext": true,
-  "fonte": "Bloomberg Línea Brasil"
+  "fonte": "Bloomberg Línea Brasil",
+  "subsetor": "Transporte de passageiros"
  },
  {
   "data": "2025-10-30",
@@ -5276,7 +5336,8 @@
   "investidores": "Funses I, Bossa Invest, WOW Aceleradora, Ace Ventures",
   "link": "https://startupi.com.br/twiggy-aporta-r-3-milhoes-pre-seed/",
   "ext": true,
-  "fonte": "Startupi"
+  "fonte": "Startupi",
+  "subsetor": "Tecnologia para o varejo"
  },
  {
   "data": "2025-10-27",
@@ -5361,7 +5422,8 @@
   "investidores": "Stamina Ventures",
   "link": "https://startups.com.br/negocios/rodada-de-investimento/ementor-levanta-rodada-para-expandir-plataforma-de-mentorias/",
   "ext": true,
-  "fonte": "Startups.com.br"
+  "fonte": "Startups.com.br",
+  "subsetor": "Vestibular e mentoria"
  },
  {
   "data": "2025-10-18",
@@ -5375,7 +5437,8 @@
   "investidores": "Itaú Unibanco, Credit Saison",
   "link": "https://www.bloomberglinea.com.br/startups/rodadas-da-semana-startups-de-ia-devem-receber-mais-de-50-dos-investimentos-em-2025/",
   "ext": true,
-  "fonte": "Bloomberg Línea Brasil"
+  "fonte": "Bloomberg Línea Brasil",
+  "subsetor": "Aluguel e assinatura de carros"
  },
  {
   "data": "2025-10-18",
@@ -5419,7 +5482,8 @@
   "investidores": "",
   "link": "https://www.bloomberglinea.com.br/startups/rodadas-da-semana-startups-de-ia-devem-receber-mais-de-50-dos-investimentos-em-2025/",
   "ext": true,
-  "fonte": "Bloomberg Línea Brasil"
+  "fonte": "Bloomberg Línea Brasil",
+  "subsetor": "Aluguel e assinatura de carros"
  },
  {
   "data": "2025-10-14",
@@ -5507,7 +5571,8 @@
   "investidores": "Prosus Ventures, FJ Labs, Scale-Up Ventures, Canary, QED Investors, 1Sharpe Ventures",
   "link": "https://www.bloomberglinea.com.br/startups/rodadas-da-semana-kanastra-capta-r-170-milhoes-e-atrai-fidelity-em-serie-b/",
   "ext": true,
-  "fonte": "Bloomberg Línea Brasil"
+  "fonte": "Bloomberg Línea Brasil",
+  "subsetor": "Software e IA para imobiliárias"
  },
  {
   "data": "2025-10-03",
@@ -5521,7 +5586,8 @@
   "investidores": "GVAngels",
   "link": "https://startups.com.br/negocios/kiro-levanta-r-3m-para-popularizar-bebidas-sem-alcool/",
   "ext": true,
-  "fonte": "Startups.com.br"
+  "fonte": "Startups.com.br",
+  "subsetor": "Marcas de alimentos e bebidas"
  },
  {
   "data": "2025-09-29",
@@ -5535,7 +5601,8 @@
   "investidores": "Provence Partners, Caravela Capital, Honey Island, Norte Ventures",
   "link": "https://startups.com.br/negocios/rodada-de-investimento/11-meses-apos-seed-credaluga-levanta-mais-r-60m-em-serie-a/",
   "ext": true,
-  "fonte": "Startups.com.br"
+  "fonte": "Startups.com.br",
+  "subsetor": "Crédito e aluguel"
  },
  {
   "data": "2025-09-27",
@@ -5638,7 +5705,8 @@
   "investidores": "Alexia Ventures, Upload Ventures",
   "link": "https://www.bloomberglinea.com.br/startups/rodadas-da-semana-arvo-acerta-uma-das-maiores-captacoes-do-ano-na-saude/",
   "ext": true,
-  "fonte": "Bloomberg Línea Brasil"
+  "fonte": "Bloomberg Línea Brasil",
+  "subsetor": "Crédito e aluguel"
  },
  {
   "data": "2025-09-20",
@@ -5652,7 +5720,8 @@
   "investidores": "Constellation Software",
   "link": "https://www.bloomberglinea.com.br/startups/rodadas-da-semana-arvo-acerta-uma-das-maiores-captacoes-do-ano-na-saude/",
   "ext": true,
-  "fonte": "Bloomberg Línea Brasil"
+  "fonte": "Bloomberg Línea Brasil",
+  "subsetor": "Gestão e financiamento escolar"
  },
  {
   "data": "2025-09-20",
@@ -5681,7 +5750,8 @@
   "investidores": "Canary, Indicator Capital, Citrino Ventures, Scale-Up Ventures, BluStone, DOMO.VC",
   "link": "https://startups.com.br/negocios/com-serie-a-de-r-40m-infleet-quer-expandir-ia-na-gestao-de-frotas/",
   "ext": true,
-  "fonte": "Startups.com.br"
+  "fonte": "Startups.com.br",
+  "subsetor": "Aluguel e assinatura de carros"
  },
  {
   "data": "2025-09-18",
@@ -5695,7 +5765,8 @@
   "investidores": "Parceiro Ventures",
   "link": "https://startupi.com.br/joinin-capta-primeiro-investimento/",
   "ext": true,
-  "fonte": "Startupi"
+  "fonte": "Startupi",
+  "subsetor": "Gestão de pessoas"
  },
  {
   "data": "2025-09-18",
@@ -5709,7 +5780,8 @@
   "investidores": "Anjos do Brasil, Inova Startups, Bossa Invest, Raja Ventures, BRDE",
   "link": "https://startups.com.br/negocios/rodada-de-investimento/box-24x7-levanta-r-11m-para-acelerar-aluguel-de-produtos-via-delivery/",
   "ext": true,
-  "fonte": "Startups.com.br"
+  "fonte": "Startups.com.br",
+  "subsetor": "Marketplaces e delivery"
  },
  {
   "data": "2025-09-16",
@@ -5723,7 +5795,8 @@
   "investidores": "Investidores.vc, Anjos do Brasil",
   "link": "https://startupi.com.br/chefia-capta-r-1-milhao-solucoes-financeiras/",
   "ext": true,
-  "fonte": "Startupi"
+  "fonte": "Startupi",
+  "subsetor": "Food service"
  },
  {
   "data": "2025-09-16",
@@ -5872,7 +5945,8 @@
   "investidores": "",
   "link": "https://startups.com.br/negocios/hrtech/apos-captar-r-6m-yapp-prepara-expansao-internacional/",
   "ext": true,
-  "fonte": "Startups.com.br"
+  "fonte": "Startups.com.br",
+  "subsetor": "Recrutamento e estágios"
  },
  {
   "data": "2025-09-01",
@@ -5963,7 +6037,8 @@
   "investidores": "DGF, BridgeOne, Scale-Up Ventures",
   "link": "https://www.bloomberglinea.com.br/startups/rodadas-da-semana-asaas-levanta-r-100-mi-e-firecrawl-capta-r-81-mi/",
   "ext": true,
-  "fonte": "Bloomberg Línea Brasil"
+  "fonte": "Bloomberg Línea Brasil",
+  "subsetor": "Recrutamento e estágios"
  },
  {
   "data": "2025-08-22",
@@ -6007,7 +6082,8 @@
   "investidores": "HiPartners",
   "link": "https://startupi.com.br/musique-musicas-com-ia-varejo-aporte/",
   "ext": true,
-  "fonte": "Startupi"
+  "fonte": "Startupi",
+  "subsetor": "Tecnologia para o varejo"
  },
  {
   "data": "2025-08-18",
@@ -6036,7 +6112,8 @@
   "investidores": "Headline",
   "link": "https://www.bloomberglinea.com.br/startups/rodadas-da-semana-mercado-de-agentes-de-ia-pode-atingir-us-13-bi-em-2025/",
   "ext": true,
-  "fonte": "Bloomberg Línea Brasil"
+  "fonte": "Bloomberg Línea Brasil",
+  "subsetor": "Software e IA para imobiliárias"
  },
  {
   "data": "2025-08-15",
@@ -6065,7 +6142,8 @@
   "investidores": "Investidores.vc",
   "link": "https://startups.com.br/negocios/rodada-de-investimento/investidores-vc-lidera-aporte-de-r-2m-em-marca-de-snacks-saudaveis/",
   "ext": true,
-  "fonte": "Startups.com.br"
+  "fonte": "Startups.com.br",
+  "subsetor": "Marcas de alimentos e bebidas"
  },
  {
   "data": "2025-08-09",
@@ -6094,7 +6172,8 @@
   "investidores": "SaaSholic, Flourish Ventures, Honey Island by 4UM, Crivo Ventures",
   "link": "https://www.bloomberglinea.com.br/startups/rodadas-da-semana-fintechs-dominam-captacoes-em-julho-e-ficam-com-90-dos-aportes/",
   "ext": true,
-  "fonte": "Bloomberg Línea Brasil"
+  "fonte": "Bloomberg Línea Brasil",
+  "subsetor": "Crédito e aluguel"
  },
  {
   "data": "2025-08-09",
@@ -6170,7 +6249,8 @@
   "investidores": "Ribbit Capital, Andreessen Horowitz, OneVC",
   "link": "https://www.bloomberglinea.com.br/startups/rodadas-da-semana-qi-tech-e-tako-recebem-investimentos-e-lideram-os-aportes/",
   "ext": true,
-  "fonte": "Bloomberg Línea Brasil"
+  "fonte": "Bloomberg Línea Brasil",
+  "subsetor": "Benefícios e folha"
  },
  {
   "data": "2025-08-02",
@@ -6214,7 +6294,8 @@
   "investidores": "Investidores via EqSeed",
   "link": "https://startups.com.br/negocios/crowdfunding/flapper-conclui-rodada-de-r-58m-para-ser-a-netjets-brasileira/",
   "ext": true,
-  "fonte": "Startups.com.br"
+  "fonte": "Startups.com.br",
+  "subsetor": "Transporte de passageiros"
  },
  {
   "data": "2025-07-26",
@@ -6290,7 +6371,8 @@
   "investidores": "Sócios e agência WE",
   "link": "https://startupi.com.br/tao-deo-capta-r-5-milhoes/",
   "ext": true,
-  "fonte": "Startupi"
+  "fonte": "Startupi",
+  "subsetor": "Marcas e venda direta"
  },
  {
   "data": "2025-07-12",
@@ -6319,7 +6401,8 @@
   "investidores": "Bewater, Kaszek, Valor Capital Group, Endeavor Catalyst, Scale-Up Ventures, Citrino Ventures",
   "link": "https://www.bloomberglinea.com.br/startups/rodadas-da-semana-aportes-crescem-73-no-trimestre-com-divida-e-foco-em-fintechs/",
   "ext": true,
-  "fonte": "Bloomberg Línea Brasil"
+  "fonte": "Bloomberg Línea Brasil",
+  "subsetor": "Espaços flexíveis"
  },
  {
   "data": "2025-07-12",
@@ -6362,7 +6445,8 @@
   "investidores": "SRM Ventures",
   "link": "https://www.bloomberglinea.com.br/startups/rodadas-da-semana-fintech-mexicana-e-startup-de-ia-com-emocao-lideram-aportes/",
   "ext": true,
-  "fonte": "Bloomberg Línea Brasil"
+  "fonte": "Bloomberg Línea Brasil",
+  "subsetor": "Crédito e aluguel"
  },
  {
   "data": "2025-07-05",
@@ -6376,7 +6460,8 @@
   "investidores": "Hiker Ventures, Terracotta Ventures, Potato Valley Ventures, FEBA Capital",
   "link": "https://www.bloomberglinea.com.br/startups/rodadas-da-semana-fintech-mexicana-e-startup-de-ia-com-emocao-lideram-aportes/",
   "ext": true,
-  "fonte": "Bloomberg Línea Brasil"
+  "fonte": "Bloomberg Línea Brasil",
+  "subsetor": "Compra e corretagem"
  },
  {
   "data": "2025-06-28",
@@ -6390,7 +6475,8 @@
   "investidores": "Raio Capital, Norte Ventures, Positive Ventures, Niu Ventures, Seedstars, Exit North Ventures",
   "link": "https://www.bloomberglinea.com.br/startups/rodadas-da-semana-waltz-capta-us-50-mi-para-financiar-compra-de-imoveis-nos-eua/",
   "ext": true,
-  "fonte": "Bloomberg Línea Brasil"
+  "fonte": "Bloomberg Línea Brasil",
+  "subsetor": "Marketplaces e delivery"
  },
  {
   "data": "2025-06-28",
@@ -6434,7 +6520,8 @@
   "investidores": "iFood, GIC, Minerva",
   "link": "https://startups.com.br/negocios/apos-rodada-com-ifood-shopper-detalha-estrategia-e-acelera-expansao/",
   "ext": true,
-  "fonte": "Startups.com.br"
+  "fonte": "Startups.com.br",
+  "subsetor": "Marketplaces e delivery"
  },
  {
   "data": "2025-06-24",
@@ -6448,7 +6535,8 @@
   "investidores": "DOMO.VC",
   "link": "https://startupi.com.br/kipon-capta-r-1-milhao/",
   "ext": true,
-  "fonte": "Startupi"
+  "fonte": "Startupi",
+  "subsetor": "Gestão de pessoas"
  },
  {
   "data": "2025-06-23",
@@ -6508,7 +6596,8 @@
   "investidores": "CBKK",
   "link": "https://startups.com.br/biotech/biotech-da-amazonia-capta-r-8m-com-chocolate-artesanal/",
   "ext": true,
-  "fonte": "Startups.com.br"
+  "fonte": "Startups.com.br",
+  "subsetor": "Marcas de alimentos e bebidas"
  },
  {
   "data": "2025-06-17",
@@ -6523,7 +6612,8 @@
   "link": "https://startups.com.br/negocios/rodada-de-investimento/future-cow-supera-meta-e-fecha-rodada-com-r-486m-levantados/",
   "ext": true,
   "fonte": "Startups.com.br",
-  "nota": "Soma R$ 1,26 mi captados na Captable com R$ 1,5 mi da FAPESP e R$ 2,2 mi da Embrapii."
+  "nota": "Soma R$ 1,26 mi captados na Captable com R$ 1,5 mi da FAPESP e R$ 2,2 mi da Embrapii.",
+  "subsetor": "Proteínas alternativas"
  },
  {
   "data": "2025-06-16",
@@ -6596,7 +6686,8 @@
   "investidores": "Valor Capital Group, AXA IM Alts, Crestone, ARC Capital, Supera Capital, Spectra Investimentos, FJ Labs, Actyus",
   "link": "https://www.bloomberglinea.com.br/startups/rodadas-da-semana-principia-capta-r-190-milhoes-com-plataforma-para-educacao/",
   "ext": true,
-  "fonte": "Bloomberg Línea Brasil"
+  "fonte": "Bloomberg Línea Brasil",
+  "subsetor": "Gestão e financiamento escolar"
  },
  {
   "data": "2025-06-07",
@@ -6610,7 +6701,8 @@
   "investidores": "",
   "link": "https://www.bloomberglinea.com.br/startups/rodadas-da-semana-principia-capta-r-190-milhoes-com-plataforma-para-educacao/",
   "ext": true,
-  "fonte": "Bloomberg Línea Brasil"
+  "fonte": "Bloomberg Línea Brasil",
+  "subsetor": "Transporte de passageiros"
  },
  {
   "data": "2025-06-07",
@@ -6653,7 +6745,8 @@
   "investidores": "Astella, Y Combinator, FJ Labs, Irongrey",
   "link": "https://www.bloomberglinea.com.br/startups/rodadas-da-semana-agibank-levanta-r-2-bi-com-fidc-e-solinftec-capta-r-300-mi/",
   "ext": true,
-  "fonte": "Bloomberg Línea Brasil"
+  "fonte": "Bloomberg Línea Brasil",
+  "subsetor": "Logística e entregas"
  },
  {
   "data": "2025-05-31",
@@ -6743,7 +6836,8 @@
   "investidores": "Patria Investimentos",
   "link": "https://startupi.com.br/spott-recebe-aporte/",
   "ext": true,
-  "fonte": "Startupi"
+  "fonte": "Startupi",
+  "subsetor": "Motos e mobilidade elétrica"
  },
  {
   "data": "2025-05-19",
@@ -6772,7 +6866,8 @@
   "investidores": "Alexia Ventures, FJ Labs, Endeavor Catalyst, Gilgamesh, STAMINA Ventures",
   "link": "https://www.bloomberglinea.com.br/startups/rodadas-da-semana-startups-de-auditoria-para-ia-e-de-imoveis-recebem-aportes/",
   "ext": true,
-  "fonte": "Bloomberg Línea Brasil"
+  "fonte": "Bloomberg Línea Brasil",
+  "subsetor": "Compra e corretagem"
  },
  {
   "data": "2025-05-17",
@@ -6816,7 +6911,8 @@
   "investidores": "",
   "link": "https://startupi.com.br/mileto-capta-1-milhao-geracao-z/",
   "ext": true,
-  "fonte": "Startupi"
+  "fonte": "Startupi",
+  "subsetor": "Recrutamento e estágios"
  },
  {
   "data": "2025-05-02",
@@ -6830,7 +6926,8 @@
   "investidores": "Potencia Ventures",
   "link": "https://startups.com.br/negocios/rodada-de-investimento/upmat-capta-r-15m-com-modelo-olimpiadas-as-a-service/",
   "ext": true,
-  "fonte": "Startups.com.br"
+  "fonte": "Startups.com.br",
+  "subsetor": "Educação básica"
  },
  {
   "data": "2025-04-30",
@@ -6904,7 +7001,8 @@
   "ext": true,
   "fonte": "Bloomberg Línea Brasil",
   "cidade": "Balneário Camboriú",
-  "uf": "SC"
+  "uf": "SC",
+  "subsetor": "Gestão de pessoas"
  },
  {
   "data": "2025-04-22",
@@ -6963,7 +7061,8 @@
   "investidores": "Graphene Ventures, Maya Capital, Norte Ventures",
   "link": "https://www.bloomberglinea.com.br/startups/rodadas-da-semana-startups-de-remocao-de-carbono-e-de-rh-recebem-aportes/",
   "ext": true,
-  "fonte": "Bloomberg Línea Brasil"
+  "fonte": "Bloomberg Línea Brasil",
+  "subsetor": "Recrutamento e estágios"
  },
  {
   "data": "2025-04-12",
@@ -7006,7 +7105,8 @@
   "investidores": "Stamina Ventures",
   "link": "https://startupi.com.br/alo-chefia-recebe-aporte-acelera-food-service/",
   "ext": true,
-  "fonte": "Startupi"
+  "fonte": "Startupi",
+  "subsetor": "Food service"
  },
  {
   "data": "2025-04-08",
@@ -7020,7 +7120,8 @@
   "investidores": "Anjos do Brasil, Curitiba Angels, Westwood Capital, Valora Ventures, Quintal Ventures, WOW Aceleradora",
   "link": "https://startups.com.br/negocios/rodada-de-investimento/beeviral-capta-r-2m-para-expandir-member-get-member/",
   "ext": true,
-  "fonte": "Startups.com.br"
+  "fonte": "Startups.com.br",
+  "subsetor": "Martech e fidelização"
  },
  {
   "data": "2025-04-05",
@@ -7034,7 +7135,8 @@
   "investidores": "Advent International, SoftBank, Balderton Capital, Monashees, Valor Capital Group",
   "link": "https://www.bloomberglinea.com.br/startups/rodadas-da-semana-investimentos-em-startups-no-brasil-caem-75-no-primeiro-trimestre/",
   "ext": true,
-  "fonte": "Bloomberg Línea Brasil"
+  "fonte": "Bloomberg Línea Brasil",
+  "subsetor": "Marcas e venda direta"
  },
  {
   "data": "2025-04-05",
@@ -7093,7 +7195,8 @@
   "investidores": "Moriah Asset",
   "link": "https://www.bloomberglinea.com.br/startups/rodadas-da-semana-startups-de-ciberseguranca-e-de-saude-lideram-os-investimentos/",
   "ext": true,
-  "fonte": "Bloomberg Línea Brasil"
+  "fonte": "Bloomberg Línea Brasil",
+  "subsetor": "Marcas de alimentos e bebidas"
  },
  {
   "data": "2025-03-29",
@@ -7137,7 +7240,8 @@
   "investidores": "Investidores via EqSeed",
   "link": "https://startupi.com.br/sustineri-piscis-capta-r-9-milhoes/",
   "ext": true,
-  "fonte": "Startupi"
+  "fonte": "Startupi",
+  "subsetor": "Proteínas alternativas"
  },
  {
   "data": "2025-03-22",
@@ -7226,7 +7330,8 @@
   "ext": true,
   "fonte": "Startups.com.br",
   "cidade": "São Paulo",
-  "uf": "SP"
+  "uf": "SP",
+  "subsetor": "Restaurantes e franquias"
  },
  {
   "data": "2025-03-08",
@@ -7255,7 +7360,8 @@
   "investidores": "Sororitê, Bossa Invest",
   "link": "https://www.bloomberglinea.com.br/startups/rodadas-da-semana-aportes-em-startups-de-agentes-de-ia-chegam-a-us-38-bi-em-2024/",
   "ext": true,
-  "fonte": "Bloomberg Línea Brasil"
+  "fonte": "Bloomberg Línea Brasil",
+  "subsetor": "Software e IA para imobiliárias"
  },
  {
   "data": "2025-03-01",
@@ -7299,7 +7405,8 @@
   "investidores": "4Equity Media Ventures",
   "link": "https://www.bloomberglinea.com.br/startups/rodadas-da-semana-startups-capim-e-malga-lideram-com-aportes-acima-de-r-30-mi/",
   "ext": true,
-  "fonte": "Bloomberg Línea Brasil"
+  "fonte": "Bloomberg Línea Brasil",
+  "subsetor": "Transporte de passageiros"
  },
  {
   "data": "2025-03-01",
@@ -7387,7 +7494,8 @@
   "investidores": "Canary, Valor Capital Group, Prosus Ventures",
   "link": "https://startupi.com.br/advolve-ai-capta-30-milhoes-internacionalizar/",
   "ext": true,
-  "fonte": "Startupi"
+  "fonte": "Startupi",
+  "subsetor": "Martech e fidelização"
  },
  {
   "data": "2025-02-20",
@@ -7492,7 +7600,8 @@
   "investidores": "",
   "link": "https://www.bloomberglinea.com.br/startups/rodadas-da-semana-itau-reforca-investimentos-em-startups/",
   "ext": true,
-  "fonte": "Bloomberg Línea Brasil"
+  "fonte": "Bloomberg Línea Brasil",
+  "subsetor": "Aluguel e assinatura de carros"
  },
  {
   "data": "2025-02-01",
@@ -7536,7 +7645,8 @@
   "investidores": "",
   "link": "https://www.bloomberglinea.com.br/startups/rodadas-da-semana-itau-reforca-investimentos-em-startups/",
   "ext": true,
-  "fonte": "Bloomberg Línea Brasil"
+  "fonte": "Bloomberg Línea Brasil",
+  "subsetor": "Vestibular e mentoria"
  },
  {
   "data": "2025-02-01",
@@ -7550,7 +7660,8 @@
   "investidores": "4Equity Media Ventures, Mercado Bitcoin",
   "link": "https://www.bloomberglinea.com.br/startups/rodadas-da-semana-itau-reforca-investimentos-em-startups/",
   "ext": true,
-  "fonte": "Bloomberg Línea Brasil"
+  "fonte": "Bloomberg Línea Brasil",
+  "subsetor": "Marcas e venda direta"
  },
  {
   "data": "2025-01-31",
@@ -7564,7 +7675,8 @@
   "investidores": "Headline",
   "link": "https://startups.com.br/negocios/rodada-de-investimento/headline-abre-trabalhos-em-2025-e-investe-r-15m-na-cycles-nutrition/",
   "ext": true,
-  "fonte": "Startups.com.br"
+  "fonte": "Startups.com.br",
+  "subsetor": "Marcas de alimentos e bebidas"
  },
  {
   "data": "2025-01-30",
@@ -7578,7 +7690,8 @@
   "investidores": "4Equity, Mercado Bitcoin",
   "link": "https://startups.com.br/negocios/beauty-for-all-capta-r-15m-e-aposta-em-influenciadores/",
   "ext": true,
-  "fonte": "Startups.com.br"
+  "fonte": "Startups.com.br",
+  "subsetor": "Marcas e venda direta"
  },
  {
   "data": "2025-01-24",
@@ -7651,7 +7764,8 @@
   "investidores": "4Equity Media Ventures",
   "link": "https://www.bloomberglinea.com.br/startups/rodadas-da-semana-startups-de-saude-e-de-carros-blindados-recebem-investimentos/",
   "ext": true,
-  "fonte": "Bloomberg Línea Brasil"
+  "fonte": "Bloomberg Línea Brasil",
+  "subsetor": "Transporte de passageiros"
  },
  {
   "data": "2025-01-11",
@@ -7694,7 +7808,8 @@
   "investidores": "105 investidores via EqSeed",
   "link": "https://startups.com.br/negocios/rodada-de-investimento/loocal-conclui-rodada-de-r-12m-na-eqseed-com-105-investidores/",
   "ext": true,
-  "fonte": "Startups.com.br"
+  "fonte": "Startups.com.br",
+  "subsetor": "Logística e entregas"
  },
  {
   "data": "2025-01-08",
@@ -7723,6 +7838,7 @@
   "investidores": "Comunitá, Sicredi, Ventiur Smart Capital",
   "link": "https://startups.com.br/negocios/rodada-de-investimento/foodtech-alloy-capta-r-1m-com-cvc-da-sicredi-e-ventiur/",
   "ext": true,
-  "fonte": "Startups.com.br"
+  "fonte": "Startups.com.br",
+  "subsetor": "Food service"
  }
 ]

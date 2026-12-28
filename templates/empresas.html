@@ -1,6 +1,6 @@
 {% extends "base.html" %}
 {% import "_mp_css.html" as mp %}
-{% block desc %}As startups e empresas da base do StartupDrops: o mapa das brasileiras por setor e segmento e a tabela com quanto cada uma captou, com quais investidores e a última operação.{% endblock %}
+{% block desc %}As startups e empresas da base do StartupDrops: as brasileiras por setor e segmento e a tabela com quanto cada uma captou, com quais investidores e a última operação.{% endblock %}
 {% block og %}<link rel="stylesheet" href="/static/perfis.css?v={{ pf_css_v }}"><link rel="stylesheet" href="/static/relatorios.css?v={{ rl_css_v }}">{% include "_mp_css.html" %}
 <style>
 .eb{padding:24px 0 10px;border-top:1px solid #e9ecf3}.eb:first-child{border-top:0;padding-top:8px}
@@ -20,7 +20,7 @@
 {% endblock %}
 {% block main %}
 <div class="mp-bar">
-  <div class="mp-tog" role="group" aria-label="Visualização"><button type="button" id="eVm" aria-pressed="true">Mapa</button><button type="button" id="eVt" aria-pressed="false">Tabela</button></div>
+  <div class="mp-tog" role="group" aria-label="Visualização"><button type="button" id="eVm" aria-pressed="true">Por setor</button><button type="button" id="eVt" aria-pressed="false">Tabela</button></div>
   <select id="eSet" class="dx-sel" aria-label="Setor"><option value="">Todos os setores</option>{% for x in setores_f %}<option value="{{ x }}">{{ x }}</option>{% endfor %}</select>
   <input class="mp-bus" id="eBusca" type="search" placeholder="Buscar empresa" aria-label="Buscar empresa">
   <div class="rk-orig seg" id="eOrig" hidden><button type="button" data-o="" class="on">Brasileiras</button><button type="button" data-o="todas">Todas</button></div>
@@ -32,7 +32,7 @@
 <div id="eMap">
 {% for b in blocos %}<section class="eb" data-g="{{ b.nome }}">
  <div class="eb-h"><div><h2>{% if b.href %}<a href="{{ b.href }}">{{ b.nome }}</a>{% else %}{{ b.nome }}{% endif %}</h2><p class="mp-sm">{{ b.itens | length }} {{ "empresa" if b.itens | length == 1 else "empresas" }}{% if b.cap_fmt %} · {{ b.cap_fmt }} captados{% endif %}</p></div>
-  <div class="eb-ac">{% if b.itens | length > 12 %}<button type="button" class="eb-todas" data-g="{{ b.nome }}">Ver todas as {{ b.itens | length }}{% if b.segs | length > 1 %}, por segmento{% endif %}</button>{% endif %}{% if mapa_de.get(b.nome) %}<a href="{{ mapa_de.get(b.nome) }}">Mapa completo, análise e downloads →</a>{% elif b.href %}<a href="{{ b.href }}">Números do setor →</a>{% endif %}</div></div>
+  <div class="eb-ac">{% if b.itens | length > 12 %}<button type="button" class="eb-todas" data-g="{{ b.nome }}">Ver todas</button>{% endif %}</div></div>
  <div class="eb-r"><div class="mp-cos">{% for i in b.itens[:12] %}<a class="mp-co" href="{{ i.href }}">{{ mp.av(i) }}<span class="nm">{{ i.nome }}</span></a>{% endfor %}</div></div>
  <div class="eb-f" hidden>{% for nome, its in b.segs %}<div class="eb-sg">{% if nome %}<h3 class="eb-seg">{{ nome }}<small>{{ its | length }}</small></h3>{% endif %}<div class="mp-cos">{% for i in its %}<a class="mp-co" href="{{ i.href }}" data-n="{{ i.nome | lower }}">{{ mp.av(i) }}<span class="nm">{{ i.nome }}</span></a>{% endfor %}</div></div>{% endfor %}</div>
 </section>

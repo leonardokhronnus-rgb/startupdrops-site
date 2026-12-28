@@ -335,20 +335,17 @@ def checar(paginas, sm, r):
                 crit.append(f"base de operações: cidade sem estado em {quem}")
             if r.get("valuation") and not re.search(r"(US\$|R\$|€|£) ?[\d.,]+ (mil|mi|bi|tri)$", r["valuation"]):
                 alert.append(f"base de operações: valuation fora do formato em {quem}: {r['valuation']}")
-            if r.get("subsetor") and _ent.grupo(r.get("setor") or "") == "Fintech" and r["subsetor"] not in _ent.SUB_FINTECH:
-                alert.append(f"base de operações: subsetor de fintech fora da lista em {quem}: {r['subsetor']}")
-            if r.get("subsetor") and _ent.grupo(r.get("setor") or "") == "Inteligência artificial" and r["subsetor"] not in _ent.SUB_IA:
-                alert.append(f"base de operações: subsetor de IA fora da lista em {quem}: {r['subsetor']}")
-            if r.get("subsetor") and _ent.grupo(r.get("setor") or "") == "Software B2B" and r["subsetor"] not in _ent.SUB_SOFT:
-                alert.append(f"base de operações: subsetor de software B2B fora da lista em {quem}: {r['subsetor']}")
-            if r.get("subsetor") and _ent.grupo(r.get("setor") or "") == "Saúde" and r["subsetor"] not in _ent.SUB_SAUDE:
-                alert.append(f"base de operações: subsetor de saúde fora da lista em {quem}: {r['subsetor']}")
+            _g = _ent.grupo(r.get("setor") or "")
+            if r.get("subsetor") and _g in _ent.SUBS_DE and r["subsetor"] not in _ent.SUBS_DE[_g]:
+                alert.append(f"base de operações: subsetor fora da lista de {_g} em {quem}: {r['subsetor']}")
+            if r.get("subsetor") and _g not in _ent.SUBS_DE:
+                alert.append(f"base de operações: subsetor em setor sem segmentos ({_g}) em {quem}: {r['subsetor']}")
     except Exception as e:  # a checagem não pode derrubar a publicação
         alert.append(f"base de operações: não foi possível conferir os campos novos ({e})")
     # JavaScript embutido das páginas de dados precisa ser válido (um erro de sintaxe desliga os filtros)
     import shutil, subprocess, tempfile
     if shutil.which("node"):
-        for rel in ("relatorios/investidores", "relatorios/base-de-deals", "relatorios", "data", "data/calculadora-de-valuation", "data/diluicao-e-cap-table", "data/runway-e-burn", "data/investidor-ideal", "busca", "painel-macro", "empresas", "editais", "guias", "data/ferramentas", "educacao", "artigos/term-sheet-guia", "data/rankings", "data/venture-capital", "data/m-and-a", "data/mapas", "data/mapas/fintechs-brasileiras", "data/mapas/ia-brasileira"):
+        for rel in ("relatorios/investidores", "relatorios/base-de-deals", "relatorios", "data", "data/calculadora-de-valuation", "data/diluicao-e-cap-table", "data/runway-e-burn", "data/investidor-ideal", "busca", "painel-macro", "empresas", "editais", "guias", "data/ferramentas", "educacao", "artigos/term-sheet-guia", "data/rankings", "data/venture-capital", "data/m-and-a"):
             f = SITE / rel / "index.html"
             if not f.exists():
                 continue

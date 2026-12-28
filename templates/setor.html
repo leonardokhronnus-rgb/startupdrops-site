@@ -24,7 +24,7 @@
 {% if s.emp_br and not mapa_de.get(s.nome) %}<section class="pf-sec" id="empresas"><h2>Empresas brasileiras de {{ s.nome if s.nome == "RH" else s.nome | lower }}</h2>
 <p class="mp-cob" style="margin:-6px 0 12px">Todas as {{ s.emp_br | length }} empresas brasileiras do setor com rodada, dívida ou aquisição registrada na base desde 2025. O <a href="/empresas/">diretório de empresas</a> usa o mesmo critério.</p>
 <div class="mp-bar"><input class="mp-bus" id="seBus" type="search" placeholder="Buscar empresa" aria-label="Buscar empresa"></div>
-<div class="mp-tab" id="seTab">{{ mp.tabela(s.emp_br, false) }}</div></section>{% endif %}
+<div class="mp-tab" id="seTab">{{ mp.tabela(s.emp_br, false, false) }}</div></section>{% endif %}
 <section class="pf-sec"><h2>Rodadas mais recentes</h2><div class="ent-tab"><table><thead><tr><th>Data</th><th>Empresa</th><th>Valor</th><th class="pf-hide-m">Investidores</th></tr></thead><tbody>
 {% for r in s.rodadas[:40] %}<tr><td>{{ r.data[8:10] }}/{{ r.data[5:7] }}/{{ r.data[2:4] }}</td><td>{% set h = emp_href.get(r.empresa | lower) %}{% if h %}<a href="{{ h }}">{{ r.empresa }}</a>{% else %}{{ r.empresa }}{% endif %}</td><td>{{ r.valor or "—" }}{% if r.nat != "equity" %} <small>({{ r.nat_rotulo | lower }})</small>{% endif %}</td><td class="pf-hide-m">{{ r.inv[:3] | join(", ") }}{% if r.inv | length > 3 %} e mais {{ r.inv | length - 3 }}{% endif %}</td></tr>{% endfor %}
 </tbody></table></div>{% if s.n > 40 %}<p class="pf-note">Mostrando as 40 mais recentes de {{ s.n }}. A lista completa está na <a href="/relatorios/base-de-deals/">Base de Deals</a>.</p>{% endif %}</section>
