@@ -12,9 +12,9 @@ fonte: "Banco Central (Boletim Focus)"
 link_fonte: https://www.bcb.gov.br/publicacoes/focus
 na_pratica: "Pegue a meta de vendas de 2027 e separe duas partes: o que vem de cliente novo e o que depende de a economia ajudar. A segunda parte sai do plano. Se você tem dívida atrelada à Selic, calcule a parcela com o juro em 13,75% até o meio do ano e trate qualquer corte como folga."
 imagem: /static/img/drops/2026-12-28-focus-ultimo-do-ano.jpg
-alt_imagem: "Sede do Banco Central em Brasília"
+alt_imagem: "Gráfico em queda que termina estável, com o Congresso Nacional ao fundo"
+credito_imagem: "Imagem: StartupDrops (gerada por IA)"
 autor: Leonardo Brasil
-rascunho: true
 ---
 A previsão do mercado para a economia brasileira em 2027 parou de piorar. No último [Boletim Focus](https://www.bcb.gov.br/publicacoes/focus) do ano, divulgado pelo Banco Central nesta segunda-feira (28), a estimativa de crescimento do PIB ficou em 0,60%, depois de dez semanas seguidas de queda.
 
