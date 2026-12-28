@@ -3,7 +3,6 @@ titulo: "O que o dono de empresa precisa resolver até 31 de dezembro de 2026"
 titulo_seo: "Checklist de fim de ano para empresas: o que resolver até 31/12"
 slug: checklist-fim-de-ano-empresas
 linha_fina: "Crédito, MEI, jornada, impostos e clientes em atraso: sete tarefas com prazo ou efeito imediato em janeiro, em ordem de urgência."
-posicao: lateral-1
 editoria: artigos
 formato: leitura
 autor: Leonardo Brasil

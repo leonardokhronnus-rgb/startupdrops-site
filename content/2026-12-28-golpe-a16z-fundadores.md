@@ -2,6 +2,7 @@
 titulo: "Golpe usa o nome da a16z para invadir o computador de fundadores"
 titulo_seo: "Golpe com nome da a16z mira fundadores que buscam investimento"
 linha_fina: "Criminosos marcam reunião pela agenda da própria startup e pedem para colar um comando no computador. O alerta é de Marc Andreessen, cofundador da gestora."
+posicao: lateral-1
 editoria: modelos
 data: 2026-12-28 07:50
 setor: Segurança
