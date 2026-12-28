@@ -65,6 +65,9 @@ SUB_IA = ["Agentes de atendimento e vendas", "IA para empresas", "Dados e modelo
 # Subsetores de software B2B (lista fechada)
 SUB_SOFT = ["Gestão e ERP", "Vendas e CRM", "Risco, compliance e identidade", "Software para setores específicos",
             "Atendimento ao cliente", "Dados, automação e TI", "Jurídico", "Viagens corporativas"]
+# Subsetores de saúde (lista fechada)
+SUB_SAUDE = ["Planos e benefícios de saúde", "Software e IA para médicos e clínicas", "Gestão de hospitais e operadoras",
+             "Clínicas e cuidado ao paciente", "Dispositivos e biotecnologia", "Farmácias", "Consumo e bem-estar"]
 
 
 def _local(rs):

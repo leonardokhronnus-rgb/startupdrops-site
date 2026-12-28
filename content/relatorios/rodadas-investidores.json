@@ -1272,7 +1272,8 @@
   "ext": false,
   "fonte": "",
   "cidade": "São Paulo",
-  "uf": "SP"
+  "uf": "SP",
+  "subsetor": "Planos e benefícios de saúde"
  },
  {
   "data": "2026-12-07",
@@ -1566,7 +1567,8 @@
   "investidores": "Air Liquide",
   "link": "/rodadas/air-liquide-conclui-compra-da-lumiar-empresa-familiar-de-cuidado-respiratorio-em/",
   "ext": false,
-  "fonte": ""
+  "fonte": "",
+  "subsetor": "Clínicas e cuidado ao paciente"
  },
  {
   "data": "2026-12-03",
@@ -2622,7 +2624,8 @@
   "link": "/rodadas/rivio-fecha-serie-a-180-milhoes-e-passa-1-bilhao-ano-vida/",
   "ext": false,
   "fonte": "",
-  "valuation": "acima de R$ 1 bi"
+  "valuation": "acima de R$ 1 bi",
+  "subsetor": "Gestão de hospitais e operadoras"
  },
  {
   "data": "2026-11-03",
@@ -2636,7 +2639,8 @@
   "investidores": "ACNext, GreenRock, Enseada",
   "link": "https://braziljournal.com/omni-faz-rodada-para-dobrar-seu-seguro-de-medicamentos",
   "ext": true,
-  "fonte": "Brazil Journal"
+  "fonte": "Brazil Journal",
+  "subsetor": "Planos e benefícios de saúde"
  },
  {
   "data": "2026-10-31",
@@ -2759,7 +2763,8 @@
   "ext": true,
   "fonte": "Startups.com.br",
   "cidade": "São Paulo",
-  "uf": "SP"
+  "uf": "SP",
+  "subsetor": "Planos e benefícios de saúde"
  },
  {
   "data": "2026-10-19",
@@ -2803,7 +2808,8 @@
   "investidores": "Axcell, Fapesp",
   "link": "https://www.bloomberglinea.com.br/startups/rodadas-da-semana-investimentos-em-startups-da-america-latina-caem-36-no-3-tri/",
   "ext": true,
-  "fonte": "Bloomberg Línea Brasil"
+  "fonte": "Bloomberg Línea Brasil",
+  "subsetor": "Dispositivos e biotecnologia"
  },
  {
   "data": "2026-10-10",
@@ -2981,7 +2987,8 @@
   "investidores": "GVAngels",
   "link": "https://startupi.com.br/com-avanco-no-b2b-e-aporte-do-gvangels-healthtech-hit-projeta-r-5-milhoes-e-mira-fusao-em-2027/",
   "ext": true,
-  "fonte": "Startupi"
+  "fonte": "Startupi",
+  "subsetor": "Planos e benefícios de saúde"
  },
  {
   "data": "2026-09-01",
@@ -2995,7 +3002,8 @@
   "investidores": "Loccus, Finep, Fapesp",
   "link": "https://startups.com.br/negocios/rodada-de-investimento/deeptehc-doroth-capta-r-23m-em-rodada-liderada-pela-loccus/",
   "ext": true,
-  "fonte": "Startups.com.br"
+  "fonte": "Startups.com.br",
+  "subsetor": "Dispositivos e biotecnologia"
  },
  {
   "data": "2026-08-31",
@@ -3053,7 +3061,8 @@
   "investidores": "VOX Capital",
   "link": "https://startups.com.br/negocios/healthtechs/fiibo-faz-extensao-do-seed-e-avanca-no-varejo-da-saude-com-b2c/",
   "ext": true,
-  "fonte": "Startups.com.br"
+  "fonte": "Startups.com.br",
+  "subsetor": "Planos e benefícios de saúde"
  },
  {
   "data": "2026-08-19",
@@ -3244,7 +3253,8 @@
   "investidores": "BDev Ventures",
   "link": "https://www.bloomberglinea.com.br/startups/rodadas-da-semana-latam-fica-com-1-dos-aportes-globais-em-startups-de-ia-no-trimestre/",
   "ext": true,
-  "fonte": "Bloomberg Línea Brasil"
+  "fonte": "Bloomberg Línea Brasil",
+  "subsetor": "Planos e benefícios de saúde"
  },
  {
   "data": "2026-07-25",
@@ -3363,7 +3373,8 @@
   "investidores": "Andreessen Horowitz",
   "link": "https://www.bloomberglinea.com.br/startups/rodadas-da-semana-telepatia-ai-e-trace-finance-captam-mais-de-us-30-milhoes-cada/",
   "ext": true,
-  "fonte": "Bloomberg Línea Brasil"
+  "fonte": "Bloomberg Línea Brasil",
+  "subsetor": "Software e IA para médicos e clínicas"
  },
  {
   "data": "2026-06-20",
@@ -3556,7 +3567,8 @@
   "investidores": "DGF, BridgeOne, DNA Capital",
   "link": "https://www.bloomberglinea.com.br/startups/rodadas-da-semana-robbin-capta-us-108-milhoes-e-lidera-aportes-em-ia/",
   "ext": true,
-  "fonte": "Bloomberg Línea Brasil"
+  "fonte": "Bloomberg Línea Brasil",
+  "subsetor": "Software e IA para médicos e clínicas"
  },
  {
   "data": "2026-05-23",
@@ -4040,7 +4052,8 @@
   "investidores": "Prosus, Matrix Partners, Jefferson River Capital, Lyrical Partners, Floating Point",
   "link": "https://braziljournal.com/mevo-levanta-r-95-milhoes-para-escalar-a-receita-digital",
   "ext": true,
-  "fonte": "Brazil Journal"
+  "fonte": "Brazil Journal",
+  "subsetor": "Software e IA para médicos e clínicas"
  },
  {
   "data": "2026-03-24",
@@ -4114,7 +4127,8 @@
   "investidores": "",
   "link": "https://www.bloomberglinea.com.br/startups/rodadas-da-semana-as-licoes-de-431-startups-que-quebraram-segundo-o-cb-insights/",
   "ext": true,
-  "fonte": "Bloomberg Línea Brasil"
+  "fonte": "Bloomberg Línea Brasil",
+  "subsetor": "Clínicas e cuidado ao paciente"
  },
  {
   "data": "2026-03-20",
@@ -4246,7 +4260,8 @@
   "investidores": "DGF, Norte Ventures, Latitud, IC Ventures, Airborne Ventures",
   "link": "https://startups.com.br/negocios/rodada-de-investimento/maggu-levanta-us-22m-para-levar-ia-ao-balcao-das-farmacias/",
   "ext": true,
-  "fonte": "Startups"
+  "fonte": "Startups",
+  "subsetor": "Farmácias"
  },
  {
   "data": "2026-03-09",
@@ -4319,7 +4334,8 @@
   "investidores": "Afya",
   "link": "https://startups.com.br/negocios/cvc/cvc-da-afya-investe-na-startup-mineira-careone/",
   "ext": true,
-  "fonte": "Startups"
+  "fonte": "Startups",
+  "subsetor": "Software e IA para médicos e clínicas"
  },
  {
   "data": "2026-03-02",
@@ -4363,7 +4379,8 @@
   "investidores": "General Catalyst",
   "link": "https://startups.com.br/negocios/tres-anos-depois-general-catalyst-investe-de-novo-na-genial-care/",
   "ext": true,
-  "fonte": "Startups"
+  "fonte": "Startups",
+  "subsetor": "Clínicas e cuidado ao paciente"
  },
  {
   "data": "2026-02-26",
@@ -4520,7 +4537,8 @@
   "investidores": "GVAngels",
   "link": "https://exame.com/negocios/gvangels-investe-3-milhoes-de-reais-em-startup-que-reduz-a-burocracia-medica/",
   "ext": true,
-  "fonte": "Exame"
+  "fonte": "Exame",
+  "subsetor": "Software e IA para médicos e clínicas"
  },
  {
   "data": "2026-02-05",
@@ -4534,7 +4552,8 @@
   "investidores": "Positive Ventures",
   "link": "https://www.bloomberglinea.com.br/startups/rivio-atrai-positive-ventures-para-melhorar-a-gestao-de-hospitais-com-uso-de-ia/",
   "ext": true,
-  "fonte": "Bloomberg Línea Brasil"
+  "fonte": "Bloomberg Línea Brasil",
+  "subsetor": "Gestão de hospitais e operadoras"
  },
  {
   "data": "2026-02-04",
@@ -4606,7 +4625,8 @@
   "investidores": "Canary, Flourish Ventures, Caravela Capital",
   "link": "https://www.bloomberglinea.com.br/startups/rodadas-da-semana-captacoes-somam-quase-r-100-mi-com-foco-em-ia-e-infraestrutura/",
   "ext": true,
-  "fonte": "Bloomberg Línea Brasil"
+  "fonte": "Bloomberg Línea Brasil",
+  "subsetor": "Gestão de hospitais e operadoras"
  },
  {
   "data": "2026-01-31",
@@ -4663,7 +4683,8 @@
   "investidores": "BR Angels",
   "link": "https://www.bloomberglinea.com.br/startups/rodadas-da-semana-captacoes-somam-quase-r-100-mi-com-foco-em-ia-e-infraestrutura/",
   "ext": true,
-  "fonte": "Bloomberg Línea Brasil"
+  "fonte": "Bloomberg Línea Brasil",
+  "subsetor": "Dispositivos e biotecnologia"
  },
  {
   "data": "2026-01-21",
@@ -4900,7 +4921,8 @@
   "investidores": "",
   "link": "https://www.bloomberglinea.com.br/startups/rodadas-da-semana-creditas-conclui-serie-g-de-us-108-milhoes-com-andbank-group/",
   "ext": true,
-  "fonte": "Bloomberg Línea Brasil"
+  "fonte": "Bloomberg Línea Brasil",
+  "subsetor": "Consumo e bem-estar"
  },
  {
   "data": "2025-12-05",
@@ -5016,7 +5038,8 @@
   "investidores": "Bossa Invest, Anjos do Brasil, PoliAngels, Westwood Capital, Quintal Ventures, Moni Capital, Valora Ventures",
   "link": "https://startups.com.br/negocios/rodada-de-investimento/guia-da-alma-capta-r-24m-e-projeta-mil-clientes-b2b-ate-2027/",
   "ext": true,
-  "fonte": "Startups.com.br"
+  "fonte": "Startups.com.br",
+  "subsetor": "Planos e benefícios de saúde"
  },
  {
   "data": "2025-11-26",
@@ -5044,7 +5067,8 @@
   "investidores": "Sororitê, Seedstars, TipTop VC, Geist Capital, Valor Capital Group, GVAngels",
   "link": "https://startupi.com.br/sanii-recebe-r-5-milhoes-em-follow-on/",
   "ext": true,
-  "fonte": "Startupi"
+  "fonte": "Startupi",
+  "subsetor": "Clínicas e cuidado ao paciente"
  },
  {
   "data": "2025-11-15",
@@ -5190,7 +5214,8 @@
   "investidores": "IFC, IDB Lab, Dalus, Endeavor Catalyst",
   "link": "https://www.bloomberglinea.com.br/startups/rodadas-da-semana-vammo-levanta-us-45-mi-e-isa-saude-capta-us-30-mi/",
   "ext": true,
-  "fonte": "Bloomberg Línea Brasil"
+  "fonte": "Bloomberg Línea Brasil",
+  "subsetor": "Clínicas e cuidado ao paciente"
  },
  {
   "data": "2025-11-01",
@@ -5434,7 +5459,8 @@
   "investidores": "Unimed VTRP, DOMO.VC",
   "link": "https://startupi.com.br/limbx-capta-r-500-mil/",
   "ext": true,
-  "fonte": "Startupi"
+  "fonte": "Startupi",
+  "subsetor": "Dispositivos e biotecnologia"
  },
  {
   "data": "2025-10-04",
@@ -5579,7 +5605,8 @@
   "investidores": "",
   "link": "https://www.bloomberglinea.com.br/startups/rodadas-da-semana-arvo-acerta-uma-das-maiores-captacoes-do-ano-na-saude/",
   "ext": true,
-  "fonte": "Bloomberg Línea Brasil"
+  "fonte": "Bloomberg Línea Brasil",
+  "subsetor": "Gestão de hospitais e operadoras"
  },
  {
   "data": "2025-09-20",
@@ -5797,7 +5824,8 @@
   "investidores": "CESAR, Embrapii",
   "link": "https://startupi.com.br/gestaods-recebe-aporte-de-r-2-milhoes/",
   "ext": true,
-  "fonte": "Startupi"
+  "fonte": "Startupi",
+  "subsetor": "Software e IA para médicos e clínicas"
  },
  {
   "data": "2025-09-08",
@@ -5884,7 +5912,8 @@
   "investidores": "Canary, Indicator Capital, Zentynel",
   "link": "https://startups.com.br/negocios/healthtechs/axenya-capta-us-12m-para-modernizar-saude-corporativa/",
   "ext": true,
-  "fonte": "Startups.com.br"
+  "fonte": "Startups.com.br",
+  "subsetor": "Planos e benefícios de saúde"
  },
  {
   "data": "2025-08-23",
@@ -5929,7 +5958,8 @@
   "investidores": "Afya",
   "link": "https://startupi.com.br/marisa-care-finaliza-rodada-de-8-milhoes/",
   "ext": true,
-  "fonte": "Startupi"
+  "fonte": "Startupi",
+  "subsetor": "Gestão de hospitais e operadoras"
  },
  {
   "data": "2025-08-22",
@@ -6150,7 +6180,8 @@
   "investidores": "Headline",
   "link": "https://startupi.com.br/neurogram-capta-17-milhoes-rodada-seed/",
   "ext": true,
-  "fonte": "Startupi"
+  "fonte": "Startupi",
+  "subsetor": "Software e IA para médicos e clínicas"
  },
  {
   "data": "2025-07-29",
@@ -6283,7 +6314,8 @@
   "investidores": "Astella, Aggir Ventures",
   "link": "https://www.bloomberglinea.com.br/startups/rodadas-da-semana-aportes-crescem-73-no-trimestre-com-divida-e-foco-em-fintechs/",
   "ext": true,
-  "fonte": "Bloomberg Línea Brasil"
+  "fonte": "Bloomberg Línea Brasil",
+  "subsetor": "Farmácias"
  },
  {
   "data": "2025-07-05",
@@ -6450,7 +6482,7 @@
   "empresa": "Mágio",
   "tipo": "Rodada",
   "estagio": "",
-  "setor": "Biotech",
+  "setor": "Alimentos",
   "pais": "Brasil",
   "valor": "R$ 8 mi",
   "usd": 1.4,
@@ -6616,7 +6648,8 @@
   "investidores": "Enseada, Wayra Brasil",
   "link": "https://www.bloomberglinea.com.br/startups/rodadas-da-semana-agibank-levanta-r-2-bi-com-fidc-e-solinftec-capta-r-300-mi/",
   "ext": true,
-  "fonte": "Bloomberg Línea Brasil"
+  "fonte": "Bloomberg Línea Brasil",
+  "subsetor": "Planos e benefícios de saúde"
  },
  {
   "data": "2025-05-27",
@@ -6806,7 +6839,8 @@
   "investidores": "Atlântico, Headline, DOMO.VC",
   "link": "https://startupi.com.br/fin-x-capta-14-mi-ampliar-atuacao-setor-publico/",
   "ext": true,
-  "fonte": "Startupi"
+  "fonte": "Startupi",
+  "subsetor": "Gestão de hospitais e operadoras"
  },
  {
   "data": "2025-04-26",
@@ -7024,7 +7058,8 @@
   "investidores": "Prosus Ventures",
   "link": "https://www.bloomberglinea.com.br/startups/rodadas-da-semana-startups-de-ciberseguranca-e-de-saude-lideram-os-investimentos/",
   "ext": true,
-  "fonte": "Bloomberg Línea Brasil"
+  "fonte": "Bloomberg Línea Brasil",
+  "subsetor": "Software e IA para médicos e clínicas"
  },
  {
   "data": "2025-03-29",
@@ -7363,7 +7398,8 @@
   "ext": true,
   "fonte": "Bloomberg Línea Brasil",
   "cidade": "São Paulo",
-  "uf": "SP"
+  "uf": "SP",
+  "subsetor": "Planos e benefícios de saúde"
  },
  {
   "data": "2025-02-15",
@@ -7580,7 +7616,8 @@
   "investidores": "",
   "link": "https://www.bloomberglinea.com.br/startups/rodadas-da-semana-startups-de-saude-e-de-carros-blindados-recebem-investimentos/",
   "ext": true,
-  "fonte": "Bloomberg Línea Brasil"
+  "fonte": "Bloomberg Línea Brasil",
+  "subsetor": "Dispositivos e biotecnologia"
  },
  {
   "data": "2025-01-11",
@@ -7608,7 +7645,8 @@
   "investidores": "BR Angels",
   "link": "https://www.bloomberglinea.com.br/startups/rodadas-da-semana-startups-de-saude-e-de-carros-blindados-recebem-investimentos/",
   "ext": true,
-  "fonte": "Bloomberg Línea Brasil"
+  "fonte": "Bloomberg Línea Brasil",
+  "subsetor": "Consumo e bem-estar"
  },
  {
   "data": "2025-01-11",

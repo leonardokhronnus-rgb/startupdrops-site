@@ -341,6 +341,8 @@ def checar(paginas, sm, r):
                 alert.append(f"base de operações: subsetor de IA fora da lista em {quem}: {r['subsetor']}")
             if r.get("subsetor") and _ent.grupo(r.get("setor") or "") == "Software B2B" and r["subsetor"] not in _ent.SUB_SOFT:
                 alert.append(f"base de operações: subsetor de software B2B fora da lista em {quem}: {r['subsetor']}")
+            if r.get("subsetor") and _ent.grupo(r.get("setor") or "") == "Saúde" and r["subsetor"] not in _ent.SUB_SAUDE:
+                alert.append(f"base de operações: subsetor de saúde fora da lista em {quem}: {r['subsetor']}")
     except Exception as e:  # a checagem não pode derrubar a publicação
         alert.append(f"base de operações: não foi possível conferir os campos novos ({e})")
     # JavaScript embutido das páginas de dados precisa ser válido (um erro de sintaxe desliga os filtros)
