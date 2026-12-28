@@ -2,7 +2,6 @@
 titulo: "Dona da Ticket pede ao Cade que barre a compra da Caju pelo iFood"
 titulo_seo: "Dona da Ticket pede ao Cade que barre compra da Caju pelo iFood"
 linha_fina: "A Edenred diz que o iFood usa a força no delivery para subsidiar o vale-refeição. Se o negócio passar, ela quer que o iFood Benefícios seja separado do grupo."
-posicao: manchete
 editoria: rodadas
 data: 2026-12-24 09:42
 setor: M&A

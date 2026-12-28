@@ -11,9 +11,9 @@ fonte: "Entrevista do CEO Roberto Lee ao Estadão"
 empresas: [Avenue, Itaú Unibanco]
 na_pratica: "Se for vender a empresa em etapas, brigue pela fórmula de preço da última parcela antes de assinar a primeira. Quando o comprador já tem o controle e traz a maior parte dos clientes, você perde força para negociar. Deixe no contrato o múltiplo, o prazo e o que acontece se ele desistir."
 imagem: /static/img/drops/2026-12-28-avenue-itau-ipo.jpg
-alt_imagem: "Roberto Lee, CEO da Avenue"
+alt_imagem: "Ilustração do personagem da Avenue correndo para o do Itaú e deixando o touro da bolsa para trás"
+credito_imagem: "Imagem: StartupDrops (gerada por IA)"
 autor: Leonardo Brasil
-rascunho: true
 ---
 A Avenue, plataforma que permite a brasileiros investir nos Estados Unidos, deixou de lado o plano de abrir capital. O CEO, Roberto Lee, disse em entrevista ao Estadão que a empresa trabalha para que o Itaú fique com 100% do negócio.
 

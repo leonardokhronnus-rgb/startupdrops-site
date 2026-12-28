@@ -11,9 +11,9 @@ fonte: "Banco Central e Neon"
 empresas: [Neon, Banco Central]
 na_pratica: "Coloque um limite de consultas por usuário e por hora em toda tela ou integração que mostre dado de cliente, e um alerta quando alguém passar dele. É um trabalho de poucos dias. Sem esse aviso, uma consulta fora do padrão pode levar meses para ser notada."
 imagem: /static/img/drops/2026-12-28-neon-chaves-pix.jpg
-alt_imagem: "Pagamento por Pix no celular"
+alt_imagem: "Cartão da Neon ao lado de um cadeado aberto e de um celular com o símbolo do Pix"
+credito_imagem: "Imagem: StartupDrops (gerada por IA)"
 autor: Leonardo Brasil
-rascunho: true
 ---
 Dados ligados a 471.843 chaves Pix de clientes da Neon foram acessados de forma indevida entre 1º de agosto e 27 de novembro. O Banco Central comunicou o caso na terça-feira (22) e atribuiu o episódio a falhas pontuais nos sistemas da fintech.
 

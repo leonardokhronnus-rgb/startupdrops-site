@@ -11,9 +11,9 @@ fonte: "Monitor RGF-Bizdoc"
 empresas: [RGF]
 na_pratica: "Abra a lista de clientes e marque os cinco que mais devem a você. Consulte hoje o CNPJ de cada um em um serviço de crédito e no site do tribunal do estado. Quem estiver com processo ou atraso acima de 30 dias passa a comprar com entrada ou à vista. Repita a consulta todo mês."
 imagem: /static/img/drops/2026-12-28-recuperacao-judicial-recorde.jpg
-alt_imagem: "Empresário analisa contas da empresa"
+alt_imagem: "Empresário e advogada analisam dívidas em escritório de fábrica"
+credito_imagem: "Imagem: StartupDrops (gerada por IA)"
 autor: Leonardo Brasil
-rascunho: true
 ---
 O Brasil fechou setembro com 8.478 empresas em recuperação judicial, o maior número já registrado pelo Monitor RGF-Bizdoc. São 1.484 a mais que no mesmo mês de 2025, alta de 21,2%. A consultoria espera que o ritmo siga elevado em 2027.
 

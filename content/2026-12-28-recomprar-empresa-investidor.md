@@ -14,8 +14,8 @@ resumo:
   - "O preço parte do valor da empresa, mas muda com a pressa de cada lado, a preferência do investidor e o tamanho da fatia."
   - "Se quem compra é a própria empresa, ela precisa ter lucros ou reservas para isso. Se quem compra é o fundador, o dinheiro sai dele."
 imagem: /static/img/drops/2026-12-28-recomprar-empresa-investidor.jpg
-alt_imagem: "Sócios assinam acordo em mesa de reunião"
-rascunho: true
+alt_imagem: "Investidora devolve a chave da empresa ao fundador, com contrato e dinheiro na mesa"
+credito_imagem: "Imagem: StartupDrops (gerada por IA)"
 ---
 Os fundadores da ConstruCode, startup de tecnologia para obras, acabam de fazer um movimento raro no Brasil: [recompraram a participação](/rodadas/fundadores-recompram-100-construcode-startup-tecnologia/) que o Grupo Baumgart, dono da Vedacit, tinha desde 2019. O valor não foi divulgado. O grupo disse que a saída segue a sua estratégia de alocação de capital.
 

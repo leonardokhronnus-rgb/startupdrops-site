@@ -11,9 +11,9 @@ fonte: "Memorando da Casa Branca de 24 de dezembro"
 link_fonte: https://thebostonreport.com/2026/12/26/trump-white-collar-offshoring-memo-kroger/
 na_pratica: "Separe seus clientes americanos em dois grupos: os que vendem para o governo dos Estados Unidos e os demais. O primeiro é o que corre risco. Pergunte a cada um se o seu trabalho entra em contrato público e calcule quanto da receita depende disso. Se passar de 30%, busque clientes em outro país já no primeiro trimestre."
 imagem: /static/img/drops/2026-12-28-eua-terceirizacao-escritorio.jpg
-alt_imagem: "Profissional trabalhando em escritório com notebook"
+alt_imagem: "Executiva em Nova York em videochamada com equipe no exterior"
+credito_imagem: "Imagem: StartupDrops (gerada por IA)"
 autor: Leonardo Brasil
-rascunho: true
 ---
 O governo dos Estados Unidos abriu caminho para restringir a transferência de vagas de escritório para outros países. Um [memorando assinado por Donald Trump em 24 de dezembro](https://thebostonreport.com/2026/12/26/trump-white-collar-offshoring-memo-kroger/) manda produzir dois estudos sobre o tema.
 

@@ -2,6 +2,7 @@
 titulo: "Golpe usa o nome da a16z para invadir o computador de fundadores"
 titulo_seo: "Golpe com nome da a16z mira fundadores que buscam investimento"
 linha_fina: "Criminosos marcam reunião pela agenda da própria startup e pedem para colar um comando no computador. O alerta é de Marc Andreessen, cofundador da gestora."
+posicao: lateral-2
 editoria: modelos
 data: 2026-12-28 07:50
 setor: Segurança
@@ -12,9 +13,9 @@ link_fonte: https://dealroom.co/news/184767-andreessen-warns-founders-of-a16z-ma
 empresas: [Andreessen Horowitz]
 na_pratica: "Crie uma regra simples para o time: ninguém cola comando nem instala programa a pedido de investidor. Antes da primeira reunião com um fundo novo, ache o contato da pessoa no site oficial e confirme por lá. Se alguém já colou, desligue a internet, troque as senhas por outro aparelho e chame um técnico."
 imagem: /static/img/drops/2026-12-28-golpe-a16z-fundadores.jpg
-alt_imagem: "Fundador em reunião por videochamada no notebook"
+alt_imagem: "Notebook mostra a placa da a16z e um sinal de alerta"
+credito_imagem: "Imagem: StartupDrops (gerada por IA)"
 autor: Leonardo Brasil
-rascunho: true
 ---
 Criminosos estão se passando por sócios da Andreessen Horowitz, uma das maiores gestoras de capital de risco do mundo, para roubar dados de fundadores. O [alerta foi feito em 23 de dezembro](https://dealroom.co/news/184767-andreessen-warns-founders-of-a16z-malware-scam-via-calendar-bookings/) por Marc Andreessen, cofundador da casa, conhecida como a16z.
 

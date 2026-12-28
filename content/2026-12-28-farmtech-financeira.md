@@ -11,9 +11,9 @@ fonte: "Entrevista do CEO Rafael Pilla ao Brazil Journal"
 empresas: [Farmtech, Banco Central]
 na_pratica: "Se a sua empresa empresta dinheiro, faça uma tabela com cada fonte de recurso, o custo e a data em que ela pode secar. Se mais da metade vem de um lugar só, comece a segunda fonte agora. Licença ou fundo novo leva meses, e ninguém negocia bem quando já precisa do dinheiro."
 imagem: /static/img/drops/2026-12-28-farmtech-financeira.jpg
-alt_imagem: "Colheita de soja em fazenda no Brasil"
+alt_imagem: "Rafael Pilla, fundador e CEO da Farmtech"
+credito_imagem: "Foto: Divulgação/Farmtech"
 autor: Leonardo Brasil
-rascunho: true
 ---
 A Farmtech, fintech que financia a cadeia do agronegócio, recebeu autorização do Banco Central para operar como financeira. Com a licença, passa a poder captar dinheiro do público por meio de CDB e de LCA, título ligado ao agronegócio. A empresa não informou quando começa.
 

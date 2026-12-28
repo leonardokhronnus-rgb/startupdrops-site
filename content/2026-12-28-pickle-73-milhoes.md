@@ -13,9 +13,9 @@ link_fonte: https://en.edaily.co.kr/news/eda202612245504/
 empresas: [Pickle, Altos Ventures, HongShan, Y Combinator, NFX, DSC Investment]
 na_pratica: "Liste as empresas que poderiam desligar o seu produto amanhã, como WhatsApp, Google ou um banco. Para a mais importante, escreva o que você faria em 48 horas se o acesso caísse. Se não houver resposta, procure um acordo formal com ela antes de investir em crescimento."
 imagem: /static/img/drops/2026-12-28-pickle-73-milhoes.jpg
-alt_imagem: "Aplicativo da Pickle em um celular"
+alt_imagem: "Logo da Pickle"
+credito_imagem: "Imagem: Divulgação/Pickle"
 autor: Leonardo Brasil
-rascunho: true
 ---
 A Pickle, startup criada por coreanos nos Estados Unidos, já captou US$ 73 milhões para um agente de inteligência artificial que resolve tarefas do dia a dia. Ele telefona para restaurantes, marca consultas e faz compras no lugar do usuário. A equipe tem seis pessoas.
 

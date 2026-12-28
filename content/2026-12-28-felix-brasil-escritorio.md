@@ -11,9 +11,9 @@ fonte: "Entrevista do CEO Manuel Godoy à Bloomberg Línea"
 empresas: [Félix, Andreessen Horowitz]
 na_pratica: "A Félix não pediu ao cliente que baixasse mais um aplicativo: levou o serviço para o WhatsApp, onde ele já estava. Escolha a etapa em que você mais perde cliente no cadastro e teste resolvê-la por mensagem com 50 pessoas. Se a conversão subir, invista na automação. Se não, você gastou uma semana, e não um semestre."
 imagem: /static/img/drops/2026-12-28-felix-brasil-escritorio.jpg
-alt_imagem: "Envio de dinheiro pelo celular por aplicativo de mensagem"
+alt_imagem: "Logo da Félix com bandeiras de países da América Latina"
+credito_imagem: "Imagem: Divulgação/Félix"
 autor: Leonardo Brasil
-rascunho: true
 ---
 A Félix, fintech que envia dinheiro dos Estados Unidos para a América Latina pelo WhatsApp, prepara a abertura de um escritório no Brasil. O CEO, Manuel Godoy, disse à Bloomberg Línea que a escolha está entre Rio de Janeiro e São Paulo.
 

@@ -11,9 +11,9 @@ fonte: "iFood Pago"
 empresas: [iFood Pago, iFood]
 na_pratica: "Antes de aceitar o crédito oferecido dentro de um aplicativo, peça o custo efetivo total ao ano e compare com o do seu banco. Veja também se a parcela sai direto das vendas. Simule um mês com faturamento 30% menor: se não sobrar para o fornecedor e a folha, pegue menos ou alongue o prazo."
 imagem: /static/img/drops/2026-12-28-ifood-pago-credito-restaurantes.jpg
-alt_imagem: "Dono de restaurante confere vendas no celular"
+alt_imagem: "Maquininha do iFood Pago"
+credito_imagem: "Foto: Divulgação/iFood Pago"
 autor: Leonardo Brasil
-rascunho: true
 ---
 O iFood Pago, braço financeiro do iFood, emprestou R$ 225 milhões a restaurantes em novembro. É três vezes o que liberava por mês dois anos antes, quando eram R$ 75 milhões. A empresa afirma ter 8% do mercado de crédito para restaurantes no país.
 

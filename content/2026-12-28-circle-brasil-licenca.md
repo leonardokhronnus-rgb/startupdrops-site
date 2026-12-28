@@ -12,9 +12,9 @@ link_fonte: https://stablecoininsider.org/circle-brazil-vasp-licence-usdc-sao-pa
 empresas: [Circle, Banco Central]
 na_pratica: "Se você paga fornecedor estrangeiro com moeda digital, refaça o calendário de pagamentos. A partir de janeiro, some um dia ao prazo de todo envio acima de US$ 10 mil para fora ou para carteira própria. Pergunte também à sua plataforma se ela pediu licença ao Banco Central e peça o comprovante."
 imagem: /static/img/drops/2026-12-28-circle-brasil-licenca.jpg
-alt_imagem: "Logo da Circle, emissora do USDC"
+alt_imagem: "Logo da Circle em uma tela"
+credito_imagem: "Foto: Reprodução"
 autor: Leonardo Brasil
-rascunho: true
 ---
 A Circle, empresa americana que emite o USDC, pediu licença ao Banco Central para prestar serviços com ativos virtuais no Brasil. A companhia também vai abrir um escritório na região da Faria Lima, em São Paulo, no começo de 2027. O pedido foi anunciado em 14 de dezembro e ainda não tem data para ser analisado.
 

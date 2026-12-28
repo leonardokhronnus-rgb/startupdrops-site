@@ -12,9 +12,9 @@ fonte: "Comunicado da ConstruCode"
 empresas: [ConstruCode, Grupo Baumgart, Vedacit]
 na_pratica: "Ao aceitar uma empresa grande como sócia, negocie já na entrada o caminho de volta. Coloque no acordo o direito de preferência para os fundadores e uma fórmula de preço para a recompra. Sem isso, você só consegue reaver a sua empresa se o sócio quiser vender e pelo valor que ele pedir."
 imagem: /static/img/drops/2026-12-28-construcode-recompra.jpg
-alt_imagem: "Fundadores da ConstruCode"
+alt_imagem: "Imagem de vídeo institucional da ConstruCode"
+credito_imagem: "Foto: Reprodução/ConstruCode"
 autor: Leonardo Brasil
-rascunho: true
 ---
 Os fundadores da ConstruCode, startup que organiza projetos de engenharia para canteiros de obras, e um dos primeiros investidores recompraram 100% da empresa. A operação inclui a parte do Grupo Baumgart, dono da Vedacit, que era sócio desde 2019. O valor e a forma de pagamento não foram divulgados.
 

@@ -10,9 +10,9 @@ simbolo: "R$ 8,96 bi"
 fonte: "Confi/Neotrust e E-Commerce Brasil"
 na_pratica: "Calcule hoje o lucro por pedido de dezembro, já com frete, taxa do marketplace, anúncio e troca. Se o preço médio ficou parado e o volume subiu, o custo de entrega cresceu junto com as vendas. Corte da vitrine de janeiro os produtos que venderam muito e deixaram pouco."
 imagem: /static/img/drops/2026-12-28-ecommerce-semana-natal.jpg
-alt_imagem: "Pacotes de compras online prontos para entrega"
+alt_imagem: "Funcionária confere pacotes de Natal em centro de distribuição"
+credito_imagem: "Imagem: StartupDrops (gerada por IA)"
 autor: Leonardo Brasil
-rascunho: true
 ---
 As lojas online do Brasil faturaram R$ 8,96 bilhões entre 17 e 23 de dezembro, a semana que antecede o Natal. A alta é de 23,5% sobre o mesmo período de 2025, segundo levantamento da Confi/Neotrust com o E-Commerce Brasil.
 

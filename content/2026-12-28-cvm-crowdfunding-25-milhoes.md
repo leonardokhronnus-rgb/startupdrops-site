@@ -11,9 +11,9 @@ fonte: "Comissão de Valores Mobiliários (CVM)"
 empresas: [CVM]
 na_pratica: "Não espere a regra nova para testar esse caminho. Fale com duas plataformas autorizadas e peça três números: quanto cobram, quanto as ofertas parecidas com a sua levantaram e quantas não atingiram a meta. Se você precisa de menos de R$ 15 milhões e fatura até R$ 40 milhões, a regra atual já atende."
 imagem: /static/img/drops/2026-12-28-cvm-crowdfunding-25-milhoes.jpg
-alt_imagem: "Investidor analisa ofertas em plataforma pelo computador"
+alt_imagem: "Pessoa acompanha uma captação coletiva pelo celular"
+credito_imagem: "Imagem: StartupDrops (gerada por IA)"
 autor: Leonardo Brasil
-rascunho: true
 ---
 A Comissão de Valores Mobiliários (CVM) quer aumentar de R$ 15 milhões para R$ 25 milhões o valor que uma empresa pode captar por ano em plataformas de crowdfunding. Nesse modelo, muitas pessoas investem pela internet, cada uma com uma quantia menor, em troca de participação ou de um título.
 

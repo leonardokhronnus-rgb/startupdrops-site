@@ -2,6 +2,7 @@
 titulo: "Crédito mais barato do BNDES para inovação pode parar em 1º de janeiro"
 titulo_seo: "Crédito do BNDES para inovação pode parar em janeiro de 2027"
 linha_fina: "O Congresso aprovou a extensão da linha até 2030, mas falta a sanção do presidente. Sem ela, novas aprovações nessa condição ficam suspensas na virada do ano."
+posicao: lateral-1
 editoria: economia
 data: 2026-12-28 07:55
 setor: Crédito
@@ -12,9 +13,9 @@ link_fonte: https://www12.senado.leg.br/noticias/materias/2026/12/15/aprovada-pr
 empresas: [BNDES]
 na_pratica: "Se você tem pedido em análise, pergunte ao banco por escrito se ele será aprovado até 31 de dezembro e o que acontece com a taxa se passar disso. Se ainda vai pedir, use janeiro para montar o projeto e o orçamento. Só não conte com esse dinheiro no caixa do primeiro trimestre."
 imagem: /static/img/drops/2026-12-28-bndes-inovacao-2030.jpg
-alt_imagem: "Sede do BNDES no Rio de Janeiro"
+alt_imagem: "Empreendedor analisa documento em oficina com braço robótico"
+credito_imagem: "Imagem: StartupDrops (gerada por IA)"
 autor: Leonardo Brasil
-rascunho: true
 ---
 A linha do BNDES que financia inovação com juros mais baixos corre o risco de parar na virada do ano. A autorização atual só cobre operações aprovadas até 31 de dezembro. O Senado aprovou no dia 15 a [extensão até 2030](https://www12.senado.leg.br/noticias/materias/2026/12/15/aprovada-prorrogacao-de-regra-que-facilita-financiamentos-a-inovacao-pelo-bndes), mas o projeto ainda depende da sanção do presidente e só vale quando for publicado.
 

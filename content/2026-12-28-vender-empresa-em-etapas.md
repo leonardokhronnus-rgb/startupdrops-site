@@ -14,8 +14,8 @@ resumo:
   - "O fundador ganha dinheiro no presente e a chance de vender o restante mais caro, mas perde força quando o comprador assume o controle."
   - "A fórmula de preço da última parcela, um piso e o direito de exigir a compra precisam estar no contrato desde o começo."
 imagem: /static/img/drops/2026-12-28-vender-empresa-em-etapas.jpg
-alt_imagem: "Aperto de mão entre empresários em reunião"
-rascunho: true
+alt_imagem: "Comprador leva um bloco da maquete de uma empresa enquanto a dona fica com o restante"
+credito_imagem: "Imagem: StartupDrops (gerada por IA)"
 ---
 Quando o Itaú comprou os primeiros 35% da Avenue, em 2022, o roteiro inteiro já estava no papel. Primeiro, a fatia minoritária, por cerca de R$ 493 milhões. Dois anos depois, mais 15,1%, para chegar ao controle. E, cinco anos após o fechamento da primeira etapa, [uma opção de compra](https://www.rededivulgacao.com.br/2022/07/08/265379-fato-relevante-participacao-estrategica-na-avenue/) sobre tudo o que restar.
 

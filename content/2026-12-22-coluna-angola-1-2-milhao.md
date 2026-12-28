@@ -8,7 +8,6 @@ data: 2026-12-22 11:00
 simbolo: "Angola"
 imagem: /static/img/drops/2026-12-22-coluna-angola-1-2-milhao.jpg
 credito_imagem: "Imagem: Angola Startup Hub"
-posicao: lateral-2
 ---
 ## Um número pequeno, uma mensagem importante
 

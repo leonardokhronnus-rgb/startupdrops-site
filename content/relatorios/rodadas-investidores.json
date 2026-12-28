@@ -1,5 +1,33 @@
 [
  {
+  "data": "2026-12-28",
+  "empresa": "ConstruCode",
+  "tipo": "M&A",
+  "estagio": "",
+  "setor": "Construção",
+  "pais": "Brasil",
+  "valor": "não divulgado",
+  "usd": null,
+  "investidores": "Fundadores e Rafael Barbosa (recompra do Grupo Baumgart)",
+  "link": "/rodadas/fundadores-recompram-100-construcode-startup-tecnologia/",
+  "ext": false,
+  "fonte": ""
+ },
+ {
+  "data": "2026-12-28",
+  "empresa": "Pickle",
+  "tipo": "Rodada",
+  "estagio": "Série A",
+  "setor": "Inteligência artificial",
+  "pais": "Coreia do Sul",
+  "valor": "US$ 73 mi",
+  "usd": 73.0,
+  "investidores": "Altos Ventures, HongShan, DSC Investment, Y Combinator, NFX",
+  "link": "/rodadas/pickle-agente-ia-faz-ligacoes-capta-73-mi-6-pessoas/",
+  "ext": false,
+  "fonte": ""
+ },
+ {
   "data": "2026-12-24",
   "empresa": "La Braciera",
   "tipo": "Rodada",

@@ -12,9 +12,9 @@ link_fonte: https://www.renaissancecapital.com/IPO-Center/News/123183/renaissanc
 empresas: [Anthropic, SpaceX, SK hynix]
 na_pratica: "Não use o recorde de 2026 para justificar o seu plano de saída. Nos slides para investidor, troque a abertura de capital por uma lista de cinco empresas que poderiam comprar a sua e o motivo de cada uma. É o caminho mais provável para quase toda startup, e mostra que você conhece o mercado."
 imagem: /static/img/drops/2026-12-28-ipos-eua-recorde-2026.jpg
-alt_imagem: "Painel de cotações na bolsa de Nova York"
+alt_imagem: "Três executivos seguram pilhas de dólares, com poucas notas sobrando na mesa"
+credito_imagem: "Imagem: StartupDrops (gerada por IA)"
 autor: Leonardo Brasil
-rascunho: true
 ---
 As aberturas de capital nos Estados Unidos levantaram US$ 230,3 bilhões em 2026, o maior valor da história, segundo a [Renaissance Capital](https://www.renaissancecapital.com/IPO-Center/News/123183/renaissance-capitals-2026-us-ipo-market-review). Em 2025, foram US$ 44 bilhões. O recorde anterior, de 2021, era de US$ 142,4 bilhões.
 
