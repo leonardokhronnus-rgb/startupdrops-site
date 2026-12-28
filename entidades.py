@@ -139,6 +139,31 @@ def indice(rodadas, slugify):
     return emp, setores, emp_href, setor_href
 
 
+def empresas_br(rodadas, emp, g):
+    """Empresas brasileiras de um setor com rodada, dívida ou aquisição na base. É o critério único do mapa,
+    da tabela do setor e das contagens das abas: quem muda aqui muda em todos."""
+    por = {}
+    for r in rodadas:
+        if (r.get("pais") or "") != "Brasil" or r["nat"] == "fundo" or grupo(r["setor"]) != g:
+            continue
+        por.setdefault(r["empresa"].strip(), []).append(r)
+    itens = []
+    for nome, rs in por.items():
+        e = emp.get(nome)
+        if not e:
+            continue
+        rs = sorted(rs, key=lambda r: r["data"], reverse=True)
+        cap = sum(r["cap"] or 0 for r in rs if r["nat"] in metodologia.CAPTACAO)
+        inv = list(dict.fromkeys(n for r in rs if r["nat"] in metodologia.CAPTACAO for n in r["inv"]))
+        u = rs[0]
+        tipo = u.get("estagio") or u["tipo"]
+        itens.append(dict(nome=nome.split(" (")[0], href=e["href"], logo=e.get("logo", ""), ini=e.get("ini", ""), cap=cap, cap_fmt=_fmt_usd(cap) if cap else "",
+                          sub=next((r["subsetor"] for r in rs if r.get("subsetor")), ""), local=e.get("local", ""), n=len(rs),
+                          inv=inv, inv_fmt=", ".join(inv[:3]) + (f" +{len(inv) - 3}" if len(inv) > 3 else ""),
+                          ult=f"{tipo} · {u['data'][8:10]}/{u['data'][5:7]}/{u['data'][:4]}", ult_data=u["data"]))
+    return itens
+
+
 def gerar(emp, setores, perfis, drops, render, write):
     cita = defaultdict(list)  # empresa (minúsculas) -> matérias que a citam
     for d in drops:
@@ -207,6 +232,7 @@ def gerar(emp, setores, perfis, drops, render, write):
             noticias=por_setor_drop.get(g, [])[:8],
             empresas=sorted(s.get("empresas", []), key=lambda x: x["nome"].lower()),
         )
+        s["emp_br"] = sorted(empresas_br(rs, emp, g), key=lambda i: (-i["cap"], i["nome"].lower()))
         # Abertura em texto, montada só com os números da base (sem adjetivos nem previsões)
         br_rs = [r for r in rs if r.get("pais") == "Brasil" and r["cap"]]
         br_tot = sum(r["cap"] for r in br_rs)
@@ -232,7 +258,7 @@ def gerar(emp, setores, perfis, drops, render, write):
 
     lista_set = sorted(setores.values(), key=lambda s: -s["n"])
     write("/setores/", render("setores.html", active="relatorios", title="Setores: rodadas e investidores por mercado", setores=lista_set))
-    lista_emp = sorted([e for e in emp.values() if not e["noindex"]], key=lambda e: e["nome"].lower())
+    lista_emp = sorted(emp.values(), key=lambda e: e["nome"].lower())  # todas as empresas da base, no mesmo critério dos mapas
     for x in lista_emp:
         x["inicial"] = x["nome"][0].upper() if x["nome"][0].isalpha() else "0-9"
         x["setor_filtro"] = grupo(x.get("setor") or "") or x.get("setor") or ""

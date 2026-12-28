@@ -4,7 +4,6 @@ Uso: python scripts/mapas_arquivos.py   (depois do build; precisa do Chrome ou C
 """
 import functools
 import http.server
-import re
 import shutil
 import subprocess
 import sys
@@ -32,13 +31,17 @@ def main():
     for f in artes:
         slug = f.parent.parent.name
         url = f"http://127.0.0.1:{srv.server_port}/data/mapas/{slug}/arte/"
-        dom = subprocess.run(base + ["--window-size=1600,1200", "--dump-dom", url], capture_output=True, timeout=120).stdout.decode("utf-8", "ignore")
-        m = re.search(r'data-h="(\d+)"', dom)
-        alt = int(m.group(1)) if m else 1400
-        png, pdf = f.parent.parent / f"mapa-{slug}.png", f.parent.parent / f"mapa-{slug}.pdf"
-        subprocess.run(base + [f"--window-size=1600,{alt}", "--force-device-scale-factor=1.5", f"--screenshot={png}", url], capture_output=True, timeout=120)
+        pasta = f.parent.parent
+        png, pdf, redes = pasta / f"mapa-{slug}.png", pasta / f"mapa-{slug}.pdf", pasta / f"mapa-{slug}-redes.png"
+        # 16:9 para slides (3840 x 2160) e o mesmo quadro em PDF; 4:5 para redes (2160 x 2700)
+        subprocess.run(base + ["--window-size=1920,1080", "--force-device-scale-factor=2", f"--screenshot={png}", url], capture_output=True, timeout=120)
         subprocess.run(base + ["--no-pdf-header-footer", f"--print-to-pdf={pdf}", url], capture_output=True, timeout=120)
-        for arq, minimo in ((png, 40000), (pdf, 15000)):
+        subprocess.run(base + ["--window-size=1080,1350", "--force-device-scale-factor=2", f"--screenshot={redes}", url + "redes/"], capture_output=True, timeout=120)
+        dom = subprocess.run(base + ["--window-size=1920,1080", "--dump-dom", url], capture_output=True, timeout=120).stdout.decode("utf-8", "ignore")
+        if 'data-ok="1"' not in dom:
+            print(f"ERRO: as empresas de {slug} não couberam no quadro de 16:9")
+            falhas += 1
+        for arq, minimo in ((png, 40000), (pdf, 15000), (redes, 40000)):
             if arq.exists() and arq.stat().st_size > minimo:
                 print(f"Arquivo gerado: {arq.name} ({arq.stat().st_size // 1024} KB)")
             else:

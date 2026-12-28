@@ -2,7 +2,7 @@
 {% block desc %}Startups e empresas com rodadas na base do StartupDrops: quanto cada uma captou, com quais investidores e as notícias sobre ela.{% endblock %}
 {% block og %}<link rel="stylesheet" href="/static/perfis.css?v={{ pf_css_v }}"><link rel="stylesheet" href="/static/relatorios.css">{% endblock %}
 {% block intro %}
-<section class="intro compact"><div class="wrap"><div><div class="eyebrow">RELATÓRIOS</div><h1>Empresas<em>.</em></h1></div><p class="intro-desc">{{ empresas | length }} empresas com rodadas, investidores e notícias no StartupDrops.</p></div></section>
+<section class="intro compact"><div class="wrap"><div><div class="eyebrow">RELATÓRIOS</div><h1>Empresas<em>.</em></h1></div><p class="intro-desc">{{ empresas | length }} empresas com rodada, dívida ou aquisição registrada na base desde 2025.</p></div></section>
 {% endblock %}
 {% block main %}
 <div class="rl-filters rk-filters">
@@ -11,6 +11,7 @@
   <div class="rk-orig"><button type="button" data-o="" class="on">Todas</button><button type="button" data-o="br">Só brasileiras</button></div>
   <span class="count" id="eCount">{{ empresas | length }} empresas</span>
 </div>
+<p class="pf-note" style="margin:0 0 18px">O diretório lista todas as empresas da base, no mesmo critério dos <a href="/data/mapas/">mapas de mercado</a> e das páginas de <a href="/setores/">setor</a>. Não é a lista de todas as empresas do mercado.</p>
 <p class="pf-p" id="eVazio" hidden>Nenhuma empresa com esses filtros.</p>
 {% for letra, grupo in empresas | groupby("inicial") %}<section class="pf-sec"><h2>{{ letra }}</h2><div class="em-grid">{% for e in grupo %}<a class="em-card" href="{{ e.href }}" data-s="{{ e.setor_filtro }}" data-br="{{ 1 if e.pais == 'Brasil' else 0 }}"><span class="av lg"><i>{{ e.ini }}</i>{% if e.logo %}<img src="{{ e.logo }}" alt="Logo {{ e.nome }}" width="128" height="128" loading="lazy" onerror="this.remove()">{% endif %}</span><div><b>{{ e.nome }}</b><small>{{ e.setor_pag.nome if e.setor_pag else e.setor }}{% if e.total != "—" %} · {{ e.total }}{% endif %}</small></div></a>{% endfor %}</div></section>{% endfor %}
 <div class="pf-cta"><div><b>Prefere ver por mercado?</b><p>Volume, mediana e investidores mais ativos de cada setor.</p></div><a href="/setores/">VER SETORES</a></div>

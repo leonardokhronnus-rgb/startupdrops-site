@@ -1,29 +1,29 @@
 <!doctype html><html lang="pt-BR"><head><meta charset="utf-8"><meta name="robots" content="noindex,nofollow"><title>{{ m.h1 }} · StartupDrops Data</title><link rel="canonical" href="{{ site.url }}{{ m.href }}">
 <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
 <style>
-*{box-sizing:border-box}html,body{margin:0;background:#fff}body{width:1600px;font:15px/1.4 'DM Sans',Arial,sans-serif;color:#0B1530;-webkit-print-color-adjust:exact;print-color-adjust:exact}
-.hd{background:#0131CD;color:#fff;padding:34px 48px 30px;display:flex;align-items:flex-end;justify-content:space-between;gap:30px}
-.hd img{height:44px;width:auto;display:block}.hd .l{display:flex;flex-direction:column;gap:14px}
-.hd small{font:700 12px/1 'DM Sans',Arial;letter-spacing:.16em;text-transform:uppercase;color:#B9FC01}
-.hd h1{font:700 46px/1.05 'Space Grotesk',Arial,sans-serif;letter-spacing:-.02em;margin:0}
-.hd .r{text-align:right;font-size:14px;line-height:1.5;opacity:.95}.hd .r b{display:block;font:700 30px/1.1 'Space Grotesk',Arial;color:#B9FC01}
-.gr{display:grid;grid-template-columns:repeat(12,1fr);padding:14px 26px 6px}
-.sg{grid-column:span 12;padding:20px 22px 16px;border-top:1px solid #E6EAF3;border-left:1px solid #E6EAF3;margin:-1px 0 0 -1px}.s6{grid-column:span 6}.s4{grid-column:span 4}
-h2{font:800 12px/1 'DM Sans',Arial;letter-spacing:.11em;text-transform:uppercase;margin:0 0 13px;display:flex;align-items:center;gap:8px}h2 i{font-style:normal;letter-spacing:0;background:#B9FC01;border-radius:20px;padding:3px 8px;font-size:11.5px}
-.cos{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:9px 14px}.s6 .cos{grid-template-columns:repeat(3,minmax(0,1fr))}.s4 .cos{grid-template-columns:repeat(2,minmax(0,1fr))}
-.co{display:flex;align-items:center;gap:9px;font-weight:600;font-size:15px;min-width:0}.co span:last-child{white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
-.lg{flex:none;width:28px;height:28px;display:grid;place-items:center}.lg img{width:28px;height:28px;border-radius:7px;object-fit:contain;border:1px solid #E6EAF3;background:#fff}.lg.no:before{content:"";width:6px;height:6px;border-radius:50%;background:#C5CCDB}
-.minis{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:14px 30px}.minis .cos{grid-template-columns:1fr}
-.ft{display:flex;justify-content:space-between;gap:30px;padding:18px 48px 26px;font-size:13px;color:#5a6785;border-top:1px solid #E6EAF3;margin-top:14px}.ft b{color:#0131CD}
+@page{size:1920px 1080px;margin:0}
+*{box-sizing:border-box}html,body{margin:0;background:#fff}body{width:1920px;height:1080px;overflow:hidden;font:15px/1.3 'DM Sans',Arial,sans-serif;color:#0B1530;-webkit-print-color-adjust:exact;print-color-adjust:exact;--z:1}
+.hd{height:168px;background:#0131CD;color:#fff;padding:0 56px;display:flex;align-items:center;justify-content:space-between;gap:30px}
+.hd img{height:38px;width:auto;display:block;margin-bottom:14px}.hd h1{font:700 48px/1.05 'Space Grotesk',Arial,sans-serif;letter-spacing:-.02em;margin:0}
+.hd .r{display:flex;gap:44px;text-align:left}.hd .r b{display:block;font:700 34px/1.1 'Space Grotesk',Arial;color:#B9FC01}.hd .r span{font-size:15px;opacity:.92}
+.bd{height:856px;padding:calc(26px*var(--z)) 56px 0;column-gap:44px;column-fill:auto;overflow:hidden}
+.sg{margin:0 0 calc(20px*var(--z));break-inside:avoid}.sg.lg{break-inside:auto}
+h2{font:700 calc(21px*var(--z))/1.2 'Space Grotesk',Arial,sans-serif;letter-spacing:-.01em;margin:0;break-after:avoid}
+.sm{font-size:calc(13.5px*var(--z));color:#6b7691;margin:calc(2px*var(--z)) 0 calc(8px*var(--z));break-after:avoid}
+.co{display:flex;align-items:center;gap:calc(11px*var(--z));font-weight:600;font-size:calc(17px*var(--z));padding:calc(4px*var(--z)) 0;min-width:0;break-inside:avoid}.co span:last-child{overflow-wrap:anywhere;line-height:1.2}
+.av{position:relative;flex:none;width:calc(32px*var(--z));height:calc(32px*var(--z));border-radius:calc(8px*var(--z));background:#e8eefc;display:grid;place-items:center;overflow:hidden;border:1px solid #E6EAF3}
+.av i{font:700 calc(11.5px*var(--z)) 'Space Grotesk',Arial;font-style:normal;color:#0131CD}.av img{position:absolute;inset:0;width:100%;height:100%;object-fit:contain;background:#fff;padding:calc(4px*var(--z))}
+.ft{height:56px;display:flex;align-items:center;justify-content:space-between;gap:30px;padding:0 56px;font-size:14px;color:#5a6785;border-top:1px solid #E6EAF3}.ft b{color:#0131CD}
 </style></head><body>
-{% macro co(i) %}<div class="co">{% if i.logo %}<span class="lg"><img src="{{ i.logo }}" alt="" onerror="this.parentNode.className='lg no';this.remove()"></span>{% else %}<span class="lg no"></span>{% endif %}<span>{{ i.nome }}</span></div>{% endmacro %}
-<div class="hd"><div class="l"><img src="/static/img/logo-410.webp" alt="StartupDrops"><small>StartupDrops Data · Mapa de mercado</small><h1>{{ m.h1 }}</h1></div><div class="r"><b>{{ m.n }} empresas</b>{{ m.n_seg }} segmentos · {{ m.total }} captados<br>Atualizado em {{ atualizado }}</div></div>
-<div class="gr">
-{% for g in blocos %}<section class="sg{% if g.span == 6 %} s6{% elif g.span == 4 %} s4{% endif %}"><h2>{{ g.nome }}<i>{{ g.itens | length }}</i></h2><div class="cos">{% for i in g.itens %}{{ co(i) }}{% endfor %}</div></section>
-{% endfor %}{% if minis %}<section class="sg"><div class="minis">{% for g in minis %}<div><h2>{{ g.nome }}<i>{{ g.itens | length }}</i></h2><div class="cos">{% for i in g.itens %}{{ co(i) }}{% endfor %}</div></div>{% endfor %}</div></section>{% endif %}
-{% if outras %}<section class="sg"><h2>Sem segmento definido<i>{{ outras | length }}</i></h2><div class="cos">{% for i in outras %}{{ co(i) }}{% endfor %}</div></section>{% endif %}
+{% macro seg(nome, itens, cap_fmt) %}<section class="sg{% if itens | length > 12 %} lg{% endif %}"><h2>{{ nome }}</h2><p class="sm">{{ itens | length }} {{ "empresa" if itens | length == 1 else "empresas" }}{% if cap_fmt %} · {{ cap_fmt }} captados{% endif %}</p>{% for i in itens %}<div class="co"><span class="av"><i>{{ i.ini }}</i>{% if i.logo %}<img src="{{ i.logo }}" alt="" onerror="this.remove()">{% endif %}</span><span>{{ i.nome }}</span></div>{% endfor %}</section>{% endmacro %}
+<div class="hd"><div><img src="/static/img/logo-410.webp" alt="StartupDrops"><h1>{{ m.h1 }}</h1></div><div class="r"><div><b>{{ m.n }}</b><span>empresas</span></div><div><b>{{ m.n_seg }}</b><span>segmentos</span></div><div><b>{{ m.total }}</b><span>captados desde 2025</span></div></div></div>
+<div class="bd" id="bd">
+{% for g in grupos %}{{ seg(g.nome, g.itens, g.cap_fmt) }}
+{% endfor %}{% if outras %}{{ seg("Sem segmento definido", outras, "") }}{% endif %}
 </div>
-<div class="ft"><span>Fonte: <b>StartupDrops Data</b>. Empresas brasileiras com rodada, dívida ou aquisição registrada desde 2025. Não é a lista completa do setor. Classificação editorial.</span><span><b>startupdrops.com.br{{ m.href }}</b></span></div>
-<script>(function(){function fim(){var h=Math.ceil(document.body.getBoundingClientRect().height);document.documentElement.setAttribute('data-h',h);var s=document.createElement('style');s.textContent='@page{size:1600px '+h+'px;margin:0}';document.head.appendChild(s)}
-var im=[].slice.call(document.images),n=im.filter(function(i){return !i.complete}).length;if(!n)fim();else im.forEach(function(i){if(!i.complete){var ok=function(){if(--n<=0)setTimeout(fim,50)};i.addEventListener('load',ok);i.addEventListener('error',ok)}});setTimeout(fim,6000)})();</script>
+<div class="ft"><span>Fonte: <b>StartupDrops Data</b>. Empresas brasileiras com rodada, dívida ou aquisição registrada desde 2025. Não é a lista completa do setor. Classificação editorial. Atualizado em {{ atualizado }}.</span><span><b>startupdrops.com.br{{ m.href }}</b></span></div>
+<script>(function(){var bd=document.getElementById('bd'),ok=false;
+/* maior tamanho de letra em que todas as empresas cabem no quadro de 16:9 */
+for(var z=1.25;z>=.6&&!ok;z-=.05){for(var c=4;c<=7&&!ok;c++){document.body.style.setProperty('--z',z.toFixed(2));bd.style.columnCount=c;if(bd.scrollWidth<=bd.clientWidth+1&&bd.scrollHeight<=bd.clientHeight+1)ok=true}}
+document.documentElement.setAttribute('data-ok',ok?'1':'0')})();</script>
 </body></html>

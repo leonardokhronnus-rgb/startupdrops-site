@@ -1,0 +1,39 @@
+{# Estilos comuns do mapa, da tabela de empresas e dos controles (Mapa/Tabela, busca). Usado em mapa.html e setor.html. O avatar é o .av de perfis.css. #}
+<style>
+.mp-ey{font:500 13px/1.3 var(--font);color:#5a6785;margin:6px 0 8px}.mp-ey a{color:var(--blue);text-decoration:none}.mp-ey a:hover{text-decoration:underline}
+.mp-h1{font:800 clamp(26px,3.2vw,34px)/1.1 var(--display);letter-spacing:-.02em;color:var(--navy);margin:0 0 14px}
+.mp-strip{display:flex;flex-wrap:wrap;gap:14px 38px;margin:0 0 18px}
+.mp-strip b{display:block;font:800 24px/1.15 var(--display);letter-spacing:-.02em;color:var(--navy)}.mp-strip span{font-size:13px;color:#5a6785}
+.mp-an{background:#fff;border:1px solid var(--border);border-radius:14px;padding:18px 22px;margin:0 0 22px}.mp-an h2{font:700 15px/1.3 var(--font);color:var(--navy);margin:0 0 8px}
+.mp-an ul{margin:0;padding-left:18px}.mp-an li{margin:5px 0;color:#26324d;line-height:1.5}.mp-an li b{color:var(--navy)}.mp-an p{margin:10px 0 0;font-size:12.5px;color:#6b7691}
+.mp-bar{display:flex;align-items:center;gap:12px;margin:0 0 8px;flex-wrap:wrap}
+.mp-tog{display:inline-flex;background:#eef1f7;border-radius:10px;padding:3px}
+.mp-tog button{font:600 14px var(--font);padding:7px 16px;border:0;border-radius:8px;background:none;color:#5a6785;cursor:pointer}.mp-tog button[aria-pressed="true"]{background:#fff;color:var(--navy);box-shadow:0 1px 2px rgba(11,21,48,.14)}
+.mp-bus{flex:1;min-width:160px;max-width:320px;border:1px solid #d7dce8;border-radius:10px;padding:9px 14px;font:500 14px var(--font);background:#fff;color:var(--navy)}
+.mp-cnt{font-size:12.5px;color:#5a6785}.mp-dl{margin-left:auto;font-size:13.5px;color:#5a6785}.mp-dl a{color:var(--blue);font-weight:600;text-decoration:none}.mp-dl a:hover{text-decoration:underline}
+.mp-cob{font-size:13px;color:#6b7691;margin:0 0 4px;line-height:1.55}.mp-cob a{color:inherit}
+.mp-sg{padding:22px 0 8px;border-top:1px solid #e9ecf3;min-width:0}.mp-map>.mp-sg:first-child{border-top:0}
+.mp-sg h2{font:700 18px/1.25 var(--display);letter-spacing:-.01em;color:var(--navy);margin:0}.mp-sm{font-size:13px;color:#6b7691;margin:2px 0 12px}
+.mp-cos{display:grid;grid-template-columns:repeat(auto-fill,minmax(172px,1fr));gap:2px 18px}
+.mp-two{display:grid;grid-template-columns:1fr 1fr;gap:0 44px}.mp-two .mp-sg{border-top:1px solid #e9ecf3}
+.mp-co{display:flex;align-items:center;gap:11px;text-decoration:none;color:var(--navy);min-width:0;padding:6px 8px;margin:0 -8px;border-radius:10px}
+.mp-co:hover,.mp-co:focus-visible,.mp-co.on{background:#eef2fb;outline:0}
+.mp-co .nm{font-weight:600;font-size:14.5px;line-height:1.25;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;overflow-wrap:anywhere;min-width:0}
+.mp-map .av,.mp-tab .av{width:34px;height:34px;border-radius:9px}.mp-map .av i,.mp-tab .av i{font-size:12px}
+.mp-co[hidden],.mp-map[hidden],.mp-tab[hidden]{display:none!important}.mp-vazio{padding:26px 0;color:#5a6785}
+.mp-tab{background:#fff;border:1px solid var(--border);border-radius:14px;overflow:auto}
+.mp-tab table{width:100%;border-collapse:collapse;font-size:13.5px;min-width:820px}
+.mp-tab th{text-align:left;font:600 12.5px var(--font);color:#5a6785;padding:0;border-bottom:1px solid var(--border);white-space:nowrap}
+.mp-tab th button{font:inherit;color:inherit;background:none;border:0;padding:12px 14px;cursor:pointer;width:100%;text-align:inherit}.mp-tab th button:hover{color:var(--navy)}.mp-tab th.pl{padding:12px 14px}
+.mp-tab th[aria-sort="ascending"] button:after{content:" ↑"}.mp-tab th[aria-sort="descending"] button:after{content:" ↓"}
+.mp-tab td{padding:8px 14px;border-bottom:1px solid #edf0f7;vertical-align:middle;color:var(--navy)}.mp-tab tr:last-child td{border-bottom:0}
+.mp-tab td.e a{display:flex;align-items:center;gap:11px;font-weight:600;color:var(--navy);text-decoration:none}.mp-tab td.e a:hover{color:var(--blue)}
+.mp-tab .n{text-align:right;font-variant-numeric:tabular-nums;font-weight:600}.mp-tab td.iv{color:#3d4963;max-width:300px}.mp-tab td.go a{color:var(--blue);font-weight:600;white-space:nowrap;text-decoration:none}
+.mp-nota{font-size:12.5px;color:#5a6785;margin:16px 2px 30px;line-height:1.6}.mp-nota a{color:inherit}
+@media(max-width:900px){.mp-two{grid-template-columns:1fr}}
+@media(max-width:640px){.mp-strip{gap:12px 26px}.mp-strip b{font-size:20px}.mp-an{padding:16px}.mp-cos{grid-template-columns:1fr 1fr;gap:2px 12px}.mp-co{gap:9px;padding:6px 4px;margin:0 -4px}.mp-co .nm{font-size:14px}.mp-cnt{display:none}.mp-bus{max-width:none}.mp-dl{margin-left:0;width:100%}.mp-sg h2{font-size:17px}}
+</style>
+{% macro av(i) %}<span class="av"><i>{{ i.ini }}</i>{% if i.logo %}<img src="{{ i.logo }}" alt="" width="128" height="128" loading="lazy" onerror="this.remove()">{% endif %}</span>{% endmacro %}
+{% macro tabela(itens, com_seg) %}<table><thead><tr><th aria-sort="none"><button type="button" data-k="0">Empresa</button></th>{% if com_seg %}<th aria-sort="none"><button type="button" data-k="1">Segmento</button></th>{% endif %}<th class="n" aria-sort="descending"><button type="button" data-k="{{ 2 if com_seg else 1 }}" data-num>Captado</button></th><th class="n" aria-sort="none"><button type="button" data-k="{{ 3 if com_seg else 2 }}" data-num>Operações</button></th><th class="pl">Investidores</th><th aria-sort="none"><button type="button" data-k="{{ 5 if com_seg else 4 }}" data-num>Última operação</button></th><th></th></tr></thead>
+<tbody>{% for i in itens %}<tr data-n="{{ i.nome | lower }}"><td class="e" data-v="{{ i.nome | lower }}"><a href="{{ i.href }}">{{ av(i) }}{{ i.nome }}</a></td>{% if com_seg %}<td data-v="{{ i.sub or 'zz' }}">{{ i.sub or "—" }}</td>{% endif %}<td class="n" data-v="{{ i.cap }}">{{ i.cap_fmt or "—" }}</td><td class="n" data-v="{{ i.n }}">{{ i.n }}</td><td class="iv">{{ i.inv_fmt or "—" }}</td><td data-v="{{ i.ult_data | replace('-', '') }}">{{ i.ult }}</td><td class="go"><a href="{{ i.href }}" aria-label="Perfil de {{ i.nome }}">Ver perfil →</a></td></tr>
+{% endfor %}</tbody></table>{% endmacro %}

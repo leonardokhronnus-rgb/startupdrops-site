@@ -1,0 +1,23 @@
+<!doctype html><html lang="pt-BR"><head><meta charset="utf-8"><meta name="robots" content="noindex,nofollow"><title>{{ m.h1 }} · StartupDrops Data</title><link rel="canonical" href="{{ site.url }}{{ m.href }}">
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+<style>
+*{box-sizing:border-box}html,body{margin:0;background:#fff}body{width:1080px;height:1350px;overflow:hidden;font:20px/1.3 'DM Sans',Arial,sans-serif;color:#0B1530;display:flex;flex-direction:column}
+.hd{background:#0131CD;color:#fff;padding:46px 56px 40px}.hd img{height:40px;width:auto;display:block;margin-bottom:26px}
+.hd h1{font:700 66px/1.02 'Space Grotesk',Arial,sans-serif;letter-spacing:-.02em;margin:0 0 26px}
+.hd .r{display:flex;gap:52px}.hd .r b{display:block;font:700 40px/1.1 'Space Grotesk',Arial;color:#B9FC01}.hd .r span{font-size:19px;opacity:.92}
+.bd{flex:1;padding:14px 56px 0;display:flex;flex-direction:column;justify-content:space-evenly}
+.sg{padding:16px 0;border-top:1px solid #E6EAF3}.sg:first-child{border-top:0}
+.sg .t{display:flex;align-items:baseline;justify-content:space-between;gap:18px;margin-bottom:12px}h2{font:700 30px/1.15 'Space Grotesk',Arial,sans-serif;letter-spacing:-.01em;margin:0}.sg .t span{font-size:19px;color:#6b7691;white-space:nowrap}
+.cos{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px 22px}
+.co{display:flex;align-items:center;gap:12px;font-weight:600;font-size:22px;min-width:0}.co span:last-child{white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.av{position:relative;flex:none;width:44px;height:44px;border-radius:11px;background:#e8eefc;display:grid;place-items:center;overflow:hidden;border:1px solid #E6EAF3}
+.av i{font:700 15px 'Space Grotesk',Arial;font-style:normal;color:#0131CD}.av img{position:absolute;inset:0;width:100%;height:100%;object-fit:contain;background:#fff;padding:6px}
+.mais{font-size:19px;color:#6b7691;font-weight:500;align-self:center}
+.ft{padding:24px 56px 30px;display:flex;justify-content:space-between;align-items:center;gap:20px;font-size:17px;color:#5a6785;border-top:1px solid #E6EAF3}.ft span:last-child{white-space:nowrap}.ft b{color:#0131CD}
+</style></head><body>
+<div class="hd"><img src="/static/img/logo-410.webp" alt="StartupDrops"><h1>{{ m.h1 }}</h1><div class="r"><div><b>{{ m.n }}</b><span>empresas</span></div><div><b>{{ m.n_seg }}</b><span>segmentos</span></div><div><b>{{ m.total }}</b><span>captados desde 2025</span></div></div></div>
+<div class="bd">
+{% for g in grupos[:5] %}<section class="sg"><div class="t"><h2>{{ g.nome }}</h2><span>{{ g.itens | length }} empresas{% if g.cap_fmt %} · {{ g.cap_fmt }}{% endif %}</span></div><div class="cos">{% for i in g.itens[:(5 if g.itens | length > 6 else 6)] %}<div class="co"><span class="av"><i>{{ i.ini }}</i>{% if i.logo %}<img src="{{ i.logo }}" alt="" onerror="this.remove()">{% endif %}</span><span>{{ i.nome }}</span></div>{% endfor %}{% if g.itens | length > 6 %}<span class="mais">+{{ g.itens | length - 5 }} empresas</span>{% endif %}</div></section>
+{% endfor %}</div>
+<div class="ft"><span>{{ [grupos | length, 5] | min }} maiores segmentos de {{ m.n_seg }} · {{ atualizado }}</span><span><b>startupdrops.com.br{{ m.href }}</b></span></div>
+</body></html>
