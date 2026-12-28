@@ -3,6 +3,7 @@
 {% block intro %}
 <section class="intro compact"><div class="wrap"><div><div class="eyebrow">EDITORIA</div><h1>{{ ed.nome }}<em>.</em></h1></div><p class="intro-desc">{{ ed.descricao }}</p></div></section>
 {% endblock %}
+{% block og %}{% if ed_slug in editorias %}<link rel="alternate" type="application/rss+xml" title="{{ site.name }}: {{ ed.nome }}" href="/{{ ed_slug }}/feed.xml">{% endif %}{% endblock %}
 {% block main %}
 <div class="news-layout">
   <section>

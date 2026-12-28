@@ -6,6 +6,15 @@
   <p>Saber que uma empresa captou milhões não muda nada na sua vida. Entender por que ela captou, o que isso diz sobre o mercado e o que você deveria fazer diferente, muda. O {{ site.name }} existe para isso: cada notícia vem com a leitura de quem vive o mercado e com o que ela significa, na prática, para quem toca uma empresa.</p>
   <p>Todo dia escolhemos, entre dezenas de veículos e publicações do Brasil e do mundo, o que muda alguma decisão de quem toca uma empresa, e escrevemos do nosso jeito, sempre com crédito e link para quem apurou.</p>
   <ul>{% for k, ed in editorias.items() %}<li><strong>{{ ed.nome }}:</strong> {{ ed.descricao }}</li>{% endfor %}</ul>
+  <h2>Como fazemos</h2>
+  <ul>
+   <li><strong>Fontes e crédito.</strong> Toda matéria baseada no trabalho de outro veículo traz crédito e link para a fonte original.</li>
+   <li><strong>Análise identificada.</strong> A nossa leitura sobre o que a notícia significa para quem toca uma empresa é opinião editorial e vem separada dos fatos.</li>
+   <li><strong>Correções.</strong> Erros são corrigidos o quanto antes. Quando a correção muda o sentido da notícia, ela é informada no próprio texto.</li>
+   <li><strong>Inteligência artificial.</strong> A redação usa ferramentas de IA para pesquisar, organizar e redigir rascunhos. Toda matéria é revisada e aprovada pelo editor antes de ser publicada, e a IA não é fonte.</li>
+   <li><strong>Conteúdo patrocinado.</strong> É sempre identificado como tal e não interfere na escolha nem no tratamento das notícias.</li>
+  </ul>
+  <p>A versão completa está no <a href="/expediente/">Expediente</a> e na <a href="/metodologia/">Metodologia</a>.</p>
   <p>Viu algo errado ou tem uma pauta? Escreva para <a href="mailto:{{ site.redacao_email }}">{{ site.redacao_email }}</a>.</p>
   {% if site.linkedin or site.instagram %}<p>Acompanhe também no {% if site.linkedin %}<a href="{{ site.linkedin }}" target="_blank" rel="noopener me">LinkedIn</a>{% endif %}{% if site.linkedin and site.instagram %} e no {% endif %}{% if site.instagram %}<a href="{{ site.instagram }}" target="_blank" rel="noopener me">Instagram</a>{% endif %}.</p>{% endif %}
   <p>O {{ site.name }} é publicado pela {{ site.responsavel }}, CNPJ {{ site.cnpj }}.</p>

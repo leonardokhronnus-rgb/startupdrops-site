@@ -106,6 +106,18 @@ def titulo_seo(d):
     return encurta_titulo(t) if len(t) > 70 else t
 
 
+def _corta(t, limite):
+    """Título para os dados estruturados: até `limite` caracteres, cortado em palavra inteira."""
+    t = str(t).strip()
+    if len(t) <= limite:
+        return t
+    return t[:limite - 1].rsplit(" ", 1)[0].rstrip(",;:") + "…"
+
+
+# Selos editoriais (campo "selo" da matéria): só quando a matéria tem apuração ou dado próprio
+SELOS = {"exclusivo": "Exclusivo", "entrevista": "Entrevista", "analise": "Análise", "estudo": "Estudo StartupDrops Data"}
+
+
 def slugify_antigo(s, maxlen=80):
     """Formato usado até dez/2026 (cortava no meio da palavra). Mantido só para redirecionar links antigos."""
     s = unicodedata.normalize("NFKD", s).encode("ascii", "ignore").decode()
@@ -155,7 +167,7 @@ COLUNAS = json.loads(COLUNAS_ARQ.read_text(encoding="utf-8")) if COLUNAS_ARQ.exi
 
 CAMPOS = {"titulo", "titulo_seo", "linha_fina", "editoria", "formato", "data", "autor", "setor", "pais", "imagem",
           "credito_imagem", "fonte", "link_fonte", "resumo", "valor", "valuation", "deal_da_semana", "deal_atual", "leitura_valuation",
-          "empresas", "destaque", "na_pratica", "rascunho", "slug", "simbolo", "atualizado", "imagem_ia", "alt_imagem", "titulo_social", "descricao", "imagem_social", "vinculo",
+          "empresas", "destaque", "na_pratica", "rascunho", "slug", "simbolo", "atualizado", "selo", "imagem_ia", "alt_imagem", "titulo_social", "descricao", "imagem_social", "vinculo",
           "patrocinado", "patrocinador", "aviso", "link_cta", "texto_cta", "site", "logo", "posicao", "coluna", "hrefs_antigos"}
 
 
@@ -275,6 +287,9 @@ def load_drops():
         col_autor = COLUNAS["colunistas"].get(col["colunista"]) if col else None
         slug_antigo = None if meta.get("slug") else slugify_antigo(meta["titulo"])
         formato = meta.get("formato")
+        if meta.get("selo") and str(meta["selo"]).strip().lower() not in SELOS:
+            erros.append(f"{f.name}: selo '{meta['selo']}' não existe (use {list(SELOS)})")
+            continue
         d = {
             "file": f.name,
             "slug": slug,
@@ -288,6 +303,8 @@ def load_drops():
             "ed_nome": ed["nome"],
             "cor": ed["cor"],
             "formato": formato,
+            "selo": SELOS.get(str(meta.get("selo") or "").strip().lower(), ""),
+            "titulo_ld": _corta(meta["titulo"], 110),
             "kicker": ("Coluna · " + col["nome"]) if col else (config.FORMATOS.get(formato, ed["nome"]) if meta["editoria"] == "artigos" else ed["nome"]),
             "dt": dt,
             "data_curta": f"{dt.day} {MESES[dt.month - 1]} {dt.year}",
@@ -411,6 +428,7 @@ def ld_auto(path, url, html):
     return '<script type="application/ld+json">' + json.dumps({"@context": "https://schema.org", "@graph": grafo}, ensure_ascii=False) + "</script>"
 
 
+AVISOS_IMG = []  # matérias recentes com foto pequena (a auditoria mostra como informação)
 DADOS_ATE_ISO = ""  # data da operação mais recente da base (dateModified das páginas de dados)
 BASE_DEALS_PERIODO = ""  # período coberto pela Base de Deals, para o Dataset (preenchido no build)
 
@@ -503,12 +521,23 @@ def main():
                     im = im.resize((largura, round(im.height * largura / im.width)), _Img.LANCZOS)
                 im.save(alvo, "WEBP", quality=qualidade, method=6)
                 d[campo] = f"/static/img/web/{alvo.name}"
-            # Google Discover pede imagem com pelo menos 1200 px de largura: as menores ganham uma versão ampliada
+            # Prévia (Discover, redes): 1200x675 (16:9), recorte central, quando a proporção da foto permite sem perder muito
             im = _Img.open(src)
-            if im.width < 1200:
+            _r = im.width / im.height
+            if 1.3 <= _r <= 2.05 and abs(_r - 16 / 9) > 0.02:
+                alvo = webdir / f"{stem}-og.jpg"
+                _e = max(1200 / im.width, 675 / im.height)
+                _g = im.convert("RGB").resize((max(1200, round(im.width * _e)), max(675, round(im.height * _e))), _Img.LANCZOS)
+                _x, _y = (_g.width - 1200) // 2, (_g.height - 675) // 2
+                _g.crop((_x, _y, _x + 1200, _y + 675)).save(alvo, "JPEG", quality=88)
+                d["img_1200"] = f"/static/img/web/{alvo.name}"
+            elif im.width < 1200:
                 alvo = webdir / f"{stem}-1200.jpg"
                 im.convert("RGB").resize((1200, round(im.height * 1200 / im.width)), _Img.LANCZOS).save(alvo, "JPEG", quality=88)
                 d["img_1200"] = f"/static/img/web/{alvo.name}"
+            if im.width < 1200 and (datetime.now(d["dt"].tzinfo) - d["dt"]).days <= 3:
+                AVISOS_IMG.append(f"{d['titulo'][:70]}: foto com {im.width} px de largura (o ideal é 1.200 ou mais)")
+    (ROOT / "_avisos_imagem.json").write_text(json.dumps(AVISOS_IMG, ensure_ascii=False), encoding="utf-8")
     for d in todos:
         d["og"] = d.get("imagem_social") or d.get("img_1200") or d["imagem"] or f"/static/og/{d['slug']}.png"
         if not d["imagem"]:
@@ -886,6 +915,14 @@ def main():
         f"<item><title>{escape(d['titulo'])}</title><link>{base}{d['href']}</link><guid>{base}{d['href']}</guid>"
         f"<category>{escape(d['ed_nome'])}</category><pubDate>{d['dt'].strftime('%a, %d %b %Y %H:%M:%S %z')}</pubDate>"
         f"<description>{escape(d['linha_fina'])}</description></item>" for d in drops[:40])
+    for _k, _ed in config.EDITORIAS.items():
+        _its = "".join(
+            f"<item><title>{escape(d['titulo'])}</title><link>{base}{d['href']}</link><guid>{base}{d['href']}</guid>"
+            f"<category>{escape(d['ed_nome'])}</category><pubDate>{d['dt'].strftime('%a, %d %b %Y %H:%M:%S %z')}</pubDate>"
+            f"<description>{escape(d['linha_fina'])}</description></item>" for d in [x for x in drops if x["editoria"] == _k][:40])
+        if _its:
+            write(f"/{_k}/feed.xml", f'<?xml version="1.0" encoding="UTF-8"?><rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel><title>{config.SITE["name"]}: {escape(_ed["nome"])}</title>'
+                  f'<link>{base}/{_k}/</link><atom:link href="{base}/{_k}/feed.xml" rel="self" type="application/rss+xml"/><description>{escape(_ed.get("descricao") or "")}</description><language>pt-br</language>{_its}</channel></rss>')
     write("/feed.xml", f'<?xml version="1.0" encoding="UTF-8"?><rss version="2.0"><channel><title>{config.SITE["name"]}</title>'
           f"<link>{base}/</link><description>{escape(config.SITE['tagline'])}</description><language>pt-br</language>{items}</channel></rss>")
     _extras = {}

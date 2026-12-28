@@ -395,6 +395,11 @@ if __name__ == "__main__":
     print("sem_json_ld_por_tipo:", dict(r["sem_json_ld_por_tipo"]))
     if "--checar" in args:
         crit, alert, info = checar(paginas, sm, r)
+        try:
+            for _av in json.loads((SITE.parent / "_avisos_imagem.json").read_text(encoding="utf-8")):
+                info.append("imagem pequena em matéria recente: " + _av)
+        except Exception:
+            pass
         for nivel, itens in (("ERRO CRÍTICO", crit), ("ALERTA", alert), ("INFORMAÇÃO", info)):
             for x in itens:
                 print(f"{nivel}: {x}")

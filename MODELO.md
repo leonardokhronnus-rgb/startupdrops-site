@@ -102,3 +102,7 @@ A auditoria confere estado válido, cidade com estado, formato do valuation e su
 
 - `vinculo: StartupHero` (ou `Elevu`): obrigatório quando a empresa principal da matéria é cliente da StartupHero ou da Elevu. Mostra o aviso de transparência no fim do texto.
 - Imagens com crédito "Ilustração StartupDrops", "Imagem: StartupDrops" ou "gerada por IA" mostram automaticamente "Imagem ilustrativa gerada por inteligência artificial."
+
+## Selos editoriais
+
+Campo opcional `selo` no cabeçalho da matéria: `exclusivo`, `entrevista`, `analise` ou `estudo` (Estudo StartupDrops Data). Use só quando a matéria tiver apuração, entrevista, análise ou dado próprio. O selo aparece na matéria e nas listas.
