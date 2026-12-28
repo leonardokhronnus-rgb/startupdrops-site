@@ -1,28 +1,69 @@
 {% extends "base.html" %}
-{% block desc %}Startups e empresas com rodadas na base do StartupDrops: quanto cada uma captou, com quais investidores e as notícias sobre ela.{% endblock %}
-{% block og %}<link rel="stylesheet" href="/static/perfis.css?v={{ pf_css_v }}"><link rel="stylesheet" href="/static/relatorios.css">{% endblock %}
+{% import "_mp_css.html" as mp %}
+{% block desc %}As startups e empresas da base do StartupDrops: o mapa das brasileiras por setor e segmento e a tabela com quanto cada uma captou, com quais investidores e a última operação.{% endblock %}
+{% block og %}<link rel="stylesheet" href="/static/perfis.css?v={{ pf_css_v }}"><link rel="stylesheet" href="/static/relatorios.css?v={{ rl_css_v }}">{% include "_mp_css.html" %}
+<style>
+.eb{padding:24px 0 10px;border-top:1px solid #e9ecf3}.eb:first-child{border-top:0;padding-top:8px}
+.eb-h{display:flex;align-items:baseline;justify-content:space-between;gap:10px 18px;flex-wrap:wrap;margin:0 0 12px}
+.eb-h h2{font:800 21px/1.2 var(--display);letter-spacing:-.01em;margin:0;color:var(--navy)}.eb-h h2 a{color:inherit;text-decoration:none}.eb-h h2 a:hover{color:var(--blue)}
+.eb-h .mp-sm{margin:2px 0 0}.eb-ac{display:flex;gap:16px;align-items:center;flex-wrap:wrap;font-size:13.5px}
+.eb-ac a,.eb-ac button{color:var(--blue);font:600 13.5px var(--font);text-decoration:none;background:none;border:0;padding:0;cursor:pointer}.eb-ac a:hover,.eb-ac button:hover{text-decoration:underline}
+.eb-seg{font:700 15px/1.3 var(--font);color:#3d4963;margin:14px 0 4px}.eb-seg small{font-weight:500;color:#8a94ab;margin-left:6px}
+#eOrig[hidden],.eb[hidden],.eb-r[hidden],.eb-f[hidden],.eb-sg[hidden],#eTab tr[hidden]{display:none!important}
+.eb-nota{font-size:13px;color:#6b7691;margin:0 0 6px;line-height:1.55}.eb-nota a{color:inherit}
+#eTab td.st{color:#3d4963;white-space:nowrap}
+.em-cta{display:flex;justify-content:space-between;align-items:center;gap:16px;flex-wrap:wrap;border-top:1px solid var(--border);margin:26px 0 34px;padding-top:18px;font-size:14px;color:#5a6785}.em-cta b{color:var(--navy)}.em-cta a{color:var(--blue);font-weight:700;text-decoration:none}
+@media(max-width:640px){.eb-h h2{font-size:19px}.eb-ac{width:100%}#eTab table{min-width:0;table-layout:fixed;width:100%}#eTab th:nth-child(2){width:31%}#eTab th:nth-child(3){width:96px}#eTab td.e a{overflow-wrap:anywhere;font-size:14px}#eTab .n{white-space:nowrap}#eTab th:nth-child(n+4),#eTab td:nth-child(n+4){display:none}#eTab td,#eTab th{padding-left:10px;padding-right:10px}#eTab td.st{white-space:normal;font-size:12.5px}#eTab td.e a{gap:9px}}
+</style>{% endblock %}
 {% block intro %}
-<section class="intro compact"><div class="wrap"><div><div class="eyebrow">RELATÓRIOS</div><h1>Empresas<em>.</em></h1></div><p class="intro-desc">{{ empresas | length }} empresas com rodada, dívida ou aquisição registrada na base desde 2025.</p></div></section>
+<section class="intro compact"><div class="wrap"><div><div class="eyebrow"><a href="/data/" style="color:inherit;text-decoration:none">STARTUPDROPS DATA</a></div><h1>Empresas<em>.</em></h1></div><p class="intro-desc">{{ n_br }} empresas brasileiras e {{ n_ext }} de fora com rodada, dívida ou aquisição registrada na base desde 2025.</p></div></section>
 {% endblock %}
 {% block main %}
-<div class="rl-filters rk-filters">
-  <input id="eBusca" type="search" placeholder="Buscar empresa" aria-label="Buscar empresa" class="em-busca">
-  <select id="eSet" aria-label="Setor"><option value="">Todos os setores</option>{% for st, g in empresas | groupby("setor_filtro") %}{% if st %}<option value="{{ st }}">{{ st }} ({{ g | length }})</option>{% endif %}{% endfor %}</select>
-  <div class="rk-orig seg"><button type="button" data-o="" class="on">Todas</button><button type="button" data-o="br">Só brasileiras</button></div>
-  <span class="count" id="eCount">{{ empresas | length }} empresas</span>
+<div class="mp-bar">
+  <div class="mp-tog" role="group" aria-label="Visualização"><button type="button" id="eVm" aria-pressed="true">Mapa</button><button type="button" id="eVt" aria-pressed="false">Tabela</button></div>
+  <select id="eSet" class="dx-sel" aria-label="Setor"><option value="">Todos os setores</option>{% for x in setores_f %}<option value="{{ x }}">{{ x }}</option>{% endfor %}</select>
+  <input class="mp-bus" id="eBusca" type="search" placeholder="Buscar empresa" aria-label="Buscar empresa">
+  <div class="rk-orig seg" id="eOrig" hidden><button type="button" data-o="" class="on">Brasileiras</button><button type="button" data-o="todas">Todas</button></div>
+  <span class="mp-cnt" id="eCount" aria-live="polite"></span>
 </div>
-<p class="pf-note" style="margin:0 0 18px">O diretório lista todas as empresas da base, no mesmo critério dos <a href="/data/mapas/">mapas de mercado</a> e das páginas de <a href="/setores/">setor</a>. Não é a lista de todas as empresas do mercado.</p>
-<p class="pf-p" id="eVazio" hidden>Nenhuma empresa com esses filtros.</p>
-{% for letra, grupo in empresas | groupby("inicial") %}<section class="pf-sec"><h2>{{ letra }}</h2><div class="em-grid">{% for e in grupo %}<a class="em-card" href="{{ e.href }}" data-s="{{ e.setor_filtro }}" data-br="{{ 1 if e.pais == 'Brasil' else 0 }}"><span class="av lg"><i>{{ e.ini }}</i>{% if e.logo %}<img src="{{ e.logo }}" alt="Logo {{ e.nome }}" width="128" height="128" loading="lazy" onerror="this.remove()">{% endif %}</span><div><b>{{ e.nome }}</b><small>{{ e.setor_pag.nome if e.setor_pag else e.setor }}{% if e.total != "—" %} · {{ e.total }}{% endif %}</small></div></a>{% endfor %}</div></section>{% endfor %}
-<div class="pf-cta"><div><b>Prefere ver por mercado?</b><p>Volume, mediana e investidores mais ativos de cada setor.</p></div><a href="/setores/">VER SETORES</a></div>
+<p class="eb-nota" id="eNotaM">As {{ n_br }} empresas brasileiras da base, por setor e, onde já há classificação, por segmento. As {{ n_ext }} de fora aparecem na Tabela. Não é a lista completa do mercado.</p>
+<p class="eb-nota" id="eNotaT" hidden>Todas as empresas da base com rodada, dívida ou aquisição registrada desde 2025, ordenadas pelo valor captado. Clique no título de uma coluna para ordenar.</p>
+
+<div id="eMap">
+{% for b in blocos %}<section class="eb" data-g="{{ b.nome }}">
+ <div class="eb-h"><div><h2>{% if b.href %}<a href="{{ b.href }}">{{ b.nome }}</a>{% else %}{{ b.nome }}{% endif %}</h2><p class="mp-sm">{{ b.itens | length }} {{ "empresa" if b.itens | length == 1 else "empresas" }}{% if b.cap_fmt %} · {{ b.cap_fmt }} captados{% endif %}</p></div>
+  <div class="eb-ac">{% if b.itens | length > 12 %}<button type="button" class="eb-todas" data-g="{{ b.nome }}">Ver todas as {{ b.itens | length }}{% if b.segs | length > 1 %}, por segmento{% endif %}</button>{% endif %}{% if mapa_de.get(b.nome) %}<a href="{{ mapa_de.get(b.nome) }}">Mapa completo, análise e downloads →</a>{% elif b.href %}<a href="{{ b.href }}">Números do setor →</a>{% endif %}</div></div>
+ <div class="eb-r"><div class="mp-cos">{% for i in b.itens[:12] %}<a class="mp-co" href="{{ i.href }}">{{ mp.av(i) }}<span class="nm">{{ i.nome }}</span></a>{% endfor %}</div></div>
+ <div class="eb-f" hidden>{% for nome, its in b.segs %}<div class="eb-sg">{% if nome %}<h3 class="eb-seg">{{ nome }}<small>{{ its | length }}</small></h3>{% endif %}<div class="mp-cos">{% for i in its %}<a class="mp-co" href="{{ i.href }}" data-n="{{ i.nome | lower }}">{{ mp.av(i) }}<span class="nm">{{ i.nome }}</span></a>{% endfor %}</div></div>{% endfor %}</div>
+</section>
+{% endfor %}</div>
+<div class="mp-tab" id="eTab" hidden><table><thead><tr><th aria-sort="none"><button type="button" data-k="0">Empresa</button></th><th aria-sort="none"><button type="button" data-k="1">Setor</button></th><th class="n" aria-sort="descending"><button type="button" data-k="2" data-num>Captado</button></th><th class="n" aria-sort="none"><button type="button" data-k="3" data-num>Operações</button></th><th class="pl">Investidores</th><th aria-sort="none"><button type="button" data-k="5" data-num>Última operação</button></th></tr></thead>
+<tbody>{% for i in tabela %}<tr data-n="{{ i.nome | lower }}" data-s="{{ i.setor }}" data-br="{{ 1 if i.br else 0 }}"><td class="e" data-v="{{ i.nome | lower }}"><a href="{{ i.href }}">{{ mp.av(i) }}{{ i.nome }}</a></td><td class="st" data-v="{{ i.setor | lower }}">{{ i.setor }}</td><td class="n" data-v="{{ i.cap }}">{{ i.cap_fmt or "—" }}</td><td class="n" data-v="{{ i.n }}">{{ i.n }}</td><td class="iv">{{ i.inv_fmt or "—" }}</td><td data-v="{{ i.ult_data | replace('-', '') }}">{{ i.ult }}</td></tr>
+{% endfor %}</tbody></table></div>
+<p class="mp-vazio" id="eVazio" hidden>Nenhuma empresa com esses filtros.</p>
+<div class="em-cta"><span><b>Quer os números de cada mercado?</b> Capital captado, rodadas e investidores por setor.</span><a href="/setores/">Ver setores →</a></div>
 {% endblock %}
-{% block scripts %}<style>.em-card[hidden],.pf-sec[hidden]{display:none}.em-busca{border:1px solid var(--border);background:#fff;border-radius:8px;padding:9px 12px;font:inherit;font-size:14px;color:var(--navy);min-width:220px}</style>
-<script>(function(){var $=function(i){return document.getElementById(i)},o='',cards=[].slice.call(document.querySelectorAll('.em-card')),secs=[].slice.call(document.querySelectorAll('.pf-sec'));
-function norm(t){return t.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,'')}
-cards.forEach(function(c){c._n=norm(c.querySelector('b').textContent)});
-function f(){var s=$('eSet').value,q=norm($('eBusca').value.trim()),n=0;
-cards.forEach(function(c){var ok=(!s||c.getAttribute('data-s')===s)&&(!o||c.getAttribute('data-br')==='1')&&(!q||c._n.indexOf(q)>-1);c.hidden=!ok;if(ok)n++});
-secs.forEach(function(x){if(x.querySelector('.em-card'))x.hidden=!x.querySelector('.em-card:not([hidden])')});
-$('eCount').textContent=n+(n===1?' empresa':' empresas');$('eVazio').hidden=n>0}
-try{var ps=new URLSearchParams(location.search).get('setor');if(ps&&[].some.call($('eSet').options,function(o){return o.value===ps})){$('eSet').value=ps;f()}}catch(e){}$('eSet').addEventListener('change',f);$('eBusca').addEventListener('input',f);
-[].forEach.call(document.querySelectorAll('.rk-orig button'),function(b){b.addEventListener('click',function(){o=this.getAttribute('data-o');[].forEach.call(document.querySelectorAll('.rk-orig button'),function(x){x.classList.toggle('on',x===b)});f()})})})();</script>{% endblock %}
+{% block scripts %}<style>.dx-sel{border:1px solid #d7dce8;border-radius:10px;padding:9px 12px;font:600 14px var(--font);background:#fff;color:var(--navy)}</style>
+<script>(function(){var $=function(i){return document.getElementById(i)},v='mapa',o='',map=$('eMap'),tab=$('eTab'),tb=tab.querySelector('tbody'),rows=[].slice.call(tb.rows),blocos=[].slice.call(map.querySelectorAll('.eb'));
+function nrm(t){return t.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,'')}
+rows.forEach(function(r){r._n=nrm(r.dataset.n)});
+function url(){try{var p=new URLSearchParams();if(v==='tabela')p.set('ver','tabela');if($('eSet').value)p.set('setor',$('eSet').value);if(v==='tabela'&&o)p.set('origem','todas');var q=p.toString();history.replaceState(null,'',location.pathname+(q?'?'+q:''))}catch(e){}}
+function f(){var s=$('eSet').value,q=nrm($('eBusca').value.trim()),n=0;
+ $('eVm').setAttribute('aria-pressed',v==='mapa');$('eVt').setAttribute('aria-pressed',v==='tabela');map.hidden=v!=='mapa';tab.hidden=v!=='tabela';$('eOrig').hidden=v!=='tabela';$('eNotaM').hidden=v!=='mapa';$('eNotaT').hidden=v!=='tabela';
+ if(v==='mapa'){blocos.forEach(function(b){var ok=!s||b.dataset.g===s,full=!!s||!!q,r=b.querySelector('.eb-r'),fl=b.querySelector('.eb-f'),k=0;
+   r.hidden=full;fl.hidden=!full;var bt=b.querySelector('.eb-todas');if(bt)bt.hidden=full;
+   [].forEach.call(fl.querySelectorAll('.mp-co'),function(a){var m=!q||nrm(a.dataset.n).indexOf(q)>-1;a.hidden=!m;if(m)k++});
+   [].forEach.call(fl.querySelectorAll('.eb-sg'),function(g){g.hidden=!g.querySelector('.mp-co:not([hidden])')});
+   b.hidden=!ok||(q&&!k);if(!b.hidden)n+=q?k:b.querySelectorAll('.eb-f .mp-co').length})}
+ else{rows.forEach(function(r){var ok=(!s||r.dataset.s===s)&&(o||r.dataset.br==='1')&&(!q||r._n.indexOf(q)>-1);r.hidden=!ok;if(ok)n++})}
+ $('eCount').textContent=n+(n===1?' empresa':' empresas');$('eVazio').hidden=n>0;url()}
+$('eVm').onclick=function(){v='mapa';f()};$('eVt').onclick=function(){v='tabela';f()};
+$('eSet').addEventListener('change',f);$('eBusca').addEventListener('input',f);
+[].forEach.call($('eOrig').querySelectorAll('button'),function(b){b.onclick=function(){o=b.dataset.o;[].forEach.call($('eOrig').querySelectorAll('button'),function(x){x.classList.toggle('on',x===b)});f()}});
+[].forEach.call(map.querySelectorAll('.eb-todas'),function(b){b.onclick=function(){$('eSet').value=b.dataset.g;f();window.scrollTo({top:map.getBoundingClientRect().top+scrollY-120,behavior:'smooth'})}});
+[].forEach.call(tab.querySelectorAll('th button'),function(b){b.onclick=function(){var th=b.parentNode,k=+b.dataset.k,num=b.hasAttribute('data-num'),d=th.getAttribute('aria-sort')==='descending'?1:-1;if(th.getAttribute('aria-sort')==='none')d=num?-1:1;
+ [].forEach.call(tab.querySelectorAll('th[aria-sort]'),function(x){x.setAttribute('aria-sort','none')});th.setAttribute('aria-sort',d>0?'ascending':'descending');
+ rows.sort(function(a,c){var x=a.children[k].dataset.v,y=c.children[k].dataset.v;if(num){x=parseFloat(x)||0;y=parseFloat(y)||0;return (x-y)*d}return x<y?-d:x>y?d:0});rows.forEach(function(r){tb.appendChild(r)})}});
+try{var p=new URLSearchParams(location.search),ps=p.get('setor');if(p.get('ver')==='tabela')v='tabela';if(p.get('origem')==='todas'){o='todas';[].forEach.call($('eOrig').querySelectorAll('button'),function(x){x.classList.toggle('on',x.dataset.o==='todas')})}
+ if(ps&&[].some.call($('eSet').options,function(x){return x.value===ps}))$('eSet').value=ps}catch(e){}
+f()})();</script>{% endblock %}

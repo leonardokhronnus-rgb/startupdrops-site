@@ -70,6 +70,9 @@ SUB_SAUDE = ["Planos e benefícios de saúde", "Software e IA para médicos e cl
              "Clínicas e cuidado ao paciente", "Dispositivos e biotecnologia", "Farmácias", "Consumo e bem-estar"]
 
 
+# Setores com segmentos definidos (os que têm mapa por segmento)
+SUBS_DE = {"Fintech": SUB_FINTECH, "Inteligência artificial": SUB_IA, "Software B2B": SUB_SOFT, "Saúde": SUB_SAUDE}
+
 def _local(rs):
     """Sede da empresa como a matéria informou: "Cidade, UF", ou só o estado quando a cidade não foi dita."""
     r = next((x for x in rs if x.get("uf")), None)
@@ -145,6 +148,19 @@ def indice(rodadas, slugify):
     return emp, setores, emp_href, setor_href
 
 
+def linha_empresa(e, rs):
+    """Uma empresa como linha de mapa ou de tabela, calculada só com as operações passadas (mesma conta em todas as páginas)."""
+    rs = sorted(rs, key=lambda r: r["data"], reverse=True)
+    cap = sum(r["cap"] or 0 for r in rs if r["nat"] in metodologia.CAPTACAO)
+    inv = list(dict.fromkeys(n for r in rs if r["nat"] in metodologia.CAPTACAO for n in r["inv"]))
+    u = rs[0]
+    tipo = u.get("estagio") or u["tipo"]
+    return dict(nome=e["nome"].split(" (")[0], href=e["href"], logo=e.get("logo", ""), ini=e.get("ini", ""), cap=cap, cap_fmt=_fmt_usd(cap) if cap else "",
+                sub=next((r["subsetor"] for r in rs if r.get("subsetor")), ""), local=e.get("local", ""), n=len(rs),
+                inv=inv, inv_fmt=", ".join(inv[:3]) + (f" +{len(inv) - 3}" if len(inv) > 3 else ""),
+                ult=f"{tipo} · {u['data'][8:10]}/{u['data'][5:7]}/{u['data'][:4]}", ult_data=u["data"])
+
+
 def empresas_br(rodadas, emp, g):
     """Empresas brasileiras de um setor com rodada, dívida ou aquisição na base. É o critério único do mapa,
     da tabela do setor e das contagens das abas: quem muda aqui muda em todos."""
@@ -156,17 +172,8 @@ def empresas_br(rodadas, emp, g):
     itens = []
     for nome, rs in por.items():
         e = emp.get(nome)
-        if not e:
-            continue
-        rs = sorted(rs, key=lambda r: r["data"], reverse=True)
-        cap = sum(r["cap"] or 0 for r in rs if r["nat"] in metodologia.CAPTACAO)
-        inv = list(dict.fromkeys(n for r in rs if r["nat"] in metodologia.CAPTACAO for n in r["inv"]))
-        u = rs[0]
-        tipo = u.get("estagio") or u["tipo"]
-        itens.append(dict(nome=nome.split(" (")[0], href=e["href"], logo=e.get("logo", ""), ini=e.get("ini", ""), cap=cap, cap_fmt=_fmt_usd(cap) if cap else "",
-                          sub=next((r["subsetor"] for r in rs if r.get("subsetor")), ""), local=e.get("local", ""), n=len(rs),
-                          inv=inv, inv_fmt=", ".join(inv[:3]) + (f" +{len(inv) - 3}" if len(inv) > 3 else ""),
-                          ult=f"{tipo} · {u['data'][8:10]}/{u['data'][5:7]}/{u['data'][:4]}", ult_data=u["data"]))
+        if e:
+            itens.append(linha_empresa(e, rs))
     return itens
 
 
@@ -264,9 +271,44 @@ def gerar(emp, setores, perfis, drops, render, write):
 
     lista_set = sorted(setores.values(), key=lambda s: -s["n"])
     write("/setores/", render("setores.html", active="relatorios", title="Setores: rodadas e investidores por mercado", setores=lista_set))
-    lista_emp = sorted(emp.values(), key=lambda e: e["nome"].lower())  # todas as empresas da base, no mesmo critério dos mapas
-    for x in lista_emp:
-        x["inicial"] = x["nome"][0].upper() if x["nome"][0].isalpha() else "0-9"
-        x["setor_filtro"] = grupo(x.get("setor") or "") or x.get("setor") or ""
-    write("/empresas/", render("empresas.html", active="relatorios", title="Empresas: rodadas e investidores de cada startup", empresas=lista_emp))
+    # /empresas/: mapa (empresas brasileiras por setor e segmento) e tabela (todas). Mesmo critério das páginas de setor e dos mapas:
+    # empresa com rodada, dívida ou aquisição na base; quem só aparece como fundo de investimento fica de fora da lista.
+    tabela = []
+    for e in emp.values():
+        rs = [r for r in e["rodadas"] if r["nat"] != "fundo"]
+        if not rs:
+            continue
+        it = linha_empresa(e, rs)
+        g = grupo(e.get("setor") or "")
+        it.update(setor=g or "Outros setores", br=(e.get("pais") or "") == "Brasil")
+        tabela.append(it)
+    tabela.sort(key=lambda i: (-i["cap"], i["nome"].lower()))
+    blocos = []
+    for g, s in setores.items():
+        its = s.get("emp_br") or []
+        if its:
+            blocos.append(dict(nome=g, href=s["href"], itens=its))
+    outros = [i for i in tabela if i["br"] and i["setor"] == "Outros setores"]
+    if outros:
+        blocos.append(dict(nome="Outros setores", href="", itens=outros))
+    for b in blocos:
+        b["cap"] = sum(i["cap"] for i in b["itens"])
+        b["cap_fmt"] = _fmt_usd(b["cap"]) if b["cap"] else ""
+        subs = SUBS_DE.get(b["nome"])
+        if subs:
+            segs = [(x, [i for i in b["itens"] if i["sub"] == x]) for x in subs]
+            segs = sorted([x for x in segs if x[1]], key=lambda x: -len(x[1]))
+            resto = [i for i in b["itens"] if i["sub"] not in subs]
+            b["segs"] = segs + ([("Sem segmento definido", resto)] if resto else [])
+        else:
+            b["segs"] = [("", b["itens"])]
+    blocos.sort(key=lambda b: (b["nome"] == "Outros setores", -b["cap"]))
+    n_br = sum(len(b["itens"]) for b in blocos)
+    if n_br != sum(1 for i in tabela if i["br"]):
+        _m = {i["href"] for b in blocos for i in b["itens"]}
+        _t = {i["href"] for i in tabela if i["br"]}
+        raise AssertionError(f"mapa e tabela de empresas com contagens diferentes: só no mapa {sorted(_m - _t)}, só na tabela {sorted(_t - _m)}")
+    write("/empresas/", render("empresas.html", active="relatorios", title="Empresas: rodadas e investidores de cada startup",
+                               tabela=tabela, blocos=blocos, n_br=n_br, n_ext=len(tabela) - n_br,
+                               setores_f=[b["nome"] for b in blocos] + sorted({i["setor"] for i in tabela} - {b["nome"] for b in blocos})))
     return ["/setores/", "/empresas/"] + urls
