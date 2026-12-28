@@ -4,7 +4,15 @@
  "paginas": [
   {
    "path": "/rodadas/fabrica-diadema-e-vendida-4-vezes-o-ebitda/",
-   "views": 18
+   "views": 19
+  },
+  {
+   "path": "/rodadas/dona-ticket-pede-cade-barre-a-compra-caju-ifood/",
+   "views": 3
+  },
+  {
+   "path": "/modelos/ifood-pago-triplica-credito-a-restaurantes-e-chega-a-225-mi/",
+   "views": 2
   },
   {
    "path": "/rodadas/tres-startups-brasileiras-recebem-250-mil-cada-aceleradora/",
@@ -15,11 +23,19 @@
    "views": 2
   },
   {
-   "path": "/rodadas/dona-ticket-pede-cade-barre-a-compra-caju-ifood/",
+   "path": "/artigos/checklist-fim-de-ano-empresas/",
+   "views": 1
+  },
+  {
+   "path": "/rodadas/for-people-une-a-ortep/",
    "views": 1
   },
   {
    "path": "/rodadas/limber-compra-a-cybersul/",
+   "views": 1
+  },
+  {
+   "path": "/modelos/m-a-cai-30-e-concentra-megadeals/",
    "views": 1
   }
  ]
