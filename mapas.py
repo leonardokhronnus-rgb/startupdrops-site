@@ -12,6 +12,9 @@ MAPAS = [
     dict(slug="ia-brasileira", grupo="Inteligência artificial", subs=lambda: entidades.SUB_IA, nome="startups brasileiras de IA", rotulo="Inteligência artificial", h1="Startups brasileiras de IA",
          title="Mapa das startups brasileiras de inteligência artificial",
          desc="Mapa das startups brasileiras de inteligência artificial que captaram ou foram negociadas, por segmento: agentes, IA para empresas, dados, marketing e mais."),
+    dict(slug="software-b2b-brasil", grupo="Software B2B", subs=lambda: entidades.SUB_SOFT, nome="empresas brasileiras de software B2B", rotulo="Software B2B", h1="Software B2B no Brasil",
+         title="Mapa das empresas brasileiras de software B2B por segmento",
+         desc="Mapa das empresas brasileiras de software B2B que captaram ou foram negociadas, por segmento: gestão e ERP, vendas e CRM, risco e compliance, software vertical e mais."),
 ]
 HREF = {m["grupo"]: f"/data/mapas/{m['slug']}/" for m in MAPAS}  # setor -> mapa (as páginas de setor usam para a aba)
 
@@ -98,5 +101,5 @@ def gerar(rodadas, emp, setores, render, write):
         write(m2["href"] + "arte/", render("mapa_arte.html", m=m2, grupos=grupos, outras=outras, atualizado=atualizado))
         write(m2["href"] + "arte/redes/", render("mapa_arte_redes.html", m=m2, grupos=grupos, atualizado=atualizado))
         feitos.append(m2)
-    write("/data/mapas/", render("mapas.html", active="relatorios", title="Mapas de mercado: fintechs e startups de IA do Brasil", mapas=feitos, atualizado=atualizado))
+    write("/data/mapas/", render("mapas.html", active="relatorios", title="Mapas de mercado: fintechs, IA e software B2B no Brasil", mapas=feitos, atualizado=atualizado))
     return ["/data/mapas/"] + [m["href"] for m in feitos], feitos

@@ -62,6 +62,9 @@ SUB_FINTECH = ["Pagamentos", "Crédito", "Bancos digitais", "Infraestrutura fina
 # Subsetores de inteligência artificial (lista fechada)
 SUB_IA = ["Agentes de atendimento e vendas", "IA para empresas", "Dados e modelos", "Marketing e pesquisa",
           "Jurídico e tributário", "Indústria e operações", "Segurança", "Assistentes pessoais"]
+# Subsetores de software B2B (lista fechada)
+SUB_SOFT = ["Gestão e ERP", "Vendas e CRM", "Risco, compliance e identidade", "Software para setores específicos",
+            "Atendimento ao cliente", "Dados, automação e TI", "Jurídico", "Viagens corporativas"]
 
 
 def _local(rs):

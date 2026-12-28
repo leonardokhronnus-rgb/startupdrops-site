@@ -252,7 +252,8 @@
   "ext": false,
   "fonte": "",
   "uf": "RS",
-  "cidade": "Porto Alegre"
+  "cidade": "Porto Alegre",
+  "subsetor": "Gestão e ERP"
  },
  {
   "data": "2026-12-22",
@@ -718,14 +719,15 @@
   "ext": false,
   "fonte": "",
   "uf": "MG",
-  "cidade": "Uberlândia"
+  "cidade": "Uberlândia",
+  "subsetor": "Gestão e ERP"
  },
  {
   "data": "2026-12-16",
   "empresa": "WTI Software",
   "tipo": "M&A",
   "estagio": "",
-  "setor": "Software",
+  "setor": "Software B2B",
   "pais": "Brasil",
   "valor": "Não divulgado",
   "usd": null,
@@ -734,7 +736,8 @@
   "ext": false,
   "fonte": "",
   "uf": "CE",
-  "cidade": "Fortaleza"
+  "cidade": "Fortaleza",
+  "subsetor": "Gestão e ERP"
  },
  {
   "data": "2026-12-16",
@@ -1291,7 +1294,7 @@
   "empresa": "Qive",
   "tipo": "M&A",
   "estagio": "",
-  "setor": "Software fiscal",
+  "setor": "Software B2B",
   "pais": "Brasil",
   "valor": "Não divulgado",
   "usd": null,
@@ -1300,7 +1303,8 @@
   "ext": false,
   "fonte": "",
   "uf": "SP",
-  "cidade": "São Carlos"
+  "cidade": "São Carlos",
+  "subsetor": "Gestão e ERP"
  },
  {
   "data": "2026-12-07",
@@ -1474,7 +1478,8 @@
   "ext": false,
   "fonte": "",
   "uf": "SC",
-  "cidade": "Criciúma"
+  "cidade": "Criciúma",
+  "subsetor": "Software para setores específicos"
  },
  {
   "data": "2026-12-04",
@@ -2272,7 +2277,8 @@
   "investidores": "Grupo Limber",
   "link": "/rodadas/limber-e-pwi-unem-e-criam-a-maior-empresa-software-parques/",
   "ext": false,
-  "fonte": ""
+  "fonte": "",
+  "subsetor": "Software para setores específicos"
  },
  {
   "data": "2026-11-23",
@@ -2674,7 +2680,8 @@
   "investidores": "G4",
   "link": "https://startups.com.br/negocios/rodada-de-investimento/g4-lidera-seed-de-r-55m-da-gaio-de-social-selling/",
   "ext": true,
-  "fonte": "Startups.com.br"
+  "fonte": "Startups.com.br",
+  "subsetor": "Vendas e CRM"
  },
  {
   "data": "2026-10-26",
@@ -2781,7 +2788,8 @@
   "investidores": "",
   "link": "https://startups.com.br/negocios/rodada-de-investimento/imersa-capta-r-250-mil-e-busca-mais-r-500-mil-para-copiloto-de-vendas/",
   "ext": true,
-  "fonte": "Startups.com.br"
+  "fonte": "Startups.com.br",
+  "subsetor": "Vendas e CRM"
  },
  {
   "data": "2026-10-10",
@@ -2929,7 +2937,8 @@
   "investidores": "Primus Ventures",
   "link": "https://www.bloomberglinea.com.br/startups/rodadas-da-semana-cognition-capta-us-2-bilhoes-e-abre-escritorio-em-sao-paulo/",
   "ext": true,
-  "fonte": "Bloomberg Línea Brasil"
+  "fonte": "Bloomberg Línea Brasil",
+  "subsetor": "Vendas e CRM"
  },
  {
   "data": "2026-09-05",
@@ -3029,7 +3038,8 @@
   "investidores": "NXTP, OneVC, Clocktower Ventures, Maya Capital",
   "link": "https://startups.com.br/negocios/rodada-de-investimento/sharpi-capta-us-4m-para-conectar-whatsapp-a-erps/",
   "ext": true,
-  "fonte": "Startups.com.br"
+  "fonte": "Startups.com.br",
+  "subsetor": "Vendas e CRM"
  },
  {
   "data": "2026-08-19",
@@ -3050,7 +3060,7 @@
   "empresa": "Flash",
   "tipo": "Rodada",
   "estagio": "Série D",
-  "setor": "Software B2B",
+  "setor": "RH",
   "pais": "Brasil",
   "valor": "R$ 150 mi",
   "usd": 26.32,
@@ -3147,7 +3157,8 @@
   "investidores": "Insi Ventures",
   "link": "https://www.bloomberglinea.com.br/startups/rodadas-da-semana-decade-levanta-us-85-mi-na-maior-captacao-seed-da-america-latina/",
   "ext": true,
-  "fonte": "Bloomberg Línea Brasil"
+  "fonte": "Bloomberg Línea Brasil",
+  "subsetor": "Risco, compliance e identidade"
  },
  {
   "data": "2026-08-07",
@@ -3255,7 +3266,7 @@
   "empresa": "Urbis",
   "tipo": "Rodada",
   "estagio": "Pré-seed",
-  "setor": "Software B2B",
+  "setor": "Mídia e marketing",
   "pais": "Brasil",
   "valor": "R$ 2 mi",
   "usd": 0.35,
@@ -3269,14 +3280,15 @@
   "empresa": "Jusfy",
   "tipo": "Rodada",
   "estagio": "Série A",
-  "setor": "Jurídico",
+  "setor": "Software B2B",
   "pais": "Brasil",
   "valor": "US$ 15 mi",
   "usd": 15,
   "investidores": "Quona Capital, Spectra Investimentos, Thomson Reuters Ventures",
   "link": "https://startups.com.br/negocios/legaltech/jusfy-levanta-serie-a-de-us-15m-liderada-pela-quona/",
   "ext": true,
-  "fonte": "Startups.com.br"
+  "fonte": "Startups.com.br",
+  "subsetor": "Jurídico"
  },
  {
   "data": "2026-07-11",
@@ -3300,7 +3312,7 @@
   "empresa": "Bondy",
   "tipo": "Rodada",
   "estagio": "Estratégico",
-  "setor": "Software B2B",
+  "setor": "RH",
   "pais": "Brasil",
   "valor": "R$ 2,5 mi",
   "usd": 0.44,
@@ -3433,7 +3445,7 @@
   "empresa": "Uncover",
   "tipo": "Rodada",
   "estagio": "Série A",
-  "setor": "Software B2B",
+  "setor": "Mídia e marketing",
   "pais": "Brasil",
   "valor": "R$ 80 mi",
   "usd": 14.04,
@@ -3493,7 +3505,7 @@
   "empresa": "Conty",
   "tipo": "Rodada",
   "estagio": "Pré-seed",
-  "setor": "Software B2B",
+  "setor": "Mídia e marketing",
   "pais": "Brasil",
   "valor": "Não divulgado",
   "usd": null,
@@ -3514,7 +3526,8 @@
   "investidores": "Hi Ventures, Activant, Caravela, Latitud, Gilgamesh",
   "link": "https://exame.com/negocios/startup-que-usa-ia-para-reduzir-gargalos-do-e-commerce-capta-r-32-milhoes-e-mira-breakeven/",
   "ext": true,
-  "fonte": "Exame"
+  "fonte": "Exame",
+  "subsetor": "Software para setores específicos"
  },
  {
   "data": "2026-05-23",
@@ -3615,7 +3628,8 @@
   "investidores": "",
   "link": "https://startups.com.br/negocios/rodada-de-investimento/pitz-amplia-rodada-e-acelera-expansao-para-o-mercado-norte-americano/",
   "ext": true,
-  "fonte": "Startups.com.br"
+  "fonte": "Startups.com.br",
+  "subsetor": "Software para setores específicos"
  },
  {
   "data": "2026-05-16",
@@ -3651,7 +3665,7 @@
   "empresa": "Sandwiche",
   "tipo": "Rodada",
   "estagio": "Seed",
-  "setor": "Software B2B",
+  "setor": "Mídia e marketing",
   "pais": "Brasil",
   "valor": "R$ 1,5 mi",
   "usd": 0.26,
@@ -3729,7 +3743,8 @@
   "investidores": "Fiemg",
   "link": "https://startups.com.br/negocios/fiemg-anjos-anuncia-2o-investimento-na-startup-hyperus/",
   "ext": true,
-  "fonte": "Startups.com.br"
+  "fonte": "Startups.com.br",
+  "subsetor": "Software para setores específicos"
  },
  {
   "data": "2026-04-30",
@@ -3815,7 +3830,8 @@
   "investidores": "DOMO.VC",
   "link": "https://startupi.com.br/fanbase-recebe-novo-aporte/",
   "ext": true,
-  "fonte": "Startupi"
+  "fonte": "Startupi",
+  "subsetor": "Software para setores específicos"
  },
  {
   "data": "2026-04-18",
@@ -3873,7 +3889,8 @@
   "investidores": "Propel, Kiara Ventures, Norte Ventures, Hypersphere",
   "link": "https://braziljournal.com/o-nome-da-startup-e-bond-ai-bond-para-pmes",
   "ext": true,
-  "fonte": "Brazil Journal"
+  "fonte": "Brazil Journal",
+  "subsetor": "Gestão e ERP"
  },
  {
   "data": "2026-04-14",
@@ -3887,7 +3904,8 @@
   "investidores": "Investidores.vc",
   "link": "https://startups.com.br/negocios/rodada-de-investimento/falae-capta-r-15-milhao-com-investidores-vc-em-primeira-rodada/",
   "ext": true,
-  "fonte": "Startups.com.br"
+  "fonte": "Startups.com.br",
+  "subsetor": "Atendimento ao cliente"
  },
  {
   "data": "2026-04-13",
@@ -3976,7 +3994,8 @@
   "investidores": "DOMO.VC",
   "link": "https://startupi.com.br/nuvidio-capta-r-6-milhoes/",
   "ext": true,
-  "fonte": "Startupi"
+  "fonte": "Startupi",
+  "subsetor": "Atendimento ao cliente"
  },
  {
   "data": "2026-03-28",
@@ -4137,7 +4156,8 @@
   "investidores": "Triaxis, Crescera Capital",
   "link": "https://startups.com.br/negocios/rodada-de-investimento/startup-pernambucana-de-crm-recebe-1o-investimento-do-fip-nordeste/",
   "ext": true,
-  "fonte": "Startups"
+  "fonte": "Startups",
+  "subsetor": "Vendas e CRM"
  },
  {
   "data": "2026-03-11",
@@ -4327,7 +4347,8 @@
   "investidores": "Triaxis, Crescera Capital, Antler",
   "link": "https://startups.com.br/negocios/rodada-de-investimento/com-nova-rodada-de-r-3m-elephan-ai-quer-triplicar-em-2026/",
   "ext": true,
-  "fonte": "Startups"
+  "fonte": "Startups",
+  "subsetor": "Vendas e CRM"
  },
  {
   "data": "2026-02-26",
@@ -4533,7 +4554,7 @@
   "empresa": "Pix Mídia",
   "tipo": "Rodada",
   "estagio": "",
-  "setor": "Software B2B",
+  "setor": "Mídia e marketing",
   "pais": "Brasil",
   "valor": "R$ 2,9 mi",
   "usd": 0.51,
@@ -4569,7 +4590,8 @@
   "investidores": "DGF, Quartzo Capital, Funses",
   "link": "https://startups.com.br/negocios/rodada-de-investimento/capixaba-takeat-capta-r-15m-para-emplacar-saas-para-restaurantes/",
   "ext": true,
-  "fonte": "Startups"
+  "fonte": "Startups",
+  "subsetor": "Software para setores específicos"
  },
  {
   "data": "2026-01-31",
@@ -4726,7 +4748,8 @@
   "investidores": "Citrino Ventures, ABSeed Ventures",
   "link": "https://www.bloomberglinea.com.br/startups/rodadas-da-semana-icred-levanta-mais-de-r-1-bi-com-fidcs-e-gedanken-capta-r-12-mi/",
   "ext": true,
-  "fonte": "Bloomberg Línea Brasil"
+  "fonte": "Bloomberg Línea Brasil",
+  "subsetor": "Atendimento ao cliente"
  },
  {
   "data": "2025-12-20",
@@ -4747,14 +4770,15 @@
   "empresa": "Erathos",
   "tipo": "Rodada",
   "estagio": "",
-  "setor": "SaaS",
+  "setor": "Software B2B",
   "pais": "Brasil",
   "valor": "Não divulgado",
   "usd": null,
   "investidores": "",
   "link": "https://startupi.com.br/erathos-saas-ingestao-de-dados-aporte/",
   "ext": true,
-  "fonte": "Startupi"
+  "fonte": "Startupi",
+  "subsetor": "Dados, automação e TI"
  },
  {
   "data": "2025-12-19",
@@ -4897,7 +4921,7 @@
   "empresa": "The Led",
   "tipo": "Rodada",
   "estagio": "",
-  "setor": "Martech",
+  "setor": "Mídia e marketing",
   "pais": "Brasil",
   "valor": "R$ 150 mi",
   "usd": 26.32,
@@ -4918,7 +4942,8 @@
   "investidores": "Crescera Capital",
   "link": "https://www.bloomberglinea.com.br/startups/rodadas-da-semana-fintech-clara-capta-us-70-milhoes-para-acelerar-expansao/",
   "ext": true,
-  "fonte": "Bloomberg Línea Brasil"
+  "fonte": "Bloomberg Línea Brasil",
+  "subsetor": "Atendimento ao cliente"
  },
  {
   "data": "2025-11-28",
@@ -4953,28 +4978,30 @@
   "empresa": "Solomon",
   "tipo": "Rodada",
   "estagio": "",
-  "setor": "SaaS",
+  "setor": "Software B2B",
   "pais": "Brasil",
   "valor": "R$ 8 mi",
   "usd": 1.4,
   "investidores": "Citrino Ventures",
   "link": "https://startupi.com.br/solomon-ita-capta-8-milhoes/",
   "ext": true,
-  "fonte": "Startupi"
+  "fonte": "Startupi",
+  "subsetor": "Dados, automação e TI"
  },
  {
   "data": "2025-11-27",
   "empresa": "BHub",
   "tipo": "Rodada",
   "estagio": "",
-  "setor": "SaaS",
+  "setor": "Software B2B",
   "pais": "Brasil",
   "valor": "US$ 10 mi",
   "usd": 10.0,
   "investidores": "Next Billion Capital Partners, IFC, Valor Capital Group, Monashees, Hedosophia",
   "link": "https://startups.com.br/negocios/rodada-de-investimento/bhub-capta-us-10m-para-levar-ia-ao-mercado-de-contabilidade/",
   "ext": true,
-  "fonte": "Startups.com.br"
+  "fonte": "Startups.com.br",
+  "subsetor": "Gestão e ERP"
  },
  {
   "data": "2025-11-26",
@@ -5030,7 +5057,8 @@
   "investidores": "Warburg Pincus",
   "link": "https://www.bloomberglinea.com.br/startups/rodadas-da-semana-warburg-pincus-aporta-r-700-mi-na-voll-de-viagens-corporativas/",
   "ext": true,
-  "fonte": "Bloomberg Línea Brasil"
+  "fonte": "Bloomberg Línea Brasil",
+  "subsetor": "Viagens corporativas"
  },
  {
   "data": "2025-11-15",
@@ -5058,7 +5086,8 @@
   "investidores": "Quartzo Capital, Bradesco",
   "link": "https://www.bloomberglinea.com.br/startups/rodadas-da-semana-warburg-pincus-aporta-r-700-mi-na-voll-de-viagens-corporativas/",
   "ext": true,
-  "fonte": "Bloomberg Línea Brasil"
+  "fonte": "Bloomberg Línea Brasil",
+  "subsetor": "Risco, compliance e identidade"
  },
  {
   "data": "2025-11-15",
@@ -5188,7 +5217,8 @@
   "investidores": "Fundo internacional (não nomeado)",
   "link": "https://startupi.com.br/gamdsports-capta-r-60-milhoes-gestao-esportiva/",
   "ext": true,
-  "fonte": "Startupi"
+  "fonte": "Startupi",
+  "subsetor": "Software para setores específicos"
  },
  {
   "data": "2025-10-29",
@@ -5266,7 +5296,7 @@
   "empresa": "DS Marketing",
   "tipo": "Rodada",
   "estagio": "",
-  "setor": "Software B2B",
+  "setor": "Mídia e marketing",
   "pais": "Brasil",
   "valor": "R$ 5 mi",
   "usd": 0.88,
@@ -5489,7 +5519,8 @@
   "investidores": "Four Rivers, Y Combinator, Astella, Upload Ventures, Scale-Up Ventures",
   "link": "https://www.bloomberglinea.com.br/startups/rodadas-da-semana-startup-brasileira-enter-atrai-sequoia-e-capta-us-35-milhoes/",
   "ext": true,
-  "fonte": "Bloomberg Línea Brasil"
+  "fonte": "Bloomberg Línea Brasil",
+  "subsetor": "Dados, automação e TI"
  },
  {
   "data": "2025-09-27",
@@ -5525,14 +5556,15 @@
   "empresa": "CAF",
   "tipo": "Rodada",
   "estagio": "",
-  "setor": "Segurança",
+  "setor": "Software B2B",
   "pais": "Brasil",
   "valor": "R$ 50 mi",
   "usd": 8.77,
   "investidores": "L4 Venture Builder, Parallax Ventures",
   "link": "https://startups.com.br/negocios/rodada-de-investimento/l4-reforca-tese-de-seguranca-e-lidera-aporte-de-r-50m-na-caf/",
   "ext": true,
-  "fonte": "Startups.com.br"
+  "fonte": "Startups.com.br",
+  "subsetor": "Risco, compliance e identidade"
  },
  {
   "data": "2025-09-20",
@@ -5652,14 +5684,15 @@
   "empresa": "RevisaPrev",
   "tipo": "Rodada",
   "estagio": "",
-  "setor": "Legaltech",
+  "setor": "Software B2B",
   "pais": "Brasil",
   "valor": "R$ 3,8 mi",
   "usd": 0.67,
   "investidores": "DOMO.VC, Bossa Invest",
   "link": "https://startupi.com.br/revisaprev-capta-r-3-milhoes-bossa-invest/",
   "ext": true,
-  "fonte": "Startupi"
+  "fonte": "Startupi",
+  "subsetor": "Jurídico"
  },
  {
   "data": "2025-09-16",
@@ -5688,7 +5721,8 @@
   "investidores": "Partners Group",
   "link": "https://www.bloomberglinea.com.br/startups/rodadas-da-semana-omie-atrai-us-150-milhoes-em-maior-rodada-do-ano-no-brasil/",
   "ext": true,
-  "fonte": "Bloomberg Línea Brasil"
+  "fonte": "Bloomberg Línea Brasil",
+  "subsetor": "Gestão e ERP"
  },
  {
   "data": "2025-09-13",
@@ -5732,7 +5766,8 @@
   "investidores": "Canary, OneVC, Valutia, BluStone, Quartzo Capital",
   "link": "https://www.bloomberglinea.com.br/startups/rodadas-da-semana-omie-atrai-us-150-milhoes-em-maior-rodada-do-ano-no-brasil/",
   "ext": true,
-  "fonte": "Bloomberg Línea Brasil"
+  "fonte": "Bloomberg Línea Brasil",
+  "subsetor": "Risco, compliance e identidade"
  },
  {
   "data": "2025-09-10",
@@ -5817,7 +5852,8 @@
   "investidores": "Headline, ABSeed Ventures, Honey Island by 4UM",
   "link": "https://www.bloomberglinea.com.br/startups/rodadas-da-semana-47-dos-investidores-anjo-dizem-nao-saber-o-retorno-dos-aportes/",
   "ext": true,
-  "fonte": "Bloomberg Línea Brasil"
+  "fonte": "Bloomberg Línea Brasil",
+  "subsetor": "Risco, compliance e identidade"
  },
  {
   "data": "2025-08-28",
@@ -5870,7 +5906,7 @@
   "empresa": "InHire",
   "tipo": "Rodada",
   "estagio": "",
-  "setor": "Software B2B",
+  "setor": "RH",
   "pais": "Brasil",
   "valor": "Não divulgado",
   "usd": null,
@@ -5898,14 +5934,15 @@
   "empresa": "Starian",
   "tipo": "Rodada",
   "estagio": "",
-  "setor": "SaaS",
+  "setor": "Software B2B",
   "pais": "Brasil",
   "valor": "R$ 640 mi",
   "usd": 112.28,
   "investidores": "General Atlantic",
   "link": "https://startups.com.br/negocios/rodada-de-investimento/starian-da-softplan-levanta-r-640m-com-a-general-atlantic/",
   "ext": true,
-  "fonte": "Startups.com.br"
+  "fonte": "Startups.com.br",
+  "subsetor": "Gestão e ERP"
  },
  {
   "data": "2025-08-20",
@@ -5926,14 +5963,15 @@
   "empresa": "OmniK",
   "tipo": "Rodada",
   "estagio": "Bridge",
-  "setor": "SaaS",
+  "setor": "Software B2B",
   "pais": "Brasil",
   "valor": "R$ 5 mi",
   "usd": 0.88,
   "investidores": "ABSeed",
   "link": "https://startupi.com.br/omnik-recebe-aporte-de-r-5-milhoes/",
   "ext": true,
-  "fonte": "Startupi"
+  "fonte": "Startupi",
+  "subsetor": "Software para setores específicos"
  },
  {
   "data": "2025-08-16",
@@ -6019,7 +6057,8 @@
   "investidores": "DOMO.VC, OutField, Harvard Angels, Bossa Invest",
   "link": "https://www.bloomberglinea.com.br/startups/rodadas-da-semana-fintechs-dominam-captacoes-em-julho-e-ficam-com-90-dos-aportes/",
   "ext": true,
-  "fonte": "Bloomberg Línea Brasil"
+  "fonte": "Bloomberg Línea Brasil",
+  "subsetor": "Software para setores específicos"
  },
  {
   "data": "2025-08-09",
@@ -6033,7 +6072,8 @@
   "investidores": "DOMO.VC",
   "link": "https://www.bloomberglinea.com.br/startups/rodadas-da-semana-fintechs-dominam-captacoes-em-julho-e-ficam-com-90-dos-aportes/",
   "ext": true,
-  "fonte": "Bloomberg Línea Brasil"
+  "fonte": "Bloomberg Línea Brasil",
+  "subsetor": "Jurídico"
  },
  {
   "data": "2025-08-08",
@@ -6072,7 +6112,7 @@
   "empresa": "Tako",
   "tipo": "Rodada",
   "estagio": "Série A",
-  "setor": "Software B2B",
+  "setor": "RH",
   "pais": "Brasil",
   "valor": "R$ 100 mi",
   "usd": 17.54,
@@ -6151,7 +6191,8 @@
   "investidores": "Bessemer Venture Partners, Cloud9 Capital",
   "link": "https://www.bloomberglinea.com.br/startups/rodadas-da-semana-canopy-levanta-us-100-mi-e-busca-consolidar-setor-de-software/",
   "ext": true,
-  "fonte": "Bloomberg Línea Brasil"
+  "fonte": "Bloomberg Línea Brasil",
+  "subsetor": "Gestão e ERP"
  },
  {
   "data": "2025-07-19",
@@ -6443,7 +6484,8 @@
   "investidores": "KPTL, Cedro Capital, Aleve Legal Tech",
   "link": "https://startups.com.br/negocios/rodada-de-investimento/startup-levanta-r-34m-com-fundo-govtech-para-digitalizar-relacoes-sindicais/",
   "ext": true,
-  "fonte": "Startups.com.br"
+  "fonte": "Startups.com.br",
+  "subsetor": "Software para setores específicos"
  },
  {
   "data": "2025-06-14",
@@ -6579,14 +6621,15 @@
   "empresa": "Estratz",
   "tipo": "Rodada",
   "estagio": "Pré-seed",
-  "setor": "SaaS",
+  "setor": "Fintech",
   "pais": "Brasil",
   "valor": "R$ 2 mi",
   "usd": 0.35,
   "investidores": "",
   "link": "https://startupi.com.br/estratz-capta-2-milhoes-pre-seed/",
   "ext": true,
-  "fonte": "Startupi"
+  "fonte": "Startupi",
+  "subsetor": "Investimentos"
  },
  {
   "data": "2025-05-26",
@@ -6616,7 +6659,8 @@
   "ext": true,
   "fonte": "Bloomberg Línea Brasil",
   "uf": "SC",
-  "cidade": "Criciúma"
+  "cidade": "Criciúma",
+  "subsetor": "Software para setores específicos"
  },
  {
   "data": "2025-05-24",
@@ -6803,7 +6847,8 @@
   "investidores": "Urca Angels, Grão VC, Westwood Capital, Valora Investimentos",
   "link": "https://www.bloomberglinea.com.br/startups/rodadas-da-semana-startups-de-ia-para-vendas-e-clima-atraem-os-maiores-aportes/",
   "ext": true,
-  "fonte": "Bloomberg Línea Brasil"
+  "fonte": "Bloomberg Línea Brasil",
+  "subsetor": "Vendas e CRM"
  },
  {
   "data": "2025-04-22",
@@ -6832,7 +6877,8 @@
   "investidores": "Tidemark",
   "link": "https://www.bloomberglinea.com.br/startups/rodadas-da-semana-a-queda-do-valuation-da-kavak-e-o-aporte-de-r-240-mi-na-onfly/",
   "ext": true,
-  "fonte": "Bloomberg Línea Brasil"
+  "fonte": "Bloomberg Línea Brasil",
+  "subsetor": "Viagens corporativas"
  },
  {
   "data": "2025-04-19",
@@ -6854,7 +6900,7 @@
   "empresa": "Start Carreiras",
   "tipo": "Rodada",
   "estagio": "Seed",
-  "setor": "Software B2B",
+  "setor": "RH",
   "pais": "Brasil",
   "valor": "R$ 13 mi",
   "usd": 2.28,
@@ -6882,14 +6928,15 @@
   "empresa": "FindUP",
   "tipo": "Rodada",
   "estagio": "",
-  "setor": "SaaS",
+  "setor": "Software B2B",
   "pais": "Brasil",
   "valor": "Não divulgado",
   "usd": null,
   "investidores": "DOMO.VC, Gulf Capital",
   "link": "https://startupi.com.br/findup-recebe-novo-aporte-e-projeta-expansao/",
   "ext": true,
-  "fonte": "Startupi"
+  "fonte": "Startupi",
+  "subsetor": "Dados, automação e TI"
  },
  {
   "data": "2025-04-10",
@@ -7003,7 +7050,8 @@
   "investidores": "Funses",
   "link": "https://www.bloomberglinea.com.br/startups/rodadas-da-semana-startups-de-ciberseguranca-e-de-saude-lideram-os-investimentos/",
   "ext": true,
-  "fonte": "Bloomberg Línea Brasil"
+  "fonte": "Bloomberg Línea Brasil",
+  "subsetor": "Software para setores específicos"
  },
  {
   "data": "2025-03-27",
@@ -7097,14 +7145,15 @@
   "empresa": "MultiID",
   "tipo": "Rodada",
   "estagio": "",
-  "setor": "Segurança",
+  "setor": "Software B2B",
   "pais": "Brasil",
   "valor": "R$ 10 mi",
   "usd": 1.75,
   "investidores": "Credits Brasil",
   "link": "https://startupi.com.br/multiid-aporte-r-10-milhoes-prevencao-fraudes/",
   "ext": true,
-  "fonte": "Startupi"
+  "fonte": "Startupi",
+  "subsetor": "Risco, compliance e identidade"
  },
  {
   "data": "2025-03-11",
@@ -7127,14 +7176,15 @@
   "empresa": "Jusfy",
   "tipo": "Rodada",
   "estagio": "Série A",
-  "setor": "Jurídico",
+  "setor": "Software B2B",
   "pais": "Brasil",
   "valor": "Não divulgado",
   "usd": null,
   "investidores": "SaaSholic, Maya Capital, Norte Ventures, FJ Labs, The Legal Tech Fund",
   "link": "https://www.bloomberglinea.com.br/startups/rodadas-da-semana-aportes-em-startups-de-agentes-de-ia-chegam-a-us-38-bi-em-2024/",
   "ext": true,
-  "fonte": "Bloomberg Línea Brasil"
+  "fonte": "Bloomberg Línea Brasil",
+  "subsetor": "Jurídico"
  },
  {
   "data": "2025-03-08",
@@ -7333,14 +7383,15 @@
   "empresa": "Lunatic Monkey",
   "tipo": "Rodada",
   "estagio": "Pré-seed",
-  "setor": "SaaS",
+  "setor": "Software B2B",
   "pais": "Brasil",
   "valor": "R$ 0,35 mi",
   "usd": 0.06,
   "investidores": "Ventiur Smart Capital, ACI Startups, Prado Tech",
   "link": "https://startups.com.br/negocios/rodada-de-investimento/lunatic-monkey-capta-pre-seed-de-r-350-mil/",
   "ext": true,
-  "fonte": "Startups.com.br"
+  "fonte": "Startups.com.br",
+  "subsetor": "Vendas e CRM"
  },
  {
   "data": "2025-02-05",
@@ -7498,7 +7549,8 @@
   "investidores": "",
   "link": "https://startupi.com.br/voxtom-aporte-4-milhoes/",
   "ext": true,
-  "fonte": "Startupi"
+  "fonte": "Startupi",
+  "subsetor": "Software para setores específicos"
  },
  {
   "data": "2025-01-21",
