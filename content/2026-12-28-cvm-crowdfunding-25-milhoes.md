@@ -2,6 +2,7 @@
 titulo: "CVM quer elevar para R$ 25 milhões a captação por crowdfunding"
 titulo_seo: "Crowdfunding: CVM quer elevar limite de captação a R$ 25 milhões"
 linha_fina: "A proposta também acaba com o limite de receita das empresas. É prioridade da autarquia para 2027, mas ainda não tem data para valer."
+posicao: lateral-1
 editoria: economia
 data: 2026-12-28 07:32
 setor: Captação

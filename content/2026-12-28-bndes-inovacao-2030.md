@@ -2,7 +2,6 @@
 titulo: "Crédito mais barato do BNDES para inovação pode parar em 1º de janeiro"
 titulo_seo: "Crédito do BNDES para inovação pode parar em janeiro de 2027"
 linha_fina: "O Congresso aprovou a extensão da linha até 2030, mas falta a sanção do presidente. Sem ela, novas aprovações nessa condição ficam suspensas na virada do ano."
-posicao: manchete
 editoria: economia
 data: 2026-12-28 07:55
 setor: Crédito
