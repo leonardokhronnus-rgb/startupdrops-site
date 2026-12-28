@@ -3,6 +3,7 @@ titulo: "O que o dono de empresa precisa resolver até 31 de dezembro de 2026"
 titulo_seo: "Checklist de fim de ano para empresas: o que resolver até 31/12"
 slug: checklist-fim-de-ano-empresas
 linha_fina: "Crédito, MEI, jornada, impostos e clientes em atraso: sete tarefas com prazo ou efeito imediato em janeiro, em ordem de urgência."
+posicao: lateral-2
 editoria: artigos
 formato: leitura
 autor: Leonardo Brasil
@@ -14,8 +15,8 @@ resumo:
   - "Em 1º de janeiro mudam regras para o MEI e para transferências com moeda digital acima de US$ 10 mil."
   - "Os novos impostos da reforma foram adiados para março, mas a decisão ainda será julgada pelo plenário do Supremo."
 imagem: /static/img/drops/2026-12-28-checklist-fim-de-ano-empresa.jpg
-alt_imagem: "Calendário de dezembro sobre a mesa de um escritório"
-rascunho: true
+alt_imagem: "Empreendedora preenche lista de tarefas ao lado de um calendário de 31 de dezembro de 2026"
+credito_imagem: "Imagem: StartupDrops (gerada por IA)"
 ---
 Faltam quatro dias para o ano acabar, e boa parte do mercado já parou. Quem usar esse tempo para fechar algumas pontas começa janeiro com menos susto.
 
