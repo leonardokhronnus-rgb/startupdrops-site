@@ -4,7 +4,7 @@ slug: scventures-investe-odisseia-ia-vendas-blumenau
 titulo_seo: "SCVentures investe na Odisseia AI, startup de IA de Blumenau"
 linha_fina: "Rodada pré-seed foi liderada pela empresa catarinense de venture capital, com participação da SCAngels, e marca o primeiro aporte do novo veículo, voltado a negócios de inteligência artificial."
 editoria: rodadas
-data: 2026-12-28 13:30
+data: 2026-12-28 14:10
 setor: Inteligência artificial
 pais: Brasil
 simbolo: "Pré-seed"
@@ -16,9 +16,8 @@ imagem: /static/img/drops/2026-12-28-scventures-odisseia.jpg
 alt_imagem: "Equipe da Odisseia AI e representante da SCAngels"
 credito_imagem: "Equipe da Odisseia AI e representante da SCAngels. Foto: Divulgação"
 autor: Leonardo Brasil
-rascunho: true
 ---
-A SCVentures, empresa de venture capital de Blumenau (SC), investiu na [Odisseia AI](https://www.odisseiaai.com), startup da mesma cidade que usa inteligência artificial para encontrar clientes e organizar a área comercial. O aporte foi feito em parceria com a SCAngels, associação de investidores-anjo de Santa Catarina. O valor não foi divulgado.
+A <a href="https://scventures.capital/">SCVentures</a>, empresa de venture capital de Blumenau (SC), investiu na [Odisseia AI](https://www.odisseiaai.com), startup da mesma cidade que usa inteligência artificial para encontrar clientes e organizar a área comercial. O aporte foi feito em parceria com a <a href="https://scangels.com.br/">SCAngels</a>, associação de investidores-anjo de Santa Catarina. O valor não foi divulgado.
 
 É também o primeiro investimento do terceiro veículo da SCVentures, que dará prioridade a empresas de IA.
 

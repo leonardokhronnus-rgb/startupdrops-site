@@ -1,6 +1,22 @@
 [
  {
   "data": "2026-12-28",
+  "empresa": "Odisseia AI",
+  "tipo": "Rodada",
+  "estagio": "Pré-seed",
+  "setor": "Inteligência artificial",
+  "pais": "Brasil",
+  "valor": "não divulgado",
+  "usd": null,
+  "investidores": "SCVentures, SC Angels",
+  "link": "/rodadas/scventures-investe-odisseia-ia-vendas-blumenau/",
+  "ext": false,
+  "fonte": "",
+  "uf": "SC",
+  "cidade": "Blumenau"
+ },
+ {
+  "data": "2026-12-28",
   "empresa": "ConstruCode",
   "tipo": "M&A",
   "estagio": "",
