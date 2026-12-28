@@ -106,13 +106,6 @@ def titulo_seo(d):
     return encurta_titulo(t) if len(t) > 70 else t
 
 
-def _corta(t, limite):
-    """Título para os dados estruturados: até `limite` caracteres, cortado em palavra inteira."""
-    t = str(t).strip()
-    if len(t) <= limite:
-        return t
-    return t[:limite - 1].rsplit(" ", 1)[0].rstrip(",;:") + "…"
-
 
 # Selos editoriais (campo "selo" da matéria): só quando a matéria tem apuração ou dado próprio
 SELOS = {"exclusivo": "Exclusivo", "entrevista": "Entrevista", "analise": "Análise", "estudo": "Estudo StartupDrops Data"}
@@ -304,7 +297,6 @@ def load_drops():
             "cor": ed["cor"],
             "formato": formato,
             "selo": SELOS.get(str(meta.get("selo") or "").strip().lower(), ""),
-            "titulo_ld": _corta(meta["titulo"], 110),
             "kicker": ("Coluna · " + col["nome"]) if col else (config.FORMATOS.get(formato, ed["nome"]) if meta["editoria"] == "artigos" else ed["nome"]),
             "dt": dt,
             "data_curta": f"{dt.day} {MESES[dt.month - 1]} {dt.year}",
