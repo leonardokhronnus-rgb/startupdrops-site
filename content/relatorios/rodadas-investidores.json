@@ -3560,17 +3560,18 @@
  },
  {
   "data": "2026-05-23",
-  "empresa": "Sinatra IA",
+  "empresa": "Sinatra AI",
   "tipo": "Rodada",
   "estagio": "Seed",
-  "setor": "Software B2B",
+  "setor": "IA",
   "pais": "Brasil",
   "valor": "R$ 10 mi",
   "usd": 1.75,
   "investidores": "BluStone, Caravela, GR8 Ventures, Plug and Play",
   "link": "https://www.bloomberglinea.com.br/startups/rodadas-da-semana-robbin-capta-us-108-milhoes-e-lidera-aportes-em-ia/",
   "ext": true,
-  "fonte": "Bloomberg Línea Brasil"
+  "fonte": "Bloomberg Línea Brasil",
+  "subsetor": "IA para empresas"
  },
  {
   "data": "2026-05-23",
@@ -5781,7 +5782,8 @@
   "investidores": "Funses I",
   "link": "https://startupi.com.br/aevo-capta-r-5-milhoes-internacionalizar/",
   "ext": true,
-  "fonte": "Startupi"
+  "fonte": "Startupi",
+  "subsetor": "Gestão e ERP"
  },
  {
   "data": "2025-09-08",
@@ -6356,7 +6358,7 @@
  },
  {
   "data": "2025-06-27",
-  "empresa": "Sinatra",
+  "empresa": "Sinatra AI",
   "tipo": "Rodada",
   "estagio": "Pré-seed",
   "setor": "IA",
