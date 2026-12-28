@@ -231,8 +231,10 @@ def gerar(emp, setores, perfis, drops, render, write):
             setor_pag=setores.get(g), ultima=_br(rs[0]["data"]),
             investidores=[{"nome": n, "href": perfis[n]["href"] if n in perfis else None} for n in inv],
             noticias=noticias[:8],
-            # sem matéria nossa a página teria só uma linha: fica fora do Google até a cobertura crescer
-            noindex=not noticias and len(rs) < 2,
+            perfil_inv=perfis[e["nome"]]["href"] if e["nome"] in perfis else None,
+            # sem matéria nossa e com uma operação pequena a página teria só uma linha: fica fora do Google até a cobertura crescer.
+            # Operação de US$ 5 mi ou mais já basta para entrar (dez/2026).
+            noindex=not noticias and len(rs) < 2 and max(max(r.get("cap") or 0, r.get("usd") or 0) for r in rs) < 5,
         )
     for g, s in setores.items():
         for e in emp.values():

@@ -15,6 +15,7 @@
     <article class="article">
       <div class="dc-def"><b>EM UMA FRASE</b><p>{{ t.curta }}</p></div>
       <div class="prose">{{ t.corpo | safe }}</div>
+      {% if t.materias %}<div class="dc-rel"><b>Na prática: matérias que citam {{ t.termo }}</b><ul class="dc-mat">{% for m in t.materias %}<li><a href="{{ m.href }}">{{ m.titulo }}</a></li>{% endfor %}</ul></div>{% endif %}
       {% if t.relacionados %}<div class="dc-rel"><b>Termos relacionados</b><div class="pf-tags">{% for r in t.relacionados %}<a href="{{ r.href }}">{{ r.termo }}</a>{% endfor %}<a href="/dicionario/">Ver todos →</a></div></div>{% endif %}
     </article>
     {% include "_news_end.html" %}

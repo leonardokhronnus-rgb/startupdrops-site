@@ -5,7 +5,7 @@
 {% block intro %}
 <section class="intro compact"><div class="wrap"><div><div class="eyebrow">RELATÓRIOS</div><h1>Os números do mercado, <em>com a nossa leitura.</em></h1></div><p class="intro-desc">Relatórios e pesquisas do StartupDrops sobre rodadas, M&A e múltiplos. Para consultar os dados, veja o <a href="/data/" style="color:#fff;text-decoration:underline">StartupDrops Data</a>.</p></div></section>
 {% endblock %}
-{% block main %}
+{% block main %}<h2 style="position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap">Relatórios publicados</h2>
 <section class="rl-section"><div class="rl-shelf">
 {% for x in edicoes %}
   <button type="button" class="rl-book" data-rl="{{ x.slug }}" data-pdf="{{ x.pdf }}" data-capa="{{ x.capa }}" data-titulo="{{ x.serie_nome }} {{ x.mes }}" data-umami-event="radar-abrir"><img src="{{ x.capa }}" alt="Capa do {{ x.serie_nome }} de {{ x.mes }}" width="600" height="800" loading="lazy"><div><h3>{{ x.serie_nome }} {{ x.mes }}</h3><span class="rl-date">RELATÓRIO MENSAL · PDF</span><p>{{ x.card_desc }}</p><span class="rl-link">Baixar o PDF grátis →</span></div></button>

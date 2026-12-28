@@ -44,7 +44,7 @@
 @media(max-width:720px){.mc-kpis{grid-template-columns:1fr 1fr}.mc-grid{grid-template-columns:1fr}.mc-k b{font-size:26px}}
 </style>{% endblock %}
 {% block intro %}<section class="intro compact"><div class="wrap"><div><div class="eyebrow">PAINEL MACRO</div><h1>A economia que afeta <em>a sua startup.</em></h1></div><p class="intro-desc">Juros, inflação, crescimento e dólar, com as projeções do mercado no Boletim Focus. Atualizado toda segunda.</p></div></section>{% endblock %}
-{% block main %}{% set s = mc.series %}
+{% block main %}<h2 style="position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap">Indicadores da economia</h2>{% set s = mc.series %}
 <div class="mc-wrap">
 <p class="mc-upd">Boletim Focus de {{ mc.atualizado_br }}.</p>
 <div class="mc-kpis">

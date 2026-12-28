@@ -3,6 +3,7 @@
 Cada drop é um arquivo .md com um cabeçalho (entre ---) e o texto.
 Veja MODELO.md para o formato.
 """
+from collections import Counter
 import html as _html
 import hashlib
 import json
@@ -402,8 +403,13 @@ def ld_auto(path, url, html):
                       "inLanguage": "pt-BR", "isAccessibleForFree": True, "creator": {"@id": base + "/#org"},
                       "measurementTechnique": "Operações publicadas em matérias do StartupDrops e em notícias públicas, com fonte por operação",
                       "isBasedOn": base + "/metodologia/", "license": "https://creativecommons.org/licenses/by/4.0/deed.pt-br",
-                      "creditText": "Fonte: StartupDrops"})
+                      "creditText": "Fonte: StartupDrops",
+                      "distribution": [{"@type": "DataDownload", "encodingFormat": "text/csv", "contentUrl": base + "/relatorios/base-de-deals.csv"}],
+                      **({"temporalCoverage": BASE_DEALS_PERIODO} if BASE_DEALS_PERIODO else {})})
     return '<script type="application/ld+json">' + json.dumps({"@context": "https://schema.org", "@graph": grafo}, ensure_ascii=False) + "</script>"
+
+
+BASE_DEALS_PERIODO = ""  # período coberto pela Base de Deals, para o Dataset (preenchido no build)
 
 
 def write(path, content):
@@ -411,6 +417,10 @@ def write(path, content):
     if path.endswith("/"):
         f = f / "index.html"
     f.parent.mkdir(parents=True, exist_ok=True)
+    if f.suffix == ".html" and 'http-equiv="refresh"' in content[:1500]:
+        # Página de redirecionamento: sem noindex, para não contrariar o canonical e deixar o Google
+        # passar o histórico do endereço antigo para o novo (dez/2026). O sitemap já ignora essas páginas.
+        content = re.sub(r'<meta name="robots" content="noindex[^"]*">', "", content, count=1)
     if f.suffix == ".html" and "<head>" in content:
         url = config.SITE["url"].rstrip("/") + path
         extra = f'<link rel="canonical" href="{url}"><meta property="og:url" content="{url}">'
@@ -632,9 +642,21 @@ def main():
     DIC = dicionario.carregar()
     _pads = dicionario.padroes(DIC)
     # Drops
-    for d in drops:
+    _dic_uso = Counter()  # quantas matérias já linkam cada termo (equilibra os links entre os verbetes)
+    _dic_mat = {}
+    for d in sorted(drops, key=lambda x: x["dt"], reverse=True):
         if not d.get("patrocinado"):
-            d["corpo"] = dicionario.linkar(d["corpo"], _pads)
+            d["corpo"] = dicionario.linkar(d["corpo"], _pads, evitar={h for h, n in _dic_uso.items() if n >= dicionario.TETO_TERMO})
+            for h in getattr(dicionario.linkar, "ultimos", ()):
+                _dic_uso[h] += 1
+                _dic_mat.setdefault(h, []).append(d)
+    for t in DIC.values():
+        t["materias"] = _dic_mat.get(t["href"], [])[:5]
+    env.globals["dic_total"] = len(DIC)
+    # nos hubs, os termos que as matérias menos linkam (o Google chega a eles por aqui)
+    _dic_ord = sorted(DIC.values(), key=lambda t: (_dic_uso[t["href"]], t["termo"]))
+    env.globals["dic_destaque"] = _dic_ord[:max(24, sum(1 for t in _dic_ord if not _dic_uso[t["href"]]))]
+    for d in drops:
         rel = [x for x in por_ed[d["editoria"]] if x is not d][:4]
         # Leia também: matérias que citam as mesmas empresas (links internos para o Google e para o leitor)
         emp = {str(e).strip().lower() for e in (d.get("empresas") or [])}
@@ -698,11 +720,16 @@ def main():
         _csv = ["data;empresa;tipo;regiao;setor;valor;link"] + [";".join('"' + str(v).replace('"', '""') + '"' for v in (
             d["data"], d["empresa"], d["tipo"], d["regiao"], d["setor"], d["valor"], d["link"] if d["link"].startswith("http") else config.SITE["url"] + d["link"])) for d in base_deals["deals"]]
         write("/relatorios/base-de-deals.csv", "\ufeff" + "\n".join(_csv) + "\n")
+        global BASE_DEALS_PERIODO
+        BASE_DEALS_PERIODO = (base_deals["deals"][-1]["data"][:10] + "/" + base_deals["deals"][0]["data"][:10]) if base_deals["deals"] else ""
         write("/relatorios/base-de-deals/", render("base_deals.html", active="relatorios", title="Base de Deals", base=base_deals))
         ir = lambda dest: f'<!doctype html><meta charset="utf-8"><meta name="robots" content="noindex"><link rel="canonical" href="{dest}"><meta http-equiv="refresh" content="0;url={dest}"><a href="{dest}">Relatórios</a>'
         write("/relatorios/radar-de-deals/", ir("/relatorios/"))
         for e in edicoes:
             write(e["href"], ir(f"/relatorios/?abrir={e['slug']}"))
+    for _n, _p in INV.items():  # quem investe e também captou: liga o perfil de investidor à página da empresa
+        if _n in EMP and EMP[_n].get("rodadas") and any(r.get("nat") != "fundo" for r in EMP[_n]["rodadas"]):
+            _p["perfil_emp"] = EMP[_n]["href"]
     inv_urls = perfis.gerar(INV, inv_data, drops, render, write)
     env.globals["mapa_de"] = {}  # mapas de mercado retirados (dez/2026)
     env.globals["setores_nav"] = sorted(SETORES.values(), key=lambda x: x["nome"])

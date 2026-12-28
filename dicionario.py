@@ -6,7 +6,8 @@ import markdown
 import yaml
 
 ROOT = Path(__file__).parent
-MAX_LINKS = 3  # links automáticos para o dicionário por matéria
+MAX_LINKS = 5  # links automáticos para o dicionário por matéria
+TETO_TERMO = 20  # depois de linkado em tantas matérias, o termo cede lugar aos menos linkados
 
 # Ícone de cada verbete (traço, 24x24), no mesmo estilo dos setores
 ICONES = {
@@ -144,7 +145,7 @@ def padroes(termos):
     return [(re.compile(r"(?<![\w-])" + re.escape(n).replace(r"\ ", r"\s") + r"(?![\w-])", 0 if n.isupper() else re.I), h) for n, h in itens]
 
 
-def linkar(html, pads, proprio=None):
+def linkar(html, pads, proprio=None, evitar=()):
     """Liga a primeira ocorrência de cada termo, só em texto corrido (fora de links e títulos)."""
     partes = re.split(r"(<[^>]+>)", html)
     bloqueio, usados, feitos = 0, set(), 0
@@ -157,7 +158,7 @@ def linkar(html, pads, proprio=None):
         if bloqueio > 0 or not p.strip() or feitos >= MAX_LINKS:
             continue
         for rx, href in pads:
-            if href in usados or href == proprio or feitos >= MAX_LINKS:
+            if href in usados or href == proprio or href in evitar or feitos >= MAX_LINKS:
                 continue
             m = rx.search(p)
             if m and "\x00" not in p[max(0, m.start() - 1):m.end() + 1]:
@@ -166,6 +167,7 @@ def linkar(html, pads, proprio=None):
                 usados.add(href); feitos += 1
         partes[i] = p
     out = "".join(partes)
+    linkar.ultimos = usados
     # desfaz marcações e evita link dentro de link criado na mesma passada
     return out.replace("\x00", "")
 

@@ -21,6 +21,6 @@
  <a class="ft-card" href="/data/runway-e-burn/"><span class="dt-ico"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg></span><b>Runway e burn</b><em>Caixa</em><p>Quantos meses de caixa a empresa tem no ritmo atual e o efeito do crescimento da receita.</p><span class="ft-go">Abrir a calculadora →</span></a>
  <a class="ft-card" href="/data/investidor-ideal/"><span class="dt-ico"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="6.5"/><path d="M16 16l5 5M8.5 11l2 2 3.5-4"/></svg></span><b>Investidor ideal</b><em>Cinco perguntas</em><p>Que tipo de investidor combina com o momento da sua empresa e quem já investiu em negócios do seu setor e estágio.</p><span class="ft-go">Descobrir →</span></a>
 </div>
-<section class="pf-sec"><h2>Guias gratuitos</h2><div class="ft-guias">{% for d in guias %}<a href="{{ d.href }}"><b>{{ d.titulo.split(":")[0] }}</b><span>Ler o guia →</span></a>{% endfor %}</div><p class="pf-p"><a href="/guias/">Ver todos os guias</a></p></section>
+{% include "_dic_hub.html" %}<section class="pf-sec"><h2>Guias gratuitos</h2><div class="ft-guias">{% for d in guias %}<a href="{{ d.href }}"><b>{{ d.titulo.split(":")[0] }}</b><span>Ler o guia →</span></a>{% endfor %}</div><p class="pf-p"><a href="/guias/">Ver todos os guias</a></p></section>
 <p class="pf-note">As calculadoras rodam no seu navegador: os valores digitados não são enviados nem guardados. Os resultados são estimativas e não substituem uma avaliação profissional.</p>
 {% endblock %}

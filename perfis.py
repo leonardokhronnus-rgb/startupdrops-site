@@ -84,6 +84,10 @@ def indice(slugify):
     return perfis, mapa, meta.get("_pesquisado_em")
 
 
+# Operação a partir deste valor (US$ milhões) já basta para o perfil entrar no Google
+INDEXA_USD = 5
+
+
 def gerar(perfis, pesquisado_em, drops, render, write):
     for p in perfis.values():
         rs = p["rodadas"]
@@ -97,8 +101,8 @@ def gerar(perfis, pesquisado_em, drops, render, write):
             setores_base=setores.most_common(4), estagio_comum=estagios.most_common(1)[0][0] if estagios else None,
             coinv=[{"nome": n, "vezes": c, "href": perfis[n]["href"]} for n, c in co.most_common(10)],
             noticias=[d for d in drops if any(p["nome"].lower() == e.lower() for e in d["empresas"])][:6],
-            # perfis com uma rodada e sem dados pesquisados ficam fora do Google até a base crescer
-            noindex=len(rs) < 2 and not p.get("tese"),
+            # perfis com uma rodada, sem dados pesquisados e sem operação de US$ 5 mi ou mais ficam fora do Google até a base crescer
+            noindex=len(rs) < 2 and not p.get("tese") and max(max(r.get("cap") or 0, r.get("usd") or 0) for r in rs) < INDEXA_USD,
         )
     lista = sorted(perfis.values(), key=lambda p: (-p["n"], p["nome"].lower()))
     for p in lista:

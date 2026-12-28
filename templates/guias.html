@@ -2,7 +2,7 @@
 {% block desc %}Guias gratuitos do StartupDrops para fundadores: captação, venture capital, valuation, term sheet, diluição, CAC e LTV, runway e M&A, para ler no site ou baixar em PDF.{% endblock %}
 {% block og %}<link rel="stylesheet" href="/static/perfis.css?v={{ pf_css_v }}">{% endblock %}
 {% block intro %}<section class="intro compact"><div class="wrap"><div><div class="eyebrow"><a href="/data/ferramentas/" style="color:inherit;text-decoration:none">FERRAMENTAS</a> · GUIAS</div><h1>Guias <em>para fundadores.</em></h1></div><p class="intro-desc">{{ guias | length }} guias gratuitos, com as contas e exemplos, para ler aqui ou baixar em PDF.</p></div></section>{% endblock %}
-{% block main %}
+{% block main %}<h2 style="position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap">Todos os guias</h2>
 <div class="news-cards">{% for d in guias %}{% include "_card.html" %}{% endfor %}</div>
-<div class="pf-cta" style="margin-top:28px"><div><b>Quer fazer as contas?</b><p>Calculadoras de valuation, diluição e cap table, runway e burn.</p></div><a href="/data/ferramentas/">VER FERRAMENTAS</a></div>
+{% include "_dic_hub.html" %}<div class="pf-cta" style="margin-top:28px"><div><b>Quer fazer as contas?</b><p>Calculadoras de valuation, diluição e cap table, runway e burn.</p></div><a href="/data/ferramentas/">VER FERRAMENTAS</a></div>
 {% endblock %}
