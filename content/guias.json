@@ -1,0 +1,89 @@
+{
+ "_nota": "Complementos das páginas de guia: perguntas frequentes (respondidas só com o que o próprio guia diz) e ferramentas relacionadas. Chave = slug do guia.",
+ "venture-capital-guia": {
+  "ferramentas": [["Investidor ideal", "/data/investidor-ideal/"], ["Ranking de investidores", "/relatorios/investidores/"], ["Calculadora de diluição e cap table", "/data/diluicao-e-cap-table/"]],
+  "faq": [
+   ["O que é venture capital?", "Venture capital é o investimento em empresas jovens, de alto risco e alto potencial de crescimento, em troca de participação. Em português, também é chamado de capital de risco."],
+   ["Como uma gestora de venture capital ganha dinheiro?", "A remuneração tem duas partes: a taxa de administração, um percentual anual sobre o tamanho do fundo, e a taxa de performance (carry), uma fatia do lucro paga depois que os cotistas recebem de volta o que investiram. O modelo mais conhecido é o \"2 e 20\": 2% ao ano de administração e 20% do lucro. Os percentuais variam de fundo para fundo."],
+   ["Quanto tempo dura um fundo de venture capital?", "Um fundo tem prazo para acabar, em geral em torno de dez anos. Nos primeiros anos ele faz os investimentos novos. Depois acompanha as empresas, participa das rodadas seguintes das que vão bem e busca as saídas."],
+   ["Por que um fundo recusa empresas boas?", "Porque os resultados em venture capital são muito desiguais: poucas empresas respondem por quase todo o retorno. O fundo procura empresas que, se derem certo, possam devolver o fundo inteiro. No exemplo do guia, um fundo de R$ 200 milhões com 15% de uma startup só recupera o próprio tamanho se ela for vendida por R$ 1,33 bilhão."],
+   ["Quando venture capital não é o caminho?", "Quando a empresa atua em um mercado que não comporta um resultado muito grande, cresce em ritmo constante sem possibilidade de multiplicar de tamanho, tem sócios que querem viver dos lucros e não vender, ou pode se financiar com receita ou dívida a um custo menor. Nenhuma dessas situações indica uma empresa ruim: indicam que o instrumento é outro."]
+  ]
+ },
+ "valuation-de-startups-guia": {
+  "ferramentas": [["Calculadora de valuation", "/data/calculadora-de-valuation/"], ["Calculadora de diluição e cap table", "/data/diluicao-e-cap-table/"], ["Base de Deals", "/relatorios/base-de-deals/"]],
+  "faq": [
+   ["O que é valuation?", "Valuation é o processo de estimar quanto vale uma empresa. O resultado serve de base para captar investimento, vender o negócio, comprar a parte de um sócio que sai ou distribuir opções ao time. Não existe um valor único e correto: um bom valuation entrega uma faixa de valor e a explicação de como se chegou a ela."],
+   ["Qual a diferença entre valor e preço?", "O valor é o resultado de uma conta. O preço é o que comprador e vendedor aceitam em uma negociação. Os dois se aproximam, mas o preço depende também de quantos interessados existem, da urgência de cada lado e dos termos do contrato."],
+   ["Qual a diferença entre pre-money e post-money?", "O pre-money é o valor da empresa antes do aporte, e o post-money, depois. Um aporte de R$ 4 milhões a um pre-money de R$ 16 milhões dá post-money de R$ 20 milhões e 20% para o investidor."],
+   ["Quais são os principais métodos de valuation de startups?", "Os mais usados são os múltiplos de receita ou de EBITDA, o fluxo de caixa descontado (DCF), o método Venture Capital e o First Chicago. Para empresas sem receita, o mercado usa métodos por pontuação, como Berkus e Scorecard."],
+   ["Como avaliar uma startup que ainda não tem receita?", "Com métodos por pontuação. O Berkus atribui um valor a cada um de cinco fatores: ideia, protótipo, time, parcerias estratégicas e primeiras vendas. O Scorecard parte do valuation médio de startups parecidas na mesma região e estágio e ajusta conforme o time, o mercado, o produto e outros fatores. São métodos subjetivos, usados principalmente por investidores-anjo."],
+   ["Qual método usar em cada estágio?", "Sem receita: Berkus, Scorecard e Venture Capital. Com as primeiras receitas: Venture Capital, First Chicago e múltiplo de receita. Com receita recorrente em crescimento: múltiplo de receita, fluxo de caixa descontado e First Chicago. Em empresas maduras e lucrativas: fluxo de caixa descontado e múltiplo de EBITDA. A prática mais comum é usar mais de um método e comparar os resultados."]
+  ]
+ },
+ "captacao-de-investimento-guia": {
+  "ferramentas": [["Calculadora de diluição e cap table", "/data/diluicao-e-cap-table/"], ["Calculadora de runway e burn", "/data/runway-e-burn/"], ["Investidor ideal", "/data/investidor-ideal/"], ["Ranking de investidores", "/relatorios/investidores/"]],
+  "faq": [
+   ["Toda startup precisa captar investimento?", "Não. Investidor de capital de risco procura empresas que possam crescer muito e ser vendidas por um valor alto. Há outras formas de financiar a empresa: a própria receita, dívida, editais e subvenção e investimento coletivo. Captar faz sentido quando o dinheiro acelera algo que já funciona, e não quando serve para descobrir se funciona."],
+   ["Quanto captar em uma rodada?", "O valor deve sair de uma conta com três partes: o próximo marco que a empresa precisa atingir, o tempo até lá e o gasto mensal no período. Uma referência comum no mercado é captar o suficiente para 18 a 24 meses de runway. No exemplo do guia, 18 meses com gasto líquido de R$ 150 mil dão R$ 2,7 milhões, e com cerca de 10% de margem a rodada fica em R$ 3 milhões."],
+   ["Que tipo de investidor procurar em cada estágio?", "No pre-seed, investidores-anjo, grupos de anjos e aceleradoras. No seed, fundos de seed, anjos e corporate venture. Na Série A, fundos de venture capital. Da Série B em diante, fundos de growth e investidores globais."],
+   ["O que preparar antes de falar com investidores?", "Cinco materiais: pitch deck, modelo financeiro, métricas com histórico mês a mês, cap table e data room com os documentos para a diligência."],
+   ["Quais são as etapas de uma rodada?", "Lista de investidores do seu setor e estágio, reuniões conduzidas em paralelo, proposta (term sheet), diligência e, por fim, contratos e fechamento."],
+   ["Quais são os erros mais comuns em uma captação?", "Começar tarde, pedir um valor sem conta, falar com um investidor de cada vez, otimizar só o valuation e parar de tocar a empresa durante o processo."]
+  ]
+ },
+ "diluicao-e-cap-table-guia": {
+  "ferramentas": [["Calculadora de diluição e cap table", "/data/diluicao-e-cap-table/"], ["Calculadora de valuation", "/data/calculadora-de-valuation/"]],
+  "guias": ["captacao-de-investimento-guia", "term-sheet-guia", "valuation-de-startups-guia", "venture-capital-guia"],
+  "faq": [
+   ["O que é cap table?", "O cap table, de capitalization table, é a tabela que lista todos os sócios da empresa e a participação de cada um. Depois de algumas rodadas, inclui investidores-anjo, fundos, o pool de opções do time e títulos que ainda vão virar participação, como mútuos conversíveis."],
+   ["O que é diluição?", "Diluição é a redução do percentual de cada sócio quando a empresa emite novas ações. O sócio não vende nada: a empresa cria ações novas, entrega ao investidor e recebe o dinheiro. Como o total de ações aumenta, a fatia de quem já estava lá fica menor."],
+   ["Como calcular a diluição de uma rodada?", "Com três números: o valuation pre-money, o post-money (pre-money mais o aporte) e a fatia do investidor, que é o aporte dividido pelo post-money. Um aporte de R$ 2 milhões com pre-money de R$ 8 milhões compra 20% da empresa, porque o post-money é de R$ 10 milhões."],
+   ["Diluição é sempre ruim para o fundador?", "Não. O sócio passa a ter uma fatia menor de uma empresa que tem mais caixa e, em geral, vale mais. O que decide se a troca foi boa é o valor da fatia depois da rodada, e não o percentual sozinho."],
+   ["O que é base totalmente diluída?", "É a visão do cap table que mostra quanto cada um teria se todos os direitos a receber ações no futuro fossem exercidos, incluindo o pool de opções e os títulos conversíveis. É a base que os investidores usam para fazer conta."],
+   ["Quem paga o pool de opções?", "Depende de quando ele é criado. Quando o pool é criado antes do aporte, como os investidores costumam pedir, só os sócios atuais são diluídos. Se fosse criado depois, diluiria todo mundo, inclusive o novo fundo. O valuation anunciado é o mesmo nos dois casos."]
+  ]
+ },
+ "term-sheet-guia": {
+  "ferramentas": [["Calculadora de diluição e cap table", "/data/diluicao-e-cap-table/"], ["Calculadora de valuation", "/data/calculadora-de-valuation/"]],
+  "faq": [
+   ["O que é um term sheet?", "É o documento em que o investidor coloca no papel as condições em que aceita investir. Tem poucas páginas e vem antes dos contratos definitivos, que são escritos por advogados a partir dele."],
+   ["O term sheet obriga as partes a fechar o investimento?", "Na maioria dos casos, não. Ele registra a intenção e as condições, e o fechamento depende da due diligence e dos contratos definitivos. Algumas cláusulas costumam valer desde a assinatura: exclusividade, confidencialidade e custos. O que vincula muda de documento para documento."],
+   ["O que é preferência de liquidação?", "A liquidation preference define quem recebe primeiro quando a empresa é vendida ou liquidada. Tem duas partes: o múltiplo, que diz quanto o investidor recebe antes dos demais (1x significa o valor investido), e a participação, que diz se depois disso ele ainda divide o que sobra com os outros sócios."],
+   ["Por que o valuation não é o único número que importa?", "Porque os termos mudam quanto cada sócio recebe. No exemplo do guia, com o mesmo valuation e uma venda por R$ 15 milhões, os fundadores recebem R$ 10 milhões com preferência de 1x sem participação e R$ 8 milhões com participação."],
+   ["O que negociar primeiro em um term sheet?", "Uma ordem razoável é: preferência de liquidação, composição do conselho e lista de vetos, tamanho e momento do pool de opções, anti-diluição e prazo de exclusividade."],
+   ["O que são drag-along e tag-along?", "O drag-along permite que um grupo de sócios obrigue os demais a vender junto. O tag-along dá ao minoritário o direito de vender nas mesmas condições do controlador."]
+  ]
+ },
+ "m-and-a-para-fundadores-guia": {
+  "ferramentas": [["M&A em números", "/data/m-and-a/"], ["Calculadora de valuation", "/data/calculadora-de-valuation/"], ["Base de Deals", "/relatorios/base-de-deals/"]],
+  "faq": [
+   ["O que significa M&A?", "M&A é a sigla em inglês para fusões e aquisições. Para o fundador, quase sempre significa vender a empresa, inteira ou em parte, para outra empresa ou para um fundo."],
+   ["Quais são as etapas da venda de uma empresa?", "São seis: preparação, abordagem dos compradores, oferta, due diligence, contrato e fechamento. O processo inteiro leva meses, e não semanas."],
+   ["Qual a diferença entre comprador estratégico e comprador financeiro?", "O estratégico é uma empresa do mesmo setor ou de um setor vizinho, que compra para ganhar clientes, produto, tecnologia ou time. O financeiro é um fundo que compra para vender mais caro depois e costuma querer que os fundadores fiquem na gestão."],
+   ["Por que o preço anunciado não é o valor que o vendedor recebe?", "Porque entre o valor da operação e o dinheiro recebido há quatro descontos possíveis: dívida líquida, ajuste de capital de giro, retenção em garantia e earn-out. No exemplo do guia, uma venda de R$ 30 milhões resulta em R$ 19,5 milhões recebidos no fechamento, antes de impostos e custos da operação."],
+   ["O que é earn-out?", "É a parte do preço que só é paga se a empresa atingir metas depois da venda."],
+   ["O que acontece com o fundador depois da venda?", "O contrato costuma prever um período de permanência na gestão, uma cláusula de não concorrência e, quando há earn-out, metas ligadas ao trabalho dele."]
+  ]
+ },
+ "cac-ltv-e-unit-economics-guia": {
+  "ferramentas": [["Calculadora de runway e burn", "/data/runway-e-burn/"], ["Calculadora de valuation", "/data/calculadora-de-valuation/"]],
+  "faq": [
+   ["O que é CAC e como calcular?", "CAC é o custo de aquisição de clientes: quanto a empresa gasta, em média, para conquistar um cliente novo. A conta é: gastos com vendas e marketing no período divididos pelos clientes novos no período. Entram mídia paga, ferramentas, comissões, salários do time de vendas e marketing e agências."],
+   ["O que é LTV e como calcular?", "LTV, de lifetime value, é quanto um cliente deixa para a empresa durante todo o tempo em que fica na base. A conta é: ticket médio mensal vezes margem bruta, dividido pelo churn mensal. O LTV deve ser calculado sobre a margem, e não sobre a receita."],
+   ["Qual é uma boa relação entre LTV e CAC?", "A regra prática mais difundida entre fundos é que a relação fique em 3 ou mais. Abaixo de 1, a empresa perde dinheiro em cada cliente. Um número muito alto também merece atenção, porque pode indicar que a empresa está investindo pouco em crescer."],
+   ["O que é payback do CAC?", "É o número de meses que a margem do cliente leva para cobrir o custo de trazê-lo: CAC dividido por ticket médio mensal vezes margem bruta. A regra prática é buscar um payback de até 12 meses."],
+   ["Por que o churn pesa tanto no LTV?", "Porque o churn fica no denominador da conta, e pequenas variações mudam muito o resultado. No exemplo do guia, com o mesmo produto, preço e CAC, o LTV cai de R$ 12.000 com churn de 2% ao mês para R$ 3.000 com churn de 8%."]
+  ]
+ },
+ "runway-e-burn-rate-guia": {
+  "ferramentas": [["Calculadora de runway e burn", "/data/runway-e-burn/"], ["Calculadora de diluição e cap table", "/data/diluicao-e-cap-table/"]],
+  "faq": [
+   ["O que é burn rate?", "Burn rate é a velocidade com que a empresa consome caixa. O burn bruto é tudo o que sai no mês. O burn líquido é o que sai menos o que entra de clientes, ou seja, a queda real do caixa no mês."],
+   ["O que é runway e como calcular?", "Runway é o número de meses que a empresa consegue operar com o caixa que tem, no ritmo atual. A conta é: caixa disponível dividido pelo burn líquido mensal. Uma empresa com R$ 1,2 milhão em caixa e burn líquido de R$ 100 mil tem runway de 12 meses."],
+   ["O que é burn multiple?", "É a medida que compara a queima de caixa com o crescimento: burn líquido do período dividido pela nova receita recorrente anual do período. Quanto menor, mais eficiente o crescimento. Na escala de David Sacks, que propôs a medida, abaixo de 1 é excelente e acima de 3 é sinal de problema."],
+   ["Como alongar o runway?", "Há três caminhos: gastar menos, receber mais cedo (plano anual à vista, prazos de recebimento menores e de pagamento maiores) e trazer dinheiro novo, por rodada, extensão da rodada anterior ou dívida."],
+   ["Quando começar a captar?", "Quando ainda há caixa suficiente para atravessar todo o processo e sobrar uma margem. Uma rodada leva meses entre a primeira conversa e o dinheiro na conta, e quanto menor o runway, pior o preço."]
+  ]
+ }
+}

@@ -1,6 +1,6 @@
 ---
 titulo: 'Term sheet: o guia para ler a proposta de um investidor antes de assinar'
-titulo_seo: "Term sheet: o que é, principais cláusulas e o que negociar antes de assinar"
+titulo_seo: "Term sheet: o que é, principais cláusulas e o que negociar"
 linha_fina: O term sheet resume as condições de um investimento em poucas páginas. O guia separa as cláusulas que mexem no dinheiro das que mexem no controle e mostra, com um exemplo, por que o valuation não é o único número que importa.
 imagem: /static/img/drops/guia-term-sheet.jpg
 credito_imagem: "Ilustração StartupDrops"
@@ -16,6 +16,8 @@ resumo:
   - "O term sheet é o resumo das condições de um investimento. Em geral não obriga as partes a fechar, mas a exclusividade e a confidencialidade costumam valer desde a assinatura."
   - "As cláusulas se dividem em dois grupos: as que definem quem fica com quanto dinheiro e as que definem quem decide o quê."
   - "No exemplo do guia, a mesma venda por R$ 15 milhões deixa R$ 10 milhões ou R$ 8 milhões para os fundadores, e a diferença está em uma linha da preferência de liquidação."
+descricao: "O que é term sheet, o que obriga e o que não obriga, as cláusulas de dinheiro e de controle e o que negociar primeiro. Com exemplo em números."
+atualizado: 2026-12-28 19:30
 ---
 O [term sheet](/dicionario/term-sheet/) é o documento em que o investidor coloca no papel as condições em que aceita investir. Ele tem poucas páginas e vem antes dos contratos definitivos, que são longos e escritos por advogados a partir dele.
 

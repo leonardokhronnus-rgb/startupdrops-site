@@ -14,6 +14,36 @@ from pathlib import Path
 SITE = Path(__file__).resolve().parent.parent / "_site"
 
 
+SITE_URL = "https://startupdrops.com.br"
+
+
+def _ajustar(pdf, local):
+    """Troca os links do servidor local pelo endereço do site e grava autor e assunto no arquivo."""
+    try:
+        from pypdf import PdfReader, PdfWriter
+        from pypdf.generic import TextStringObject, NameObject
+    except ImportError:
+        print("AVISO: pypdf não instalado; links do PDF não foram ajustados.")
+        return
+    r = PdfReader(str(pdf))
+    w = PdfWriter(clone_from=r)
+    n = 0
+    for pg in w.pages:
+        for a in pg.get("/Annots") or []:
+            o = a.get_object()
+            act = o.get("/A")
+            if act and "/URI" in act and str(act["/URI"]).startswith(local):
+                act[NameObject("/URI")] = TextStringObject(SITE_URL + str(act["/URI"])[len(local):])
+                n += 1
+    meta = dict(r.metadata or {})
+    meta.update({"/Author": "Leonardo Brasil, StartupDrops", "/Subject": "Guia do StartupDrops. Versão online e atualizada em " + SITE_URL + "/guias/",
+                 "/Creator": "StartupDrops"})
+    w.add_metadata({k: str(v) for k, v in meta.items() if isinstance(k, str) and k.startswith("/") and k not in ("/CreationDate", "/ModDate")})
+    with open(pdf, "wb") as f:
+        w.write(f)
+    print(f"  links ajustados: {n}")
+
+
 def main():
     guias = []
     for f in (SITE / "artigos").glob("*/index.html"):
@@ -38,6 +68,7 @@ def main():
         subprocess.run([chrome, "--headless=new", "--no-sandbox", "--disable-gpu", "--no-pdf-header-footer", "--virtual-time-budget=8000",
                         f"--print-to-pdf={dest}", f"http://127.0.0.1:{srv.server_port}{url}"], capture_output=True, timeout=120)
         if dest.exists() and dest.stat().st_size > 20000:
+            _ajustar(dest, f"http://127.0.0.1:{srv.server_port}")
             print(f"PDF gerado: {pdf} ({dest.stat().st_size // 1024} KB)")
         else:
             print(f"ERRO: não gerou {pdf}")

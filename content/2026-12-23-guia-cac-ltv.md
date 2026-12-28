@@ -16,6 +16,8 @@ resumo:
   - "CAC é o gasto de vendas e marketing dividido pelos clientes novos do período. LTV é a margem que um cliente deixa enquanto fica na base."
   - "No exemplo do guia, CAC de R$ 1.500 e LTV de R$ 6.000 dão relação de 4 para 1 e payback de pouco mais de seis meses."
   - "O número que mais muda a conta é o churn. Se ele sobe de 4% para 6% ao mês, o LTV cai um terço."
+descricao: "O que são CAC, LTV e payback, como calcular cada um e os erros que distorcem a conta. Com fórmulas, exemplo completo e tabela de churn."
+atualizado: 2026-12-28 19:30
 ---
 Uma empresa pode crescer todo mês e ficar mais pobre a cada cliente que conquista. Isso acontece quando trazer o cliente custa mais do que ele devolve. As contas que mostram se isso está acontecendo são chamadas de [unit economics](/dicionario/unit-economics/), a economia de uma unidade do negócio, que na maioria das empresas é um cliente.
 

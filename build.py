@@ -662,6 +662,34 @@ def main():
     # nos hubs, os termos que as matérias menos linkam (o Google chega a eles por aqui)
     _dic_ord = sorted(DIC.values(), key=lambda t: (_dic_uso[t["href"]], t["termo"]))
     env.globals["dic_destaque"] = _dic_ord[:max(24, sum(1 for t in _dic_ord if not _dic_uso[t["href"]]))]
+    # Guias: sumário navegável, perguntas frequentes, fontes, ferramentas e guias relacionados (content/guias.json)
+    _gx = json.loads((ROOT / "content" / "guias.json").read_text(encoding="utf-8"))
+    _g_todos = {d["href"].strip("/").split("/")[-1]: d for d in drops if d.get("formato") == "guia"}
+    for _sl, d in _g_todos.items():
+        x = _gx.get(_sl) or {}
+        toc, vistos = [], set()
+        def _h2(m):
+            txt = re.sub(r"<[^>]+>", "", m.group(2)).strip()
+            i = slugify(txt, 50) or "secao"
+            while i in vistos:
+                i += "-2"
+            vistos.add(i); toc.append({"id": i, "t": _html.unescape(txt)})
+            return f'<h2 id="{i}"{m.group(1)}>{m.group(2)}</h2>'
+        d["corpo"] = re.sub(r"<h2(?![^>]*\bid=)([^>]*)>(.*?)</h2>", _h2, d["corpo"], flags=re.S)
+        d["faq"] = [{"p": q, "r": r} for q, r in x.get("faq", [])]
+        d["faq_ld"] = [{"@type": "Question", "name": q, "acceptedAnswer": {"@type": "Answer", "text": r}} for q, r in x.get("faq", [])]
+        if d["faq"]:
+            toc.append({"id": "perguntas-frequentes", "t": "Perguntas frequentes"})
+        fontes = {}
+        for href, txt in re.findall(r'<a[^>]+href="(https?://[^"]+)"[^>]*>(.*?)</a>', d["corpo"], re.S):
+            if "startupdrops.com.br" not in href:
+                fontes.setdefault(href, _html.unescape(re.sub(r"<[^>]+>", "", txt)).strip())
+        d["fontes_lista"] = [{"href": h, "t": t, "dom": re.sub(r"^www\.", "", h.split("/")[2])} for h, t in fontes.items() if t]
+        if d["fontes_lista"]:
+            toc.append({"id": "fontes", "t": "Fontes"})
+        d["toc"] = toc
+        d["ferramentas_rel"] = [{"nome": n, "href": h} for n, h in x.get("ferramentas", [])]
+        d["guias_rel"] = [_g_todos[g] for g in (x.get("guias") or [k for k in _g_todos if k != _sl]) if g in _g_todos and g != _sl]
     for d in drops:
         rel = [x for x in por_ed[d["editoria"]] if x is not d][:4]
         # Leia também: matérias que citam as mesmas empresas (links internos para o Google e para o leitor)

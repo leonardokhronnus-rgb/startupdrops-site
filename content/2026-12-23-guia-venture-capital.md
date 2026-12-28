@@ -1,6 +1,6 @@
 ---
 titulo: 'Venture capital: o guia para entender como um fundo funciona e o que ele espera da sua startup'
-titulo_seo: "Venture capital: o que é, como um fundo funciona e o que ele espera da startup"
+titulo_seo: "Venture capital: o que é e como funciona um fundo de investimento"
 linha_fina: Um fundo de venture capital investe dinheiro de terceiros, tem prazo para devolver e depende de poucos acertos muito grandes. O guia explica essa lógica e mostra, com uma conta simples, por que ela faz o fundo recusar empresas boas.
 imagem: /static/img/drops/guia-venture-capital.jpg
 credito_imagem: "Ilustração StartupDrops"
@@ -16,6 +16,8 @@ resumo:
   - "O fundo de venture capital investe dinheiro de terceiros, os cotistas, e precisa devolvê-lo com retorno dentro de um prazo."
   - "A maior parte do retorno de um fundo vem de poucas empresas. Por isso cada investimento precisa ter chance de um resultado muito grande."
   - "No exemplo do guia, um fundo de R$ 200 milhões com 15% de uma startup só recupera o próprio tamanho se ela for vendida por R$ 1,33 bilhão."
+descricao: "O que é venture capital, como a gestora ganha dinheiro, o prazo do fundo e a conta que faz um fundo recusar empresas boas. Com exemplo e tabela."
+atualizado: 2026-12-28 19:30
 ---
 Venture capital é o investimento em empresas jovens, de alto risco e alto potencial de crescimento, em troca de participação. Em português, também é chamado de capital de risco.
 

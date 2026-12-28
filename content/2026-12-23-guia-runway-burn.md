@@ -16,6 +16,8 @@ resumo:
   - "Burn líquido é a despesa do mês menos a receita. Runway é o caixa dividido pelo burn líquido."
   - "No exemplo do guia, R$ 1,2 milhão em caixa e burn líquido de R$ 100 mil dão 12 meses. Com a receita crescendo 5% ao mês, o caixa não acaba."
   - "O runway se alonga por três caminhos: gastar menos, receber mais cedo ou trazer dinheiro novo. Cada um tem um custo diferente."
+descricao: "O que são burn rate, runway e burn multiple, como calcular e como alongar o caixa. Com fórmulas, exemplo e cenários de crescimento."
+atualizado: 2026-12-28 19:30
 ---
 Empresas não fecham por falta de lucro. Fecham por falta de caixa. O burn rate e o runway são os dois números que mostram a que distância a empresa está desse ponto, e por isso estão entre os primeiros que um investidor pede e os primeiros que um fundador deveria saber de cabeça.
 

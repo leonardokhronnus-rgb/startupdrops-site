@@ -16,6 +16,8 @@ resumo:
   - "Antes de captar, vale confirmar se a empresa precisa de sócio investidor. Receita, dívida e editais financiam o crescimento sem diluir."
   - "O valor da rodada sai de uma conta: o gasto mensal previsto vezes os meses até o próximo marco, mais uma margem."
   - "No exemplo do guia, a empresa capta R$ 3 milhões a um pre-money de R$ 12 milhões, e os sócios atuais passam de 100% para 80%."
+descricao: "Como captar investimento: quanto pedir, que investidor procurar em cada estágio, o que preparar e as etapas da rodada até o dinheiro entrar."
+atualizado: 2026-12-28 19:30
 ---
 Captar investimento é vender uma parte da empresa para financiar o crescimento. Funciona como um processo de vendas, com lista de contatos, reuniões, proposta e fechamento, e costuma ocupar boa parte do tempo do fundador durante meses.
 

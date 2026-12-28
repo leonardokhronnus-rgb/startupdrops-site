@@ -16,6 +16,8 @@ resumo:
   - "Diluição é a redução da fatia de cada sócio quando a empresa emite novas ações. O que importa é o valor da fatia, e não só o percentual."
   - "A fatia do investidor é o aporte dividido pelo valuation post-money. Os sócios atuais ficam com o que sobra, na mesma proporção entre si."
   - "No exemplo do guia, um fundador sai de 60% para 28,35% em três rodadas, e a fatia passa a valer R$ 17 milhões."
+descricao: "O que são diluição e cap table e como calcular: pre-money, post-money e um exemplo completo do anjo à Série A, com tabela."
+atualizado: 2026-12-28 19:30
 ---
 Todo fundador que capta dinheiro troca um pedaço da empresa por capital. A troca aparece em dois lugares: no cap table, que é a tabela de quem é dono de quanto, e na diluição, que é o quanto a fatia de cada sócio encolhe a cada rodada. Entender os dois é o que permite negociar uma rodada sabendo o que se está entregando.
 

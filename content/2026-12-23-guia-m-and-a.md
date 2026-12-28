@@ -16,6 +16,8 @@ resumo:
   - "A venda de uma empresa passa por seis etapas: preparação, abordagem dos compradores, oferta, due diligence, contrato e fechamento."
   - "O preço negociado é o valor da operação. Dele saem a dívida líquida, a parcela retida em garantia e a parte condicionada a metas."
   - "No exemplo do guia, uma venda por R$ 30 milhões coloca R$ 19,5 milhões na conta dos sócios no dia do fechamento."
+descricao: "Como funciona a venda de uma empresa: quem compra, as seis etapas do M&A e o caminho entre o preço anunciado e o dinheiro recebido no fechamento."
+atualizado: 2026-12-28 19:30
 ---
 M&A é a sigla em inglês para fusões e aquisições. Para o fundador, quase sempre significa uma coisa: vender a empresa, inteira ou em parte, para outra empresa ou para um fundo.
 

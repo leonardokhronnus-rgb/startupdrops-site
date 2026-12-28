@@ -16,6 +16,8 @@ resumo:
   - "Valuation é uma estimativa, e não um número exato. Cada método parte de premissas diferentes, e por isso o resultado costuma ser apresentado como uma faixa."
   - "Os métodos mais usados no mercado são os múltiplos, o fluxo de caixa descontado, o método Venture Capital e o First Chicago. Para empresas sem receita, há os métodos por pontuação."
   - "O valuation calculado é um ponto de partida. O preço final sai da negociação e depende também dos termos do contrato."
+descricao: "O que é valuation e como calcular: múltiplos, fluxo de caixa descontado, Venture Capital, First Chicago, Berkus e Scorecard, com exemplos por estágio."
+atualizado: 2026-12-28 19:30
 ---
 [Valuation](/dicionario/valuation/) é o processo de estimar quanto vale uma empresa. O resultado serve de base para captar investimento, vender o negócio, comprar a parte de um sócio que sai ou distribuir opções ao time.
 
