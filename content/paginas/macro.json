@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-21",
+ "atualizado": "2026-12-28",
  "fonte": "Banco Central, Boletim Focus",
  "link_fonte": "https://www.bcb.gov.br/publicacoes/focus",
  "selic_atual": 13.75,
@@ -12,7 +12,8 @@
   "30/11",
   "07/12",
   "14/12",
-  "21/12"
+  "21/12",
+  "28/12"
  ],
  "series": {
   "ipca26": [
@@ -22,7 +23,8 @@
    5.17,
    5.18,
    5.2,
-   5.2
+   5.2,
+   5.21
   ],
   "ipca27": [
    4.9,
@@ -31,6 +33,7 @@
    5.19,
    5.32,
    5.32,
+   5.38,
    5.38
   ],
   "pib26": [
@@ -40,7 +43,8 @@
    1.7,
    1.7,
    1.7,
-   1.69
+   1.69,
+   1.67
   ],
   "pib27": [
    1.15,
@@ -49,9 +53,11 @@
    0.9,
    0.71,
    0.7,
+   0.6,
    0.6
   ],
   "selic26": [
+   13.75,
    13.75,
    13.75,
    13.75,
@@ -67,19 +73,20 @@
    13.0,
    13.0,
    13.0,
+   12.75,
    12.75
   ]
  },
  "tabela": [
   [
    "IPCA",
-   "5,20%",
+   "5,21%",
    "5,38%",
-   "4,07%"
+   "4,10%"
   ],
   [
    "PIB",
-   "1,69%",
+   "1,67%",
    "0,60%",
    "1,60%"
   ],
@@ -96,8 +103,8 @@
    "R$ 5,60"
   ]
  ],
- "leitura": "A previsão para o PIB de 2027 caiu pela décima semana seguida, agora para 0,60%, e a inflação esperada para o ano que vem voltou a subir, para 5,38%. Mesmo assim, o mercado passou a esperar a Selic em 12,75% no fim de 2027, um corte a mais do que na semana passada. O dólar previsto para o fim deste ano subiu para R$ 5,68. Em 23/12, o IBGE divulgou a prévia da inflação de dezembro, o IPCA-15: alta de 0,67% no mês e de 5,08% em 2026, acima do teto da meta, de 4,5%.",
+ "leitura": "No último Focus do ano, a previsão para o PIB de 2027 parou de cair depois de dez semanas e ficou em 0,60%. A inflação esperada para o ano que vem também não mudou, em 5,38%, e a de 2026 subiu para 5,21%. O mercado segue prevendo a Selic em 12,75% no fim de 2027. Em janeiro, a conta para 2027 era bem mais otimista: PIB de 1,80%, inflação de 3,80% e Selic de 10,50%.",
  "materia": "/economia/pib-2027-cai-decima-semana/",
  "selic_nota": "Copom manteve em 13,75% em 9/12; próxima reunião em janeiro",
- "dolar26_semana_anterior": 5.6
+ "dolar26_semana_anterior": 5.68
 }
