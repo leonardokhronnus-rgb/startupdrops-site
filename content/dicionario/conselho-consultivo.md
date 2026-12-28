@@ -3,6 +3,7 @@ termo: "Conselho consultivo"
 curta: "Grupo de conselheiros que orienta os sócios e a diretoria, sem poder de decisão formal nem responsabilidade legal de administrador."
 tambem: ["advisory board"]
 relacionados: ["due-diligence", "serie-a", "vesting"]
+atualizado: 2026-12-15
 ---
 Conselho consultivo é um órgão de aconselhamento. Ele reúne pessoas experientes para apoiar os sócios em decisões estratégicas, sem votar nem responder legalmente pela gestão.
 

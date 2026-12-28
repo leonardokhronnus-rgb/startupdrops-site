@@ -36,4 +36,5 @@
 {% if p.coinv %}<section class="pf-sec"><h2>Investe junto com</h2><div class="pf-tags">{% for i in p.coinv %}<a href="{{ i.href }}">{{ i.nome }}{% if i.vezes > 1 %}<span class="n">{{ i.vezes }}x</span>{% endif %}</a>{% endfor %}</div></section>{% endif %}
 <p class="pf-note" style="margin:-10px 0 30px">Rodadas extraídas das matérias do StartupDrops e de notícias públicas de outros veículos, com link para a fonte{% if p.tese %}; perfil pesquisado em {{ pesquisado_em[8:10] }}/{{ pesquisado_em[5:7] }}/{{ pesquisado_em[:4] }} nas fontes públicas do fundo{% endif %}. Viu algo errado ou é deste fundo? <a href="/contato/">Fale com a redação</a>.</p>
 <div class="pf-cta"><div><b>Quer o histórico completo?</b><p>A base completa traz todos os deals, valuations e múltiplos.</p></div><a href="mailto:{{ site.contato_email }}?subject=Acesso%20%C3%A0%20base%20completa%20de%20deals" data-umami-event="base-completa-contato">FALAR COM A GENTE</a></div>
+{% set citar_nome = p.nome %}{% set citar_href = p.href %}{% include "_citar.html" %}
 {% endblock %}

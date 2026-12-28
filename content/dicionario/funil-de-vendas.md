@@ -3,6 +3,7 @@ termo: "Funil de vendas"
 curta: "A representação das etapas que um potencial cliente percorre, do primeiro contato até a compra, com a taxa de conversão de cada uma."
 tambem: ["funil de conversão", "pipeline de vendas"]
 relacionados: ["inside-sales", "cac", "sdr"]
+atualizado: 2026-12-15
 ---
 Funil de vendas é o modelo que divide o processo comercial em etapas. Ele tem esse nome porque o número de pessoas diminui a cada passo.
 

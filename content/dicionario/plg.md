@@ -3,6 +3,7 @@ termo: "PLG"
 curta: "Product-led growth: modelo em que o próprio produto atrai, converte e expande os clientes, com teste grátis ou versão gratuita."
 tambem: ["product-led growth", "product led growth"]
 relacionados: ["go-to-market", "cac", "nrr"]
+atualizado: 2026-12-15
 ---
 PLG é a sigla de product-led growth, crescimento liderado pelo produto. Nesse modelo, o cliente começa a usar antes de falar com qualquer vendedor.
 

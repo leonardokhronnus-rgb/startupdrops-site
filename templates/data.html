@@ -29,4 +29,5 @@ if(!P){fetch('/data/paineis.json').then(function(r){return r.json()}).then(funct
 box.innerHTML=P[id]||'<p class="dt-nota">Sem operações registradas nesse período.</p>'}
 $('dtMes').addEventListener('change',show);$('dtAno').addEventListener('change',show);
 [].forEach.call(document.querySelectorAll('.dt-top .rk-orig button'),function(b){b.addEventListener('click',function(){o=this.getAttribute('data-o');[].forEach.call(document.querySelectorAll('.dt-top .rk-orig button'),function(x){x.classList.toggle('on',x===b)});show()})})})();</script>
+{% set citar_nome = "StartupDrops Data" %}{% set citar_href = "/data/" %}{% include "_citar.html" %}
 {% endblock %}

@@ -31,6 +31,7 @@ document.getElementById('csvBtn').addEventListener('click',function(){if(ok()){b
 document.addEventListener('keydown',function(e){if(e.key==='Escape'&&!m.hidden)fechar()});
 f.addEventListener('submit',function(){try{localStorage.setItem('rl_email','1')}catch(e){}baixar();document.getElementById('csvForm1').hidden=true;document.getElementById('csvOk').hidden=false;if(window.umami)umami.track('base-csv-email')});
 window.addEventListener('DOMContentLoaded',function(){f.action=f.dataset.a})})();</script>
+{% set citar_nome = "Base de Deals" %}{% set citar_href = "/relatorios/base-de-deals/" %}{% include "_citar.html" %}
 {% endblock %}
 {% block scripts %}<script>
 (function(){var rows=[].slice.call(document.querySelectorAll('#fBody tr')),sel={t:document.getElementById('fTipo'),r:document.getElementById('fReg'),s:document.getElementById('fSet')},c=document.getElementById('fCount');

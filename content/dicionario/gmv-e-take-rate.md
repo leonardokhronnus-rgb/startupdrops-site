@@ -3,6 +3,7 @@ termo: "GMV e take rate"
 curta: "GMV é o valor total transacionado em uma plataforma. Take rate é o percentual desse valor que fica com ela como receita."
 tambem: ["GMV", "take rate"]
 relacionados: ["unit-economics", "margem-bruta", "ticket-medio"]
+atualizado: 2026-12-15
 ---
 GMV e take rate são as duas métricas básicas de marketplaces e plataformas de pagamento.
 

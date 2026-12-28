@@ -3,6 +3,7 @@ termo: "Bootstrapping"
 curta: "Construir a empresa com recursos próprios e com a receita dos clientes, sem investimento externo."
 tambem: ["bootstrap", "bootstrapped"]
 relacionados: ["ponto-de-equilibrio", "diluicao", "mvp"]
+atualizado: 2026-12-15
 ---
 Bootstrapping é financiar o negócio com o próprio bolso e com o que ele fatura. A expressão vem de "erguer-se pelos cadarços da bota".
 

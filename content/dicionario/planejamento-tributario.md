@@ -3,6 +3,7 @@ termo: "Planejamento tributário"
 curta: "A organização legal das atividades de uma empresa para pagar menos impostos, a começar pela escolha do regime de tributação."
 tambem: ["elisão fiscal"]
 relacionados: ["margem-bruta", "fluxo-de-caixa", "ebitda"]
+atualizado: 2026-12-15
 ---
 Planejamento tributário é o estudo que busca reduzir a carga de impostos dentro da lei. O nome técnico é elisão fiscal. É diferente de evasão, que é sonegar.
 

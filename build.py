@@ -388,6 +388,8 @@ def ld_auto(path, url, html):
               "publisher": {"@type": "NewsMediaOrganization", "@id": base + "/#org", "name": config.SITE["name"], "url": base + "/"}}
     if desc:
         pagina["description"] = desc
+    if DADOS_ATE_ISO and partes and partes[0] in ("data", "setores", "empresas", "relatorios"):
+        pagina["dateModified"] = DADOS_ATE_ISO
     if itens:
         pagina["mainEntity"] = {"@type": "ItemList", "numberOfItems": len(itens),
                                 "itemListElement": [{"@type": "ListItem", "position": i + 1, "url": u} for i, u in enumerate(itens)]}
@@ -409,6 +411,7 @@ def ld_auto(path, url, html):
     return '<script type="application/ld+json">' + json.dumps({"@context": "https://schema.org", "@graph": grafo}, ensure_ascii=False) + "</script>"
 
 
+DADOS_ATE_ISO = ""  # data da operação mais recente da base (dateModified das páginas de dados)
 BASE_DEALS_PERIODO = ""  # período coberto pela Base de Deals, para o Dataset (preenchido no build)
 
 
@@ -566,6 +569,9 @@ def main():
     env.globals["mais_lidas"] = _ml if len(_ml) >= 3 else []
     import entidades
     EMP, SETORES, emp_href, setor_href = entidades.indice(perfis.RODADAS, slugify)
+    global DADOS_ATE_ISO
+    DADOS_ATE_ISO = max(r["data"] for r in perfis.RODADAS)[:10]
+    env.globals["dados_ate"] = f"{DADOS_ATE_ISO[8:10]}/{DADOS_ATE_ISO[5:7]}/{DADOS_ATE_ISO[:4]}"
     env.globals["emp_href"] = emp_href
     env.globals["setor_href"] = setor_href
     env.globals.setdefault("rl_css_v", _h.md5((ROOT / "static" / "relatorios.css").read_bytes()).hexdigest()[:8])

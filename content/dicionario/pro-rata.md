@@ -3,6 +3,7 @@ termo: "Direito de pro rata"
 curta: "Direito do investidor de participar das rodadas seguintes para manter o mesmo percentual que já tem na empresa."
 tambem: ["pro rata", "pro-rata"]
 relacionados: ["diluicao", "term-sheet", "cap-table"]
+atualizado: 2026-12-15
 ---
 Pro rata é o direito de acompanhar as próximas rodadas na proporção da participação atual. Quem tem 10% pode comprar 10% da nova emissão e, assim, não ser diluído.
 

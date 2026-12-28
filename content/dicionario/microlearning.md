@@ -3,6 +3,7 @@ termo: "Microlearning"
 curta: "Método de aprendizado em conteúdos curtos, de poucos minutos, cada um com um único objetivo."
 tambem: ["aprendizado em pílulas"]
 relacionados: ["pdi", "onboarding"]
+atualizado: 2026-12-15
 ---
 Microlearning é o aprendizado em pílulas. Em vez de um curso longo, o conteúdo é dividido em peças de dois a dez minutos, cada uma focada em um ponto.
 

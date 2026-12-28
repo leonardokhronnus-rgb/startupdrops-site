@@ -3,6 +3,7 @@ termo: "SAFE"
 curta: "Contrato em que o investidor coloca dinheiro agora e recebe participação no futuro, quando houver uma rodada com preço definido."
 tambem: []
 relacionados: ["mutuo-conversivel", "valuation", "diluicao"]
+atualizado: 2026-12-15
 ---
 SAFE é a sigla de Simple Agreement for Future Equity, ou acordo simples para participação futura. Foi criado pela aceleradora Y Combinator em 2013 para agilizar investimentos em empresas muito novas.
 

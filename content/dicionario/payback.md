@@ -3,6 +3,7 @@ termo: "Payback"
 curta: "O tempo necessário para recuperar um investimento. Em vendas, é quantos meses a margem do cliente leva para pagar o custo de trazê-lo."
 tambem: []
 relacionados: ["cac", "ltv", "roi"]
+atualizado: 2026-12-15
 ---
 Payback é o prazo de retorno de um investimento: em quanto tempo o dinheiro colocado volta.
 

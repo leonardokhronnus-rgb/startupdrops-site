@@ -3,6 +3,7 @@ termo: "eNPS"
 curta: "Employee Net Promoter Score: mede o quanto os funcionários recomendariam a empresa como lugar para trabalhar."
 tambem: ["Employee Net Promoter Score"]
 relacionados: ["nps", "turnover", "cultura-organizacional"]
+atualizado: 2026-12-15
 ---
 eNPS é a sigla de Employee Net Promoter Score. É a versão do [NPS](/dicionario/nps/) aplicada ao time, usada para medir o engajamento dos funcionários.
 

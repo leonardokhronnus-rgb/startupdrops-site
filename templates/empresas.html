@@ -42,6 +42,7 @@
 {% endfor %}</tbody></table></div>
 <p class="mp-vazio" id="eVazio" hidden>Nenhuma empresa com esses filtros.</p>
 <div class="em-cta"><span><b>Quer os números de cada mercado?</b> Capital captado, rodadas e investidores por setor.</span><a href="/setores/">Ver setores →</a></div>
+{% set citar_nome = "Empresas" %}{% set citar_href = "/empresas/" %}{% include "_citar.html" %}
 {% endblock %}
 {% block scripts %}<style>.dx-sel{border:1px solid #d7dce8;border-radius:10px;padding:9px 12px;font:600 14px var(--font);background:#fff;color:var(--navy)}</style>
 <script>(function(){var $=function(i){return document.getElementById(i)},v='mapa',o='',map=$('eMap'),tab=$('eTab'),tb=tab.querySelector('tbody'),rows=[].slice.call(tb.rows),blocos=[].slice.call(map.querySelectorAll('.eb'));

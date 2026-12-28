@@ -30,6 +30,7 @@
 </tbody></table></div>{% if s.n > 40 %}<p class="pf-note">Mostrando as 40 mais recentes de {{ s.n }}. A lista completa está na <a href="/relatorios/base-de-deals/">Base de Deals</a>.</p>{% endif %}</section>
 {% if s.noticias %}<section class="pf-sec"><h2>Notícias de {{ s.nome }}</h2><div class="ent-news">{% for d in s.noticias %}<a href="{{ d.href }}"><small>{{ d.data_curta | upper }} · {{ d.ed_nome | upper }}</small><b>{{ d.titulo }}</b></a>{% endfor %}</div></section>{% endif %}
 <p class="pf-note" style="margin:-10px 0 30px">Operações extraídas das matérias do StartupDrops e de notícias públicas de outros veículos. O volume soma só as operações com valor divulgado. Veja a <a href="/metodologia/">metodologia</a>.</p>
+{% set citar_nome = "Setor: " ~ s.nome %}{% set citar_href = s.href %}{% include "_citar.html" %}
 {% endblock %}
 {% block scripts %}<script>(function(){var tab=document.getElementById('seTab');if(!tab)return;var rows=[].slice.call(tab.querySelectorAll('tbody tr')),tb=tab.querySelector('tbody');
 function nrm(s){return s.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,'')}

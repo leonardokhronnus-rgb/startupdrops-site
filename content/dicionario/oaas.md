@@ -3,6 +3,7 @@ termo: "OaaS"
 curta: "Outcome as a Service: modelo em que o cliente paga pelo resultado entregue, e não pela licença do software ou pelas horas de serviço."
 tambem: ["outcome as a service"]
 relacionados: ["unit-economics", "margem-bruta", "mrr-e-arr"]
+atualizado: 2026-12-23
 ---
 OaaS é a sigla de Outcome as a Service, resultado como serviço. Em vez de cobrar por usuário ou por mês, a empresa cobra pelo que efetivamente entrega: um chamado resolvido, uma dívida recuperada, uma reunião agendada.
 

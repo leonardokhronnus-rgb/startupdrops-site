@@ -3,6 +3,7 @@ termo: "IPO"
 curta: "Oferta pública inicial: a primeira venda de ações de uma empresa ao público, com a listagem na bolsa de valores."
 tambem: ["oferta pública inicial", "abertura de capital"]
 relacionados: ["lock-up", "secundaria", "due-diligence"]
+atualizado: 2026-12-15
 ---
 IPO é a sigla de initial public offering, a oferta pública inicial de ações. É quando a empresa abre o capital e passa a ter ações negociadas em bolsa.
 

@@ -3,6 +3,7 @@ termo: "Cliff"
 curta: "Período mínimo que a pessoa precisa cumprir antes de adquirir qualquer parte da participação prevista no vesting."
 tambem: []
 relacionados: ["vesting", "cap-table"]
+atualizado: 2026-12-15
 ---
 Cliff é a carência do [vesting](/dicionario/vesting/). Enquanto ele não termina, a pessoa não adquire nenhuma participação. Quando termina, ela recebe de uma vez a parte correspondente ao período.
 

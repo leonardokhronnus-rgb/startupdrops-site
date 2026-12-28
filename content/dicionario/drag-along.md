@@ -3,6 +3,7 @@ termo: "Drag along"
 curta: "Direito de quem tem a maioria de obrigar os demais sócios a vender junto, quando há uma oferta pela empresa inteira."
 tambem: ["drag-along"]
 relacionados: ["tag-along", "term-sheet", "liquidation-preference"]
+atualizado: 2026-12-15
 ---
 Drag along é o direito de arraste. Se os sócios que somam determinado percentual aceitam uma oferta de compra, os outros são obrigados a vender nas mesmas condições.
 

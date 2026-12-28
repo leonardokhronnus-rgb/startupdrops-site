@@ -3,6 +3,7 @@ termo: "Acqui-hire"
 curta: "Aquisição de uma empresa feita principalmente para contratar o time, e não pelo produto ou pela receita."
 tambem: ["acquihire"]
 relacionados: ["earn-out", "lock-up", "due-diligence"]
+atualizado: 2026-12-15
 ---
 Acqui-hire junta as palavras acquisition e hire. É a compra de uma startup em que o ativo principal é a equipe.
 

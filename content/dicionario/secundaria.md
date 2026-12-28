@@ -3,6 +3,7 @@ termo: "Venda secundária"
 curta: "Operação em que um sócio vende a própria participação a outro investidor. O dinheiro vai para quem vende, não para o caixa da empresa."
 tambem: ["secondary", "oferta secundária"]
 relacionados: ["lock-up", "stock-options", "ipo"]
+atualizado: 2026-12-15
 ---
 Venda secundária é a transação de participação já existente. O comprador paga ao sócio que está saindo ou reduzindo posição. Nenhuma ação nova é emitida.
 

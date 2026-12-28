@@ -3,6 +3,7 @@ termo: "Media for equity"
 curta: "Acordo em que um grupo de mídia investe em uma empresa com espaço publicitário, e não com dinheiro, em troca de participação."
 tambem: ["mídia por participação"]
 relacionados: ["corporate-venture-capital", "valuation", "diluicao"]
+atualizado: 2026-12-15
 ---
 Media for equity é a troca de mídia por participação societária. A startup recebe inserções em TV, rádio, portais ou mídia externa. O grupo de comunicação recebe uma fatia da empresa.
 

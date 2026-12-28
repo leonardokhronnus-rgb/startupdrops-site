@@ -3,6 +3,7 @@ termo: "CAC"
 curta: "Custo de aquisição de cliente: quanto a empresa gasta em marketing e vendas para conquistar cada cliente novo."
 tambem: ["custo de aquisição"]
 relacionados: ["ltv", "churn", "serie-a"]
+atualizado: 2026-12-15
 ---
 CAC é a sigla de custo de aquisição de cliente. Mostra quanto a empresa investe, em média, para trazer um cliente novo.
 

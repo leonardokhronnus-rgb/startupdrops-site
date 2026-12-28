@@ -3,6 +3,7 @@ termo: "ROI"
 curta: "Return on Investment: quanto um investimento rendeu em relação ao que custou."
 tambem: ["retorno sobre investimento"]
 relacionados: ["payback", "cac", "kpi"]
+atualizado: 2026-12-15
 ---
 ROI é a sigla de Return on Investment, o retorno sobre o investimento. Ele compara o ganho obtido com o valor investido.
 

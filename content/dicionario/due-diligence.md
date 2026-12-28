@@ -3,6 +3,7 @@ termo: "Due diligence"
 curta: "A auditoria que o investidor ou comprador faz na empresa antes de fechar o negócio: números, contratos, impostos, pessoas e tecnologia."
 tambem: []
 relacionados: ["term-sheet", "earn-out", "cap-table"]
+atualizado: 2026-12-15
 ---
 Due diligence é a checagem que acontece entre o acordo de intenções e a assinatura do contrato. O investidor ou comprador confere se a empresa é o que foi apresentado.
 

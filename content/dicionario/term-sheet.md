@@ -3,6 +3,7 @@ termo: "Term sheet"
 curta: "Documento que resume os principais termos de um investimento antes do contrato definitivo. Em geral não é vinculante, salvo cláusulas como exclusividade e sigilo."
 tambem: []
 relacionados: ["due-diligence", "valuation", "diluicao"]
+atualizado: 2026-12-15
 ---
 Term sheet é a carta de intenções de uma rodada. Ela resume em poucas páginas o que investidor e fundadores combinaram, antes de os advogados escreverem os contratos definitivos.
 

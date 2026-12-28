@@ -3,6 +3,7 @@ termo: "Earn-out"
 curta: "Parte do preço de uma aquisição que só é paga no futuro, se a empresa vendida atingir metas combinadas."
 tambem: ["earnout"]
 relacionados: ["due-diligence", "valuation", "term-sheet"]
+atualizado: 2026-12-15
 ---
 Earn-out é uma parcela do preço de venda de uma empresa condicionada a resultados futuros. O comprador paga uma parte na assinatura e o restante depois, se as metas forem cumpridas.
 

@@ -3,6 +3,7 @@ termo: "Onboarding"
 curta: "O processo de integração de um novo funcionário ou de um novo cliente, do primeiro dia até ele estar produtivo."
 tambem: ["integração de funcionários"]
 relacionados: ["turnover", "cultura-organizacional", "churn"]
+atualizado: 2026-12-15
 ---
 Onboarding é a integração de quem acaba de chegar. O termo vale para dois casos: novos funcionários e novos clientes.
 

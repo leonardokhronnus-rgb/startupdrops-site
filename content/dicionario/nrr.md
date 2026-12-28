@@ -3,6 +3,7 @@ termo: "NRR"
 curta: "Net revenue retention: quanto da receita recorrente de um grupo de clientes permanece depois de um ano, somando expansão e descontando perdas."
 tambem: ["net revenue retention", "retenção líquida de receita"]
 relacionados: ["churn", "upsell-e-cross-sell", "mrr-e-arr"]
+atualizado: 2026-12-15
 ---
 NRR é a sigla de net revenue retention, a retenção líquida de receita. Ela mostra o que aconteceu com a receita dos clientes que você já tinha, sem contar os novos.
 

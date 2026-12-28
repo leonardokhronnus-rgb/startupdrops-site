@@ -3,6 +3,7 @@ termo: "OKR"
 curta: "Objectives and Key Results: método de metas que combina um objetivo qualitativo com resultados-chave mensuráveis."
 tambem: ["OKRs"]
 relacionados: ["kpi", "product-market-fit"]
+atualizado: 2026-12-15
 ---
 OKR é a sigla de Objectives and Key Results, objetivos e resultados-chave. O método nasceu na Intel, com Andy Grove, e ficou conhecido pelo uso no Google.
 

@@ -3,6 +3,7 @@ termo: "Lock-up"
 curta: "Período em que sócios, fundadores ou investidores ficam proibidos de vender sua participação."
 tambem: ["lock up", "lockup"]
 relacionados: ["stock-options", "earn-out", "ipo"]
+atualizado: 2026-12-15
 ---
 Lock-up é a restrição à venda de participação por um prazo determinado.
 

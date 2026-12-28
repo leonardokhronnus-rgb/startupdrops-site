@@ -3,6 +3,7 @@ termo: "NPS"
 curta: "Net Promoter Score: mede a lealdade do cliente com uma pergunta, de 0 a 10, sobre a chance de ele recomendar a empresa."
 tambem: ["Net Promoter Score"]
 relacionados: ["csat", "churn", "ltv"]
+atualizado: 2026-12-15
 ---
 NPS é a sigla de Net Promoter Score. A métrica foi criada por Fred Reichheld em 2003 e mede a disposição do cliente de recomendar a empresa.
 

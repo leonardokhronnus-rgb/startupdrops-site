@@ -3,6 +3,7 @@ termo: "Pitch deck"
 curta: "A apresentação curta que resume o negócio para investidores: problema, solução, mercado, tração, time e o que está sendo captado."
 tambem: ["pitch"]
 relacionados: ["data-room", "term-sheet", "tam-sam-som"]
+atualizado: 2026-12-15
 ---
 Pitch deck é a apresentação que uma startup usa para captar investimento. O objetivo dela é conseguir a próxima reunião, não fechar o negócio.
 

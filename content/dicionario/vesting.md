@@ -3,6 +3,7 @@ termo: "Vesting"
 curta: "Mecanismo pelo qual sócios ou funcionários conquistam a participação aos poucos, conforme o tempo ou metas."
 tambem: []
 relacionados: ["cliff", "cap-table", "diluicao"]
+atualizado: 2026-12-15
 ---
 Vesting é a regra que faz alguém ganhar o direito à participação de forma gradual. Em vez de receber tudo no primeiro dia, a pessoa conquista uma parte a cada período em que permanece na empresa.
 

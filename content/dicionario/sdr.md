@@ -3,6 +3,7 @@ termo: "SDR"
 curta: "Sales Development Representative: o profissional de pré-vendas, que prospecta e qualifica contatos antes de passá-los ao vendedor."
 tambem: ["pré-vendas"]
 relacionados: ["inside-sales", "icp", "funil-de-vendas"]
+atualizado: 2026-12-15
 ---
 SDR é a sigla de Sales Development Representative. É quem faz a pré-venda: encontra potenciais clientes, faz o primeiro contato e verifica se há encaixe antes de agendar a reunião com o vendedor.
 

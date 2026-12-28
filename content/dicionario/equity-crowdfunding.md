@@ -3,6 +3,7 @@ termo: "Equity crowdfunding"
 curta: "Captação em que muitas pessoas investem pequenos valores em uma empresa, por uma plataforma online regulada, em troca de participação."
 tambem: ["crowdfunding de investimento", "investimento coletivo"]
 relacionados: ["investidor-anjo", "pre-seed", "mutuo-conversivel"]
+atualizado: 2026-12-15
 ---
 Equity crowdfunding é o investimento coletivo em empresas. Em vez de poucos investidores com cheques grandes, a empresa capta de centenas de pessoas, por meio de uma plataforma autorizada.
 

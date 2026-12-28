@@ -3,6 +3,7 @@ termo: "Inside sales"
 curta: "Modelo de vendas feito à distância, por telefone, vídeo e e-mail, sem visita presencial ao cliente."
 tambem: ["vendas internas"]
 relacionados: ["sdr", "funil-de-vendas", "cac"]
+atualizado: 2026-12-15
 ---
 Inside sales é a venda consultiva feita de dentro da empresa, sem deslocamento. O vendedor conduz reuniões por vídeo, telefone e mensagens.
 

@@ -3,6 +3,7 @@ termo: "Valuation"
 curta: "O valor atribuído a uma empresa. Em uma rodada, define quanto da empresa o investidor recebe pelo dinheiro que coloca."
 tambem: []
 relacionados: ["diluicao", "cap-table", "term-sheet"]
+atualizado: 2026-12-15
 ---
 Valuation é o valor de uma empresa em um determinado momento. Em startups, o termo aparece principalmente em captações, vendas e entradas ou saídas de sócios.
 

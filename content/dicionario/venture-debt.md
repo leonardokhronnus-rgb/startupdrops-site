@@ -3,6 +3,7 @@ termo: "Venture debt"
 curta: "Dívida voltada para startups que já receberam investimento de venture capital, usada para alongar o caixa sem emitir nova participação."
 tambem: []
 relacionados: ["bridge-round", "diluicao", "runway"]
+atualizado: 2026-12-15
 ---
 Venture debt é um empréstimo desenhado para startups em crescimento. Ele é concedido a empresas que ainda não dão lucro, mas têm fundos de venture capital como sócios e receita em expansão.
 

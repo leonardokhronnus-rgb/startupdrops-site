@@ -3,6 +3,7 @@ termo: "Turnover"
 curta: "A taxa de rotatividade de funcionários: o percentual do time que sai da empresa em um período."
 tambem: ["rotatividade de funcionários"]
 relacionados: ["onboarding", "enps", "employer-branding"]
+atualizado: 2026-12-15
 ---
 Turnover é a rotatividade de pessoal. Mede quanto do time deixa a empresa em determinado período.
 

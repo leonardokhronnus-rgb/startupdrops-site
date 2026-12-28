@@ -3,6 +3,7 @@ termo: "Preferência de liquidação"
 curta: "Cláusula que dá ao investidor o direito de receber primeiro, até certo valor, quando a empresa é vendida ou liquidada."
 tambem: ["liquidation preference"]
 relacionados: ["term-sheet", "drag-along", "down-round"]
+atualizado: 2026-12-15
 ---
 Preferência de liquidação, ou liquidation preference, define a ordem de pagamento em uma venda, fusão ou encerramento. O investidor com preferência recebe antes dos demais sócios.
 

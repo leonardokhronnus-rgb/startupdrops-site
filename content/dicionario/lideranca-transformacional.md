@@ -3,6 +3,7 @@ termo: "Liderança transformacional"
 curta: "Estilo em que o líder mobiliza o time por um propósito e desenvolve as pessoas, em vez de só trocar tarefa por recompensa."
 tambem: []
 relacionados: ["lideranca-democratica", "cultura-organizacional", "okr"]
+atualizado: 2026-12-15
 ---
 Liderança transformacional é o estilo que busca elevar o desempenho do time por meio de propósito, exemplo e desenvolvimento. O conceito foi formulado por James MacGregor Burns em 1978 e desenvolvido por Bernard Bass.
 

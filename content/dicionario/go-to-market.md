@@ -3,6 +3,7 @@ termo: "Go-to-market"
 curta: "O plano de como um produto chega ao cliente: para quem vender, por qual canal, com qual mensagem e a que preço."
 tambem: ["GTM", "go to market"]
 relacionados: ["icp", "plg", "funil-de-vendas"]
+atualizado: 2026-12-15
 ---
 Go-to-market, ou GTM, é a estratégia de entrada no mercado. Ela responde como a empresa vai transformar um produto pronto em clientes pagantes.
 

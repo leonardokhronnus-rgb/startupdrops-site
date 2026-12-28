@@ -195,6 +195,22 @@ def empresas_br(rodadas, emp, g):
     return itens
 
 
+def _resumo_emp(nome, setor, local, rs, rz, inv):
+    """Resumo em texto corrido, só com o que a base registra (para leitores e buscadores)."""
+    u = rs[0]
+    onde = f", de {local}" if local else ""
+    f = [f"{nome} é uma empresa de {setor if setor == 'RH' else setor.lower().replace('b2b', 'B2B')}{onde}."]
+    n = len(rs)
+    cap = f", com {_fmt_usd(rz['captado'])} captados" if rz.get("captado") else ""
+    f.append(f"A base do StartupDrops registra {n} {'operação' if n == 1 else 'operações'} da empresa{cap}.")
+    oq = "aquisição" if u.get("nat") == "ma" else " ".join(x for x in (u.get("tipo") if u.get("tipo") not in ("Rodada",) else "rodada", u.get("estagio")) if x)
+    val = f", de {u['valor']}" if u.get("valor") and "não divulgado" not in u["valor"].lower() else ", de valor não divulgado"
+    f.append(f"A mais recente foi em {_br(u['data'])}: {oq}{val}.")
+    if inv:
+        f.append(("Investidores e compradores registrados: " if any(r.get("nat") == "ma" for r in rs) else "Investidores registrados: ") + ", ".join(inv[:5]) + (" e outros." if len(inv) > 5 else "."))
+    return " ".join(f)
+
+
 def gerar(emp, setores, perfis, drops, render, write):
     cita = defaultdict(list)  # empresa (minúsculas) -> matérias que a citam
     for d in drops:
@@ -232,6 +248,7 @@ def gerar(emp, setores, perfis, drops, render, write):
             investidores=[{"nome": n, "href": perfis[n]["href"] if n in perfis else None} for n in inv],
             noticias=noticias[:8],
             perfil_inv=perfis[e["nome"]]["href"] if e["nome"] in perfis else None,
+            resumo=_resumo_emp(e["nome"], g or rs[0]["setor"], _local(rs), rs, rz, inv),
             # sem matéria nossa e com uma operação pequena a página teria só uma linha: fica fora do Google até a cobertura crescer.
             # Operação de US$ 5 mi ou mais já basta para entrar (dez/2026).
             noindex=not noticias and len(rs) < 2 and max(max(r.get("cap") or 0, r.get("usd") or 0) for r in rs) < 5,

@@ -3,6 +3,7 @@ termo: "Tipos de inovação"
 curta: "As formas como uma empresa inova: melhorando o que já existe, mudando a base tecnológica, reorganizando o produto ou criando um mercado novo."
 tambem: ["inovação disruptiva", "inovação incremental"]
 relacionados: ["mvp", "product-market-fit"]
+atualizado: 2026-12-15
 ---
 Inovação é transformar uma ideia nova em valor para alguém. Uma classificação muito usada divide a inovação em quatro tipos, conforme o tamanho da mudança na tecnologia e no mercado.
 

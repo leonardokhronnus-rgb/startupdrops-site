@@ -3,6 +3,7 @@ termo: "EBITDA"
 curta: "Lucro antes de juros, impostos, depreciação e amortização. Mostra quanto a operação gera, sem o efeito de dívida e de contabilidade."
 tambem: ["LAJIDA"]
 relacionados: ["margem-bruta", "valuation", "fluxo-de-caixa"]
+atualizado: 2026-12-15
 ---
 EBITDA é a sigla em inglês de lucro antes de juros, impostos, depreciação e amortização. Em português aparece como LAJIDA. É a medida mais usada para comparar a geração de resultado operacional entre empresas.
 

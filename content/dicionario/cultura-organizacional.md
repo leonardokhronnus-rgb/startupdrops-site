@@ -3,6 +3,7 @@ termo: "Cultura organizacional"
 curta: "O conjunto de valores, hábitos e comportamentos que define como as coisas são feitas dentro de uma empresa."
 tambem: ["cultura da empresa"]
 relacionados: ["employer-branding", "lideranca-transformacional", "onboarding"]
+atualizado: 2026-12-15
 ---
 Cultura organizacional é o modo como uma empresa funciona de fato: o que é valorizado, o que é tolerado e como as decisões são tomadas quando ninguém está olhando.
 

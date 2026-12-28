@@ -7,4 +7,5 @@
 {% block main %}<h2 style="position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap">Todos os setores</h2>
 <div class="st-grid">{% for s in setores %}<a class="st-card" href="{{ s.href }}"><span class="st-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">{{ s.icone | safe }}</svg></span><b>{{ s.nome }}</b><small>{{ s.n }} operações · {{ s.total }}</small></a>{% endfor %}</div>
 <div class="pf-cta"><div><b>Procurando uma empresa ou um fundo?</b><p>Veja a página de cada empresa e o ranking de investidores.</p></div><a href="/empresas/">VER EMPRESAS</a></div>
+{% set citar_nome = "Setores" %}{% set citar_href = "/setores/" %}{% include "_citar.html" %}
 {% endblock %}

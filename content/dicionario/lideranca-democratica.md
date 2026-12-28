@@ -3,6 +3,7 @@ termo: "Liderança democrática"
 curta: "Estilo em que o líder envolve o time nas decisões, ouve as opiniões e mantém a palavra final."
 tambem: ["liderança participativa"]
 relacionados: ["lideranca-situacional", "lideranca-transformacional", "feedback"]
+atualizado: 2026-12-15
 ---
 Liderança democrática, ou participativa, é o estilo em que o líder consulta a equipe antes de decidir. O conceito vem dos estudos do psicólogo Kurt Lewin, que nos anos 1930 comparou três estilos: autocrático, democrático e liberal.
 

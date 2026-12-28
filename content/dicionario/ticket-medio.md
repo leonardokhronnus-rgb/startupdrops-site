@@ -3,6 +3,7 @@ termo: "Ticket médio"
 curta: "O valor médio de cada venda ou de cada cliente em um período. É a receita dividida pelo número de vendas."
 tambem: ["ticket medio"]
 relacionados: ["ltv", "upsell-e-cross-sell", "cac"]
+atualizado: 2026-12-15
 ---
 Ticket médio é quanto a empresa fatura, em média, por venda ou por cliente.
 

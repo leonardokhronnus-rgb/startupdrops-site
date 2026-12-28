@@ -3,6 +3,7 @@ termo: "Pré-seed"
 curta: "A primeira rodada com dinheiro de fora. Financia a construção do produto, quando a empresa ainda tem pouca ou nenhuma receita."
 tambem: ["pre-seed"]
 relacionados: ["seed", "serie-a", "mutuo-conversivel"]
+atualizado: 2026-12-15
 ---
 Pré-seed é a rodada mais inicial de uma startup. O dinheiro costuma vir de investidores-anjo, aceleradoras e fundos especializados em estágio inicial.
 

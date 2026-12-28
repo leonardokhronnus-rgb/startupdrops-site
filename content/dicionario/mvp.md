@@ -3,6 +3,7 @@ termo: "MVP"
 curta: "Minimum Viable Product: a versão mais simples de um produto que permite testar uma hipótese com clientes reais."
 tambem: ["produto mínimo viável"]
 relacionados: ["product-market-fit", "pre-seed", "icp"]
+atualizado: 2026-12-15
 ---
 MVP é a sigla de Minimum Viable Product, o produto mínimo viável. O conceito foi popularizado por Eric Ries no livro A Startup Enxuta.
 

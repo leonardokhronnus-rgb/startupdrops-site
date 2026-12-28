@@ -3,6 +3,7 @@ termo: "ICP"
 curta: "Ideal Customer Profile: a descrição do tipo de empresa que mais ganha com o seu produto e que você mais ganha em atender."
 tambem: ["perfil de cliente ideal"]
 relacionados: ["sdr", "cac", "product-market-fit"]
+atualizado: 2026-12-15
 ---
 ICP é a sigla de Ideal Customer Profile, o perfil de cliente ideal. Em vendas para empresas, ele descreve as características da conta que tem mais chance de comprar, ficar e crescer.
 

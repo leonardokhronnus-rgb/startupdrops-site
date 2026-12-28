@@ -3,6 +3,7 @@ termo: "Cap table"
 curta: "A tabela que mostra quem é dono de quanto da empresa: fundadores, investidores e opções reservadas ao time."
 tambem: ["captable"]
 relacionados: ["diluicao", "vesting", "valuation"]
+atualizado: 2026-12-15
 ---
 Cap table, de capitalization table, é o quadro societário da empresa. Ele lista cada sócio, o tipo de participação que tem e o percentual sobre o total.
 

@@ -3,6 +3,7 @@ termo: "Runway"
 curta: "Quantos meses a empresa aguenta com o caixa atual, mantendo o ritmo de gastos. É caixa dividido pelo burn líquido."
 tambem: []
 relacionados: ["burn-rate", "seed", "diluicao"]
+atualizado: 2026-12-15
 ---
 Runway é o tempo de vida da empresa com o dinheiro que ela já tem. O nome vem da pista de decolagem: é o espaço que sobra antes de o avião precisar sair do chão.
 

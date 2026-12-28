@@ -3,6 +3,7 @@ termo: "Investidor-anjo"
 curta: "Pessoa física que investe o próprio dinheiro em startups em estágio muito inicial e costuma ajudar com experiência e contatos."
 tambem: ["investidor anjo", "investimento-anjo"]
 relacionados: ["pre-seed", "mutuo-conversivel", "corporate-venture-capital"]
+atualizado: 2026-12-15
 ---
 Investidor-anjo é quem aplica recursos próprios em empresas nascentes. Em geral é um empresário ou executivo experiente, que entra antes dos fundos.
 

@@ -4,6 +4,7 @@ curta: "A conversa em que alguém recebe um retorno sobre o próprio desempenho 
 tambem: []
 relacionados: ["one-on-one", "pdi", "cultura-organizacional"]
 sem_link: true
+atualizado: 2026-12-15
 ---
 Feedback é o retorno dado a uma pessoa sobre o que ela fez e o efeito que isso teve. É a ferramenta mais simples de desenvolvimento de um time.
 

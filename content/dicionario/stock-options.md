@@ -3,6 +3,7 @@ termo: "Stock options"
 curta: "Opções de compra de participação: o direito de um funcionário comprar ações ou quotas da empresa no futuro, por um preço definido hoje."
 tambem: ["stock option", "opções de ações"]
 relacionados: ["vesting", "cliff", "cap-table"]
+atualizado: 2026-12-15
 ---
 Stock options são opções de compra de participação. A empresa dá ao funcionário o direito de comprar ações ou quotas mais adiante, por um preço combinado no momento da concessão.
 

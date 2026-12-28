@@ -3,6 +3,7 @@ termo: "PDI"
 curta: "Plano de Desenvolvimento Individual: o roteiro que define o que a pessoa vai desenvolver, como e em que prazo."
 tambem: ["plano de desenvolvimento individual"]
 relacionados: ["feedback", "one-on-one", "microlearning"]
+atualizado: 2026-12-15
 ---
 PDI é a sigla de Plano de Desenvolvimento Individual. É um documento curto, construído por líder e liderado, com as competências que a pessoa vai trabalhar e as ações para isso.
 

@@ -3,6 +3,7 @@ termo: "Seed"
 curta: "A rodada que financia a busca pelo encaixe entre produto e mercado. A empresa já tem produto e os primeiros clientes."
 tambem: ["rodada seed"]
 relacionados: ["pre-seed", "serie-a", "product-market-fit"]
+atualizado: 2026-12-15
 ---
 Seed, ou rodada semente, é o investimento que vem depois do [pré-seed](/dicionario/pre-seed/). O produto já existe, há clientes usando e a empresa precisa provar que alguém paga por aquilo de forma recorrente.
 

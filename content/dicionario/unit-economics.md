@@ -3,6 +3,7 @@ termo: "Unit economics"
 curta: "A conta de quanto a empresa ganha ou perde em cada unidade vendida: um cliente, um pedido ou uma assinatura."
 tambem: ["economia unitária"]
 relacionados: ["cac", "ltv", "margem-bruta"]
+atualizado: 2026-12-15
 ---
 Unit economics é a análise da rentabilidade por unidade. A unidade é o que a empresa vende repetidamente: um cliente, um pedido, uma corrida, uma assinatura.
 

@@ -3,6 +3,7 @@ termo: "Employer branding"
 curta: "A reputação da empresa como lugar para trabalhar, e o trabalho de construí-la para atrair e manter talentos."
 tambem: ["marca empregadora"]
 relacionados: ["turnover", "cultura-organizacional", "enps"]
+atualizado: 2026-12-15
 ---
 Employer branding é a marca empregadora: a imagem que candidatos e funcionários têm da empresa como lugar de trabalho.
 

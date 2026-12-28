@@ -3,6 +3,7 @@ termo: "Corporate venture capital"
 curta: "Investimento em startups feito por grandes empresas, por meio de um fundo ou de uma área própria. A sigla é CVC."
 tambem: ["corporate venture"]
 relacionados: ["investidor-anjo", "venture-debt", "serie-a"]
+atualizado: 2026-12-15
 ---
 Corporate venture capital, ou CVC, é o capital de risco de uma corporação. Em vez de um fundo com vários cotistas, quem investe é uma empresa, com dinheiro do próprio caixa.
 

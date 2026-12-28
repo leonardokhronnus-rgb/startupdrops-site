@@ -3,6 +3,7 @@ termo: "Antidiluição"
 curta: "Cláusula que protege o investidor se a empresa fizer uma rodada futura por preço menor do que ele pagou."
 tambem: ["anti-diluição", "full ratchet"]
 relacionados: ["down-round", "diluicao", "term-sheet"]
+atualizado: 2026-12-15
 ---
 Antidiluição é a proteção do investidor contra um [down round](/dicionario/down-round/). Se a empresa emitir participação a um preço inferior ao que ele pagou, a cláusula ajusta a posição dele para compensar.
 

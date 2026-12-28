@@ -3,6 +3,7 @@ termo: "TAM, SAM e SOM"
 curta: "Três recortes do tamanho de mercado: o total, a parte que o produto consegue atender e a fatia que a empresa pode conquistar."
 tambem: ["TAM", "tamanho de mercado"]
 relacionados: ["pitch-deck", "icp", "go-to-market"]
+atualizado: 2026-12-15
 ---
 TAM, SAM e SOM são as três medidas usadas para dimensionar um mercado, do maior para o menor.
 

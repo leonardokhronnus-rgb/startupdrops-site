@@ -3,6 +3,7 @@ termo: "Churn"
 curta: "A taxa de cancelamento: o percentual de clientes ou de receita que a empresa perde em um período."
 tambem: ["cancelamento de clientes"]
 relacionados: ["ltv", "mrr-e-arr", "product-market-fit"]
+atualizado: 2026-12-15
 ---
 Churn é a perda de clientes ou de receita em um período. É o indicador mais direto de quanto o produto de fato resolve o problema de quem paga.
 

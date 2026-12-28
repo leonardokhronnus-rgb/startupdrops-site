@@ -3,6 +3,7 @@ termo: "Product-market fit"
 curta: "O ponto em que o produto atende a uma demanda real, e os clientes compram, usam e recomendam sem esforço desproporcional de venda."
 tambem: ["PMF"]
 relacionados: ["seed", "churn", "cac"]
+atualizado: 2026-12-15
 ---
 Product-market fit, ou PMF, é o encaixe entre produto e mercado. O termo foi popularizado pelo investidor Marc Andreessen para descrever o momento em que um produto encontra um mercado que de fato o quer.
 

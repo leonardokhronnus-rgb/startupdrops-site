@@ -9,6 +9,7 @@
 <p class="intro-desc">Rodadas, valores, investidores e notícias sobre {{ e.nome }}.{% if e.perfil_inv %} A {{ e.nome }} também investe: <a href="{{ e.perfil_inv }}" style="color:inherit;text-decoration:underline">veja o perfil de investidor</a>.{% endif %}</p></div></section>
 {% endblock %}
 {% block main %}
+{% if e.resumo %}<p class="e-resumo" style="font-size:16.5px;line-height:1.6;color:#2a3550;max-width:820px;margin:0 0 22px">{{ e.resumo }}</p>{% endif %}
 <div class="pf-stats">
   <div class="pf-stat lime"><b>{{ e.n }}</b><span>{{ "Operação" if e.n == 1 else "Operações" }} na base</span></div>
   {% if e.rz.captado %}<div class="pf-stat"><b>{{ e.total }}</b><span>Total captado{% if e.rz.divida or e.rz.misto %} ({% if e.rz.equity %}equity {{ e.rz_fmt.equity }}{% endif %}{% if e.rz.equity and (e.rz.divida or e.rz.misto) %} · {% endif %}{% if e.rz.divida %}dívida {{ e.rz_fmt.divida }}{% endif %}{% if e.rz.misto %}{% if e.rz.divida %} · {% endif %}misto {{ e.rz_fmt.misto }}{% endif %}){% endif %}{% if e.rz.tem_estimado %}, com valor estimado{% endif %}</span></div>
@@ -32,4 +33,5 @@
 {% if e.pares %}<section class="pf-sec"><h2>Outras empresas de {{ e.setor_pag.nome }}</h2><div class="pf-tags">{% for x in e.pares %}<a href="{{ x.href }}">{{ x.nome }}</a>{% endfor %}<a href="{{ e.setor_pag.href }}">Ver o setor →</a></div></section>{% endif %}
 <p class="pf-note" style="margin:-10px 0 30px">Operações extraídas das matérias do StartupDrops e de notícias públicas de outros veículos, com link para a fonte. Valores como divulgados na época. Viu algo errado ou é desta empresa? <a href="/contato/">Fale com a redação</a>.</p>
 <div class="pf-cta"><div><b>Quer comparar com o mercado?</b><p>A base de deals reúne rodadas e M&As no Brasil e no mundo.</p></div><a href="/relatorios/base-de-deals/" data-umami-event="empresa-base-deals">VER A BASE DE DEALS</a></div>
+{% set citar_nome = e.nome %}{% set citar_href = e.href %}{% include "_citar.html" %}
 {% endblock %}

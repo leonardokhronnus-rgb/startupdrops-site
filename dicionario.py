@@ -123,6 +123,7 @@ def carregar():
             corpo=markdown.markdown(m.group(2).strip(), extensions=["extra", "sane_lists"]),
             inicial=meta["termo"][0].upper(),
             sem_link=bool(meta.get("sem_link")),
+            atualizado=(lambda d: f"{d[8:10]}/{d[5:7]}/{d[:4]}" if d else "")(str(meta.get("atualizado") or "")),
             categoria=meta.get("categoria") or _CAT.get(slug, "Produto e gestão"),
             icone=ICONES.get(slug, _PADRAO),
         )

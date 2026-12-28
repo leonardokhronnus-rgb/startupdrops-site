@@ -3,6 +3,7 @@ termo: "Diluição"
 curta: "A redução do percentual de cada sócio quando a empresa emite novas participações, em rodadas ou para o pool de opções."
 tambem: []
 relacionados: ["cap-table", "valuation", "serie-a"]
+atualizado: 2026-12-15
 ---
 Diluição é a queda do percentual de um sócio quando a empresa cria novas participações. O sócio não perde ações ou quotas. Ele passa a ter a mesma quantidade em um total maior.
 

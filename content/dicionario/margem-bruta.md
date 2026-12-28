@@ -3,6 +3,7 @@ termo: "Margem bruta"
 curta: "O percentual da receita que sobra depois dos custos diretos de entregar o produto ou serviço."
 tambem: []
 relacionados: ["ebitda", "ltv", "ponto-de-equilibrio"]
+atualizado: 2026-12-15
 ---
 Margem bruta mostra quanto de cada real vendido fica na empresa depois de pagar o custo direto da entrega.
 

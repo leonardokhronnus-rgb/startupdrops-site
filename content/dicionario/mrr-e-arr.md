@@ -3,6 +3,7 @@ termo: "MRR e ARR"
 curta: "Receita recorrente mensal e anual: quanto a empresa fatura de forma previsível com assinaturas e contratos."
 tambem: ["MRR", "ARR", "receita recorrente"]
 relacionados: ["churn", "ltv", "valuation"]
+atualizado: 2026-12-15
 ---
 MRR é a sigla de monthly recurring revenue, a receita recorrente mensal. ARR, de annual recurring revenue, é a mesma medida em base anual. São as métricas centrais de negócios de assinatura.
 

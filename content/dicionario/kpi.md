@@ -3,6 +3,7 @@ termo: "KPI"
 curta: "Key Performance Indicator: o indicador-chave que mostra se uma área ou a empresa está indo na direção certa."
 tambem: ["KPIs", "indicador-chave"]
 relacionados: ["okr", "cac", "churn"]
+atualizado: 2026-12-15
 ---
 KPI é a sigla de Key Performance Indicator, indicador-chave de desempenho. É a métrica que a empresa escolhe para acompanhar de perto o que mais importa.
 

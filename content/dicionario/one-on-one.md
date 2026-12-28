@@ -3,6 +3,7 @@ termo: "One-on-one"
 curta: "Reunião individual e recorrente entre líder e liderado, com pauta voltada para a pessoa, e não para o andamento das tarefas."
 tambem: ["reunião individual"]
 relacionados: ["feedback", "pdi", "turnover"]
+atualizado: 2026-12-15
 ---
 One-on-one, ou 1:1, é a conversa periódica entre um gestor e cada pessoa do time. É o espaço para tratar do que não cabe na reunião de projeto.
 

@@ -3,6 +3,7 @@ termo: "Ponto de equilíbrio"
 curta: "O volume de vendas em que a receita cobre todos os custos e despesas. A partir dele, a empresa começa a dar lucro."
 tambem: ["break-even", "breakeven"]
 relacionados: ["margem-bruta", "burn-rate", "fluxo-de-caixa"]
+atualizado: 2026-12-15
 ---
 Ponto de equilíbrio, ou break-even, é o nível de faturamento em que a empresa não tem lucro nem prejuízo.
 

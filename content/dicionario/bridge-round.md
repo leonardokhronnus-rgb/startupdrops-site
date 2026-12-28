@@ -3,6 +3,7 @@ termo: "Rodada ponte"
 curta: "Captação menor, feita entre duas rodadas principais, para dar fôlego até a empresa atingir os marcos da próxima."
 tambem: ["bridge round"]
 relacionados: ["down-round", "mutuo-conversivel", "runway"]
+atualizado: 2026-12-15
 ---
 Rodada ponte, ou bridge round, é um aporte intermediário. Ele estende o caixa da empresa até um evento esperado: a próxima rodada, o ponto de equilíbrio ou uma venda.
 

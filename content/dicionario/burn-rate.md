@@ -3,6 +3,7 @@ termo: "Burn rate"
 curta: "Quanto de caixa a empresa consome por mês. É o número que define por quanto tempo ela sobrevive sem receita nova ou investimento."
 tambem: ["queima de caixa"]
 relacionados: ["runway", "mrr-e-arr", "serie-a"]
+atualizado: 2026-12-15
 ---
 Burn rate é a velocidade com que uma empresa gasta o caixa que tem. Em português, taxa de queima de caixa. Quase sempre é medido por mês.
 

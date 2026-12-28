@@ -3,6 +3,7 @@ termo: "Capital de giro"
 curta: "O dinheiro necessário para financiar a operação entre pagar fornecedores e despesas e receber dos clientes."
 tambem: []
 relacionados: ["fluxo-de-caixa", "burn-rate", "ebitda"]
+atualizado: 2026-12-15
 ---
 Capital de giro é o recurso que mantém a empresa funcionando no dia a dia. Ele cobre o intervalo entre o momento em que você paga e o momento em que recebe.
 

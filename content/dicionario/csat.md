@@ -3,6 +3,7 @@ termo: "CSAT"
 curta: "Customer Satisfaction Score: mede a satisfação do cliente com uma interação específica, como um atendimento ou uma entrega."
 tambem: ["Customer Satisfaction Score"]
 relacionados: ["nps", "churn"]
+atualizado: 2026-12-15
 ---
 CSAT é a sigla de Customer Satisfaction Score, o índice de satisfação do cliente. Ele mede como o cliente avalia uma experiência pontual.
 

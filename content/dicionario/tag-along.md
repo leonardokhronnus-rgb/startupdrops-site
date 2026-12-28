@@ -3,6 +3,7 @@ termo: "Tag along"
 curta: "Direito do sócio minoritário de vender sua participação nas mesmas condições, se o controlador vender a dele."
 tambem: ["tag-along"]
 relacionados: ["drag-along", "term-sheet", "cap-table"]
+atualizado: 2026-12-15
 ---
 Tag along é o direito de venda conjunta. Se o sócio controlador recebe uma oferta e decide vender, os minoritários podem entrar na mesma venda, pelo mesmo preço ou por um percentual dele.
 

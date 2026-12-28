@@ -3,6 +3,7 @@ termo: "Mútuo conversível"
 curta: "Empréstimo que pode virar participação na empresa. É o contrato mais usado em rodadas iniciais no Brasil."
 tambem: ["mútuo conversível", "nota conversível"]
 relacionados: ["safe", "valuation", "cap-table"]
+atualizado: 2026-12-15
 ---
 Mútuo conversível é um contrato de empréstimo em que o investidor pode, no futuro, trocar o valor emprestado por participação na empresa. É a forma mais comum de investimento-anjo e pré-seed no Brasil.
 

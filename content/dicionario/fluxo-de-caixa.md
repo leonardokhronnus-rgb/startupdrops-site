@@ -3,6 +3,7 @@ termo: "Fluxo de caixa"
 curta: "O registro de todo o dinheiro que entra e sai da empresa em um período. Mostra se haverá caixa para pagar as contas."
 tambem: ["cash flow"]
 relacionados: ["capital-de-giro", "burn-rate", "runway"]
+atualizado: 2026-12-15
 ---
 Fluxo de caixa é o controle das entradas e saídas de dinheiro. É a ferramenta que responde à pergunta mais básica da gestão: vai ter dinheiro na conta no dia do pagamento?
 

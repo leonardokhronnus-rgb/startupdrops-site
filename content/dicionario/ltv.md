@@ -3,6 +3,7 @@ termo: "LTV"
 curta: "Lifetime value: quanto de margem um cliente gera para a empresa durante todo o tempo em que permanece comprando."
 tambem: ["lifetime value"]
 relacionados: ["cac", "churn", "mrr-e-arr"]
+atualizado: 2026-12-15
 ---
 LTV é a sigla de lifetime value, o valor do cliente ao longo do tempo. Mostra quanto cada cliente rende para a empresa enquanto durar o relacionamento.
 

@@ -30,6 +30,7 @@
 <p class="rl-note" id="rkVazio"{% if rk.lista %} hidden{% endif %}>Ainda não há rodadas com investidores divulgados neste período.</p>
 <p class="pf-note" style="margin:22px 0 26px">O ranking conta as rodadas em que o investidor aparece nas matérias do StartupDrops e, no histórico, em notícias públicas de outros veículos. O volume é o tamanho total dessas captações (equity e dívida), não a parte de cada fundo; aquisições, IPOs e fundos captados por gestoras não entram. Valores em reais convertidos para dólar.</p>
 <div class="rl-full"><div><b>Quer a base completa de investidores?</b><p>Todos os deals, coinvestimentos, valuations e múltiplos de cada fundo, com histórico.</p></div><a class="rl-btn" href="mailto:{{ site.contato_email }}?subject=Base%20de%20investidores" data-umami-event="base-investidores-contato">ENTRE EM CONTATO</a></div>
+{% set citar_nome = "Ranking de investidores" %}{% set citar_href = "/relatorios/investidores/" %}{% include "_citar.html" %}
 {% endblock %}
 {% block scripts %}<script>
 (function(){var D={{ dados | safe }},MESES=["janeiro","fevereiro","março","abril","maio","junho","julho","agosto","setembro","outubro","novembro","dezembro"],

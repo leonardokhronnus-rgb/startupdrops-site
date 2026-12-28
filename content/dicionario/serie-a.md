@@ -3,6 +3,7 @@ termo: "Série A"
 curta: "A rodada que financia a escala. O investidor quer ver um modelo de crescimento que já se repete de forma previsível."
 tambem: ["series A"]
 relacionados: ["seed", "cac", "diluicao"]
+atualizado: 2026-12-15
 ---
 Série A é a primeira grande rodada de venture capital de uma startup. Ela vem depois do [seed](/dicionario/seed/) e financia a expansão de um modelo que já funciona.
 

@@ -3,6 +3,7 @@ termo: "Down round"
 curta: "Rodada de investimento em que a empresa é avaliada por um valor menor do que na rodada anterior."
 tambem: []
 relacionados: ["anti-diluicao", "valuation", "bridge-round"]
+atualizado: 2026-12-15
 ---
 Down round é a captação feita com [valuation](/dicionario/valuation/) abaixo do da rodada anterior. Quando o valor fica igual, fala-se em flat round.
 

@@ -3,6 +3,7 @@ termo: "Liderança situacional"
 curta: "Modelo em que o líder ajusta o estilo conforme a maturidade de cada pessoa para cada tarefa."
 tambem: []
 relacionados: ["lideranca-democratica", "one-on-one", "pdi"]
+atualizado: 2026-12-15
 ---
 Liderança situacional é o modelo criado por Paul Hersey e Ken Blanchard. A ideia central é que não existe um estilo de liderança melhor: o certo depende de quem está sendo liderado e do que precisa ser feito.
 

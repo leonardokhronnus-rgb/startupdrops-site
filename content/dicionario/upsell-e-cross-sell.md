@@ -3,6 +3,7 @@ termo: "Upsell e cross-sell"
 curta: "Duas formas de vender mais para quem já é cliente: uma versão melhor do mesmo produto (upsell) ou um produto complementar (cross-sell)."
 tambem: ["upsell", "cross-sell", "up-sell"]
 relacionados: ["ticket-medio", "ltv", "churn"]
+atualizado: 2026-12-15
 ---
 Upsell e cross-sell são estratégias de expansão de receita dentro da base de clientes.
 

@@ -3,6 +3,7 @@ termo: "Data room"
 curta: "A pasta organizada, hoje quase sempre virtual, com os documentos que investidores ou compradores analisam na due diligence."
 tambem: ["dataroom", "data room virtual"]
 relacionados: ["due-diligence", "pitch-deck", "term-sheet"]
+atualizado: 2026-12-15
 ---
 Data room é o repositório de documentos de uma empresa em processo de captação ou venda. O nome vem das salas físicas onde os papéis ficavam trancados. Hoje é uma pasta na nuvem, com controle de acesso.
 
