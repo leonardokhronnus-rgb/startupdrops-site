@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-21",
+ "atualizado": "2026-12-28",
  "itens": [
   {
    "link": "https://www.hubgoias.org",
@@ -57,12 +57,12 @@
   },
   {
    "tipo": "Fluxo contínuo",
-   "nome": "Finep CooperaMais Brasil (subvenção)",
+   "nome": "Finep CooperaMais Brasil (exige parceria com cooperativa da agricultura familiar)",
    "org": "Finep, MCTI e FNDCT",
    "local": "Nacional",
-   "valor": "R$ 20 mi no total",
+   "valor": "R$ 5 mi a R$ 20 mi por projeto (R$ 120 mi no total)",
    "prazo": "2027-04-30",
-   "link": "https://www.finep.gov.br/chamadas-publicas"
+   "link": "https://www.finep.gov.br/l/1060720"
   },
   {
    "tipo": "Edital",
@@ -81,6 +81,15 @@
    "valor": "Avaliação técnica e conexão com grandes empresas, sem aporte",
    "prazo": "2027-01-22",
    "link": "https://conteudo.wylinka.org.br/d4id-mapeamento"
+  },
+  {
+   "tipo": "Desafio",
+   "nome": "InovaCAR: soluções para o Cadastro Ambiental Rural",
+   "org": "Ministério da Gestão e Enap",
+   "local": "Nacional",
+   "valor": "Aceleração de até 15 soluções e R$ 990 mil em prêmios",
+   "prazo": "2027-01-22",
+   "link": "https://desafios.enap.gov.br/desafios/inova-car/"
   }
  ],
  "eventos": [
