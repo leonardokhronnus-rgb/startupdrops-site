@@ -8,7 +8,7 @@
 <div class="rl-filters rk-filters">
   <input id="eBusca" type="search" placeholder="Buscar empresa" aria-label="Buscar empresa" class="em-busca">
   <select id="eSet" aria-label="Setor"><option value="">Todos os setores</option>{% for st, g in empresas | groupby("setor_filtro") %}{% if st %}<option value="{{ st }}">{{ st }} ({{ g | length }})</option>{% endif %}{% endfor %}</select>
-  <div class="rk-orig"><button type="button" data-o="" class="on">Todas</button><button type="button" data-o="br">Só brasileiras</button></div>
+  <div class="rk-orig seg"><button type="button" data-o="" class="on">Todas</button><button type="button" data-o="br">Só brasileiras</button></div>
   <span class="count" id="eCount">{{ empresas | length }} empresas</span>
 </div>
 <p class="pf-note" style="margin:0 0 18px">O diretório lista todas as empresas da base, no mesmo critério dos <a href="/data/mapas/">mapas de mercado</a> e das páginas de <a href="/setores/">setor</a>. Não é a lista de todas as empresas do mercado.</p>

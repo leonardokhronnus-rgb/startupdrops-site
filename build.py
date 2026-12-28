@@ -685,7 +685,8 @@ def main():
         _ops = metodologia.unicas(json.loads((ROOT / "content" / "relatorios" / "rodadas-investidores.json").read_text(encoding="utf-8")))
         _corte = (date.fromisoformat(max(r["data"] for r in _ops)) - timedelta(days=30)).isoformat()
         _deals = [dict(data=r["data"], empresa=r["empresa"], tipo=(r.get("estagio") or "").strip() if r["tipo"] == "Rodada" and (r.get("estagio") or "").strip() else r["tipo"],
-                       regiao=metodologia.regiao(r.get("pais")), setor=r["setor"], valor=r["valor"], link=r["link"])
+                       regiao=metodologia.regiao(r.get("pais")), setor=entidades.grupo(r["setor"]) or r["setor"], valor=r["valor"], link=r["link"],
+                       logo=(EMP.get(r["empresa"].strip()) or {}).get("logo", ""), ini=(EMP.get(r["empresa"].strip()) or {}).get("ini") or "".join(w[0] for w in re.findall(r"[A-Za-zÀ-ú0-9]+", r["empresa"])[:2]).upper())
                   for r in _ops if not r.get("ext") and r["data"] >= _corte]
         # compatibilidade: linhas ainda lançadas no arquivo antigo entram na página (a auditoria pede a migração)
         _antigo = ROOT / "content" / "relatorios" / "base-de-deals.json"

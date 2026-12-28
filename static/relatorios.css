@@ -121,3 +121,10 @@ button.rl-book{font:inherit;text-align:left;cursor:pointer;width:100%}
 @media(max-width:640px){.rl-modal-box{grid-template-columns:1fr;padding:24px}.rl-modal-cover{width:110px}}
 .rl-full{display:flex;align-items:center;justify-content:space-between;gap:20px;flex-wrap:wrap;background:var(--deep);color:#fff;border-radius:14px;padding:22px 26px;margin:18px 0}
 .rl-full.top{margin:0 0 18px}.rl-full b{font:700 20px/1.2 var(--display)}.rl-full p{margin:6px 0 0;font-size:14px;color:#c5cde4;max-width:640px;line-height:1.55}
+
+/* Base de Deals no padrão comum das tabelas do Data */
+.rl-table.dx{border:0;border-radius:0}.rl-scroll.dx{border:1px solid var(--border);border-radius:14px;background:#fff}
+.rl-table.dx th{font:600 12.5px var(--font);letter-spacing:0;text-transform:none;color:#5a6785;background:#fff;border-bottom:1px solid var(--border);padding:12px 14px}
+.rl-table.dx td{padding:8px 14px;border-top:1px solid #edf0f7;color:var(--navy)}.rl-table.dx tr:first-child td{border-top:0}
+.rl-table.dx td:first-child a{display:flex;align-items:center;gap:11px;color:var(--navy);font-weight:600;text-decoration:none}.rl-table.dx td:first-child a:hover{color:var(--blue)}
+@media(max-width:640px){.rl-table.dx .hm{display:none}.rl-table.dx td:first-child a{gap:9px}.rl-table.dx td,.rl-table.dx th{padding-left:10px;padding-right:10px}.rl-table.dx .num{white-space:normal}.rl-table.dx{table-layout:fixed}.rl-table.dx th:nth-child(2){width:96px}.rl-table.dx th.num{width:98px}.rl-table.dx .rl-pill{white-space:normal;line-height:1.25}.rl-table.dx td:first-child a{overflow-wrap:anywhere}.rl-table.dx td,.rl-table.dx th{padding-left:9px;padding-right:9px}}
