@@ -11,8 +11,8 @@ fonte: "Comunicado da Aniai"
 link_fonte: https://www.prnewswire.com/news-releases/aniai-raises-15m-in-series-a-round-to-scale-robot-grills-and-automation-to-us-foodservice-kitchens-in-a-flat-top-footprint-302974906.html
 empresas: [Aniai, DI Dongil]
 na_pratica: "Se você faz um produto físico, coloque na lista de investidores três indústrias que já dominam a etapa que mais trava a sua produção. Ofereça uma fatia pequena e um contrato de fabricação, em documentos separados. Assim, se a parceria industrial falhar, você não fica preso ao sócio nem sem fábrica."
-imagem: /static/img/drops/2026-12-29-aniai-robo-grelha.jpg
-alt_imagem: "Balcão de restaurante com o logotipo da Aniai Robotic Kitchen"
+imagem: /static/img/drops/2026-12-29-aniai-robo-grelha-v2.jpg
+alt_imagem: "Robô da Aniai grelha hambúrgueres em uma cozinha de restaurante"
 credito_imagem: "Foto: Divulgação/Aniai"
 autor: Leonardo Brasil
 ---
