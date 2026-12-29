@@ -3,6 +3,7 @@
 {% block og %}<link rel="stylesheet" href="/static/perfis.css?v={{ pf_css_v }}">{% endblock %}
 {% block schema %}
 <script type="application/ld+json">{{ {"@context":"https://schema.org","@type":"DefinedTerm","name":t.termo,"description":t.curta,"url":site.url ~ t.href,"inDefinedTermSet":site.url ~ "/dicionario/"} | tojson }}</script>
+{% if t.faq %}<script type="application/ld+json">{{ {"@context":"https://schema.org","@type":"FAQPage","@id":site.url ~ t.href ~ "#faq","mainEntity":t.faq_ld} | tojson }}</script>{% endif %}
 {% set crumbs = [{"@type":"ListItem","position":1,"name":"Início","item":site.url ~ "/"},{"@type":"ListItem","position":2,"name":"Dicionário de startup","item":site.url ~ "/dicionario/"},{"@type":"ListItem","position":3,"name":t.termo,"item":site.url ~ t.href}] %}{% include "_crumbs.html" %}
 {% endblock %}
 {% block intro %}
@@ -15,6 +16,9 @@
     <article class="article">
       <div class="dc-def"><b>EM UMA FRASE</b><p>{{ t.curta }}</p></div>
       <div class="prose">{{ t.corpo | safe }}</div>
+      {% if t.faq %}<section class="prose g-faq" id="perguntas-frequentes"><h2>Perguntas frequentes</h2>{% for q in t.faq %}<h3>{{ q.p }}</h3><p>{{ q.r }}</p>{% endfor %}</section>{% endif %}
+      {% if t.aprofundar %}<section class="g-rel"><div><b>Para se aprofundar</b>{% for a in t.aprofundar %}<a href="{{ a.href }}">{{ a.t }}</a>{% endfor %}</div></section>{% endif %}
+      {% if t.fontes %}<section class="g-fontes" id="fontes"><h2>Fontes</h2><ul>{% for f in t.fontes %}<li><a href="{{ f.href }}" target="_blank" rel="noopener">{{ f.t }}</a> <span>({{ f.dom }})</span></li>{% endfor %}</ul></section>{% endif %}
       {% if t.atualizado %}<p class="dc-upd" style="color:#5a6785;font-size:13.5px;margin:18px 0 0">Atualizado em {{ t.atualizado }}. Fonte: Dicionário de startup do StartupDrops.</p>{% endif %}
       {% if t.materias %}<div class="dc-rel"><b>Na prática: matérias que citam {{ t.termo }}</b><ul class="dc-mat">{% for m in t.materias %}<li><a href="{{ m.href }}">{{ m.titulo }}</a></li>{% endfor %}</ul></div>{% endif %}
       {% if t.relacionados %}<div class="dc-rel"><b>Termos relacionados</b><div class="pf-tags">{% for r in t.relacionados %}<a href="{{ r.href }}">{{ r.termo }}</a>{% endfor %}<a href="/dicionario/">Ver todos →</a></div></div>{% endif %}

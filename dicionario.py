@@ -126,8 +126,12 @@ def carregar():
             atualizado=(lambda d: f"{d[8:10]}/{d[5:7]}/{d[:4]}" if d else "")(str(meta.get("atualizado") or "")),
             categoria=meta.get("categoria") or _CAT.get(slug, "Produto e gestão"),
             icone=ICONES.get(slug, _PADRAO),
+            faq=[dict(p=q[0], r=q[1]) for q in meta.get("faq") or []],
+            aprofundar=[dict(t=a[0], href=a[1]) for a in meta.get("aprofundar") or []],
+            fontes=[dict(t=a[0], href=a[1], dom=re.sub(r"^https?://(www\.)?([^/]+).*", r"\2", a[1])) for a in meta.get("fontes") or []],
         )
     for t in termos.values():
+        t["faq_ld"] = [{"@type": "Question", "name": q["p"], "acceptedAnswer": {"@type": "Answer", "text": q["r"]}} for q in t["faq"]]
         t["relacionados"] = [termos[s] for s in t["rel"] if s in termos]
     return termos
 
