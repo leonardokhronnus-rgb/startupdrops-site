@@ -1,11 +1,11 @@
 <div class="sd-pop" id="sdPop" role="dialog" aria-modal="false" aria-labelledby="sdPopT" hidden>
   <div class="sd-pop-card">
     <button type="button" class="sd-pop-x" id="sdPopX" aria-label="Fechar">&times;</button>
-    <span class="tag">&#x2733;&#xFE0E; NEWSLETTER GRATUITA</span>
-    <h3 id="sdPopT">Fique por dentro, <em>toda segunda.</em></h3>
-    <p>O que aconteceu no ecossistema e o que muda para quem empreende, direto no seu e-mail.</p>
+    <span class="tag">&#x2733;&#xFE0E; TODA SEGUNDA, EM 5 MINUTOS</span>
+    <h3 id="sdPopT">As rodadas e as vendas de empresas da semana, <em>com o que muda para você.</em></h3>
+    <p>Quem captou, quem foi vendido e por quanto. Um e-mail por semana, sem enrolação.</p>
     <form action="{{ site.newsletter_action }}" method="post" target="_blank" data-umami-event="newsletter-popup">
-      <input type="email" name="email" aria-label="Seu e-mail" required placeholder="Seu melhor e-mail"><button type="submit">QUERO RECEBER</button>
+      <input type="email" name="email" aria-label="Seu e-mail" required placeholder="Seu melhor e-mail"><button type="submit">RECEBER NA SEGUNDA</button>
     </form>
     <p class="sd-pop-note">Ao assinar, você concorda com a <a href="/privacidade/">Política de Privacidade</a>. Cancele quando quiser.</p>
   </div>
@@ -14,6 +14,8 @@
 (function(){
   var pop=document.getElementById('sdPop');if(!pop)return;
   var KEY='sd_pop',SUB='sd_sub',DAYS=30,ACTION="{{ site.newsletter_action }}";
+  /* quem chega do Google a um termo ou guia ainda não conhece o portal: título próprio */
+  if(/^\/dicionario\/.+|-guia\/$/.test(location.pathname)){var h=document.getElementById('sdPopT');if(h)h.innerHTML='Um termo como este, <em>explicado toda segunda.</em>'}
   function get(k){try{return localStorage.getItem(k)}catch(e){return null}}
   function set(k,v){try{localStorage.setItem(k,v)}catch(e){}}
   function silenced(){
@@ -48,10 +50,10 @@
       if(e.clientY<=0&&!e.relatedTarget&&Date.now()-t0>8000)show();
     });
   }else{
-    /* celular: aviso discreto no rodapé após ler 60% da página, nunca em tela cheia */
+    /* celular: aviso discreto no rodapé após ler 40% da página, nunca em tela cheia */
     addEventListener('scroll',function(){
       var d=document.documentElement,p=(d.scrollTop+innerHeight)/d.scrollHeight;
-      if(p>=.6&&Date.now()-t0>15000)show();
+      if(p>=.4&&Date.now()-t0>15000)show();
     },{passive:true});
   }
 })();
