@@ -3,7 +3,7 @@ titulo: "Totvs aprova R$ 300 milhões do BNDES para criar agentes de IA"
 titulo_seo: "Totvs aprova crédito de R$ 300 milhões do BNDES para agentes de IA"
 linha_fina: "O empréstimo tem prazo de dez anos, juro de TR mais 2,7% e dispensa garantia. A maior empresa de software do país quer agentes ligados ao sistema de gestão."
 editoria: modelos
-data: 2026-12-29 08:54
+data: 2026-12-29 09:26
 setor: Software B2B
 pais: Brasil
 simbolo: "R$ 300 mi"
@@ -12,10 +12,9 @@ link_fonte: https://www.riotimesonline.com/totvs-board-approves-bndes-ai-loan/
 empresas: [Totvs, BNDES]
 na_pratica: "Se você vende software para clientes da Totvs, pergunte aos cinco maiores quais tarefas eles esperam que o próprio sistema de gestão resolva com IA. O que aparecer na lista tende a virar função gratuita ou barata. Concentre o seu produto no que ficou de fora, como uma regra específica do setor."
 imagem: /static/img/drops/2026-12-29-totvs-bndes-300-milhoes.jpg
-alt_imagem: ""
-credito_imagem: "Imagem: StartupDrops (gerada por IA)"
+alt_imagem: "Fachada de vidro da sede da Totvs"
+credito_imagem: "Foto: Divulgação/Totvs"
 autor: Leonardo Brasil
-rascunho: true
 ---
 O conselho da Totvs aprovou a contratação de R$ 300 milhões em crédito do BNDES para desenvolver agentes de inteligência artificial, programas que executam tarefas com pouca ajuda humana. O anúncio foi feito na segunda-feira (28), segundo o [The Rio Times](https://www.riotimesonline.com/totvs-board-approves-bndes-ai-loan/).
 

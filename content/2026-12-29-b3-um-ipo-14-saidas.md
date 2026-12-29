@@ -3,7 +3,7 @@ titulo: "Bolsa brasileira termina 2026 com um IPO, o da Compass, e 14 saídas"
 titulo_seo: "B3 termina 2026 com um IPO, o da Compass, e 14 saídas da bolsa"
 linha_fina: "A empresa de gás da Cosan levantou R$ 3,2 bilhões, e nada foi para o caixa dela. Petz, Neogrid e Gol estão entre as que deixaram o pregão."
 editoria: modelos
-data: 2026-12-29 08:40
+data: 2026-12-29 09:30
 setor: Mercado de capitais
 pais: Brasil
 simbolo: "1 x 14"
@@ -12,10 +12,9 @@ link_fonte: https://www.b3.com.br/pt_br/noticias/ipo-8AE490C99E0B138B019E183B582
 empresas: [Compass, Cosan, Petz, Neogrid, Gol]
 na_pratica: "Se o seu plano para investidores fala em abrir capital no Brasil, troque por três compradores possíveis e explique por que cada um precisaria da sua empresa. Procure também quem saiu da bolsa neste ano: uma companhia recém-comprada costuma rever a operação e pode precisar do que você vende."
 imagem: /static/img/drops/2026-12-29-b3-um-ipo-14-saidas.jpg
-alt_imagem: ""
-credito_imagem: "Imagem: StartupDrops (gerada por IA)"
+alt_imagem: "Equipe da Compass comemora a estreia na B3 sob chuva de papel picado"
+credito_imagem: "Foto: Divulgação/B3"
 autor: Leonardo Brasil
-rascunho: true
 ---
 A bolsa brasileira ganhou uma empresa em 2026 e perdeu cerca de 14. A única estreia foi a da Compass, de gás natural, controlada pela Cosan. A contagem das saídas é de um levantamento do Seu Dinheiro.
 

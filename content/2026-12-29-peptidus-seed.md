@@ -3,7 +3,7 @@ titulo: "Peptidus, que cria remédios para animais com IA, capta US$ 1,5 milhão
 titulo_seo: "Peptidus capta US$ 1,5 milhão para criar remédios animais com IA"
 linha_fina: "A startup de Brasília recebeu SP Ventures, The Ganesha Lab e Air Capital. O plano é licenciar as moléculas, e não vender o remédio pronto."
 editoria: rodadas
-data: 2026-12-29 08:51
+data: 2026-12-29 09:24
 setor: Biotech
 pais: Brasil
 simbolo: "US$ 1,5 mi"
@@ -11,10 +11,9 @@ fonte: "NeoFeed"
 empresas: [Peptidus, SP Ventures, The Ganesha Lab, Air Capital, Emerge]
 na_pratica: "Se a sua tecnologia depende de testes caros ou de aprovação do governo, liste três empresas grandes que já têm fábrica, registro e vendedor para ela. Pergunte a cada uma que prova precisaria ver para licenciar. A resposta define até onde você precisa ir com dinheiro próprio."
 imagem: /static/img/drops/2026-12-29-peptidus-seed.jpg
-alt_imagem: ""
-credito_imagem: "Imagem: StartupDrops (gerada por IA)"
+alt_imagem: "Apresentação da Peptidus em evento de biotecnologia, em maio de 2024"
+credito_imagem: "Foto: Divulgação/Peptidus"
 autor: Leonardo Brasil
-rascunho: true
 ---
 A Peptidus, startup de Brasília que usa inteligência artificial para criar tratamentos veterinários, captou US$ 1,5 milhão em uma rodada seed. Participaram a brasileira SP Ventures, a aceleradora chilena The Ganesha Lab, a argentina Air Capital e a Emerge, que ajudou a montar a empresa desde o início. A rodada foi revelada pelo NeoFeed.
 

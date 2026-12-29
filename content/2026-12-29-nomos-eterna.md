@@ -3,7 +3,7 @@ titulo: "Nomos compra a Eterna Capital, sua quarta aquisição em 2026"
 titulo_seo: "Nomos compra Eterna Capital e chega a R$ 12 bilhões em custódia"
 linha_fina: "A assessoria de investimentos ligada à XP paga a maior parte em dinheiro, em parcelas que dependem de metas. O valor pode virar participação na própria Nomos."
 editoria: rodadas
-data: 2026-12-29 08:53
+data: 2026-12-29 09:20
 setor: Serviços financeiros
 pais: Brasil
 simbolo: "4ª compra"
@@ -11,10 +11,9 @@ fonte: "NeoFeed"
 empresas: [Nomos, Eterna Capital, XP]
 na_pratica: "Se receber uma proposta com parte do preço ligada a metas, faça duas contas: quanto você recebe se bater todas e quanto recebe se não bater nenhuma. Só aceite se o segundo valor já fizer sentido. E peça que as metas dependam do que você ainda vai controlar depois da venda."
 imagem: /static/img/drops/2026-12-29-nomos-eterna.jpg
-alt_imagem: ""
-credito_imagem: "Imagem: StartupDrops (gerada por IA)"
+alt_imagem: "Cinco sócios sorriem em frente à recepção da Nomos"
+credito_imagem: "Foto: Divulgação/Nomos"
 autor: Leonardo Brasil
-rascunho: true
 ---
 A Nomos, assessoria de investimentos que tem a XP como sócia, comprou a Eterna Capital, de São Caetano do Sul, na Grande São Paulo. É a quarta aquisição da empresa em 2026. O preço não foi divulgado. A operação foi revelada pelo NeoFeed.
 

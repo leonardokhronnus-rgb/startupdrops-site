@@ -30,7 +30,7 @@ Separei oito tarefas. As quatro primeiras têm data. As outras quatro não vence
 
 ## 2. Se você é do Simples e paga imposto só quando recebe, separe dinheiro
 
-**Prazo: 31 de dezembro, com pagamento em 20 de janeiro.** O chamado regime de caixa acaba na virada do ano. Tudo o que você vendeu até o dia 31 e ainda não recebeu, inclusive parcelas de 2027, [entra no cálculo de dezembro](https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/novembro/comite-gestor-do-simples-nacional-publica-novas-regras-para-o-simples-nacional-e-para-a-transicao-da-reforma-tributaria).
+**Prazo: 31 de dezembro, com pagamento em 20 de janeiro.** O chamado [regime de caixa acaba](/economia/simples-empresa-vai-pagar-imposto-antes-receber-cliente-2027/) na virada do ano. Tudo o que você vendeu até o dia 31 e ainda não recebeu, inclusive parcelas de 2027, [entra no cálculo de dezembro](https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/novembro/comite-gestor-do-simples-nacional-publica-novas-regras-para-o-simples-nacional-e-para-a-transicao-da-reforma-tributaria).
 
 **O que fazer:** some o que falta receber e aplique a alíquota da sua última guia. É o valor extra a reservar. Se você já paga pelo faturamento, nada muda agora.
 

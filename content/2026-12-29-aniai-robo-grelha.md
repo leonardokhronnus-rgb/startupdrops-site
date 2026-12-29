@@ -3,7 +3,7 @@ titulo: "Aniai, do robô que grelha hambúrguer, capta US$ 15 milhões com fabri
 titulo_seo: "Aniai capta US$ 15 milhões para robô que grelha hambúrguer"
 linha_fina: "A sul-coreana DI Dongil liderou a rodada e abriu uma empresa conjunta com a startup para produzir até 10 mil máquinas por ano."
 editoria: rodadas
-data: 2026-12-29 08:55
+data: 2026-12-29 09:22
 setor: Robótica
 pais: Coreia do Sul
 simbolo: "US$ 15 mi"
@@ -12,10 +12,9 @@ link_fonte: https://www.prnewswire.com/news-releases/aniai-raises-15m-in-series-
 empresas: [Aniai, DI Dongil]
 na_pratica: "Se você faz um produto físico, coloque na lista de investidores três indústrias que já dominam a etapa que mais trava a sua produção. Ofereça uma fatia pequena e um contrato de fabricação, em documentos separados. Assim, se a parceria industrial falhar, você não fica preso ao sócio nem sem fábrica."
 imagem: /static/img/drops/2026-12-29-aniai-robo-grelha.jpg
-alt_imagem: ""
-credito_imagem: "Imagem: StartupDrops (gerada por IA)"
+alt_imagem: "Balcão de restaurante com o logotipo da Aniai Robotic Kitchen"
+credito_imagem: "Foto: Divulgação/Aniai"
 autor: Leonardo Brasil
-rascunho: true
 ---
 A [Aniai](https://www.aniai.ai), que fabrica um robô para grelhar hambúrguer, captou US$ 15 milhões em uma rodada série A. Quem liderou foi a DI Dongil, indústria sul-coreana fundada em 1955, que também vai produzir as máquinas. No total, a startup já levantou cerca de US$ 34 milhões, segundo o [comunicado da empresa](https://www.prnewswire.com/news-releases/aniai-raises-15m-in-series-a-round-to-scale-robot-grills-and-automation-to-us-foodservice-kitchens-in-a-flat-top-footprint-302974906.html).
 

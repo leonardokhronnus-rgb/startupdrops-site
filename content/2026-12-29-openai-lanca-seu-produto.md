@@ -5,7 +5,7 @@ slug: o-que-fazer-quando-openai-lanca-seu-produto
 linha_fina: "Um investidor que já recusou bons negócios por medo da OpenAI e dois executivos de tecnologia explicam o que separa a startup que resiste da que vira função do ChatGPT."
 editoria: artigos
 formato: leitura
-data: 2026-12-29 08:40
+data: 2026-12-29 09:36
 setor: 6 min de leitura
 pais: Global
 simbolo: "5 lições"
@@ -17,10 +17,9 @@ resumo:
   - "O que mais protege é resolver o trabalho inteiro do cliente e reagir rápido quando o mercado muda."
 na_pratica: "Reserve uma hora nesta semana e imagine que a OpenAI lançou de graça a principal função do seu produto. Liste o que o seu cliente ainda teria motivo para pagar. Se a lista tiver menos de três itens, use-a para definir a prioridade do primeiro trimestre."
 imagem: /static/img/drops/2026-12-29-openai-lanca-seu-produto.jpg
-alt_imagem: ""
+alt_imagem: "Empreendedor surpreso vê um robô da OpenAI segurar um produto igual ao dele"
 credito_imagem: "Imagem: StartupDrops (gerada por IA)"
 autor: Leonardo Brasil
-rascunho: true
 ---
 Todo fundador que trabalha com inteligência artificial conhece o medo: acordar e descobrir que a OpenAI ou a Anthropic lançou, de graça, aquilo que ele levou dois anos construindo.
 

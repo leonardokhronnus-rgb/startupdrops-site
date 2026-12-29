@@ -3,7 +3,7 @@ titulo: "OpenAI gasta US$ 13,5 bi do caixa em um trimestre, e investidor cobra"
 titulo_seo: "OpenAI queima US$ 13,5 bilhões em um trimestre antes do IPO"
 linha_fina: "Parte dos investidores duvida que a dona do ChatGPT consiga abrir o capital em 2027, segundo o Financial Times. A receita cresce menos desde o meio do ano."
 editoria: modelos
-data: 2026-12-29 08:57
+data: 2026-12-29 09:28
 setor: Inteligência artificial
 pais: Estados Unidos
 simbolo: "US$ 13,5 bi"
@@ -12,10 +12,9 @@ link_fonte: https://stockanalysis.com/news/openai-burns-13-5b-trails-q4-targets/
 empresas: [OpenAI]
 na_pratica: "Se o seu produto usa a tecnologia da OpenAI, calcule a sua margem com o preço dela 30% mais alto. Se a conta não fechar, teste outro modelo em uma função pequena neste mês e meça a qualidade. Ter a troca pronta antes do reajuste vale mais do que reclamar depois."
 imagem: /static/img/drops/2026-12-29-openai-queima-13-5-bilhoes.jpg
-alt_imagem: ""
-credito_imagem: "Imagem: StartupDrops (gerada por IA)"
+alt_imagem: "Silhueta de mão com celular diante do logotipo da OpenAI"
+credito_imagem: "Foto: Reprodução"
 autor: Leonardo Brasil
-rascunho: true
 ---
 A OpenAI consumiu US$ 13,5 bilhões do caixa no último trimestre e está abaixo das próprias metas de receita, segundo o Financial Times, em informações reproduzidas pelo [Stock Analysis](https://stockanalysis.com/news/openai-burns-13-5b-trails-q4-targets/). Alguns investidores disseram ao jornal que duvidam da abertura de capital planejada para 2027.
 

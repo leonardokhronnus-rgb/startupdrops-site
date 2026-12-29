@@ -3,7 +3,7 @@ titulo: "Lucro presumido fica mais caro em 2027 para quem fatura acima de R$ 5 m
 titulo_seo: "Lucro presumido 2027: imposto sobe acima de R$ 5 milhões"
 linha_fina: "A lei dobra o acréscimo sobre a parcela da receita que passa do limite. Uma empresa de serviços com R$ 8 milhões por ano pagará cerca de R$ 31 mil a mais."
 editoria: economia
-data: 2026-12-29 08:50
+data: 2026-12-29 09:34
 setor: Tributário
 pais: Brasil
 simbolo: "38,4%"
@@ -15,10 +15,9 @@ resumo:
   - "Quem fatura até R$ 5 milhões por ano não é afetado."
 na_pratica: "Pegue o lucro real de 2026 e divida pela receita. Se a sua empresa é de serviços e a margem ficou bem abaixo de 32%, peça ao contador uma simulação do lucro real antes de pagar a primeira guia do ano. É esse pagamento que define o regime, e a escolha vale até dezembro."
 imagem: /static/img/drops/2026-12-29-lucro-presumido-2027.jpg
-alt_imagem: ""
+alt_imagem: "Dois sócios analisam planilhas em um escritório com vista para o depósito"
 credito_imagem: "Imagem: StartupDrops (gerada por IA)"
 autor: Leonardo Brasil
-rascunho: true
 ---
 As empresas do lucro presumido que faturam mais de R$ 5 milhões por ano vão pagar mais imposto em 2027. A [Lei Complementar nº 239](https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp239.htm), de novembro, dobrou o acréscimo criado em 2026, que passa de 10% para 20%.
 

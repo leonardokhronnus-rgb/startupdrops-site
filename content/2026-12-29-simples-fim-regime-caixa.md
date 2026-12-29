@@ -3,7 +3,7 @@ titulo: "Simples: empresa vai pagar imposto antes de receber do cliente em 2027"
 titulo_seo: "Simples Nacional: fim do regime de caixa em 2027 e o que muda"
 linha_fina: "O regime de caixa acaba em 1º de janeiro. Vendas feitas até 31 de dezembro e ainda não recebidas entram na guia que vence em 20 de janeiro."
 editoria: economia
-data: 2026-12-29 08:40
+data: 2026-12-29 09:38
 setor: Tributário
 pais: Brasil
 simbolo: "20/01"
@@ -15,10 +15,9 @@ resumo:
   - "A guia vence em 20 de janeiro. O MEI e quem já paga sobre o faturamento não são afetados pela transição."
 na_pratica: "Peça hoje ao financeiro a lista de tudo o que foi vendido até 31 de dezembro e ainda não entrou na conta. Aplique a alíquota da sua última guia sobre o total: esse é o valor extra a separar para 20 de janeiro. Se não couber no caixa, antecipe a cobrança de alguns clientes em vez de descobrir o problema no vencimento."
 imagem: /static/img/drops/2026-12-29-simples-fim-regime-caixa.jpg
-alt_imagem: ""
+alt_imagem: "Lojista paga a guia do Simples no celular enquanto o cliente aparece como aguardando pagamento"
 credito_imagem: "Imagem: StartupDrops (gerada por IA)"
 autor: Leonardo Brasil
-rascunho: true
 ---
 As empresas do Simples Nacional que só pagam imposto quando o cliente paga vão perder essa opção em 1º de janeiro. É o fim do chamado regime de caixa. A partir de 2027, a conta passa a considerar a venda no mês em que a nota é emitida, mesmo que o dinheiro entre meses depois.
 
