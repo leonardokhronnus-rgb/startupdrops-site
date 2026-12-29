@@ -12,6 +12,7 @@ fonte: "Receita Federal"
 link_fonte: https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/novembro/perdao-das-dividas-do-mei-sera-automatico-nao-e-preciso-fazer-pedido
 na_pratica: "Coloque a guia do MEI em débito automático antes de janeiro. As seis primeiras de 2027 decidem se o perdão fica de pé. E confira à parte o ICMS e o ISS atrasados, porque esses continuam sendo cobrados. Se receber mensagem pedindo taxa ou Pix para liberar o benefício, é golpe."
 data: 2026-12-23 11:46
+atualizado: 2026-12-29 08:40
 imagem: /static/img/drops/2026-12-23-mei-perdao-dividas.jpg
 credito_imagem: "Imagem: StartupDrops (gerada por IA)"
 resumo:
@@ -33,6 +34,8 @@ A medida está na Lei Complementar nº 238, de outubro, que também muda o taman
 |---|---|---|---|
 | Limite de faturamento por ano | R$ 81 mil | R$ 110 mil | R$ 140 mil |
 | Empregados permitidos | 1 | 2 | 2 |
+
+Há uma condição para o novo limite. A lei condiciona o aumento a um Orçamento que preveja a perda de receita. O texto já passou no Congresso, mas ainda faltava a sanção em 28 de dezembro.
 
 ## Por que importa?
 

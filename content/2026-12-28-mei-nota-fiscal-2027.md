@@ -4,6 +4,7 @@ titulo_seo: "MEI precisa emitir nota para pessoa física em 2027? Veja a regra"
 linha_fina: "O governo previu a obrigação em agosto e recuou em outubro. A declaração anual do MEI vai valer como documento fiscal, mas a venda para empresa continua exigindo nota."
 editoria: economia
 data: 2026-12-28 07:40
+atualizado: 2026-12-29 08:40
 setor: Pequenas empresas
 pais: Brasil
 simbolo: "2027"
@@ -32,7 +33,7 @@ Na prática, fica assim a partir de 1º de janeiro:
 
 A declaração anual é a mesma que o MEI já entrega até 31 de maio, com o faturamento do ano anterior. O que muda é o peso dela: o valor informado passa a ser o documento oficial daquelas vendas.
 
-O limite de faturamento também aumenta em janeiro, de R$ 81 mil para R$ 110 mil por ano, e o MEI poderá ter dois empregados. No mesmo dia começa o [perdão automático das dívidas com o INSS](/economia/divida-mei-o-inss-some-janeiro/).
+O limite de faturamento também está previsto para subir em janeiro, de R$ 81 mil para R$ 110 mil por ano, e o MEI poderá ter dois empregados. A lei condiciona o aumento a um Orçamento que preveja a perda de receita. O texto já passou no Congresso, mas ainda faltava a sanção em 28 de dezembro. No mesmo dia começa o [perdão automático das dívidas com o INSS](/economia/divida-mei-o-inss-some-janeiro/).
 
 ## Por que importa?
 
