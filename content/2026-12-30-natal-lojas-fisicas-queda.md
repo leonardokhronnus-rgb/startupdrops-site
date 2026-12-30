@@ -2,18 +2,18 @@
 titulo: "Lojas físicas vendem menos no Natal pela primeira vez desde a pandemia"
 titulo_seo: "Vendas de Natal 2026: lojas físicas caem, e online sobe 15,9%"
 linha_fina: "O comércio online cresceu 15,9% e salvou o resultado, segundo a Cielo. Já os shoppings dizem ter batido recorde na mesma semana."
+posicao: lateral-1
 editoria: economia
-data: 2026-12-30 11:00
+data: 2026-12-30 10:56
 setor: Varejo
 pais: Brasil
 simbolo: "-0,5%"
 fonte: "Índice Cielo do Varejo Ampliado (ICVA) e Abrasce"
 na_pratica: "Separe as vendas de 19 a 25 de dezembro em duas colunas, loja e internet, e compare com 2025. Se a loja caiu, ligue nesta semana para 20 clientes que compraram no Natal passado e não voltaram. Pergunte onde compraram desta vez. A resposta vale mais do que qualquer índice."
 imagem: /static/img/drops/2026-12-30-natal-lojas-fisicas-queda.jpg
-alt_imagem: ""
+alt_imagem: "Vendedora espera clientes em loja de roupas vazia com decoração de Natal"
 credito_imagem: "Imagem: StartupDrops (gerada por IA)"
 autor: Leonardo Brasil
-rascunho: true
 ---
 As vendas nas lojas físicas caíram 0,5% na semana do Natal, a primeira queda para a data desde 2020. O comércio online cresceu 15,9%, o melhor resultado natalino desde 2022. Somando os dois, o varejo avançou 2%, segundo o índice da Cielo, que acompanha as vendas de 19 a 25 de dezembro.
 

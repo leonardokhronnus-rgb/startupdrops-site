@@ -2,8 +2,9 @@
 titulo: "Cade arquiva investigação contra o iFood no mercado de vale-refeição"
 titulo_seo: "Cade arquiva investigação contra o iFood no vale-refeição"
 linha_fina: "A denúncia partiu da associação de Ticket, Alelo, VR e Pluxee. A compra da Caju corre em outro processo e continua sem decisão."
+posicao: manchete
 editoria: modelos
-data: 2026-12-30 10:45
+data: 2026-12-30 10:58
 setor: Concorrência
 pais: Brasil
 simbolo: "4 anos"
@@ -16,10 +17,9 @@ resumo:
   - "A decisão não trata da compra da Caju pelo iFood Benefícios, que segue em avaliação separada."
 na_pratica: "Se um concorrente grande usa outro negócio dele para dar desconto que você não consegue cobrir, guarde provas desde já: propostas recebidas pelo cliente, datas e contratos perdidos. O caso mostra que uma reclamação sem prova suficiente pode levar quatro anos e terminar arquivada."
 imagem: /static/img/drops/2026-12-30-ifood-cade-vale-refeicao.jpg
-alt_imagem: ""
+alt_imagem: "Mão segura cartão do iFood em frente a um prédio com o logotipo do Cade"
 credito_imagem: "Imagem: StartupDrops (gerada por IA)"
 autor: Leonardo Brasil
-rascunho: true
 ---
 O Conselho Administrativo de Defesa Econômica (Cade) arquivou a investigação sobre a atuação do iFood no mercado de vale-refeição. A área técnica do órgão não viu [indícios suficientes de infração](https://www.in.gov.br/web/dou/-/despacho-sg-n-26-de-28-de-dezembro-de-2026-753072297) para abrir um processo. A decisão foi publicada na terça-feira (29).
 

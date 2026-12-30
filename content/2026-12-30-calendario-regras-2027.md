@@ -3,9 +3,10 @@ titulo: "O que muda para a sua empresa em 2027: as datas de janeiro a julho"
 titulo_seo: "O que muda para empresas em 2027: calendário de janeiro a julho"
 slug: o-que-muda-para-empresas-2027-calendario
 linha_fina: "Simples, lucro presumido, MEI, reforma tributária, Pix e crédito: o que já é certo, o que ainda pode mudar e o que fazer antes de cada prazo."
+posicao: lateral-2
 editoria: artigos
 formato: leitura
-data: 2026-12-30 10:52
+data: 2026-12-30 10:54
 setor: 7 min de leitura
 pais: Brasil
 simbolo: "2027"
@@ -16,10 +17,9 @@ resumo:
   - "Duas datas ainda podem mudar: o novo teto do MEI depende do Orçamento, e o adiamento da reforma será julgado pelo Supremo."
 na_pratica: "Copie para o calendário da empresa as quatro datas que mais afetam você e coloque um responsável em cada uma. Marque o aviso para 15 dias antes, e não para o dia. A maior parte dessas mudanças exige alguma conta ou conversa que não se resolve na véspera."
 imagem: /static/img/drops/2026-12-30-calendario-regras-2027.jpg
-alt_imagem: ""
+alt_imagem: "Mão marca os meses de janeiro a julho em um calendário de 2027 sobre a mesa"
 credito_imagem: "Imagem: StartupDrops (gerada por IA)"
 autor: Leonardo Brasil
-rascunho: true
 ---
 Todo começo de ano traz regra nova. O de 2027 traz muitas ao mesmo tempo, e várias mexem na mesma coisa: o momento em que o dinheiro sai da sua conta.
 

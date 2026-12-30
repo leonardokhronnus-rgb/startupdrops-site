@@ -2,7 +2,6 @@
 titulo: "Falhas de segurança em softwares passam de 107 mil no ano e mais que dobram"
 titulo_seo: "Falhas de segurança em software passam de 107 mil em 2026"
 linha_fina: "A alta acelerou no segundo semestre, com a IA ajudando a encontrar brechas. Para a empresa pequena, o problema é ter mais correções para fazer em menos tempo."
-posicao: lateral-1
 editoria: modelos
 data: 2026-12-29 09:40
 setor: Cibersegurança
