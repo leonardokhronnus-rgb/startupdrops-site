@@ -1,6 +1,20 @@
 [
  {
   "data": "2026-12-29",
+  "empresa": "Robbyant",
+  "tipo": "Rodada",
+  "estagio": "Série A",
+  "setor": "Robótica",
+  "pais": "China",
+  "valor": "US$ 840 mi",
+  "usd": 840.0,
+  "investidores": "Mais de 20 investidores (nomes não divulgados)",
+  "link": "/rodadas/robbyant-dona-alipay-capta-840-milhoes-criar-cerebro-robo/",
+  "ext": false,
+  "fonte": ""
+ },
+ {
+  "data": "2026-12-29",
   "empresa": "Peptidus",
   "tipo": "Rodada",
   "estagio": "Seed",

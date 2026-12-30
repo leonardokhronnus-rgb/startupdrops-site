@@ -3,7 +3,7 @@ titulo: "Só 9% das startups vendem para o governo, e 68% das outras querem vend
 titulo_seo: "Startups que vendem para o governo são só 9%, diz ABStartups"
 linha_fina: "O retrato da ABStartups mostra ainda que uma em cada quatro já recebeu investimento e que 40% não têm receita."
 editoria: modelos
-data: 2026-12-30 10:51
+data: 2026-12-30 11:11
 setor: Ecossistema
 pais: Brasil
 simbolo: "9%"
@@ -11,10 +11,9 @@ fonte: "ABStartups"
 link_fonte: https://abstartups.com.br/wp-content/uploads/Mapeamento-do-Ecossistema-de-Startups-2026.pdf
 na_pratica: "Entre no Portal Nacional de Contratações Públicas e busque o nome do seu serviço. Leia três editais já encerrados e anote preço, exigências e quem venceu. Em uma hora você descobre se o governo compra o que você vende e o que falta para a sua empresa participar."
 imagem: /static/img/drops/2026-12-30-startups-vender-governo.jpg
-alt_imagem: ""
+alt_imagem: "Empreendedora mostra um mapa no tablet a dois gestores públicos em Brasília"
 credito_imagem: "Imagem: StartupDrops (gerada por IA)"
 autor: Leonardo Brasil
-rascunho: true
 ---
 O setor público compra muito, mas quase não compra de startups. Só 9% delas prestam serviço a órgãos públicos, segundo o [mapeamento de 2026 da ABStartups](https://abstartups.com.br/wp-content/uploads/Mapeamento-do-Ecossistema-de-Startups-2026.pdf), associação que reúne o setor. Entre as que estão fora, 68% gostariam de entrar.
 

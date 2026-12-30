@@ -2,7 +2,7 @@
 titulo: "Cade arquiva investigação contra o iFood no mercado de vale-refeição"
 titulo_seo: "Cade arquiva investigação contra o iFood no vale-refeição"
 linha_fina: "A denúncia partiu da associação de Ticket, Alelo, VR e Pluxee. A compra da Caju corre em outro processo e continua sem decisão."
-posicao: manchete
+posicao: lateral-2
 editoria: modelos
 data: 2026-12-30 10:58
 setor: Concorrência

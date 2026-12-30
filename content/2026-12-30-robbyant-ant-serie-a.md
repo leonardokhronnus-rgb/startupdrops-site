@@ -2,8 +2,9 @@
 titulo: "Robbyant, da dona do Alipay, capta US$ 840 milhões para criar cérebro de robô"
 titulo_seo: "Robbyant capta US$ 840 milhões para criar IA de robôs"
 linha_fina: "A empresa chinesa tem dois anos e quer vender o mesmo sistema de inteligência artificial para robôs de vários fabricantes."
+posicao: manchete
 editoria: rodadas
-data: 2026-12-30 11:03
+data: 2026-12-30 11:10
 setor: Robótica
 pais: China
 simbolo: "US$ 840 mi"
@@ -12,10 +13,9 @@ link_fonte: https://techinasia.com/news/chinese-robot-ai-startup-robbyant-raises
 empresas: [Robbyant, Ant Group, Alipay]
 na_pratica: "Se você depende de um único fabricante ou cliente, copie a ideia em escala menor: liste três empresas concorrentes entre si que poderiam usar a mesma peça do seu produto. Vender a parte que todos precisam costuma ser mais seguro do que disputar o produto inteiro com eles."
 imagem: /static/img/drops/2026-12-30-robbyant-ant-serie-a.jpg
-alt_imagem: ""
-credito_imagem: "Imagem: StartupDrops (gerada por IA)"
+alt_imagem: "Robô da Robbyant guarda objetos em uma caixa ao lado de um homem que monta blocos"
+credito_imagem: "Foto: Divulgação/Robbyant"
 autor: Leonardo Brasil
-rascunho: true
 ---
 A chinesa Robbyant captou 6 bilhões de yuans, cerca de US$ 840 milhões, em uma rodada série A. A empresa foi criada em dezembro de 2024 pelo Ant Group, dono do aplicativo de pagamentos Alipay. O fechamento foi [anunciado na terça-feira (29)](https://techinasia.com/news/chinese-robot-ai-startup-robbyant-raises-840m-series).
 

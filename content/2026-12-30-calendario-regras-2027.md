@@ -3,7 +3,6 @@ titulo: "O que muda para a sua empresa em 2027: as datas de janeiro a julho"
 titulo_seo: "O que muda para empresas em 2027: calendário de janeiro a julho"
 slug: o-que-muda-para-empresas-2027-calendario
 linha_fina: "Simples, lucro presumido, MEI, reforma tributária, Pix e crédito: o que já é certo, o que ainda pode mudar e o que fazer antes de cada prazo."
-posicao: lateral-2
 editoria: artigos
 formato: leitura
 data: 2026-12-30 10:54
