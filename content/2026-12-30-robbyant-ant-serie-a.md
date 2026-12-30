@@ -12,9 +12,9 @@ fonte: "Tech in Asia"
 link_fonte: https://techinasia.com/news/chinese-robot-ai-startup-robbyant-raises-840m-series
 empresas: [Robbyant, Ant Group, Alipay]
 na_pratica: "Se você depende de um único fabricante ou cliente, copie a ideia em escala menor: liste três empresas concorrentes entre si que poderiam usar a mesma peça do seu produto. Vender a parte que todos precisam costuma ser mais seguro do que disputar o produto inteiro com eles."
-imagem: /static/img/drops/2026-12-30-robbyant-ant-serie-a.jpg
-alt_imagem: "Robô da Robbyant guarda objetos em uma caixa ao lado de um homem que monta blocos"
-credito_imagem: "Foto: Divulgação/Robbyant"
+imagem: /static/img/drops/2026-12-30-robbyant-ant-serie-a-v2.jpg
+alt_imagem: "Robô humanoide da Robbyant acena com uma mão e segura uma panela com a outra"
+credito_imagem: "Foto: Reprodução"
 autor: Leonardo Brasil
 ---
 A chinesa Robbyant captou 6 bilhões de yuans, cerca de US$ 840 milhões, em uma rodada série A. A empresa foi criada em dezembro de 2024 pelo Ant Group, dono do aplicativo de pagamentos Alipay. O fechamento foi [anunciado na terça-feira (29)](https://techinasia.com/news/chinese-robot-ai-startup-robbyant-raises-840m-series).
