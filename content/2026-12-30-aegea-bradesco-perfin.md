@@ -3,7 +3,7 @@ titulo: "Aegea, de saneamento, recebe R$ 1,5 bilhão de Bradesco e Perfin"
 titulo_seo: "Aegea recebe R$ 1,5 bilhão de fundo do Bradesco e da Perfin"
 linha_fina: "O fundo fica com 5,19% da empresa que reúne a participação na Corsan, sem direito a voto. O objetivo é reduzir a dívida."
 editoria: rodadas
-data: 2026-12-30 12:08
+data: 2026-12-30 12:05
 setor: Infraestrutura
 pais: Brasil
 simbolo: "R$ 1,5 bi"
@@ -12,10 +12,9 @@ link_fonte: https://filemanager-cdn.mziq.com/published/9aa4d8c5-604a-4097-acc9-2
 empresas: [Aegea, Bradesco, Perfin, Corsan]
 na_pratica: "Se a sua empresa precisa de dinheiro e você não quer perder o controle, pergunte ao seu advogado sobre ações preferenciais. Peça uma simulação com três pontos: quanto o investidor recebe antes de você, o que ele pode vetar e em que situação pode obrigar a empresa a comprar as ações de volta."
 imagem: /static/img/drops/2026-12-30-aegea-bradesco-perfin.jpg
-alt_imagem: ""
-credito_imagem: "Imagem: StartupDrops (gerada por IA)"
+alt_imagem: "Vista aérea de tanque de tratamento de esgoto com o logotipo da Aegea"
+credito_imagem: "Foto: Divulgação/Aegea"
 autor: Leonardo Brasil
-rascunho: true
 ---
 A Aegea, uma das maiores empresas privadas de saneamento do país, recebeu R$ 1,5 bilhão de um fundo com dinheiro do Bradesco e da gestora Perfin. O negócio foi [assinado e concluído na terça-feira (29)](https://filemanager-cdn.mziq.com/published/9aa4d8c5-604a-4097-acc9-2d8be8f71593/a35f2703-59f8-4986-b722-efc0c4fe2ed5), com pagamento previsto para esta quarta (30).
 

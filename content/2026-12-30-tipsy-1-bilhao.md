@@ -3,7 +3,7 @@ titulo: "Tipsy, app chinês de romance com IA, passa a valer mais de US$ 1 bilh�
 titulo_seo: "Tipsy, app de romance com IA, vale mais de US$ 1 bilhão"
 linha_fina: "A empresa captou cerca de US$ 30 milhões dois meses depois de a Apple tirar o aplicativo da loja por conteúdo sugestivo."
 editoria: rodadas
-data: 2026-12-30 12:02
+data: 2026-12-30 12:08
 setor: Inteligência artificial
 pais: China
 simbolo: "US$ 1 bi"
@@ -12,10 +12,9 @@ link_fonte: https://thenextweb.com/news/tipsy-chat-valuation-1b-ai-companion-app
 empresas: [Tipsy Chat, 5Y Capital, Makers Fund, Apple]
 na_pratica: "Calcule quanto da sua receita depende de uma única loja de aplicativos, rede social ou marketplace. Se passar da metade, abra neste trimestre um segundo canal de venda que seja seu, como site com pagamento próprio. Leia também as regras da plataforma antes de lançar algo no limite delas."
 imagem: /static/img/drops/2026-12-30-tipsy-1-bilhao.jpg
-alt_imagem: ""
-credito_imagem: "Imagem: StartupDrops (gerada por IA)"
+alt_imagem: "Telas do aplicativo Tipsy com a loja de créditos e o histórico de uso"
+credito_imagem: "Imagem: Reprodução/Tipsy"
 autor: Leonardo Brasil
-rascunho: true
 ---
 O Tipsy Chat, aplicativo chinês em que o usuário vive histórias de romance com personagens de inteligência artificial, passou a valer mais de US$ 1 bilhão. O valor dobrou em uma rodada de cerca de US$ 30 milhões, [segundo a Bloomberg](https://thenextweb.com/news/tipsy-chat-valuation-1b-ai-companion-app-apple-removed). O fundo chinês 5Y Capital liderou, com participação do americano Makers Fund. A empresa não comentou os números.
 

@@ -3,7 +3,7 @@ titulo: "Chefe de IA da Meta diz que IA vai criar empresas melhor que humanos"
 titulo_seo: "Chefe de IA da Meta: IA criará empresas melhor que humanos"
 linha_fina: "A fala foi feita a donos de startups em um evento fechado e vazou. Alexandr Wang pediu desculpas pelas palavras, mas não pela previsão."
 editoria: modelos
-data: 2026-12-30 12:05
+data: 2026-12-30 12:10
 setor: Inteligência artificial
 pais: Estados Unidos
 simbolo: "45 min"
@@ -12,10 +12,9 @@ link_fonte: https://techcrunch.com/2026/12/29/meta-has-been-selling-a-sunny-stor
 empresas: [Meta, Greenoaks]
 na_pratica: "Escreva três coisas que o seu cliente só consegue com você e que uma IA não entregaria hoje: acesso, confiança, responsabilidade por um erro. Se a lista ficar vazia, esse é o tema da próxima reunião de sócios."
 imagem: /static/img/drops/2026-12-30-meta-wang-audio-ia.jpg
-alt_imagem: ""
+alt_imagem: "Mão de robô monta um prédio de escritórios ao lado do logotipo da Meta"
 credito_imagem: "Imagem: StartupDrops (gerada por IA)"
 autor: Leonardo Brasil
-rascunho: true
 ---
 O chefe de inteligência artificial da Meta, Alexandr Wang, disse a donos de startups que a IA será melhor do que as pessoas em criar empresas. A conversa aconteceu no meio do ano, em um evento fechado da gestora Greenoaks. O New York Times obteve a gravação de 45 minutos e [publicou trechos na terça-feira (29)](https://techcrunch.com/2026/12/29/meta-has-been-selling-a-sunny-story-about-ai-but-in-private-its-chief-ai-officer-painted-a-different-picture/).
 

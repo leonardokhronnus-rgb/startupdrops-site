@@ -2,8 +2,9 @@
 titulo: "BigCommerce, rival da Shopify, é vendida a fundo por US$ 380 milhões"
 titulo_seo: "BigCommerce, rival da Shopify, é vendida por US$ 380 milhões"
 linha_fina: "A ação que estreou na bolsa a US$ 24 em 2020 sai por US$ 4,15. O comprador é o Haveli, fundo americano especializado em tecnologia."
+posicao: lateral-1
 editoria: rodadas
-data: 2026-12-30 12:01
+data: 2026-12-30 12:11
 setor: E-commerce
 pais: Estados Unidos
 simbolo: "US$ 380 mi"
@@ -12,10 +13,9 @@ link_fonte: https://www.sec.gov/Archives/edgar/data/0001626450/00011931252650883
 empresas: [Commerce.com, BigCommerce, Haveli Investments]
 na_pratica: "Se você receber uma oferta de compra, registre por escrito o motivo da resposta e o valor que considera justo. Compare também a forma de pagamento: dinheiro na conta e ações do comprador não valem o mesmo, ainda que o número no papel seja igual."
 imagem: /static/img/drops/2026-12-30-bigcommerce-haveli.jpg
-alt_imagem: ""
-credito_imagem: "Imagem: StartupDrops (gerada por IA)"
+alt_imagem: "Recepção da BigCommerce com o logotipo no balcão e na parede"
+credito_imagem: "Foto: Divulgação/BigCommerce"
 autor: Leonardo Brasil
-rascunho: true
 ---
 A dona da BigCommerce, plataforma de lojas virtuais que concorre com a Shopify, aceitou ser comprada pelo fundo americano Haveli. O negócio avalia a empresa em cerca de US$ 380 milhões, já contando dívida e caixa, e foi [anunciado em 23 de dezembro](https://www.sec.gov/Archives/edgar/data/0001626450/000119312526508832/d213038dex991.htm).
 

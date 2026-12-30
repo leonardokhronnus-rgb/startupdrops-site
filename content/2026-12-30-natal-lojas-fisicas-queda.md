@@ -2,7 +2,6 @@
 titulo: "Lojas físicas vendem menos no Natal pela primeira vez desde a pandemia"
 titulo_seo: "Vendas de Natal 2026: lojas físicas caem, e online sobe 15,9%"
 linha_fina: "O comércio online cresceu 15,9% e salvou o resultado, segundo a Cielo. Já os shoppings dizem ter batido recorde na mesma semana."
-posicao: lateral-1
 editoria: economia
 data: 2026-12-30 10:56
 setor: Varejo

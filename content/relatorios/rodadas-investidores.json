@@ -8,7 +8,7 @@
   "pais": "China",
   "valor": "US$ 840 mi",
   "usd": 840.0,
-  "investidores": "Mais de 20 investidores (nomes não divulgados)",
+  "investidores": "Não divulgados",
   "link": "/rodadas/robbyant-dona-alipay-capta-840-milhoes-criar-cerebro-robo/",
   "ext": false,
   "fonte": ""
@@ -74,6 +74,35 @@
   "fonte": "",
   "uf": "SP",
   "cidade": "São Paulo"
+ },
+ {
+  "data": "2026-12-29",
+  "empresa": "Aegea",
+  "tipo": "M&A",
+  "estagio": "",
+  "setor": "Outros",
+  "pais": "Brasil",
+  "valor": "R$ 1,5 bi",
+  "usd": 263.2,
+  "investidores": "Bradesco, Perfin",
+  "link": "/rodadas/aegea-saneamento-recebe-1-5-bilhao-bradesco-e-perfin/",
+  "ext": false,
+  "fonte": ""
+ },
+ {
+  "data": "2026-12-29",
+  "empresa": "Tipsy Chat",
+  "tipo": "Rodada",
+  "estagio": "",
+  "setor": "IA",
+  "pais": "China",
+  "valor": "US$ 30 mi",
+  "usd": 30.0,
+  "investidores": "5Y Capital, Makers Fund",
+  "valuation": "+US$ 1 bi",
+  "link": "/rodadas/tipsy-app-chines-romance-ia-passa-a-valer-mais-1-bilhao/",
+  "ext": false,
+  "fonte": ""
  },
  {
   "data": "2026-12-28",
@@ -301,6 +330,20 @@
   "cidade": "Registro"
  },
  {
+  "data": "2026-12-23",
+  "empresa": "BigCommerce",
+  "tipo": "M&A",
+  "estagio": "",
+  "setor": "E-commerce",
+  "pais": "Estados Unidos",
+  "valor": "US$ 380 mi",
+  "usd": 380.0,
+  "investidores": "Haveli Investments",
+  "link": "/rodadas/bigcommerce-rival-shopify-e-vendida-a-fundo-380-milhoes/",
+  "ext": false,
+  "fonte": ""
+ },
+ {
   "data": "2026-12-22",
   "empresa": "Clad",
   "tipo": "Dívida e FIDC",
@@ -439,6 +482,23 @@
   "fonte": ""
  },
  {
+  "data": "2026-12-22",
+  "empresa": "Nuvidio",
+  "tipo": "Rodada",
+  "estagio": "",
+  "setor": "Software B2B",
+  "pais": "Brasil",
+  "valor": "+R$ 5 mi",
+  "usd": 0.88,
+  "investidores": "BTG Pactual",
+  "uf": "MG",
+  "cidade": "Belo Horizonte",
+  "link": "/rodadas/btg-investe-mais-5-mi-nuvidio-usa-video-contra-fraudes/",
+  "ext": false,
+  "fonte": "",
+  "subsetor": "Atendimento ao cliente"
+ },
+ {
   "data": "2026-12-21",
   "empresa": "Tractian",
   "tipo": "Rodada",
@@ -546,6 +606,20 @@
   "usd": 300,
   "investidores": "Não divulgados",
   "link": "/rodadas/silicon-innovation-capta-300-mi-antes-ipo/",
+  "ext": false,
+  "fonte": ""
+ },
+ {
+  "data": "2026-12-21",
+  "empresa": "Apkudo",
+  "tipo": "Rodada",
+  "estagio": "Crescimento",
+  "setor": "Hardware",
+  "pais": "Estados Unidos",
+  "valor": "US$ 105 mi",
+  "usd": 105.0,
+  "investidores": "MUFG, Grotech Ventures, Harbert Growth Partners, Lavrock Ventures, MissionOG",
+  "link": "/rodadas/apkudo-cria-historico-celulares-usados-capta-105-milhoes/",
   "ext": false,
   "fonte": ""
  },
@@ -1001,6 +1075,20 @@
   "ext": false,
   "fonte": "",
   "subsetor": "Transporte de passageiros"
+ },
+ {
+  "data": "2026-12-15",
+  "empresa": "Ajax",
+  "tipo": "Rodada",
+  "estagio": "",
+  "setor": "Jurídico",
+  "pais": "Estados Unidos",
+  "valor": "US$ 13 mi",
+  "usd": 13.0,
+  "investidores": "Fika Ventures, Bloomberg Beta, MXV Capital",
+  "link": "/rodadas/14-clientes-investem-ajax-ia-advogados-rodada-13-mi/",
+  "ext": false,
+  "fonte": ""
  },
  {
   "data": "2026-12-14",

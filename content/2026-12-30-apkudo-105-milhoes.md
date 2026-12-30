@@ -3,7 +3,7 @@ titulo: "Apkudo, que cria histórico de celulares usados, capta US$ 105 milhões
 titulo_seo: "Apkudo, de histórico de celulares usados, capta US$ 105 mi"
 linha_fina: "O banco japonês MUFG puxou o investimento. A empresa usa robôs para avaliar aparelhos e registrar tudo em uma ficha única."
 editoria: rodadas
-data: 2026-12-30 12:04
+data: 2026-12-30 12:07
 setor: Hardware
 pais: Estados Unidos
 simbolo: "US$ 105 mi"
@@ -12,10 +12,9 @@ link_fonte: https://pulse2.com/apkudo-raises-105-million-to-scale-device-passpor
 empresas: [Apkudo, MUFG, Grotech Ventures]
 na_pratica: "Se você vende produto usado ou recebe devolução, crie uma ficha simples por item: estado, testes feitos, fotos e data. Mostre essa ficha ao comprador. Em um mês, compare o preço e o número de reclamações com os itens vendidos sem ela."
 imagem: /static/img/drops/2026-12-30-apkudo-105-milhoes.jpg
-alt_imagem: ""
-credito_imagem: "Imagem: StartupDrops (gerada por IA)"
+alt_imagem: "Retrato de executivo da Apkudo em fundo escuro"
+credito_imagem: "Foto: Divulgação/Apkudo"
 autor: Leonardo Brasil
-rascunho: true
 ---
 A americana [Apkudo](https://apkudo.com) captou US$ 105 milhões para ampliar um serviço que funciona como uma ficha de histórico para celulares. O [investimento](https://pulse2.com/apkudo-raises-105-million-to-scale-device-passport-platform-and-ai-capabilities/), anunciado em 21 de dezembro, foi puxado pelo banco japonês MUFG e pelo fundo Grotech. A empresa não informou quanto passou a valer.
 

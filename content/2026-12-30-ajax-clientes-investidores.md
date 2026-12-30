@@ -12,10 +12,9 @@ link_fonte: https://joinajax.com/raise
 empresas: [Ajax, Fika Ventures, Bloomberg Beta]
 na_pratica: "Faça uma lista dos cinco clientes que mais usam o seu produto e pergunte a cada um se investiria na empresa. Mesmo que você não esteja captando, a resposta mostra quem confia de verdade. Antes de aceitar dinheiro, combine com um advogado limites de voto e de acesso a informação."
 imagem: /static/img/drops/2026-12-30-ajax-clientes-investidores.jpg
-alt_imagem: ""
-credito_imagem: "Imagem: StartupDrops (gerada por IA)"
+alt_imagem: "Dois homens da Ajax sorriem em uma rua com luzes acesas"
+credito_imagem: "Foto: Divulgação/Ajax"
 autor: Leonardo Brasil
-rascunho: true
 ---
 A [Ajax](https://joinajax.com), startup de Nova York que registra as horas de trabalho de advogados com inteligência artificial, captou US$ 13 milhões. O detalhe raro está na lista de investidores: [14 clientes colocaram dinheiro próprio](https://joinajax.com/raise) na empresa. A rodada foi anunciada em 15 de dezembro e liderada pela Fika Ventures, com Bloomberg Beta e MXV Capital.
 

@@ -2,8 +2,9 @@
 titulo: "BTG investe mais de R$ 5 mi na Nuvidio, que usa vídeo contra fraudes"
 titulo_seo: "BTG investe mais de R$ 5 milhões na mineira Nuvidio"
 linha_fina: "A startup de Belo Horizonte grava e analisa videochamadas para provar que o cliente autorizou um empréstimo."
+posicao: lateral-2
 editoria: rodadas
-data: 2026-12-30 12:03
+data: 2026-12-30 12:09
 setor: Fintech
 pais: Brasil
 simbolo: "+R$ 5 mi"
@@ -12,10 +13,9 @@ link_fonte: https://thelatinamericanlawyer.com/dcom-and-veirano-on-btg-pactual-n
 empresas: [Nuvidio, BTG Pactual, Banco Pan]
 na_pratica: "Liste as vendas que o cliente contestou nos últimos seis meses e veja que prova você tinha em cada uma. Se a resposta for só um clique ou um áudio, acrescente uma confirmação em vídeo ou assinatura digital nas vendas de maior valor."
 imagem: /static/img/drops/2026-12-30-nuvidio-btg.jpg
-alt_imagem: ""
-credito_imagem: "Imagem: StartupDrops (gerada por IA)"
+alt_imagem: "Os três fundadores da Nuvidio em um escritório"
+credito_imagem: "Foto: Divulgação/Nuvidio"
 autor: Leonardo Brasil
-rascunho: true
 ---
 O BTG Pactual investiu mais de R$ 5 milhões na Nuvidio, startup de Belo Horizonte que usa vídeo e inteligência artificial para evitar fraudes. O aporte foi feito pelo boostlab, a área de startups do banco. O valor exato e a participação comprada [não foram divulgados](https://thelatinamericanlawyer.com/dcom-and-veirano-on-btg-pactual-nuvidio-deal/).
 
