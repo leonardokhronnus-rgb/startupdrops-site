@@ -2,7 +2,6 @@
 titulo: "BTG investe mais de R$ 5 mi na Nuvidio, que usa vídeo contra fraudes"
 titulo_seo: "BTG investe mais de R$ 5 milhões na mineira Nuvidio"
 linha_fina: "A startup de Belo Horizonte grava e analisa videochamadas para provar que o cliente autorizou um empréstimo."
-posicao: lateral-2
 editoria: rodadas
 data: 2026-12-30 12:09
 setor: Fintech
