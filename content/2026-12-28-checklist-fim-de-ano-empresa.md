@@ -7,11 +7,11 @@ editoria: artigos
 formato: leitura
 autor: Leonardo Brasil
 data: 2026-12-28 08:00
-atualizado: 2026-12-29 08:40
+atualizado: 2026-12-30 10:40
 setor: 5 min de leitura
 simbolo: "31/12"
 resumo:
-  - "O crédito mais barato do BNDES para inovação só tem autorização para operações aprovadas até 31 de dezembro."
+  - "Quem é do Simples e paga imposto só quando recebe precisa calcular o que falta receber até 31 de dezembro."
   - "Em 1º de janeiro mudam regras para o MEI e para transferências com moeda digital acima de US$ 10 mil."
   - "Os novos impostos da reforma foram adiados para março, mas a decisão ainda será julgada pelo plenário do Supremo."
 imagem: /static/img/drops/2026-12-28-checklist-fim-de-ano-empresa.jpg
@@ -20,13 +20,13 @@ credito_imagem: "Imagem: StartupDrops (gerada por IA)"
 ---
 Faltam poucos dias para o ano acabar, e boa parte do mercado já parou. Quem usar esse tempo para fechar algumas pontas começa janeiro com menos susto.
 
-Separei oito tarefas. As quatro primeiras têm data. As outras quatro não vencem agora, mas ficam mais caras se passarem para fevereiro.
+Separei oito tarefas. As quatro primeiras envolvem datas. As outras quatro não vencem agora, mas ficam mais caras se passarem para fevereiro.
 
-## 1. Pergunte ao banco sobre o seu pedido no BNDES
+## 1. Confirme com o banco o seu pedido no BNDES
 
-**Prazo: 31 de dezembro.** A linha de inovação com juros mais baixos só cobre operações aprovadas neste ano. O Congresso já aprovou a [extensão até 2030](/economia/credito-mais-barato-bndes-inovacao-pode-parar-1o-janeiro/), mas falta a sanção.
+**Atualizado em 30 de dezembro.** A linha de inovação com juros mais baixos venceria no dia 31, mas a [lei que a mantém até 2030](https://www.in.gov.br/web/dou/-/lei-n-15.617-de-29-de-dezembro-de-2026-753087942) foi sancionada no dia 29. A pressa acabou.
 
-**O que fazer:** se você tem pedido em análise, mande um e-mail ainda hoje. Pergunte se ele será aprovado até quinta-feira e o que acontece com a taxa se não for.
+**O que fazer:** se você tem pedido em análise, mande um e-mail ao banco e peça a confirmação de que a taxa será mantida em 2027.
 
 ## 2. Se você é do Simples e paga imposto só quando recebe, separe dinheiro
 
@@ -78,7 +78,7 @@ Não tente fechar um plano estratégico entre o Natal e o Ano-Novo. Responda a t
 
 ## Se você só tiver uma hora
 
-Faça os itens 1 e 7: um e-mail ao banco e cinco ligações. São as duas tarefas que perdem valor a cada dia e as que podem colocar dinheiro na conta mais rápido.
+Faça os itens 2 e 7: a conta do imposto do Simples e cinco ligações. São as duas tarefas que perdem valor a cada dia e as que podem colocar dinheiro na conta mais rápido.
 
 O resto cabe na primeira semana de janeiro. Mas ponha no calendário agora, com dia e responsável, porque janeiro também passa rápido.
 

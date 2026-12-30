@@ -31,7 +31,7 @@ Para comparar, o crédito livre para empresas custava em média 25% ao ano em no
 
 Os agentes serão ligados ao sistema de gestão da Totvs, usado para controlar finanças, estoque e folha, e também às ferramentas de marketing digital. O trabalho ficará nas unidades de São Paulo e Florianópolis. A empresa não informou quando o dinheiro será liberado.
 
-O recurso vem do programa BNDES Mais Inovação. A autorização para essas taxas [termina em 31 de dezembro](/economia/credito-mais-barato-bndes-inovacao-pode-parar-1o-janeiro/), e a lei que a estende até 2030 ainda depende de sanção.
+O recurso vem do programa BNDES Mais Inovação. A autorização para essas taxas terminaria em 31 de dezembro, mas foi [mantida até 2030 por lei](https://www.in.gov.br/web/dou/-/lei-n-15.617-de-29-de-dezembro-de-2026-753087942) sancionada no dia 29.
 
 ## Por que importa?
 

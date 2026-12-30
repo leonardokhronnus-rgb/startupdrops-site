@@ -2,6 +2,7 @@
 titulo: "Simples: empresa vai pagar imposto antes de receber do cliente em 2027"
 titulo_seo: "Simples Nacional: fim do regime de caixa em 2027 e o que muda"
 linha_fina: "O regime de caixa acaba em 1º de janeiro. Vendas feitas até 31 de dezembro e ainda não recebidas entram na guia que vence em 20 de janeiro."
+posicao: manchete
 editoria: economia
 data: 2026-12-29 09:38
 setor: Tributário
