@@ -11,6 +11,7 @@
  <span class="dt-upd">Atualizado em {{ atualizado }}</span>
 </div>
 <div id="dtBox">{{ inicial | safe }}</div>
+{% set citar_nome = "StartupDrops Data, " ~ rotulo %}{% set citar_href = "/data/" ~ slug ~ "/" %}{% include "_citar.html" %}
 <script>(function(){var $=function(i){return document.getElementById(i)},o='',P=null,box=$('dtBox'),ini=box.innerHTML,iniId='{{ ini_id }}';
 function show(){var id=$('dtAno').value+'-'+$('dtMes').value+'-'+o;if(id===iniId){box.innerHTML=ini;return}
 if(!P){fetch('/data/{{ slug }}/paineis.json').then(function(r){return r.json()}).then(function(j){P=j;show()}).catch(function(){box.innerHTML='<p class="dt-nota">Não foi possível carregar os dados. Tente de novo.</p>'});return}

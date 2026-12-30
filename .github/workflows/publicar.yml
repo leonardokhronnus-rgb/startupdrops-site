@@ -41,6 +41,16 @@ jobs:
         run: python scripts/pdf_guias.py
       - name: Auditar o site gerado (erro crítico impede a publicação)
         run: python scripts/auditoria.py --checar --json _auditoria.json
+      - name: Listar o que mudou desde a última publicação (para o IndexNow)
+        continue-on-error: true
+        run: python scripts/estado_paginas.py
+      - uses: actions/upload-artifact@v4
+        continue-on-error: true
+        with:
+          name: indexnow
+          path: _indexnow.json
+          if-no-files-found: ignore
+          retention-days: 3
       - uses: actions/configure-pages@v5
       - uses: actions/upload-pages-artifact@v4
         with:
@@ -65,9 +75,10 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
-      - run: pip install -r requirements.txt
-      - run: python build.py
-      - name: Avisar o IndexNow
+      - uses: actions/download-artifact@v4
+        with:
+          name: indexnow
+      - name: Avisar o IndexNow (só páginas novas, alteradas ou removidas)
         continue-on-error: true
         env:
           TODAS: ${{ inputs.todas && '1' || '0' }}

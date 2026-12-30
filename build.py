@@ -443,7 +443,7 @@ def write(path, content):
     f.write_text(content, encoding="utf-8")
 
 
-def sitemap_auto(base, todos, extras=None):
+def sitemap_auto(base, todos, extras=None, minimo=None):
     """Sitemap montado a partir das páginas geradas: entra toda página indexável e canônica de si mesma.
 
     Ficam fora: noindex, redirecionamentos, canonical apontando para outra URL, paginação e o 404.
@@ -476,6 +476,9 @@ def sitemap_auto(base, todos, extras=None):
     comuns = {x for x, n in freq.items() if n > len(paginas) * 0.15}
     extras = {"/": max(datas.values(), default=""), **(extras or {})}
     itens = [(u, extras.get(u) or datas.get(u) or max((datas[x] for x in links - comuns), default="")) for u, links in paginas]
+    # `minimo`: data própria da página (termo atualizado, última operação da empresa ou do investidor, base de dados)
+    minimo = minimo or {}
+    itens = [(u, max(lm, minimo.get(u, ""))) for u, lm in itens]
     return ('<?xml version="1.0" encoding="UTF-8"?><urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">'
             + "".join(f"<url><loc>{base}{u}</loc>" + (f"<lastmod>{lm}</lastmod>" if lm else "") + "</url>" for u, lm in itens)
             + "</urlset>")
@@ -922,7 +925,23 @@ def main():
         _p = ROOT / "content" / "paginas" / _arq
         if _p.exists():
             _extras[_u] = str(json.loads(_p.read_text(encoding="utf-8")).get("atualizado") or "")[:10]
-    write("/sitemap.xml", sitemap_auto(base, todos, _extras))
+    _min = {}
+    for _t in DIC.values():  # termo do dicionário: data da última revisão do texto
+        _d = str(_t.get("atualizado") or "")
+        if re.fullmatch(r"\d{2}/\d{2}/\d{4}", _d):
+            _min[_t["href"]] = f"{_d[6:]}-{_d[3:5]}-{_d[:2]}"
+    for _grupo in (EMP, INV):  # empresa e investidor: data da operação mais recente
+        for _e in _grupo.values():
+            _ds = [str(r.get("data") or "")[:10] for r in (_e.get("rodadas") or [])]
+            _ds = [x for x in _ds if re.fullmatch(r"\d{4}-\d{2}-\d{2}", x)]
+            if _e.get("href") and _ds:
+                _min[_e["href"]] = max(_ds)
+    if DADOS_ATE_ISO:  # páginas de dados: data da operação mais recente da base
+        for _f in OUT.rglob("index.html"):
+            _u = "/" + _f.parent.relative_to(OUT).as_posix() + "/"
+            if _u.split("/")[1] in ("data", "setores", "relatorios") or _u == "/empresas/":
+                _min.setdefault(_u, DADOS_ATE_ISO[:10])
+    write("/sitemap.xml", sitemap_auto(base, todos, _extras, _min))
     # Sitemap de notícias (Google News): só matérias dos últimos 2 dias
     limite = now - timedelta(days=2)
     recentes = [d for d in drops if d["dt"] >= limite]
