@@ -87,7 +87,7 @@ O cliente poderá pagar com crédito do banco na hora da compra, e a loja recebe
 Duas coisas que muita gente esperava ver mudar continuam como estão.
 
 - O **teto do Simples** [segue em R$ 4,8 milhões](/economia/teto-simples-segue-4-8-mi/). A votação ficou para 2027.
-- O **crédito do BNDES para inovação** não parou. A lei que o mantém até 2030 foi sancionada em 29 de dezembro.
+- O **crédito do BNDES para inovação** não parou. A lei que o [mantém até 2030](/economia/bndes-credito-mais-barato-inovacao-e-garantido-ate-2030/) foi sancionada em 29 de dezembro.
 
 ## O fio que liga tudo
 

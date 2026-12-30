@@ -1,32 +1,40 @@
 ---
-titulo: "Crédito mais barato do BNDES para inovação pode parar em 1º de janeiro"
-titulo_seo: "Crédito do BNDES para inovação pode parar em janeiro de 2027"
-linha_fina: "Atualização: a lei que mantém a linha até 2030 foi sancionada em 29 de dezembro. O texto abaixo explica o que estava em jogo."
+titulo: "BNDES: crédito mais barato para inovação é garantido até 2030"
+titulo_seo: "BNDES: crédito mais barato para inovação é garantido até 2030"
+linha_fina: "A lei foi sancionada dois dias antes de a linha vencer. O limite anual de aprovações também aumenta."
+hrefs_antigos: /economia/credito-mais-barato-bndes-inovacao-pode-parar-1o-janeiro/
 editoria: economia
 data: 2026-12-28 07:55
-atualizado: 2026-12-30 10:35
+atualizado: 2026-12-30 11:35
 setor: Crédito
 pais: Brasil
 simbolo: "2030"
-fonte: "Agência Senado"
-link_fonte: https://www12.senado.leg.br/noticias/materias/2026/12/15/aprovada-prorrogacao-de-regra-que-facilita-financiamentos-a-inovacao-pelo-bndes
+fonte: "Lei nº 15.617/2026"
+link_fonte: https://www.in.gov.br/web/dou/-/lei-n-15.617-de-29-de-dezembro-de-2026-753087942
 empresas: [BNDES]
-na_pratica: "A linha continua em 2027. Se você tem pedido em análise, confirme com o banco que a taxa será mantida. Se ainda vai pedir, use janeiro para montar o projeto e o orçamento. Só não conte com esse dinheiro no caixa do primeiro trimestre."
+na_pratica: "Escreva em uma página o que será desenvolvido, quanto custa, em quanto tempo e que receita deve gerar. Leve o texto a dois bancos que repassam dinheiro do BNDES e pergunte a taxa final, a garantia e o prazo de resposta. A taxa do fundo é baixa, mas a margem do banco varia."
 imagem: /static/img/drops/2026-12-28-bndes-inovacao-2030.jpg
 alt_imagem: "Empreendedor analisa documento em oficina com braço robótico"
 credito_imagem: "Imagem: StartupDrops (gerada por IA)"
 autor: Leonardo Brasil
 ---
-**Atualização em 30 de dezembro:** o presidente sancionou a [Lei nº 15.617](https://www.in.gov.br/web/dou/-/lei-n-15.617-de-29-de-dezembro-de-2026-753087942), publicada em edição extra do Diário Oficial em 29 de dezembro. A linha fica garantida até 2030, e o risco de parada descrito abaixo não existe mais.
+**Atualização em 30 de dezembro:** esta matéria foi publicada no dia 28, quando a lei ainda dependia de sanção, e foi reescrita depois da publicação no Diário Oficial.
 
-A linha do BNDES que financia inovação com juros mais baixos corre o risco de parar na virada do ano. A autorização atual só cobre operações aprovadas até 31 de dezembro. O Senado aprovou no dia 15 a [extensão até 2030](https://www12.senado.leg.br/noticias/materias/2026/12/15/aprovada-prorrogacao-de-regra-que-facilita-financiamentos-a-inovacao-pelo-bndes), mas o projeto ainda depende da sanção do presidente e só vale quando for publicado.
+A linha do BNDES que financia inovação e digitalização com juros mais baixos vai continuar até 2030. O presidente Luiz Inácio Lula da Silva sancionou a [Lei nº 15.617](https://www.in.gov.br/web/dou/-/lei-n-15.617-de-29-de-dezembro-de-2026-753087942) na terça-feira (29), em edição extra do Diário Oficial. Ela já está valendo.
 
-A vantagem está na taxa que o banco paga pelo dinheiro que empresta. Os recursos vêm do Fundo de Amparo ao Trabalhador (FAT) e, nessa linha, são corrigidos pela Taxa Referencial, perto de 2% ao ano. Fora dela, a correção é a inflação mais cerca de 7% ao ano. O tomador ainda paga a margem do banco, mas parte de uma base bem menor.
+A autorização anterior terminaria nesta quinta-feira (31). Sem a lei, o banco teria de suspender novas aprovações nessa condição em janeiro.
 
-O projeto também amplia o tamanho da linha. O teto anual de aprovações sobe de 1,5% para 2,5% do saldo do fundo que está no BNDES.
+| | Como era | Como fica |
+|---|---|---|
+| Validade | Até 31 de dezembro de 2026 | Até 2030 |
+| Limite anual de aprovações | 1,5% do saldo do fundo no BNDES | 2,5%, e pode subir por decisão do governo |
 
-De 2023 a outubro de 2026, foram 10.912 operações aprovadas, no total de R$ 41,5 bilhões. Micro, pequenas e médias empresas ficaram com 75% das aprovações.
+O dinheiro vem do Fundo de Amparo ao Trabalhador (FAT). Nessa linha, ele é corrigido pela Taxa Referencial, perto de 2% ao ano, em vez da inflação mais cerca de 7%. A empresa paga também a margem do banco.
+
+De 2023 a outubro de 2026, foram 10.912 operações, no total de R$ 41,5 bilhões. As micro, pequenas e médias empresas ficaram com 75% das aprovações.
+
+O exemplo mais recente é o da Totvs, que [aprovou R$ 300 milhões](/modelos/totvs-aprova-300-milhoes-bndes-criar-agentes-ia/) para criar agentes de IA, com dez anos para pagar e juro de TR mais 2,7% ao ano.
 
 ## Por que importa?
 
-Com a Selic em 13,75%, essa é uma das poucas formas de financiar tecnologia sem vender participação nem pagar juros de mercado. Se a sanção atrasar, o efeito mais provável é uma pausa, e não o fim da linha, já que o texto passou pelas duas casas. Para quem tem projeto pronto, porém, algumas semanas podem mudar o cronograma de contratação e de compra de equipamento.
+O crédito comum para empresas custa em média 25% ao ano. Uma linha tão mais barata, com regra definida por quatro anos, permite planejar um projeto longo sem vender parte da empresa. Isso não significa dinheiro fácil: o banco que faz o repasse assume o risco e costuma pedir histórico, projeto e garantia. A startup que ainda não fatura dificilmente passa nesse filtro e deve olhar antes para editais que não exigem devolução.
