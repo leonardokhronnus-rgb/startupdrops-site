@@ -1,6 +1,20 @@
 [
  {
   "data": "2026-12-29",
+  "empresa": "Sourcerer",
+  "tipo": "Rodada",
+  "estagio": "Seed",
+  "setor": "Logística",
+  "pais": "Estados Unidos",
+  "valor": "US$ 5,8 mi",
+  "usd": 5.8,
+  "investidores": "a16z speedrun, Breakwater Ventures, Madrona, Launch, Monte Carlo Capital, Rebellion Ventures, Rule30",
+  "link": "/rodadas/sourcerer-importa-produtos-agentes-ia-capta-5-8-milhoes/",
+  "ext": false,
+  "fonte": ""
+ },
+ {
+  "data": "2026-12-29",
   "empresa": "Robbyant",
   "tipo": "Rodada",
   "estagio": "Série A",

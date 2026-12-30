@@ -3,7 +3,7 @@ titulo: "Sourcerer, que importa produtos com agentes de IA, capta US$ 5,8 milhõ
 titulo_seo: "Sourcerer, que importa com agentes de IA, capta US$ 5,8 mi"
 linha_fina: "Em vez de vender software, a startup vende a mercadoria pronta. A receita cresceu 16 vezes desde janeiro."
 editoria: rodadas
-data: 2026-12-30 12:07
+data: 2026-12-30 12:32
 setor: Logística
 pais: Estados Unidos
 simbolo: "US$ 5,8 mi"
@@ -12,10 +12,9 @@ link_fonte: https://dealroom.co/news/185516-sourcerer-raises-5-8m-seed-to-automa
 empresas: [Sourcerer, a16z speedrun, Madrona]
 na_pratica: "Pegue o serviço que o seu software ajuda a fazer e calcule quanto o cliente gasta no total com ele, incluindo pessoas. Teste com um cliente vender o resultado pronto por um preço fechado. Se a margem fechar, você passa a disputar um orçamento muito maior do que o de software."
 imagem: /static/img/drops/2026-12-30-sourcerer-seed.jpg
-alt_imagem: ""
-credito_imagem: "Imagem: StartupDrops (gerada por IA)"
+alt_imagem: "Página inicial do site da Sourcerer, com foto aérea de um porto de contêineres"
+credito_imagem: "Imagem: Reprodução/Sourcerer"
 autor: Leonardo Brasil
-rascunho: true
 ---
 A [Sourcerer](https://sourcererai.com), startup de San Francisco que usa agentes de inteligência artificial para importar mercadorias, captou [US$ 5,8 milhões em rodada seed](https://dealroom.co/news/185516-sourcerer-raises-5-8m-seed-to-automate-cross-border-trade/). O investimento foi liderado pelo speedrun, programa de startups da gestora Andreessen Horowitz, e anunciado na terça-feira (29).
 
